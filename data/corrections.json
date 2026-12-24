@@ -959,6 +959,9 @@
    "name": "Recycle North Geelong",
    "address": "116 Furner Avenue, North Geelong VIC 3215",
    "operator": ""
+  },
+  "facility:geelong-rrc-interim": {
+   "officialUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim"
   }
  },
  "vic-whittlesea": {
@@ -1013,6 +1016,24 @@
     "meru-rrs"
    ],
    "feeYear": "unknown"
+  }
+ },
+ "qld-cairns": {
+  "mf1": {
+   "text": "Household recyclables are free to drop off, along with many other items."
+  }
+ },
+ "nsw-central-coast": {
+  "mf2": {
+   "text": "Household recycling is free: cardboard and paper under 200kg, glass bottles and jars, HDPE plastic milk bottles, PET plastic bottles, aluminium cans and foil, and tin and steel aerosol cans. Flat glass is not included."
+  },
+  "mf8": {
+   "text": "E-waste is free in household quantities. It covers electrical products with a cord that do not contain liquid, such as computers, printers, small appliances, electronic tools and vacuum cleaners, but not solar panels."
+  }
+ },
+ "qld-townsville": {
+  "mp4": {
+   "facilityIds": []
   }
  }
 }

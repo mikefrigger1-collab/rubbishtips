@@ -1120,34 +1120,9 @@
   }
  },
  "nsw-blue-mountains": {
-  "intro": "Blaxland opens seven days, while Katoomba is shut on Sundays and public holidays and has short Saturday hours.",
   "drop": [
    "n1",
-   "p1",
-   "p2",
-   "p3",
-   "p4",
-   "p5",
-   "p6",
-   "p7",
-   "p9",
-   "p10",
-   "p11",
-   "p12",
-   "p13",
-   "p14",
-   "p15",
-   "p16",
-   "p19",
-   "p8",
-   "f1",
-   "f2",
-   "f3",
-   "f4",
-   "f5",
-   "pay1",
    "k1",
-   "k2",
    "k3"
   ],
   "text": {
@@ -1156,7 +1131,8 @@
    "h4": "Katoomba is closed on Sundays.",
    "hh1": "Katoomba is closed on public holidays.",
    "a1": "Katoomba and Blaxland are both in the embedded battery trial, which collects products with built-in batteries such as electric toothbrushes, vapes and power banks."
-  }
+  },
+  "intro": "A small vehicle with 100kg or less costs the $55 minimum at Blaxland or Katoomba, and other mixed waste is $546 a tonne. Clean scrap metal, motor oil, TVs and computers are free. Blaxland opens seven days, while Katoomba is shut on Sundays and has short Saturday hours."
  },
  "nsw-byron": {
   "intro": "The Myocum tip opens for just three hours a day on Saturday and Sunday, 8.30am to 11.30am, and closes on public holidays. Byron residents can drop off paint, batteries, gas bottles and oils free, up to 20 litres or 20 kilos of each material per visit. Good second hand items can go to the Re-Market on the same site for free if staff judge the quality is good enough.",
@@ -1180,25 +1156,14 @@
   "name": "Campbelltown City Council"
  },
  "nsw-central-coast": {
-  "intro": "Buttonderry and Woy Woy are the two tips to use, as Kincumber has closed. Before you pay at the gate, check your 6 bulk kerbside collections a year, each up to 2 cubic metres. They belong to the property and reset on 1 February, so a new tenant only gets what is left.",
   "drop": [
-   "hh1",
-   "d1",
-   "d2",
-   "d3",
-   "d4",
-   "d5",
-   "d6",
-   "d7",
-   "d8",
-   "d9",
-   "d10",
-   "d11"
+   "hh1"
   ],
   "text": {
    "hh2": "Open 8am to 4pm on public holidays. Closed on Christmas Day, New Year's Day and Good Friday.",
    "n1": "The Kincumber waste transfer station is closed. Residents can use the Woy Woy and Buttonderry facilities or the bulk kerbside collection service instead."
-  }
+  },
+  "intro": "Buttonderry and Woy Woy charge by weight: mixed waste is $468.15 a tonne, with a minimum of $31.55 a load. Household amounts of e-waste, whitegoods and scrap metal are free. Before you pay at the gate, check your 6 bulk kerbside collections a year. Kincumber has closed."
  },
  "nsw-coffs-harbour": {
   "intro": "Eligible homes can request two free bulky waste vouchers a year, each for up to 200 kg, but only for Englands Road. They come by post, so allow at least two weeks. Without one, sorted mixed waste of 40 kg or less is $21 there. The three transfer stations open weekends only and charge from $27 for mixed waste. Englands Road is not taking asbestos until mid February 2027.",
@@ -1689,14 +1654,14 @@
   }
  },
  "vic-greater-geelong": {
-  "intro": "Drysdale Landfill takes asbestos only with a prior booking, in small domestic amounts no larger than a six by four trailer load. Recycle North Geelong never takes asbestos. It is card only, you pay in full before unloading, and it is closed on Sundays. Greater Geelong residents who register online get a discount there.",
   "drop": [
    "d4"
   ],
   "text": {
    "n1": "Unsorted construction and demolition loads go to Sycle at Fyansford, not to Recycle North Geelong.",
    "d3": "Car batteries, e-waste, gas bottles, cooking oil, motor oil, household batteries and paint are free at the Drysdale Resource Recovery Centre for Borough of Queenscliffe residents."
-  }
+  },
+  "intro": "The main Geelong Resource Recovery Centre at 100 Douro Street is being redeveloped, and a smaller short-term site takes the most common recyclables. Drysdale has a resource recovery centre for household drop-offs and a separate landfill, which takes small domestic amounts of asbestos only with a prior booking. Recycle North Geelong is card only and closed on Sundays."
  },
  "vic-melton": {
   "intro": "Each household with a council kerbside bin service gets a yearly choice of two tip drop-offs, two hard waste collections, or one of each. Unused entitlements expire on 30 June. Renters must request a voucher first, which usually takes 5 to 10 business days. Residents, with proof of residency, can drop off garden waste free until 12 January 2027.",
@@ -1844,5 +1809,30 @@
   "intro": "Noosa charges by load size: $17 for a car boot, $60 for a full normal trailer and $120 for a big load under 500 kg. E-waste, scrap metal and small amounts of paint are free. The Noosa Resource Recovery Centre opens daily, but Cooroy and Pomona open three days a week and refuse building material.",
   "drop": [],
   "text": {}
+ },
+ "qld-cairns": {
+  "drop": [],
+  "text": {},
+  "intro": "Cairns Regional Council has four transfer stations: Portsmith, Smithfield, Gordonvale and Babinda. All four open 7 days, 8:30am to 5:15pm. Household recyclables are free to drop off. You can pay by cash or EFTPOS, but cards must be Mastercard or Visa."
+ },
+ "vic-mornington-peninsula": {
+  "drop": [],
+  "text": {},
+  "intro": "Mornington Peninsula Shire has resource recovery centres at Rye (Fingal), Tyabb and Mornington, open 8am to 4pm on weekdays and 8am to 5pm on weekends and public holidays. Residents pay $120 per cubic metre for general or hard waste and $50 for green waste. Residents can drop off mattresses, car tyres and fridges free within set limits. Asbestos goes to Rye only."
+ },
+ "vic-latrobe": {
+  "drop": [],
+  "text": {},
+  "intro": "Latrobe City Council's transfer station fees apply from 1 July 2026. Cars, utes and trailers are measured, and residents pay $73 per cubic metre for general waste or $292 for heavy waste such as plaster and tiles. White goods, steel, cardboard and computers are free. Morwell is the only site that takes household batteries, cooking oil and fluorescent tubes."
+ },
+ "vic-greater-bendigo": {
+  "drop": [],
+  "text": {},
+  "intro": "Greater Bendigo has recycling centres at Eaglehawk, Goornong, Heathcote and Strathfieldsaye, plus the Eaglehawk Landfill. A sorted 6x4 trailer costs $64.50 at Goornong, Heathcote and Strathfieldsaye, and $127.50 if it is unsorted. The landfill charges for household waste by weight, with an $8 minimum for loads under 20 kg. The recycling centres do not take cash."
+ },
+ "qld-townsville": {
+  "drop": [],
+  "text": {},
+  "intro": "Townsville's only landfill is at Stuart, open 7 days, with transfer stations at Hervey Range, Magnetic Island, Toomulla and Bluewater. Household waste costs $14.80 for a load up to 50 kg, $34.10 up to 250 kg and $47.70 up to 400 kg. Household green waste, white goods and clean metals are free. Toomulla opens only on Saturdays and takes only cash."
  }
 }

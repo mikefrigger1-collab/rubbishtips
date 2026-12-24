@@ -1,0 +1,172 @@
+{
+ "key": "qld-cairns",
+ "council": "Cairns Regional Council",
+ "facilities": [
+  {
+   "id": "portsmith-transfer-station",
+   "existingSlug": "",
+   "name": "Portsmith Transfer Station",
+   "address": "35-51 Lyons Street, Portsmith QLD 4870",
+   "operator": "Cairns Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "quote": "35 - 51 Lyons Street PORTSMITH 4870."
+  },
+  {
+   "id": "smithfield-transfer-station",
+   "existingSlug": "",
+   "name": "Smithfield Transfer Station",
+   "address": "Lot 1 Dunne Road, Smithfield QLD 4878",
+   "operator": "Cairns Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "quote": "Lot 1 Dunne Road SMITHFIELD 4878"
+  },
+  {
+   "id": "gordonvale-transfer-station",
+   "existingSlug": "",
+   "name": "Gordonvale Transfer Station",
+   "address": "Lot 1 Bruce Highway, Gordonvale QLD 4865",
+   "operator": "Cairns Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "quote": "Lot 1 Bruce Highway GORDONVALE 4865"
+  },
+  {
+   "id": "babinda-transfer-station",
+   "existingSlug": "",
+   "name": "Babinda Transfer Station",
+   "address": "Lot 1 Kruckow Road, Babinda QLD 4861",
+   "operator": "Cairns Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "quote": "Lot 1 Kruckow Road BABINDA 4861"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "portsmith-transfer-station",
+    "smithfield-transfer-station",
+    "gordonvale-transfer-station",
+    "babinda-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7 days, 8:30am to 5:15pm.",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "quote": "7 days 8:30am to 5:15pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "portsmith-transfer-station",
+    "smithfield-transfer-station",
+    "gordonvale-transfer-station",
+    "babinda-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hours for some council buildings and services change over Christmas, so check the council's list of Christmas operating hours before you visit.",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "quote": "Opening hours for some Cairns Regional Council buildings and services will change over Christmas.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "portsmith-transfer-station",
+    "smithfield-transfer-station",
+    "gordonvale-transfer-station",
+    "babinda-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "household recyclables",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household recyclables are free to drop off, along with many other items.",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "quote": "Household recyclables can be dropped off for free, along with many other items.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "portsmith-transfer-station",
+    "smithfield-transfer-station",
+    "gordonvale-transfer-station",
+    "babinda-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "items that do not belong in household bins",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off items that do not belong in household kerbside collection bins.",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "quote": "Cairns Regional Council has four transfer stations where residents can drop off items",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "my1",
+   "kind": "payment",
+   "facilityIds": [
+    "portsmith-transfer-station",
+    "smithfield-transfer-station",
+    "gordonvale-transfer-station",
+    "babinda-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pay by cash or EFTPOS (Mastercard or Visa only) at every transfer station and at the council's Buy Back Shop.",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities",
+   "quote": "Cash and EFTPOS payments (Mastercard or Visa only) are accepted at all Transfer Stations and the Buy Back Shop.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": []
+}

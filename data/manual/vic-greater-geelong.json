@@ -1,0 +1,158 @@
+{
+ "key": "vic-greater-geelong",
+ "council": "City of Greater Geelong",
+ "facilities": [
+  {
+   "id": "drysdale-rrc",
+   "existingSlug": "",
+   "name": "Drysdale Resource Recovery Centre",
+   "address": "",
+   "operator": "City of Greater Geelong",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "quote": "Drysdale Resource Recovery Centre is a waste and recycling drop-off service"
+  },
+  {
+   "id": "drysdale-landfill",
+   "existingSlug": "",
+   "name": "Drysdale Landfill",
+   "address": "",
+   "operator": "City of Greater Geelong",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-landfill",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "quote": "Drysdale Landfill is open for commercial and industrial users."
+  },
+  {
+   "id": "geelong-rrc-interim",
+   "existingSlug": "",
+   "name": "Geelong Resource Recovery Centre (interim site)",
+   "address": "",
+   "operator": "City of Greater Geelong",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "quote": "A smaller, short-term site for the most common type of drop-off recyclables"
+  },
+  {
+   "id": "geelong-rrc-douro-street",
+   "existingSlug": "",
+   "name": "Geelong Resource Recovery Centre (Douro Street)",
+   "address": "100 Douro Street",
+   "operator": "City of Greater Geelong",
+   "type": "resource-recovery-centre",
+   "status": "temporarily-closed",
+   "officialUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "quote": "while the main site at 100 Douro Street is being redeveloped."
+  }
+ ],
+ "facts": [
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "geelong-rrc-douro-street",
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The main Geelong Resource Recovery Centre at 100 Douro Street is being redeveloped, and a smaller short-term site is running in its place.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "quote": "A smaller, short-term site for the most common type of drop-off recyclables while the main site at 100 Douro Street is being redeveloped.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "common drop-off recyclables",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The interim Geelong site is for the most common types of drop-off recyclables.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "quote": "A smaller, short-term site for the most common type of drop-off recyclables",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items not collected in household recycling bins",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Drysdale Resource Recovery Centre accepts and recycles a range of items that are not collected in household recycling bins.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "quote": "accepts and recycles a range of items not collected in household bin recycling.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma3",
+   "kind": "accepted",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "excess household waste, computers and whitegoods",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council's resource recovery centres are drop-off points for excess domestic waste, recycling, computer equipment and whitegoods.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "quote": "The centres are drop-off points for excess domestic waste recycling computer equipment and white goods.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "drysdale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Drysdale Landfill is the council's commercial waste site and is open to commercial and industrial users.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
+   "quote": "Drysdale Landfill is open for commercial and industrial users.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": []
+}

@@ -835,6 +835,26 @@
    "quote": "Customers with a regular minimum payment of $1,000 per month may be eligible to open an account",
    "checked": "2026-12-24",
    "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7 days a week except Christmas Day and Good Friday. Check the opening times with the council.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre",
+   "quote": "Summerhill Waste Management Centre is open every day except for Christmas Day and Good Friday.",
+   "checked": "2026-12-24",
+   "saved": true
   }
  ],
  "supersedes": []
