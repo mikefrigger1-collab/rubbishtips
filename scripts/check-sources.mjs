@@ -4,7 +4,7 @@
 import fs from 'fs';
 import crypto from 'crypto';
 const arg = n => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : ''; };
-const STATE = 'data/source-state.json', state = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE)) : {};
+const STATE = 'data/source-state.json', load = () => fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE)) : {}, state = load();
 const councils = fs.readdirSync('data/councils').filter(f => f.startsWith(arg('--state'))).map(f => JSON.parse(fs.readFileSync('data/councils/' + f)));
 const by = {}; for (const c of councils) for (const f of c.facts) (by[f.sourceUrl] ??= []).push({ c: c.name, ...f });
 const ent = { amp: '&', nbsp: ' ', lt: '<', gt: '>', quot: '"', apos: "'", ndash: '-', mdash: '-', rsquo: "'", lsquo: "'" };
@@ -25,6 +25,7 @@ await Promise.all(Object.values(hosts).map(async list => { for (const u of list)
   } catch (e) { blocked.push(`${u} (${e.name})`); }
   await new Promise(r => setTimeout(r, 400));
 } }));
-fs.writeFileSync(STATE, JSON.stringify(Object.fromEntries(Object.entries(state).sort()), null, 1) + '\n');
+// Read the file again first: runs for other states may have added to it.
+fs.writeFileSync(STATE, JSON.stringify(Object.fromEntries(Object.entries({ ...load(), ...Object.fromEntries(Object.entries(state).filter(([u]) => by[u])) }).sort()), null, 1) + '\n');
 const out = [`Sources: ${Object.keys(by).length}. Facts still matching: ${ok}. Wording gone: ${gone.length}. PDFs changed: ${changed.length}. Could not read: ${blocked.length}.`, '', ...(gone.length ? ['## Reread these', ...gone.map(f => `- **${f.c}** ${f.id}: ${f.text} (${f.why}) ${f.sourceUrl}`), ''] : []), ...(changed.length ? ['## PDFs that changed', ...changed.map(x => `- ${x}`), ''] : []), ...(blocked.length ? ['## Could not be read automatically', ...blocked.map(x => `- ${x}`)] : [])].join('\n');
 if (arg('--out')) fs.writeFileSync(arg('--out'), out.slice(0, 60000)); console.log(arg('--out') ? out.split('\n')[0] : out);

@@ -1,0 +1,1453 @@
+{
+ "key": "wa-greater-geraldton",
+ "name": "City of Greater Geraldton",
+ "state": "wa",
+ "slug": "greater-geraldton",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "meru",
+   "existingSlug": "",
+   "name": "Meru Waste Management Facility",
+   "address": "61 Landfill Lane, Narngulu WA",
+   "operator": "City of Greater Geraldton",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/meru-waste-management-facility.aspx",
+   "sourceUrl": "https://www.cgg.wa.gov.au/recycling-abcs.aspx",
+   "quote": "61 Landfill Lane Narngulu",
+   "checked": "2026-12-24",
+   "path": "/wa/greater-geraldton/meru/"
+  },
+  {
+   "id": "meru-rrs",
+   "existingSlug": "",
+   "name": "Resource Recovery Station (at Meru)",
+   "address": "Landfill Lane, Narngulu WA (down the road from the weighbridge, left side)",
+   "operator": "City of Greater Geraldton",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.cgg.wa.gov.au/your-council/major-projects/resource-recovery-station.aspx",
+   "sourceUrl": "https://www.cgg.wa.gov.au/your-council/major-projects/resource-recovery-station.aspx",
+   "quote": "The facility is located just down the road from the weighbridge on the left side.",
+   "checked": "2026-12-24",
+   "path": "/wa/greater-geraldton/meru-rrs/"
+  },
+  {
+   "id": "bowerbird",
+   "existingSlug": "",
+   "name": "The Bowerbird tip shop",
+   "address": "Landfill Lane, Narngulu WA (east side of the Meru weighbridge)",
+   "operator": "City of Greater Geraldton",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.cgg.wa.gov.au/live/my-neighbourhood/residential-waste-and-recycling/recycling-in-geraldton/reuse-and-recycle-shop.aspx",
+   "sourceUrl": "https://www.cgg.wa.gov.au/your-council/major-projects/resource-recovery-station.aspx",
+   "quote": "located on the east side of the weighbridge, accepts a wide range of goods and materials",
+   "checked": "2026-12-24",
+   "path": "/wa/greater-geraldton/bowerbird/"
+  },
+  {
+   "id": "mullewa",
+   "existingSlug": "",
+   "name": "Mullewa Transfer Station",
+   "address": "Carnarvon-Mullewa Road, Mullewa WA",
+   "operator": "City of Greater Geraldton",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "quote": "Located on Carnarvon-Mullewa Road.",
+   "checked": "2026-12-24",
+   "path": "/wa/greater-geraldton/mullewa/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "car, car & trailer, ute, ute & trailer",
+   "amount": 0,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Residential general waste is free when brought in an unmarked car or ute, with or without a trailer.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "General Waste - Residential* Council Y per entry no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "car, car & trailer, ute, ute & trailer",
+   "amount": 0,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Clean residential green waste is free.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Green Waste - Residential",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off mattresses at no charge.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "BULKY WASTE Mattresses Council Y no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "furniture and couches",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off bulky items such as furniture and couches at no charge.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Bulky Items (Furniture, Couches etc.) Council Y no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "scrap metal and whitegoods",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residential scrap metal and whitegoods are free.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Scrap Metal/Whitegoods - Residential* Council Y no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residential e-waste, including computers and televisions, is free.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "E-Waste - Residential* Council Y no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residential cardboard is free. Flatten boxes and remove plastic wrap, tape, polystyrene and food residue.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Cardboard - Residential* Council Y no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "resident",
+   "load": "maximum of 100L, but in containers no larger than 20L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off up to 100L of paint free, in containers no larger than 20L.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Paint (maximum of 100L, but in containers no larger than 20L) - Residential* Council Y no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "resident",
+   "load": "maximum 20kg or 20L per item",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household hazardous waste such as household chemicals, pesticides, pool chemicals and flares is free for residents, up to 20kg or 20L per item.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/recycling-abcs.aspx",
+   "quote": "You can safely dispose of HHW for free at the Meru Waste Management Facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "used engine oil",
+   "customer": "resident",
+   "load": "20L per drop-off",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean used engine oil is free for residents, up to 20L per drop-off.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/recycling-abcs.aspx",
+   "quote": "Free for residents for 20L per drop-off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "accepted",
+   "facilityIds": [
+    "meru-rrs"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Empty gas bottles up to 9kg are accepted.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/your-council/major-projects/resource-recovery-station.aspx",
+   "quote": "Empty gas bottles up to 9kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "accepted",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Alkaline, power tool, lithium, e-scooter, e-bike and lead acid batteries are accepted. Tape the terminals on lithium and button batteries.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/recycling-abcs.aspx",
+   "quote": "Lead acid batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f13",
+   "kind": "free-item",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "mulch",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mulch is free for residents.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Sale of Mulch - Residential",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "bag-or-bin",
+   "item": "concrete, bricks and rubble",
+   "customer": "resident",
+   "load": "Separated and presented in a 30L container or smaller",
+   "amount": 5,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Residents pay $5 per entry for uncontaminated concrete, bricks or rubble in a container of 30L or smaller. Larger amounts pay the commercial rate.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/meru-fees-and-services.aspx",
+   "quote": "$5 (incl. GST) per entry",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "concrete, bricks and rubble",
+   "customer": "everyone",
+   "load": "car/utility vehicle",
+   "amount": 16,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated concrete, bricks, pavers, tiles or rubble costs $16 per entry by car or ute. This also applies to residents with more than 30L.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Uncontaminated Rubble, Concrete, Bricks, Blocks, Pavers and Tiles - car/utility vehicle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "concrete, bricks and rubble",
+   "customer": "everyone",
+   "load": "car/utility vehicle with trailer",
+   "amount": 32,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated concrete, bricks, pavers, tiles or rubble costs $32 per entry by car or ute with a trailer. This also applies to residents with more than 30L.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Uncontaminated rubble, concrete, bricks, blocks, pavers and tiles - car/utility vehicle with",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "truck",
+   "item": "concrete, bricks and rubble",
+   "customer": "commercial",
+   "load": "trucks",
+   "amount": 60,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated concrete, bricks, pavers, tiles or rubble by truck costs $60 per tonne.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Uncontaminated rubble, concrete, bricks, blocks, pavers and tiles - trucks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 22.5,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "Car, 4WD and motorcycle tyres cost $22.50 each, with or without rims.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Motor car and motorcycle tyres (car/4wd/motorbike, with/without rims) Council Y per tyre $22.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 43.5,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "Truck tyres cost $43.50 each, with or without rims.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Truck tyres (with/without rims) Council Y per tyre $43.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre",
+   "customer": "everyone",
+   "load": "Up to 2m Tall",
+   "amount": 180,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "Tractor tyres up to 2m tall cost $180 each. Other tyres are price on request and need advance notice.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Tractor tyres (Up to 2m Tall) Council Y per tyre $180.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "less than 100kg (minimum charge)",
+   "amount": 21,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Asbestos under 100kg costs $21 per entry, for residents as well as businesses.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Asbestos - less than 100kg (minimum charge) Council Y per entry $21.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "above 100kg",
+   "amount": 202,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos above 100kg costs $202 per tonne, charged on actual weight.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Asbestos - above 100kg Council Y per tonne (actual weight)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "less than 300kg (minimum charge)",
+   "amount": 10,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated clean fill under 300kg costs $10 per entry.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Uncontaminated Cleanfill - less than 300kg (minimum charge)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "300kg or more",
+   "amount": 18,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated clean fill of 300kg or more costs $18 per tonne. Contaminated loads pay the inert waste rate.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "grass clippings, greenwaste, demolition material) - 300kg or more *",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste",
+   "customer": "commercial",
+   "load": "less than 100kg (minimum charge)",
+   "amount": 43,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste under 100kg costs $43 per entry, which is the minimum charge.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "General waste - less than 100kg (minimum charge) Council Y per entry $43.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "commercial",
+   "load": "100kg to 500kg",
+   "amount": 75,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste from 100kg to 500kg costs $75 per entry.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "General waste - 100kg to 500kg Council Y per entry $75.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "commercial",
+   "load": "above 500kg",
+   "amount": 150,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste above 500kg costs $150 per tonne. Inert waste is charged the same.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "General waste - above 500kg Council Y per tonne (actual weight)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "commercial",
+   "load": "car/utility vehicles",
+   "amount": 12.5,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Commercial green waste by car or ute costs $12.50 per entry.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Green waste - car/utility vehicles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "commercial",
+   "load": "car/utility vehicle with trailer",
+   "amount": 31.5,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Commercial green waste by car or ute with a trailer costs $31.50 per entry.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Green waste - car/utility vehicle with trailer",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "truck",
+   "item": "green waste",
+   "customer": "commercial",
+   "load": "trucks",
+   "amount": 59,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial green waste by truck costs $59 per tonne.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Green waste - trucks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "commercial",
+   "load": "",
+   "amount": 21,
+   "unit": "per mattress",
+   "feeYear": "2026-27",
+   "text": "Commercial customers pay $21 per mattress.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "BULKY WASTE (Non-Residential) Mattresses Council Y per mattress $21.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "commercial",
+   "load": "",
+   "amount": 33,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Commercial scrap metal costs $33 per entry.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Scrap Metal Council Y per entry $33.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "minimum",
+   "item": "small e-waste",
+   "customer": "commercial",
+   "load": "small items (minimum charge)",
+   "amount": 53,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Commercial small e-waste costs $53 per entry.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "E-Waste - small items (minimum charge) Council Y per entry $53.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "other",
+   "item": "bulky e-waste, PCs, TVs and monitors",
+   "customer": "commercial",
+   "load": "bulky items",
+   "amount": 120,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Commercial bulky e-waste, including PCs, TVs and monitors, costs $120 per entry.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "E-Waste - bulky items (including PCs, TVs, Monitors, Fax Machines) Council Y per entry $120.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "minimum",
+   "item": "cardboard",
+   "customer": "commercial",
+   "load": "minimum charge",
+   "amount": 33,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "text": "Commercial cardboard has a minimum charge of $33 per entry. The weight rate is $76 per tonne.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Cardboard (minimum charge) Council Y per entry $33.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "waste oil",
+   "customer": "commercial",
+   "load": "Max 205L per trip",
+   "amount": 6.15,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Commercial clean waste oil costs $6.15 per litre, up to 205L per trip.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Waste Oil - Max 205L per trip",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "animal carcass",
+   "customer": "everyone",
+   "load": "less than 100kg",
+   "amount": 14.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Animal carcasses under 100kg cost $14.50 each.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Animal carcasses each - less than 100kg Council Y each $14.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "meru-rrs"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Access to the Resource Recovery Station is free for City of Greater Geraldton residents all year, but some items have a disposal fee.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/your-council/major-projects/resource-recovery-station.aspx",
+   "quote": "Access to the facility is free to all City of Greater Geraldton residents all year round.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residential rates apply only to unmarked cars and utes, with or without a trailer. Marked vehicles pay commercial fees.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/meru-fees-and-services.aspx",
+   "quote": "Residential includes car, car & trailer, Ute, Ute & trailer",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Any vehicle bigger than a ute and trailer is treated as commercial and pays commercial fees.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/meru-fees-and-services.aspx",
+   "quote": "Any vehicle bigger than a Ute & trailer will be considered as commercial and commercial fees will apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Items not on the residential list, such as asbestos, are charged at the commercial rate.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/meru-fees-and-services.aspx",
+   "quote": "If disposal item does not appear on the residential list below, commercial charges will apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "notice",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Charities registered with the Australian Charities and Not-for-profits Commission can apply for a fee exemption.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Charities registered with the Australian Charities and Not-for-profits Commission can apply for a fee exemption.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r6",
+   "kind": "notice",
+   "facilityIds": [
+    "meru-rrs"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Resource Recovery Station takes light vehicles such as cars, utes and small trailers up to 2.4m x 1.8m. Tipper trailers cannot be raised on site.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/your-council/major-projects/resource-recovery-station.aspx",
+   "quote": "small trailers up to 2.4m x 1.8m",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r7",
+   "kind": "notice",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be double wrapped and sealed in plastic at least 0.2mm thick, or double bagged in asbestos bags, labelled, and declared at the weighbridge. Residents unload it themselves.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/hazardous-and-specialised-waste.aspx",
+   "quote": "Must be double wrapped and sealed in heavy duty (minimum of 0.2mm/200-micron thickness) HDPE plastic sheeting",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r8",
+   "kind": "notice",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "contaminated soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Contaminated soil must be tested, classified and approved by the City before it is transported to Meru. Price is on request.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/hazardous-and-specialised-waste.aspx",
+   "quote": "Do not transport waste until approval is received.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "Class 4 or higher contaminated soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Contaminated soil of Class 4 or higher is not accepted and must go to a licensed secure landfill.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/hazardous-and-specialised-waste.aspx",
+   "quote": "Must be disposed of at a licensed secure landfill.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "mobile phones, EPIRBs, vapes, broken screens",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The e-waste drop-off does not take mobile phones, EPIRBs, vapes, broken glass TV screens or monitors, or X-ray tubes.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/recycling-abcs.aspx",
+   "quote": "Broken glass TV screens or monitors",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "notice",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Weeds, lawn clippings, bougainvillea, roses and box thorn are not accepted as green waste and are charged as general waste.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "these products will be charged as Mixed Putrescible Waste)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge or freezer",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges and freezers are accepted with whitegoods, but must have no leftover food in them.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/recycling-abcs.aspx",
+   "quote": "must not be contaminated with any leftover food!",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Plasterboard, concrete, bricks, pavers, asphalt and non-asbestos cement sheet are accepted as construction and demolition waste. Fees apply.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/recycling-abcs.aspx",
+   "quote": "Plasterboard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "notice",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City's recycling guide says fees apply to mattresses at Meru.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/recycling-abcs.aspx",
+   "quote": "Mattresses are stockpiled, shredded, and the recovered metal is recycled.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "notice",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City's recycling guide says scrap metal fees apply to whitegoods at Meru.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/recycling-abcs.aspx",
+   "quote": "Fees apply (scrap metal fees apply).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open every day from 7.30am to 4.30pm.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/meru-waste-management-facility.aspx",
+   "quote": "Open every day from 7.30am - 4.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "meru",
+    "meru-rrs"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/meru-waste-management-facility.aspx",
+   "quote": "closed on Christmas Day, New Years Day and Good Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Meru is closed on Friday 25 December 2026 and Friday 1 January 2027.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services.aspx",
+   "quote": "Christmas Day (Friday 25 December 2026) and New Year's Day (Friday 1 January 2027)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Meru has reduced hours of 9.00am to 4.30pm from 26 December 2026 to 3 January 2027, apart from the New Year's Day closure.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services.aspx",
+   "quote": "9.00am to 4.30pm from 26 December 2026 to 3 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bowerbird"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Bowerbird is closed from 25 December 2026 to 5 January 2027 and reopens on Wednesday 6 January 2027.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services.aspx",
+   "quote": "25 December 2026 to 5 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "mullewa"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Tuesday to Thursday from 7am to 3.45pm.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "quote": "Tuesday to Thursday (7am to 3.45pm)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "hours",
+   "facilityIds": [
+    "mullewa"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 24 hours from 7am Friday to 4pm Monday.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "quote": "24hrs (from 7am Friday to 4pm Monday).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "free-item",
+   "facilityIds": [
+    "mullewa"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste and other accepted items",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mullewa and surrounding residents can drop off unwanted items for free.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "quote": "This facility allows Mullewa and surrounding residents to drop off unwanted items for FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m2",
+   "kind": "accepted",
+   "facilityIds": [
+    "mullewa"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "general waste, scrap metal, tyres, green waste, bulky items",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General waste, scrap metal, tyres, green waste, bulky items and drumMUSTER containers are accepted.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "quote": "The following items are accepted:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m3",
+   "kind": "refused",
+   "facilityIds": [
+    "mullewa"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted at Mullewa.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "quote": "Asbestos material",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m4",
+   "kind": "refused",
+   "facilityIds": [
+    "mullewa"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "construction and demolition waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Construction and demolition waste is not accepted at Mullewa.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "quote": "Construction and demolition waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m5",
+   "kind": "refused",
+   "facilityIds": [
+    "mullewa"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "commercial loads",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial loads must go to Meru in Geraldton, not Mullewa.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "quote": "Commercial loads are to be disposed of at the Meru Waste Disposal Facility located in Geraldton.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m6",
+   "kind": "free-item",
+   "facilityIds": [
+    "mullewa"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "drumMUSTER chemical containers",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Eligible agricultural and veterinary chemical containers are free through drumMUSTER. Booking is essential, and containers must be triple rinsed, dry and without lids.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/mullewa-transfer-station.aspx",
+   "quote": "Dispose of eligible agricultural and veterinary chemical containers for free.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "bowerbird"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Bowerbird tip shop is open Wednesday to Sunday from 9am to 3pm and closed Monday and Tuesday.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/live/my-neighbourhood/residential-waste-and-recycling/recycling-in-geraldton/reuse-and-recycle-shop.aspx",
+   "quote": "Open Wednesday to Sunday 9am to 3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "accepted",
+   "facilityIds": [
+    "bowerbird"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable household items",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Bowerbird accepts furniture, household electrical items, tools, building materials, crockery, bric-a-brac and other reusable household items.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/live/my-neighbourhood/residential-waste-and-recycling/recycling-in-geraldton/reuse-and-recycle-shop.aspx",
+   "quote": "Any other reusable household items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "refused",
+   "facilityIds": [
+    "bowerbird"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses, bedding, paints, chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Bowerbird does not accept mattresses, bedding, paints or chemicals.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/live/my-neighbourhood/residential-waste-and-recycling/recycling-in-geraldton/reuse-and-recycle-shop.aspx",
+   "quote": "Do you take mattresses and bedding?",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t4",
+   "kind": "payment",
+   "facilityIds": [
+    "bowerbird"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Bowerbird takes EFTPOS. It does not offer layby or returns.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/live/my-neighbourhood/residential-waste-and-recycling/recycling-in-geraldton/reuse-and-recycle-shop.aspx",
+   "quote": "Do you take EFTPOS?",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [
+    "meru"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "bulky waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There is no verge-side collection for bulky waste. Residents must take these items to Meru.",
+   "sourceUrl": "https://www.cgg.wa.gov.au/residents/my-home/waste-and-resource-recovery-services/rubbish-collection.aspx",
+   "quote": "No, a verge-side collection service for bulky waste items is not currently available.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Residential mattress fee at Meru",
+   "details": "The 2026-27 schedule and the Meru fees page list residential mattresses as free ($21 each is the non-residential rate). The Recycling ABCs page says fees apply to mattresses, with no resident exemption stated.",
+   "urls": [
+    "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+    "https://www.cgg.wa.gov.au/meru-fees-and-services.aspx",
+    "https://www.cgg.wa.gov.au/recycling-abcs.aspx"
+   ]
+  },
+  {
+   "what": "Residential whitegoods and fridge fee at Meru",
+   "details": "The 2026-27 schedule and the Meru fees page list residential scrap metal and whitegoods as free. The Recycling ABCs page says scrap metal fees apply to whitegoods, although the same page says scrap metal is free for residents.",
+   "urls": [
+    "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+    "https://www.cgg.wa.gov.au/meru-fees-and-services.aspx",
+    "https://www.cgg.wa.gov.au/recycling-abcs.aspx"
+   ]
+  }
+ ],
+ "gaps": [
+  "The open data lead 'Mullewa Waste Management Facility' appears to be the site the council calls Mullewa Transfer Station on Carnarvon-Mullewa Road. The match is by location and name only.",
+  "No general waste price or entry rule for non-resident households was found. Neither the fees page nor the schedule states one.",
+  "No proof of residency requirement was found.",
+  "No tip voucher or tip pass scheme was found. Residents get free entry instead.",
+  "Payment methods at the Meru weighbridge: the only source found is a brochure PDF file dated January 2024, so it was not used.",
+  "No public holiday hours were found for Mullewa Transfer Station.",
+  "No specific Anzac Day or regular Boxing Day rule was found for any site. Boxing Day 2026 falls within the reduced hours period at Meru.",
+  "No Good Friday or Anzac Day rule was found for The Bowerbird.",
+  "No commercial fridge or whitegoods price is listed separately from scrap metal.",
+  "GST: the schedule marks the Meru charges with GST 'Y' and only the $5 residential concrete fee is worded as including GST on the fees page. The other amounts are recorded as the listed charge.",
+  "The infrastructure schedule used is Version 2, effective 7 September 2026. Its Meru prices match the earlier 2026-27 schedule.",
+  "Quotes for table prices come from the text of the schedule PDF, where some amounts sit on a separate line from the item name.",
+  "Private recyclers and scrap yards in Geraldton were not researched."
+ ]
+}

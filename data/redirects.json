@@ -80,5 +80,8 @@
  "/tasmania/mole-creek-waste-transfer-station/": "/hobart/mole-creek-waste-transfer-station/",
  "/tasmania/nubeena-waste-transfer-station/": "/hobart/nubeena-waste-transfer-station/",
  "/tasmania/": "/hobart/",
- "/guidelines/": "/guides/"
+ "/guidelines/": "/guides/",
+ "/sa/port-adelaide-enfield/iws-newton/": "/adelaide/kartaway-transfer-station-newton-rubbish-tip/",
+ "/sa/campbelltown/iws-wingfield/": "/sa/port-adelaide-enfield/iws-wingfield/",
+ "/tas/meander-valley/launceston/": "/hobart/launceston-waste-centre-and-transfer-station/"
 }

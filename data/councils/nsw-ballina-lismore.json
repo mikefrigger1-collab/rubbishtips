@@ -1,0 +1,2157 @@
+{
+ "key": "nsw-ballina-lismore",
+ "name": "Ballina Shire Council and Lismore City Council",
+ "state": "nsw",
+ "slug": "ballina-lismore",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "ballina-rrc",
+   "existingSlug": "",
+   "name": "Ballina Resource Recovery Centre",
+   "address": "167 Southern Cross Drive, Ballina NSW 2478",
+   "operator": "Ballina Shire Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "167 Southern Cross Drive, Ballina",
+   "checked": "2026-12-24",
+   "path": "/nsw/ballina-lismore/ballina-rrc/"
+  },
+  {
+   "id": "ballina-salvage-shed",
+   "existingSlug": "",
+   "name": "Ballina Salvage Shed (tip shop)",
+   "address": "169 Southern Cross Drive, Ballina NSW 2478",
+   "operator": "Ballina Shire Council",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+   "quote": "The Ballina Salvage Shed re-opened on 9 April and is now being run by Council.",
+   "checked": "2026-12-24",
+   "path": "/nsw/ballina-lismore/ballina-salvage-shed/"
+  },
+  {
+   "id": "lismore-rrc",
+   "existingSlug": "",
+   "name": "Lismore Recycling & Recovery Centre",
+   "address": "313 Wyrallah Road, East Lismore NSW",
+   "operator": "Lismore City Council (Northern Rivers Waste)",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Lismore-Recycling-Recovery-Centre",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Lismore-Recycling-Recovery-Centre",
+   "quote": "313 Wyrallah Road, East Lismore",
+   "checked": "2026-12-24",
+   "path": "/nsw/ballina-lismore/lismore-rrc/"
+  },
+  {
+   "id": "lismore-revolve-shop",
+   "existingSlug": "",
+   "name": "Lismore Revolve Shop",
+   "address": "Lismore Recycling & Recovery Centre, 313 Wyrallah Road, East Lismore NSW",
+   "operator": "Lismore City Council (Northern Rivers Waste)",
+   "type": "tip-shop",
+   "status": "temporarily-closed",
+   "officialUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Lismore-Recycling-Recovery-Centre/Lismore-Revolve-Shop-buy-reused-items",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Lismore-Recycling-Recovery-Centre/Lismore-Revolve-Shop-buy-reused-items",
+   "quote": "The Revolve Shop is scheduled to reopen in early-2027.",
+   "checked": "2026-12-24",
+   "path": "/nsw/ballina-lismore/lismore-revolve-shop/"
+  },
+  {
+   "id": "nimbin-transfer-station",
+   "existingSlug": "",
+   "name": "Nimbin Transfer Station",
+   "address": "Blade Road, Nimbin NSW",
+   "operator": "Lismore City Council (Northern Rivers Waste)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Nimbin-Transfer-Station",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Nimbin-Transfer-Station",
+   "quote": "Located on Blade Road",
+   "checked": "2026-12-24",
+   "path": "/nsw/ballina-lismore/nimbin-transfer-station/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "b1",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "household mixed waste",
+   "customer": "household",
+   "load": "per 100kg",
+   "amount": 34.6,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Household mixed waste costs $34.60 per 100 kg.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "household mixed waste $34.60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b2",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial mixed waste",
+   "customer": "commercial",
+   "load": "per 100kg",
+   "amount": 45.9,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Commercial mixed waste costs $45.90 per 100 kg.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "commercial mixed waste $45.90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b3",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general mixed waste minimum weight",
+   "customer": "everyone",
+   "load": "Minimum weight charge 20kg",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "General mixed waste has a minimum weight charge of 20 kg.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "includes putrescible, builders and bulky waste). Minimum weight charge 20kg.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b4",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden waste and clippings",
+   "customer": "everyone",
+   "load": "per 100kg",
+   "amount": 8.9,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Garden waste and clippings under 300 mm in diameter cost $8.90 per 100 kg.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "garden waste and clippings $8.90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b5",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "tree stumps and logs over 300 mm",
+   "customer": "everyone",
+   "load": "per 100kg",
+   "amount": 14.6,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Tree stumps and logs over 300 mm in diameter cost $14.60 per 100 kg.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "tree stumps and logs",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b6",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "household builders and bulky waste",
+   "customer": "household",
+   "load": "per 100kg",
+   "amount": 34.6,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Household builders and bulky waste costs $34.60 per 100 kg.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "household builders, bulky waste $34.60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b7",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "sorted brick, concrete and tiles",
+   "customer": "everyone",
+   "load": "per 100kg",
+   "amount": 22.6,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Sorted brick, concrete and tiles cost $22.60 per 100 kg.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "brick, concrete, tiles $22.60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b8",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "per 100kg",
+   "amount": 45.9,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Soil costs $45.90 per 100 kg, and loads over 5 tonnes need approval first.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "5 tonne pre-approval required",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b9",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "tested soil, not contaminated",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The price for uncontaminated soil is on application, and it must be booked at least 24 hours ahead with testing results.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "Must be pre-booked at least 24 hours in advance and have testing results to comply with the Waste Guidelines. Soil only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b10",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "contaminated or untested soil",
+   "customer": "everyone",
+   "load": "All vehicles - weighed $/tonne.",
+   "amount": 459,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Soil that has no test results and was not booked, or is mixed with other material, costs $459 per tonne.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "Soil with no testing results that hasn't been pre-booked.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b11",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorbike tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 13,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorbike tyre without a rim costs $13.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "Car, motor bike (/tyre).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b12",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorbike tyre with rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorbike tyre with a rim costs $23.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "Car, motor bike (/tyre with rim).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b13",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 or light truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 19,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4x4 or light truck tyre without a rim costs $19.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "4 x 4 Light truck (/tyre).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b14",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 or light truck tyre with rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 46,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4x4 or light truck tyre with a rim costs $46.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "4 x 4 Light truck (/tyre with rim).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b15",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 43,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre without a rim costs $43.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "Truck (/tyre).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b16",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or air conditioner without degas certificate",
+   "customer": "everyone",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A fridge or air conditioner without a degas certificate costs $40.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "with no degas certificate",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b17",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "household recyclables",
+   "customer": "household",
+   "load": "per 100kg",
+   "amount": 11.8,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Household recyclables cost $11.80 per 100 kg.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "household recyclables $11.80",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b18",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "everyone",
+   "load": "",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A rooftop solar panel costs $10.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "solar panels $10 ea",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b19",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "residential asbestos disposal",
+   "customer": "resident",
+   "load": "weighed $/tonne",
+   "amount": 618,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "The fee schedule sets residential asbestos disposal at $618 per tonne under a trial for less than 10 m2 or less than 100 kg of correctly packaged non-friable asbestos from Ballina Shire.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "Residential Asbestos Disposal Program (trial), less than 10m2 or less than 100kg per customer of correctly packaged",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b20",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Under the residential asbestos trial in the fee schedule, residents must book and be approved before bringing asbestos to the centre.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf",
+   "quote": "Residents must pre-book and be approved to dispose prior to bringing",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b21",
+   "kind": "refused",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The council asbestos page states that asbestos is not accepted at the Ballina Resource Recovery Centre.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Asbestos-and-Other-Hazardous-Waste/Asbestos",
+   "quote": "Ballina's Resource Recovery Centre does not accept asbestos.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b22",
+   "kind": "price",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "each",
+   "item": "household asbestos disposal kit",
+   "customer": "household",
+   "load": "",
+   "amount": 30,
+   "unit": "per kit",
+   "feeYear": "2026-27",
+   "text": "A household asbestos disposal kit costs $30 and suits up to 10 m2.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "asbestos disposal kits",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b23",
+   "kind": "notice",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "household asbestos disposal kit",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The asbestos disposal kit covers equipment only, not the cost of disposal.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Asbestos-and-Other-Hazardous-Waste/Asbestos",
+   "quote": "The kit includes equipment only and does not cover the cost of disposal.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b24",
+   "kind": "free-item",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "each",
+   "item": "asbestos test kit",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "per household",
+   "feeYear": "not stated",
+   "text": "Ballina Shire residents can get one free asbestos test kit per household.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Asbestos-and-Other-Hazardous-Waste/Asbestos",
+   "quote": "Ballina Shire residents are eligible for one FREE asbestos test kit per household.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b25",
+   "kind": "free-item",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Sorted scrap metal is free.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "scrap metal metal items,",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b26",
+   "kind": "free-item",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods with degas certificate",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Whitegoods with a degas certificate are free.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "white goods with degas certificate",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b27",
+   "kind": "free-item",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "TVs, printers, computers and accessories",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "TVs, printers, computers and their accessories are free in household quantities.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "electronic waste tv's, printers,",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b28",
+   "kind": "free-item",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household, car and lithium batteries and items with embedded batteries are free in household quantities.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "(household, car, lithium, and items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b29",
+   "kind": "free-item",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles, fire extinguishers, smoke detectors and aerosols",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Gas bottles, fire extinguishers, smoke detectors and aerosols are free in household quantities.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "gas bottles, fire extinguishers,",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b30",
+   "kind": "free-item",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Paint is free in household quantities, with oil and water-based paint kept separate.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "tin, separate oil and water-based",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b31",
+   "kind": "free-item",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor and other oils",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Motor and other oils are free in household quantities.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "motor and other oils FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b32",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household problem waste limit",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Community Recycling Centre limit is 20 kg or 20 litres per accepted waste type, per customer, per day.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre/Community-Recycling-Centre",
+   "quote": "limit of 20kg or 20 litres per accepted waste type per customer per day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b33",
+   "kind": "refused",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "chemicals, sharps, asbestos and fuel",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Chemicals and hazardous waste, needles and sharps, asbestos and fuel are not accepted.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+   "quote": "Chemicals and hazardous waste, needles and sharps, asbestos, fuel.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b34",
+   "kind": "hours",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Ballina Resource Recovery Centre is open 8am to 4pm every day except public holidays.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+   "quote": "Open 8am - 4pm every day (excluding public holidays).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b35",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Ballina Resource Recovery Centre is closed on public holidays.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+   "quote": "closed on public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b36",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Ballina Resource Recovery Centre closes at 3pm on Thursday 24 December 2026.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Council/News-Careers-and-Feedback/Media-Releases/Council-Facilities-and-Services-over-Christmas-Period-2026",
+   "quote": "The Ballina Resource Recovery Centre will close at 3pm on Thursday 24 December.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b37",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Ballina Resource Recovery Centre is closed on 25, 26 and 28 December 2026 and 1 January 2027, with normal hours on all other days of the Christmas period.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Council/News-Careers-and-Feedback/Media-Releases/Council-Facilities-and-Services-over-Christmas-Period-2026",
+   "quote": "The centre will be closed on the following public holidays:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b38",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "ballina-salvage-shed"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Salvage Shed is open Tuesday to Friday from 8.30am to 3.30pm, except public holidays.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+   "quote": "Open Tuesday to Friday 8.30am - 3.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b39",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "ballina-salvage-shed"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Salvage Shed is open Saturday and Sunday from 10am to 3pm, except public holidays.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+   "quote": "Saturday and Sunday 10am - 3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b40",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ballina-salvage-shed"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Salvage Shed closes at 3pm on 24 December 2026 and reopens at 8.30am on 5 January 2027.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Council/News-Careers-and-Feedback/Media-Releases/Council-Facilities-and-Services-over-Christmas-Period-2026",
+   "quote": "The Salvage Shed (tip shop) will close at 3pm on Thursday 24 December and reopen 8.30am Tuesday 5 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b41",
+   "kind": "notice",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Weighbridge works are due to finish by April 2027, and the centre stays open with some delays.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Council/Major-Projects/Weighbridge-installation-project",
+   "quote": "customers should expect some delays and changed onsite traffic conditions.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b42",
+   "kind": "notice",
+   "facilityIds": [
+    "ballina-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "All vehicles are weighed in and out of the centre.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+   "quote": "All vehicles are weighed in and out of the Resource Recovery Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b43",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Ballina Shire bin collections run as usual on public holidays, including Christmas Day.",
+   "sourceUrl": "https://www.ballina.nsw.gov.au/Council/News-Careers-and-Feedback/Media-Releases/Council-Facilities-and-Services-over-Christmas-Period-2026",
+   "quote": "Bin collection services will operate as usual across the shire, including on public holidays (even on Christmas Day).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l1",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "unsorted household waste",
+   "customer": "household",
+   "load": "Per tonne",
+   "amount": 410,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Unsorted household waste costs $410 per tonne, including the EPA waste levy.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Unsorted Household Waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l2",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "unsorted household waste minimum charge",
+   "customer": "household",
+   "load": "min. charge",
+   "amount": 15,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for unsorted household waste is $15.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "(min. charge $15)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l3",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "self-sort household waste",
+   "customer": "household",
+   "load": "Per tonne",
+   "amount": 300,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Self-sort household waste that is at least 50% recoverable and recyclable costs $300 per tonne, with a $10 minimum charge.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "at least 50% recoverable and recyclable",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l3b",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "unsorted waste minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": null,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The full fee schedule sets the unsorted waste minimum charge at $15 plus the waste levy per kilogram.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/1/1.-households/2.-rates-and-water/2026-2027-fees-and-charges.pdf",
+   "quote": "Minimum charge $15 plus waste levy per kilogram.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l4",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden waste, small stumps and logs",
+   "customer": "everyone",
+   "load": "Per tonne",
+   "amount": 120,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Garden waste, clippings, small tree stumps and logs cost $120 per tonne, with a $10 minimum charge and no treated timber.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Bulk garden waste and clippings, small tree stumps and logs",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l5",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "large tree stumps",
+   "customer": "everyone",
+   "load": "Per tonne",
+   "amount": 168,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Tree stumps over 250 mm in diameter cost $168 per tonne.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "250mm in diameter $168.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l6",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "household mixed recyclables",
+   "customer": "household",
+   "load": "Per tonne",
+   "amount": 285,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Household co-mingled recyclables cost $285 per tonne with no minimum charge.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Household co-mingled recyclables",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l7",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 39,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress of any size costs $39.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "all sizes $39.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l8",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 12,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre without a rim costs $12.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "car $12.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l9",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre with a rim costs $20.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "car with rim $20.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l10",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 17,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4WD tyre without a rim costs $17.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "4WD $17.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l11",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD tyre with rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 29,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4WD tyre with a rim costs $29.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "4WD with rim $29.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l12",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorbike tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 5.3,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A motorbike tyre without a rim costs $5.30.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "motorbike $5.30 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l13",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 48.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre without a rim costs $48.50.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "truck $48.50 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l14",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "household whitegoods, degassed with certificate",
+   "customer": "household",
+   "load": "",
+   "amount": 31,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Household whitegoods that are degassed with a certificate cost $31 each.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "household degassed (with certificate)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l15",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "household whitegoods, gassed with no certificate",
+   "customer": "household",
+   "load": "",
+   "amount": 52,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Household whitegoods that still hold gas and have no certificate cost $52 each.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "household gassed (no certificate) $52.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l16",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "commercial whitegoods, gassed with no certificate",
+   "customer": "commercial",
+   "load": "",
+   "amount": 116,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The facility fee sheet sets commercial whitegoods with gas and no certificate at $116 each.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "commercial gassed (no certificate) $116.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l17",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "commercial whitegoods, gassed with no certificate",
+   "customer": "commercial",
+   "load": "",
+   "amount": 125,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The full council fee schedule sets a maximum of $125 each for commercial whitegoods with gas and no certificate.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/1/1.-households/2.-rates-and-water/2026-2027-fees-and-charges.pdf",
+   "quote": "Commercial whitegoods gassed (no certificate)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l18",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "weight",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "Per tonne",
+   "amount": 25,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Scrap metal costs $25 per tonne.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Scrap metal (only) $25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l19",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos from inside the council area",
+   "customer": "resident",
+   "load": "Per tonne",
+   "amount": 616,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos from inside the shire costs $616 per tonne, with a $60 minimum charge.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Asbestos or any load contaminated with asbestos materials (In Shire) $616.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l20",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos from outside the council area",
+   "customer": "non-resident",
+   "load": "Per tonne",
+   "amount": 653.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos from outside the shire costs $653.50 per tonne, with a $60 minimum charge.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Asbestos or any load contaminated with asbestos materials (Out of Shire) $653.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l21",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "each",
+   "item": "household asbestos disposal kit",
+   "customer": "household",
+   "load": "",
+   "amount": 110,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A household asbestos disposal kit costs $110 and includes disposal of up to 100 kg.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Household Asbestos Disposal Kit (includes asbestos disposal up to 100kg) $110.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l22",
+   "kind": "free-item",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos testing kit",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household asbestos testing kits are free.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Household Asbestos Testing Kit FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l23",
+   "kind": "accepted",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Asbestos must be wetted, double wrapped in 0.2 mm thick plastic and sealed with tape.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Lismore-Recycling-Recovery-Centre/Safe-asbestos-disposal",
+   "quote": "Ensure asbestos waste has been wetted, double wrapped in 200um (0.2mm) thick plastic, and sealed with tape",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l24",
+   "kind": "refused",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos in tipper trucks",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Asbestos is not accepted from tipper vehicles.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Lismore-Recycling-Recovery-Centre/Safe-asbestos-disposal",
+   "quote": "No tippers will be accepted to receive asbestos.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l25",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete, bricks, blocks, pavers and tiles",
+   "customer": "everyone",
+   "load": "Per tonne",
+   "amount": 237,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Concrete, bricks, blocks, pavers and tiles without asbestos cost $237 per tonne.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "concrete, bricks, blocks, pavers & tiles (no asbestos) $237.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l26",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean soil or fill with EPA VENM certificate",
+   "customer": "everyone",
+   "load": "Per tonne",
+   "amount": 119,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean soil or fill with an EPA VENM certificate costs $119 per tonne.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Clean soil/fill with EPA VENM Cert $119.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l27",
+   "kind": "price",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "weight",
+   "item": "clean Gyprock",
+   "customer": "everyone",
+   "load": "Per tonne",
+   "amount": 290,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean Gyprock costs $290 per tonne.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "clean $290.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l28",
+   "kind": "free-item",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "TVs, computers, phones, tablets and modems",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "TVs, computers, mobile phones, tablets and modems are free, up to 20 kg or 20 L.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "TVs, computers, mobile phones, tablets, modems FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l29",
+   "kind": "free-item",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car batteries and household batteries are free, up to 20 kg or 20 L.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Car batteries FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l30",
+   "kind": "free-item",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles and fire extinguishers",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Gas bottles and fire extinguishers are free, up to 20 kg or 20 L.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Gas bottles & fire extinguishers FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l31",
+   "kind": "free-item",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oils and other oils",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Motor oils and other oils are free up to 20 L.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Motor oils and other oils (up to 20L) FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l32",
+   "kind": "free-item",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint tins",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tins of oil or water-based paint are free up to 20 L.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "oil based or water-based (up to 20L) FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l33",
+   "kind": "free-item",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "clean white polystyrene",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Clean white polystyrene is free for households.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Polystyrene must be clean, white polystyrene FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l34",
+   "kind": "voucher",
+   "facilityIds": [
+    "lismore-rrc",
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": 82,
+   "unit": "per voucher",
+   "feeYear": "not stated",
+   "text": "Each Lismore waste voucher is worth $82 for disposal at the Lismore centre or Nimbin Transfer Station.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Apply-for-waste-vouchers",
+   "quote": "Each voucher is worth $82.00 for waste disposal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l35",
+   "kind": "voucher",
+   "facilityIds": [
+    "lismore-rrc",
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Each household can apply for two primary waste vouchers per financial year, one for July to December and one for January to June.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Apply-for-waste-vouchers",
+   "quote": "Each household can apply for two primary waste vouchers per financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l36",
+   "kind": "voucher",
+   "facilityIds": [
+    "lismore-rrc",
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "A waste voucher expires 30 days after issue or on 30 June, whichever comes first.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Apply-for-waste-vouchers",
+   "quote": "Each voucher has a 30-day expiration after the date of issue",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l37",
+   "kind": "voucher",
+   "facilityIds": [
+    "lismore-rrc",
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Apply for a waste voucher online, or in person or by phone if you have no computer or email, using a rates assessment number or proof of tenancy.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Apply-for-waste-vouchers",
+   "quote": "apply in person at the Lismore City Council Corporate Centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l38",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "lismore-rrc",
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Waste vouchers are only for households in the Lismore Local Government Area.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Apply-for-waste-vouchers",
+   "quote": "For households in the Lismore Local Government Area.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l39",
+   "kind": "hours",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Lismore Recycling & Recovery Centre is open Monday to Friday from 7:30am to 3:30pm.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Lismore-Recycling-Recovery-Centre",
+   "quote": "Monday 7:30am to 3:30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l40",
+   "kind": "hours",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Lismore Recycling & Recovery Centre is open Saturday and Sunday from 9am to 4pm.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Lismore-Recycling-Recovery-Centre",
+   "quote": "Saturday 9am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l41",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lismore-rrc",
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "All Northern Rivers Waste sites are closed on public holidays.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Nimbin-Transfer-Station",
+   "quote": "All Northern Rivers Waste sites are closed on public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l42",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Lismore centre is closed from 12pm on 24 December to 28 December 2026 inclusive and reopens at 7.30am on 29 December.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Council/About-Lismore-City-Council/Council-Christmas-operating-hours",
+   "quote": "Closed from 12pm Thursday 24 to Monday 28 December inclusive.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l43",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lismore-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Lismore centre is closed on New Year's Day and Australia Day.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Council/About-Lismore-City-Council/Council-Christmas-operating-hours",
+   "quote": "Also closed on New Year's Day (1 January) and Australia Day (26 January).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l44",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "lismore-revolve-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Lismore Revolve Shop is temporarily closed for upgrades and is due to reopen in early 2027.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Lismore-Recycling-Recovery-Centre/Lismore-Revolve-Shop-buy-reused-items",
+   "quote": "The Revolve Shop is scheduled to reopen in early-2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l45",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Lismore bins due on Christmas Day or Boxing Day should go out the night before, as pickups start at 2am.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Council/About-Lismore-City-Council/Council-Christmas-operating-hours",
+   "quote": "If your bin is due on Christmas Day or Boxing Day, please put it out the night before.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 11,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for mixed general waste is $11.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Minimum charge $11.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Per 50/60L bin or tub",
+   "amount": 11,
+   "unit": "per bin or tub",
+   "feeYear": "2026-27",
+   "text": "A 50 to 60 L bin or tub of general waste costs $11.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Per 50/60L bin or tub $11.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Per wheelie bin",
+   "amount": 44,
+   "unit": "per wheelie bin",
+   "feeYear": "2026-27",
+   "text": "A wheelie bin of general waste costs $44.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Per wheelie bin $44.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "car/station wagon/small utility (Guide <100kgs)",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car, station wagon or small utility load of general waste, as a guide under 100 kg, costs $55.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "car/station wagon/small utility (Guide <100kgs) $55.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n5",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "utility/trailer (Guide 100-300kg)",
+   "amount": 140,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A utility or trailer load of general waste, as a guide 100 to 300 kg, costs $140.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "utility/trailer (Guide 100-300kg) $140.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n6",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "minimum",
+   "item": "mixed recyclables minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 5,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for co-mingled recyclables is $5.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Minimum charge $5.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n7",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "car",
+   "item": "mixed recyclables",
+   "customer": "everyone",
+   "load": "car/station wagon/small utility",
+   "amount": 15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car, station wagon or small utility load of co-mingled recyclables costs $15.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "car/station wagon/small utility $15.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n8",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "trailer",
+   "item": "mixed recyclables",
+   "customer": "everyone",
+   "load": "utility/trailer (guide 100-300kg)",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A utility or trailer load of co-mingled recyclables costs $30.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "utility/trailer (guide 100-300kg) $30.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n9",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 42,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress of any size costs $42.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "all sizes $42.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n10",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "household fridge or other whitegoods, gassed with no certificate",
+   "customer": "household",
+   "load": "",
+   "amount": 52,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A household fridge, freezer or other whitegood with gas and no certificate costs $52.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Gassed Whitegoods (no certificate)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n11",
+   "kind": "price",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "household fridge or other whitegoods, degassed with certificate",
+   "customer": "household",
+   "load": "",
+   "amount": 31,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A household fridge, freezer or other whitegood that is degassed with a certificate costs $31.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Degassed Whitegoods (with certificate)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n12",
+   "kind": "free-item",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household batteries under 5 kg",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household batteries under 5 kg are free.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Household batteries < 5kg FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n13",
+   "kind": "free-item",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "mobile phones, ink cartridges and X-rays",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mobile phones and accessories, ink cartridges and X-rays are free, up to 20 kg or 20 L.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "Mobile phones & accessories FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n14",
+   "kind": "refused",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items Nimbin does not take",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Nimbin does not accept construction or demolition waste, oil, hazardous chemicals, tyres, gas bottles, fire extinguishers, batteries over 5 kg, embedded battery products, fluorescent tubes, abandoned vehicles, asbestos, paint or e-waste.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/nimbin-transfer-station-fees-and-charges-fy2627-online-version.pdf",
+   "quote": "The Nimbin Transfer Station does not accept:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n15",
+   "kind": "hours",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Nimbin Transfer Station is open Tuesday, Thursday and Saturday from 8am to 3pm and closed on all other days.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Nimbin-Transfer-Station",
+   "quote": "Tuesday 8am to 3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n16",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Nimbin Transfer Station closes at 12pm on 24 December 2026 and reopens on 29 December from 8am to 3pm.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Nimbin-Transfer-Station",
+   "quote": "Closed from 12pm on Thursday, 24 December",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n17",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "nimbin-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Nimbin Transfer Station has a small Revolve Shop selling good-quality items kept out of landfill.",
+   "sourceUrl": "https://www.lismore.nsw.gov.au/Households/Waste-and-recycling/Waste-and-recycling-centres-in-Lismore/Nimbin-Transfer-Station",
+   "quote": "There is also a small Revolve Shop where good-quality items diverted from landfill can be bought",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Whether Ballina Resource Recovery Centre accepts asbestos",
+   "details": "The asbestos page and the centre page say asbestos is not accepted. The adopted 2026/27 fee schedule has a residential asbestos disposal trial at $618 per tonne, for pre-booked and approved residents. Confirm with council whether the trial is running.",
+   "urls": [
+    "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Asbestos-and-Other-Hazardous-Waste/Asbestos",
+    "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+    "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf"
+   ]
+  },
+  {
+   "what": "Ballina street number",
+   "details": "The centre page gives 169 Southern Cross Drive. The 2026/27 fee factsheet, the waste landing page and the rural bin changes page give 167.",
+   "urls": [
+    "https://www.ballina.nsw.gov.au/Residents/Waste-and-Recycling/Resource-Recovery-Centre",
+    "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf"
+   ]
+  },
+  {
+   "what": "Ballina soil price",
+   "details": "The factsheet lists soil at $45.90 per 100 kg with approval needed over 5 tonnes. The adopted schedule lists tested, uncontaminated soil as price on application and only contaminated or untested soil at $459 per tonne.",
+   "urls": [
+    "https://www.ballina.nsw.gov.au/files/assets/public/v/1/2026-27-resource-recovery-centre-fees-and-charges-factsheet.pdf",
+    "https://www.ballina.nsw.gov.au/files/assets/public/v/2/26-51122-2026-27-fees-and-charges-adopted-25-june-2026-flat-rock-fees-updated.pdf"
+   ]
+  },
+  {
+   "what": "Lismore commercial whitegoods, gassed with no certificate",
+   "details": "The facility fee sheet and metals fee page say $116 per item. The full council schedule lists $125 as the maximum. The schedule says management may charge less than the listed maximum.",
+   "urls": [
+    "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+    "https://www.lismore.nsw.gov.au/files/assets/public/v/1/1.-households/2.-rates-and-water/2026-2027-fees-and-charges.pdf"
+   ]
+  },
+  {
+   "what": "Lismore minimum charges",
+   "details": "The facility fee sheet gives minimum charges of $15 unsorted, $10 self-sort and $60 asbestos. The full council schedule adds the waste levy per kilogram on top of each of these minimums.",
+   "urls": [
+    "https://www.lismore.nsw.gov.au/files/assets/public/v/5/1.-households/3.-waste-and-recycling/lismore-fees-and-charges-fy2627-online-version.pdf",
+    "https://www.lismore.nsw.gov.au/files/assets/public/v/1/1.-households/2.-rates-and-water/2026-2027-fees-and-charges.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "Access method: both council sites returned HTTP 403 to curl. The web fetch tool named in the task was served normally, so pages and PDFs were read through it. Web page quotes were returned by that tool rather than checked against raw HTML. Fee sheet and schedule text was extracted from the PDFs directly.",
+  "Area leads: Ballina Waste Management Centre is now named Ballina Resource Recovery Centre. Wyrallah Road Waste Facility matches the Lismore Recycling & Recovery Centre, which council places in East Lismore, not Monaltrie.",
+  "Ballina: no mattress price found in the factsheet, web fees page or adopted schedule.",
+  "Ballina: no resident versus non-resident gate rule and no tip voucher or free allowance found.",
+  "Ballina: some price quotes cover only the item label, because the price sits on a separate line or column in the PDF.",
+  "Payment methods not found on the pages opened for any site.",
+  "Kerbside bulky waste collection: no service or rule found on the pages opened for either council.",
+  "Good Friday and Anzac Day are not named for any site. Only the general rule of closing on public holidays was found.",
+  "New Year's Day at Nimbin is not named. Only the general public holiday rule applies.",
+  "Nimbin: no green waste price found, although the Lismore waste centres page says the station takes green waste.",
+  "Lismore Revolve Shop normal hours not found while it is temporarily closed. Nimbin Revolve Shop hours not found.",
+  "Lismore: no general refused items list found for the main centre, and no resident or non-resident price difference except for asbestos.",
+  "Lismore: price per vehicle type does not appear in the fee sheet for the main centre, which charges by weight.",
+  "Lismore Community Recycling Centre page address tried returned 404. Its free items were taken from the 2026/27 fee sheet.",
+  "The Ballina visitor guide PDF is dated June 2023, so it was not used."
+ ]
+}

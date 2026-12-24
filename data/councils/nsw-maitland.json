@@ -1,0 +1,344 @@
+{
+ "key": "nsw-maitland",
+ "name": "Maitland City Council",
+ "state": "nsw",
+ "slug": "maitland",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "maitland-resource-recovery-facility",
+   "existingSlug": "",
+   "name": "Maitland Resource Recovery Facility (also listed as Mount Vincent Road Waste Management Centre)",
+   "address": "109 Mount Vincent Road, East Maitland NSW 2320",
+   "operator": "Maitland City Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.maitland.nsw.gov.au/facilities/maitland-resource-recovery-facility",
+   "sourceUrl": "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+   "quote": "Maitland Resource Recovery Facility, 109 Mount Vincent Road, East Maitland",
+   "checked": "2026-12-24",
+   "path": "/nsw/maitland/maitland-resource-recovery-facility/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Sunday, 8.15am to 3.45pm. All customers must be off site by 4pm.",
+   "sourceUrl": "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+   "quote": "Monday to Sunday, 8.15am - 3.45pm (all customers must be off-site by 4pm)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The NSW EPA lists the Community Recycling Centre at this site as open Monday to Sunday, 8:15am to 4pm.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco",
+   "quote": "8:15am - 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site is closed on Good Friday and Christmas Day. It also closes for dangerous weather such as strong winds.",
+   "sourceUrl": "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+   "quote": "The site is closed on Good Friday and Christmas Day, and for dangerous weather conditions such as strong winds.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Consider delaying a trip with mixed waste or metals when wind at the site is above 27 km/h.",
+   "sourceUrl": "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+   "quote": "When wind conditions at site are above 27 km/h, please consider delaying your trip for mixed waste and metals drop off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "In stronger wind, drop off arrangements may change and there may be delays or a site closure. The council's online dashboard shows site conditions to check before a visit.",
+   "sourceUrl": "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+   "quote": "Above this wind speed drop off arrangements may change and delays or site closure may occur for the safety of the public and staff.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden waste, vegetation and timber",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Garden waste, vegetation and timber go to Area 2 of the site.",
+   "sourceUrl": "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+   "quote": "Area 2- Garden, Vegetation & Timber",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "brick, concrete and tyres",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Brick, concrete and tyres go to Area 3 of the site.",
+   "sourceUrl": "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+   "quote": "Area 3- Brick, Concrete & Tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "metal and mattresses",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Metal and mattresses go to Area 4 of the site.",
+   "sourceUrl": "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+   "quote": "Area 4- Metal & Matresses",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "mixed waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mixed waste goes to the tip face.",
+   "sourceUrl": "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+   "quote": "Mixed Waste- Tip Face",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "household asbestos",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The NSW EPA lists this site among facilities that accept household asbestos from the public. Phone first to confirm it will be accepted and whether a booking is needed.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Household-building-and-renovation/dealing-with-household-asbestos/facilities-accept-household-asbestos",
+   "quote": "Always phone the landfill you plan to visit in advance to ensure they accept household asbestos waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "eWaste only loads",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off e-waste free when the load is e-waste only. Mixed loads are charged the normal disposal fee.",
+   "sourceUrl": "https://hrr.com.au/recycle-right/e-waste/",
+   "quote": "No charge for eWaste only loads, mixed waste loads will attract normal disposal fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household problem waste",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "NSW householders can drop off problem waste free at Community Recycling Centres all year. The NSW EPA lists this site as one of them.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/community-recycling-centres",
+   "quote": "NSW householders can drop off problem wastes at these centres year round, free of charge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "problem waste list",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Community Recycling Centre at this site is listed as taking paint, motor oils, other oils, gas bottles, car batteries, household batteries, fire extinguishers, smoke detectors, fluoro globes and tubes, and aerosols.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco",
+   "quote": "Mount Vincent Road Waste Management Centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household problem waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Community Recycling Centres take household quantities only. As a guide, the limit is a container of 20 litres or 20 kilograms for each waste type.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/community-recycling-centres",
+   "quote": "As a guide, this is a maximum container of 20 litres or 20 kilograms for each waste type.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "maitland-resource-recovery-facility"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household problem waste",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Most NSW Community Recycling Centres are open to all NSW residents, not only locals. The only exceptions the NSW EPA names are Leichhardt and Cumberland.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/community-recycling-centres",
+   "quote": "Most Community Recycling Centres are open to all NSW residents.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Closing time",
+   "details": "The council dashboard gives opening hours of 8.15am to 3.45pm, with all customers off site by 4pm. The NSW EPA map gives 8:15am to 4pm for the Community Recycling Centre at the same address. The council wording suggests 4pm is the time to be off site, not the last entry time.",
+   "urls": [
+    "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+    "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco"
+   ]
+  },
+  {
+   "what": "Facility name",
+   "details": "The council dashboard uses Maitland Resource Recovery Facility. The NSW EPA uses Mount Vincent Road Waste Management Centre on its recycling centre map and Mount Vincent Waste Management Centre on its asbestos list. All give 109 Mount Vincent Road, East Maitland.",
+   "urls": [
+    "https://data.maitland.nsw.gov.au/pages/waste_management_centre_site_information/",
+    "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco",
+    "https://www.epa.nsw.gov.au/Your-environment/Household-building-and-renovation/dealing-with-household-asbestos/facilities-accept-household-asbestos"
+   ]
+  }
+ ],
+ "gaps": [
+  "No gate prices recorded. The council website refused or timed out on every automated request, including the 2026-27 fees and charges PDF. Missing: general waste, green waste, mattress, tyres, fridge, asbestos, concrete, soil, minimum charge and commercial per-tonne prices. Search summaries showed some prices, but they were not recorded because the pages could not be opened.",
+  "Bulky waste kerbside collection and tip voucher rules not confirmed. Search summaries point to two services per household each financial year, with a 250kg tip voucher as an option. A person should check the bulky waste page.",
+  "Payment methods not confirmed. A search summary of the council page says cash is not accepted.",
+  "Christmas Eve: a search summary of a council page mentions closing from 12.45pm on Wednesday 24 December. That weekday matches 2025, not 2026, so it was not recorded.",
+  "Boxing Day, New Year's Day and Anzac Day hours are not stated separately. The council dashboard names only Good Friday and Christmas Day as closed public holidays.",
+  "Refused items and any gate price difference between residents and non-residents not found.",
+  "No tip shop found in the sources that could be opened. This is not confirmation that there is none.",
+  "No other council-run tip was found in the sources opened. The council's own facility list could not be opened to confirm this is the only one.",
+  "Facility type is recorded as landfill because the council dashboard shows a mixed waste tip face. The site also has recycling areas and a Community Recycling Centre. Search summaries say the council expects landfill space to run out in 2028 and plans a transfer station, not confirmed on an opened page.",
+  "The operator is recorded as Maitland City Council because the council publishes the site dashboard and the NSW EPA map lists the site under that council. No opened page names the operator in words.",
+  "The Hunter Resource Recovery e-waste page has no publication date. That company is the regional kerbside recycling body and shows the Maitland City Council logo. Check the free e-waste rule against the council page.",
+  "The council waste services booking portal showed a message saying it was having issues, so no booking rules could be read there.",
+  "The area named in the lead is correct: East Maitland is in the Maitland City Council area."
+ ]
+}

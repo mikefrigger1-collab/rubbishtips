@@ -1,0 +1,1563 @@
+{
+ "key": "nsw-lake-macquarie",
+ "name": "Lake Macquarie City Council",
+ "state": "nsw",
+ "slug": "lake-macquarie",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "awaba-waste-management-facility",
+   "existingSlug": "",
+   "name": "Awaba Waste Management Facility",
+   "address": "367 Wilton Road, Awaba NSW 2283",
+   "operator": "Lake Macquarie City Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility",
+   "quote": "Council charges customers according to the weight and type of waste to be disposed.",
+   "checked": "2026-12-24",
+   "path": "/nsw/lake-macquarie/awaba-waste-management-facility/"
+  },
+  {
+   "id": "awaba-community-recycling-centre",
+   "existingSlug": "",
+   "name": "Awaba Community Recycling Centre",
+   "address": "367 Wilton Road, Awaba NSW 2283",
+   "operator": "Lake Macquarie City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Community-Recycling-Centre",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Community-Recycling-Centre",
+   "quote": "The Community Recycling Centre, located at Awaba Waste Management Facility, is a safe way to dispose of problem household waste, free of charge.",
+   "checked": "2026-12-24",
+   "path": "/nsw/lake-macquarie/awaba-community-recycling-centre/"
+  },
+  {
+   "id": "belmont-north-community-recycling-centre",
+   "existingSlug": "",
+   "name": "Belmont North Community Recycling Centre",
+   "address": "56-60 Floraville Road, Belmont North NSW 2280",
+   "operator": "Lake Macquarie City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "The Community Recycling Centre, located at 56-60 Floraville Road, Belmont North is a safe way to dispose of problem household waste, free of charge.",
+   "checked": "2026-12-24",
+   "path": "/nsw/lake-macquarie/belmont-north-community-recycling-centre/"
+  },
+  {
+   "id": "lake-macquarie-organics-facility",
+   "existingSlug": "",
+   "name": "Lake Macquarie Organics Resource Recovery Facility",
+   "address": "413 Wilton Road, Awaba NSW 2283",
+   "operator": "Not stated on the pages opened",
+   "type": "resource-recovery-centre",
+   "status": "unclear",
+   "officialUrl": "https://www.lakemac.com.au/Venues?dlv_OC%20CL%20Public%20Venue%20Listing=(dd_OC%20Venue%20Categories=Waste%20management)",
+   "sourceUrl": "https://www.lakemac.com.au/Venues?dlv_OC%20CL%20Public%20Venue%20Listing=(dd_OC%20Venue%20Categories=Waste%20management)",
+   "quote": "The Lake Macquarie Organics Resource Recovery Facility processes the City's green waste into high-quality compost for use on parks, gardens and in agriculture.",
+   "checked": "2026-12-24",
+   "path": "/nsw/lake-macquarie/lake-macquarie-organics-facility/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "everyone",
+   "load": "Charge per Tonne",
+   "amount": 485,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed waste costs $485.00 per tonne including GST.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "$485.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste minimum charge",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 25,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for mixed waste is $25.00.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Minimum Charge $25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Charge per Tonne",
+   "amount": 210,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $210.00 per tonne including GST.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "$210.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste minimum charge",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 25,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for green waste is $25.00.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Minimum Charge $25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The green waste rate covers lawn clippings, prunings up to 300 mm in diameter with no stumps, and timber that is not chemically treated, painted, man-made or fitted with attachments.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Prunings (maximum. 300 mm diameter, no stumps)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress surcharge",
+   "customer": "everyone",
+   "load": "Fee per mattress",
+   "amount": 37,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each mattress costs a $37.00 surcharge on top of the mixed waste fee.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Fee per mattress | Charged in addition to the mixed waste fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "motorcycle or passenger car tyre, rim off, surcharge",
+   "customer": "everyone",
+   "load": "Fee per tyre",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A motorcycle or passenger car tyre without a rim costs a $23.00 surcharge on top of the mixed waste fee.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Motorcycle and Passenger Car Tyre - Rim Off Surcharge Fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "motorcycle or passenger car tyre, rim on, surcharge",
+   "customer": "everyone",
+   "load": "Fee per tyre",
+   "amount": 37,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A motorcycle or passenger car tyre on a rim costs a $37.00 surcharge on top of the mixed waste fee.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Motorcycle and Passenger Car Tyre - Rim On Surcharge Fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "SUV, 4WD or light truck tyre, rim off, surcharge",
+   "customer": "everyone",
+   "load": "Fee per tyre",
+   "amount": 38,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "An SUV, 4WD or light truck tyre without a rim costs a $38.00 surcharge on top of the mixed waste fee.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "SUV, 4WD and Light Truck Tyre - Rim Off Surcharge Fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "SUV, 4WD or light truck tyre, rim on, surcharge",
+   "customer": "everyone",
+   "load": "Fee per tyre",
+   "amount": 44,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "An SUV, 4WD or light truck tyre on a rim costs a $44.00 surcharge on top of the mixed waste fee.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "SUV, 4WD and Light Truck Tyre - Rim On Surcharge Fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There is a limit of five tyres per transaction. Tyre-only loads are still weighed and charged at the mixed waste rate plus the tyre surcharge.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide",
+   "quote": "Even if you are dropping off tyres only, they must first be weighed, and the standard mixed waste rate applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos, 500 kg or less",
+   "customer": "everyone",
+   "load": "500kg or less",
+   "amount": 341,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos loads of 500 kg or less cost $341.00 per tonne including GST, with presentation and disposal conditions.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Asbestos 500kg or less (Waste Levy Exempt) - charge per tonne (presentation and disposal conditions apply)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos minimum charge",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 25,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for asbestos is $25.00.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Minimum Charge $25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "special waste, including asbestos",
+   "customer": "everyone",
+   "load": "Charge per Tonne",
+   "amount": 528,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Special waste, which includes asbestos, animals, quarantine waste and offensive waste, costs $528.00 per tonne including GST. A separate lower rate applies to asbestos loads of 500 kg or less.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "For waste requiring special handling, including:-",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos, 500 kg or less (asbestos web page)",
+   "customer": "everyone",
+   "load": "500kg or less",
+   "amount": 480,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "The council asbestos page gives a rate of up to $480 per tonne for 500 kg or less, with a $25 minimum. This differs from the 2026-27 fee schedule.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Other-household-waste/Asbestos",
+   "quote": "A minimum charge of $25 applies for the disposal of asbestos (up to $480 per tonne for 500kg or less).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "lead contaminated soil",
+   "customer": "everyone",
+   "load": "charge per tonne",
+   "amount": 341,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Lead contaminated soil costs $341.00 per tonne including GST, with a $25.00 minimum charge and conditions.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Lead contaminated soil - charge per tonne (presentation and disposal conditions apply)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill, over 50 tonnes with prior approval",
+   "customer": "everyone",
+   "load": "Quantities over 50 tonnes",
+   "amount": 245,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill costs $245.00 per tonne including GST, only for quantities over 50 tonnes with prior approval and a contamination report.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Prior contact and approval with the Awaba Waste Facility Supervisor.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "vehicle weight verification",
+   "customer": "everyone",
+   "load": "",
+   "amount": 55,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Vehicle weight verification costs $55.00 including GST.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Vehicle weight verification",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "weighbridge ticket (facility web page)",
+   "customer": "everyone",
+   "load": "",
+   "amount": 53,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "The facility web page gives a weighbridge ticket fee of $53 including GST. This differs from the 2026-27 fee schedule.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility",
+   "quote": "for a fee of $53 incl GST",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "additional kerbside bulky waste collection",
+   "customer": "household",
+   "load": "Limited to 2 cubic metres per fee",
+   "amount": 135,
+   "unit": "per collection",
+   "feeYear": "2026-27",
+   "text": "An additional kerbside bulky waste collection costs $135.00 for up to 2 cubic metres, paid before the service and subject to availability.",
+   "sourceUrl": "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+   "quote": "Limited to 2 cubic metres per fee. Bulk Waste material restrictions apply. Payment to be made prior to service.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "notice",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Charges are based on weight and waste type, so every vehicle disposing of waste is weighed on entry and exit. Visits to the Community Recycling Centre alone are not weighed.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility",
+   "quote": "All customers on site are required to be weighed in and out of the facility, apart from the use of the Community Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Sunday, 8am to 4pm. Last vehicle entry is 3.45pm.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility",
+   "quote": "The last vehicle entry time is 3:45pm. All vehicles must exit the facility by 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "awaba-community-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Sunday, 8am to 4pm.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Community-Recycling-Centre",
+   "quote": "08:00 AM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 8am to 4pm, and Saturday and Sunday, 9am to 2pm.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "09:00 AM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is accepted from 8am to noon, Monday to Friday, with at least 24 hours' notice. It is not accepted in wet weather.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Other-household-waste/Asbestos",
+   "quote": "Asbestos material may be disposed at the Awaba Waste Management Facility between 8am-noon, Monday to Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day. Normal hours resume on 26 December 2026.",
+   "sourceUrl": "https://www.lakemac.com.au/News-articles/Whats-open-and-closed-over-Christmas-and-New-Year",
+   "quote": "normal operating hours resume",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "awaba-community-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Community-Recycling-Centre",
+   "quote": "Closed Christmas Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "Closed on public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day, Boxing Day and New Year's Day over the 2026-27 holiday period.",
+   "sourceUrl": "https://www.lakemac.com.au/News-articles/Whats-open-and-closed-over-Christmas-and-New-Year",
+   "quote": "Closed Christmas Day, Boxing Day and New Year’s Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There are no bin collections on Christmas Day 2026. Friday 25 December bins are collected on Saturday 26 December, and normal service runs from 28 December, including New Year's Day.",
+   "sourceUrl": "https://www.lakemac.com.au/News-articles/Whats-open-and-closed-over-Christmas-and-New-Year",
+   "quote": "All waste collections scheduled for Christmas Day will occur a day later than usual.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "kerbside bulky waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kerbside bulky waste collections resume on 4 January 2027 after the Christmas break.",
+   "sourceUrl": "https://www.lakemac.com.au/News-articles/Whats-open-and-closed-over-Christmas-and-New-Year",
+   "quote": "collections resume 4 January",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor oil is free, up to 40 litres per customer per day in two 20 litre containers.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "Motor oil (40 litres - 2 x 20 litre containers)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Water and oil-based paint is free, up to 100 litres per customer per day in containers of 20 litres or less.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "Water and oil-based paints (100 litres in maximum 20 litre containers)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barbecue bottles, acetylene and other gas bottles are free, up to 5 cylinders per customer per day. LPG car cylinders are not accepted.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "Gas cylinders includes barbecue bottles, acetylene and other gas bottles, but excludes LPG car cylinders (5 cylinders)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and car batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car batteries are free, and household batteries are free up to 5 kg in total per customer per day.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "Household batteries (5kgs total)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste is free, up to 20 items and up to 20 kg per customer per day.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "E-waste (20 items up to 20kgs)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "TVs and computer monitors can be recycled at either Community Recycling Centre, up to 20 items or 20 kg.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide",
+   "quote": "TV and computer monitors (maximum 20 items or up to 20kgs)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "trailer",
+   "item": "cardboard",
+   "customer": "household",
+   "load": "small trailer load",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Dry cardboard is free, up to a small trailer load per customer per day.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "Cardboard (small trailer load - must be dry)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "soft plastics",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soft plastics are free, up to 240 litres loose and uncompacted per customer per day.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "Soft plastics (240 litres loose and uncompacted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fire extinguishers, smoke detectors, light globes and tubes",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fire extinguishers (up to 5), smoke detectors (up to 20) and fluorescent globes and tubes (up to 20) are free each day.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "Fluorescent light globes and tubes (20 total)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "trailer",
+   "item": "polystyrene",
+   "customer": "household",
+   "load": "small trailer load",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean polystyrene is free, up to a small trailer load per customer per day.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "only clean, white polystyrene accepted (small trailer load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "vapes and devices with embedded batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vapes and devices with embedded batteries, such as electric toothbrushes, e-scooters and e-bikes, are free.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre",
+   "quote": "Embedded batteries such as Bluetooth speakers, electric toothbrushes, e-scooters and e-bikes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridges and freezers",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council A-Z guide lists fridges and freezers among items residents can take to either Community Recycling Centre.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide",
+   "quote": "Fridges and freezers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "bulky waste entitlement",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each household that pays a Domestic Waste Management Charge gets two bulky waste services every 12 months, taken as kerbside collections, tip drop-off vouchers or one of each.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "is entitled to receive two bulky waste services in each 12-month entitlement period.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "drop-off voucher",
+   "customer": "household",
+   "load": "250kg",
+   "amount": null,
+   "unit": "per voucher",
+   "feeYear": "unknown",
+   "text": "Each drop-off voucher covers up to 250 kg, and two can be used together for up to 500 kg. Weight over the limit is charged at the normal rate.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "A drop-off voucher entitles you to dispose of 250kg of waste per drop-off or book both your services at once allowing up to 500kg to be dropped off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos only voucher",
+   "customer": "household",
+   "load": "100kg",
+   "amount": null,
+   "unit": "per voucher",
+   "feeYear": "unknown",
+   "text": "An asbestos only voucher covers up to 100 kg of asbestos. Only one can be used at a time and no other waste can be in the load.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "An asbestos only voucher entitles the user to drop off up to 100kg of asbestos waste at the Awaba Waste Management Facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Request a voucher through the council's online bulky waste booking. It is emailed to you, or posted if you have no email address and book through the Customer Service Centre.",
+   "sourceUrl": "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf",
+   "quote": "Drop-off vouchers will be emailed to you upon",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers are valid for 12 months from the booking date, can be used once and cannot be moved to another address or swapped for cash.",
+   "sourceUrl": "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf",
+   "quote": "Drop-off vouchers are valid for 12 months from the",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bring the voucher and proof of occupancy, such as a current driver's licence, that matches the address on the voucher.",
+   "sourceUrl": "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf",
+   "quote": "voucher is issued. Proof of occupancy, such as a current",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Renters can book a bulky waste service for the property they live in.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "Yes, residents that rent can book a service for the property they reside at.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The facility is licensed to accept asbestos waste from within the Lake Macquarie local government area.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Other-household-waste/Asbestos",
+   "quote": "licensed to accept asbestos waste from within the Lake Macquarie local government area",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "building and demolition waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Building and demolition waste is accepted, including bricks, concrete, timber and glass.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility",
+   "quote": "building and demolition waste including bricks, concrete, timber and glass",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard (Gyprock)",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gyprock is accepted as building material and fees apply.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide",
+   "quote": "This is classed as building materials and should be taken to Awaba Waste Management Facility (fees apply)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "insulation batts",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Insulation is accepted only if it is securely bagged before you arrive.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility",
+   "quote": "All insulation materials must be securely bagged prior to arrival",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "solar panels",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Solar panels are accepted only at the Awaba Waste Management Facility, with a drop-off voucher or for a fee.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide",
+   "quote": "Disposal is only permitted at the Awaba Waste Management Facility using a bulky waste drop off voucher or for a fee.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridges, freezers and air conditioners with a voucher",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Drop-off vouchers cover dryers, washing machines, dishwashers, fridges, freezers and air conditioners.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "Dryers, washing machines and dishwashers, fridges, freezers and air conditioners",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "concrete, bricks and soil with a voucher",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Drop-off vouchers cover concrete, bricks, tiles, stone, plasterboard and soil.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "concrete, bricks, tiles, stone, plasterboard and soil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be wet, wrapped in heavy-duty plastic or another approved wrapping, and kept in manageable bundles. You unload it yourself.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Other-household-waste/Asbestos",
+   "quote": "Asbestos must be wet to avoid the creation of dust and must be wrapped in heavy-duty plastic",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a8",
+   "kind": "accepted",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos over 100 kg or 10 square metres",
+   "customer": "everyone",
+   "load": "greater than 10 square metres or 100kg",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos loads over 10 square metres or 100 kg need an EPA WasteLocate consignment ID before transport.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Other-household-waste/Asbestos",
+   "quote": "each load needs to have a unique EPA consignment ID generated by logging into WasteLocate",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "hazardous, liquid and industrial waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hazardous waste, liquid waste and industrial waste are refused.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility",
+   "quote": "you cannot dispose of hazardous waste, liquid waste and industrial waste at the Awaba Waste Management Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is refused at the Community Recycling Centres.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide",
+   "quote": "Asbestos is not accepted at the Community Recycling Centres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "awaba-community-recycling-centre",
+    "belmont-north-community-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "foil plastics",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Foil and metallised plastics are refused with soft plastics.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide",
+   "quote": "Foil/metallised plastics are not accepted at the CRC",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items not covered by a drop-off voucher",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A standard drop-off voucher does not cover asbestos, fibro, liquid waste, chemicals, pesticides, medical waste, car bodies, engine blocks or dead animals.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "Asbestos (unless using an asbestos drop-off voucher) and fibro sheets or planks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Charges for loads over the voucher limit can be paid by cash or card at the weighbridge.",
+   "sourceUrl": "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf",
+   "quote": "of and can be paid with cash or card at the Awaba",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay2",
+   "kind": "payment",
+   "facilityIds": [
+    "awaba-waste-management-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Council fees carry no credit or debit card surcharge.",
+   "sourceUrl": "https://www.lakemac.com.au/Our-Council/City-strategies-plans-and-reporting/Fees-and-charges",
+   "quote": "No credit/debit card surcharge is applied, and the price displayed for a Council service represents the amount payable.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "kerbside bulky waste",
+   "customer": "household",
+   "load": "2m3",
+   "amount": null,
+   "unit": "per booking",
+   "feeYear": "unknown",
+   "text": "Each kerbside booking covers up to 2 cubic metres, and two bookings can be combined for 4 cubic metres.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "A kerbside collection booking entitles the resident to present up to 2m3 (2m x 1m x 1m, like a small box trailer load) of household bulky waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put items out the day before the booked collection and no sooner.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "Residents only have approval to place acceptable items safely on the kerb outside of their house the day prior to their booked collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kerbside collections do not take tyres, asbestos, fibro, batteries, liquids, glass or mirrors, gas cylinders, paint, concrete, building waste or items over 80 kg.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "Car bodies, large engine blocks, rubble, concrete, building and construction waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Change or cancel a kerbside booking at least three days before the collection day.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "You can change or cancel your existing kerbside collection booking up to three days prior to your booked collection day below.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridges, freezers and air conditioners",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges, freezers and air conditioners are collected from the kerb only if a professional technician has degassed them.",
+   "sourceUrl": "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf",
+   "quote": "accepted if they have been degassed by a",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Stack mattresses, e-waste, tied green waste and other bulky items in four separate piles, and select each waste type when booking.",
+   "sourceUrl": "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf",
+   "quote": "green waste, and e-waste must be placed in four",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "kerbside green waste branches (web page)",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste must be bundled with natural string, with branches under 100 mm thick.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "Includes tree branches under 100mm thickness.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "kerbside green waste branches (terms and conditions)",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste branches can be up to 1.5 m long and 15 cm in diameter under the September 2026 terms and conditions.",
+   "sourceUrl": "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf",
+   "quote": "accepted as green waste is 1.5m in length and 15cm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "awaba-waste-management-facility",
+    "awaba-community-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wear fully enclosed shoes, keep children inside the vehicle, and keep loads covered until you reach the disposal point.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility",
+   "quote": "All loads must remain secure and covered until reaching the disposal location",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "awaba-waste-management-facility",
+    "awaba-community-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Unload free recycling at the Community Recycling Centre before you cross the weighbridge.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+   "quote": "Organise your trailer or ute so you can easily access these items when you arrive before crossing the weighbridge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A free Chemical CleanOut for Lake Macquarie residents is set for Saturday 13 March 2027 at the Council Works Depot, Boolaroo, with entry off Fourth Street.",
+   "sourceUrl": "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide",
+   "quote": "at the next Chemical CleanOut at Council Works Depot, Boolaroo Saturday 13 March 2027. Entry will be off Fourth Street.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Asbestos price for 500 kg or less at Awaba",
+   "details": "The 2026/27 fee schedule lists $341.00 per tonne. The council asbestos page and A-Z guide say up to $480 per tonne. Both give a $25 minimum. The schedule states its fee year; the web pages do not.",
+   "urls": [
+    "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+    "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Other-household-waste/Asbestos",
+    "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide"
+   ]
+  },
+  {
+   "what": "Weighbridge ticket fee at Awaba",
+   "details": "The 2026/27 fee schedule lists vehicle weight verification at $55.00. The facility page says $53 including GST.",
+   "urls": [
+    "https://fees.lakemac.com.au/Fees/Public/LMCC?search=awaba",
+    "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Waste-Management-Facility"
+   ]
+  },
+  {
+   "what": "Fridges and freezers at the Community Recycling Centres",
+   "details": "The A-Z guide hazardous waste entry lists fridges and freezers as accepted at both centres. The two centre pages do not list them, the e-waste limit is 20 kg, and the A-Z e-waste entry says excluded items may include fridges. Confirm with council before publishing fact f12.",
+   "urls": [
+    "https://www.lakemac.com.au/For-residents/Waste-and-recycling/A-Z-waste-and-recycling-guide",
+    "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Awaba-Community-Recycling-Centre",
+    "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Belmont-North-Community-Recycling-Centre"
+   ]
+  },
+  {
+   "what": "Maximum branch thickness for kerbside green waste",
+   "details": "The bulky waste web page says under 100 mm. The September 2026 terms and conditions PDF says 15 cm in diameter and 1.5 m in length.",
+   "urls": [
+    "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+    "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf"
+   ]
+  },
+  {
+   "what": "Earliest kerbside bulky collection time",
+   "details": "The web page says waste put out after 4.30am on collection day misses the collection. The terms and conditions PDF says collections occur from 5.30am. Not recorded as a fact.",
+   "urls": [
+    "https://www.lakemac.com.au/For-residents/Waste-and-recycling/Bookable-bulky-waste-service",
+    "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "The open data lead Awaba Waste Management Facility, 367 Wilton Road, Awaba is confirmed as a council site in this area.",
+  "No prices by car, ute or trailer: Awaba charges by weight with a $25 minimum.",
+  "No separate fridge, whitegoods, scrap metal, concrete, brick, timber or small-load soil price was found in the fee schedule.",
+  "No separate commercial or non-resident gate rate was found. Fee schedule rows do not name a customer type, so 'everyone' is used for those prices.",
+  "No statement on whether non-residents can use Awaba or the Community Recycling Centres, apart from the asbestos catchment wording. The Community Recycling Centre pages describe household waste only.",
+  "No tip shop was found on the council pages opened.",
+  "Good Friday and Anzac Day hours at Awaba are not stated specifically. The only closure listed is Christmas Day. Belmont North closes on all public holidays.",
+  "Payment methods for ordinary gate customers without a voucher are not stated directly. Cash or card is stated for loads over the voucher limit.",
+  "No 2026-27 fee schedule PDF was found (a guessed address returned 404). The 2026/27 fees come from the council's online fee register, which only shows its data in a browser that runs JavaScript, so a plain fetch of the page will not contain the quotes. Register rows are split across table cells.",
+  "Opening hours are shown as time ranges with an en dash, so hours quotes for the recycling centres are only the opening time.",
+  "The PDF quotes are single printed lines because the text wraps in columns.",
+  "The Christmas article calls the Belmont North site 'Belmont Community Recycling Centre'. It is treated as the same site.",
+  "The Lake Macquarie Organics Resource Recovery Facility has no page found with public drop-off hours or prices. Its public access and operator are unclear.",
+  "The council also names private recyclers Concrush, AMS Recycling and C&R Recycling (Cameron Park). Their own sites were not checked, so they are not listed as facilities."
+ ]
+}

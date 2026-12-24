@@ -1,0 +1,1172 @@
+{
+ "key": "nsw-orange-bathurst",
+ "name": "Orange City Council and Bathurst Regional Council",
+ "state": "nsw",
+ "slug": "orange-bathurst",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "euchareena-road-rrc",
+   "existingSlug": "",
+   "name": "Euchareena Road Resource Recovery Centre",
+   "address": "Euchareena Road",
+   "operator": "Orange City Council",
+   "type": "landfill",
+   "status": "unclear",
+   "officialUrl": "https://www.orange.nsw.gov.au/waste/",
+   "sourceUrl": "https://orange.infocouncil.biz/Open/2025/02/IPC_04022025_AGN_15548_AT.PDF",
+   "quote": "The contractor has completed Cell 4 and the cell has been given the approval for use from the EPA and is now in use.",
+   "checked": "2026-12-24",
+   "path": "/nsw/orange-bathurst/euchareena-road-rrc/"
+  },
+  {
+   "id": "bathurst-wmc",
+   "existingSlug": "",
+   "name": "Bathurst Waste Management Centre",
+   "address": "395 College Road, South Bathurst NSW",
+   "operator": "Bathurst Regional Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "The Bathurst Waste Management Centre is located at 395 College Road, South Bathurst.",
+   "checked": "2026-12-24",
+   "path": "/nsw/orange-bathurst/bathurst-wmc/"
+  },
+  {
+   "id": "the-junktion",
+   "existingSlug": "",
+   "name": "The Junktion Reuse and Recovery Centre",
+   "address": "Off College Road, just before the Bathurst Waste Management Centre, Bathurst NSW",
+   "operator": "A local charity",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "You can drop off many items at no cost, for re-sale in the community shop.",
+   "checked": "2026-12-24",
+   "path": "/nsw/orange-bathurst/the-junktion/"
+  },
+  {
+   "id": "rockley-ts",
+   "existingSlug": "",
+   "name": "Rockley Rural Transfer Station",
+   "address": "Rockley NSW",
+   "operator": "Bathurst Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "quote": "Bathurst Rural Waste Transfer Stations are located in Rockley, Sofala, Sunny Corner, Trunkey Creek and the Hill End landfill.",
+   "checked": "2026-12-24",
+   "path": "/nsw/orange-bathurst/rockley-ts/"
+  },
+  {
+   "id": "sofala-ts",
+   "existingSlug": "",
+   "name": "Sofala Rural Transfer Station",
+   "address": "Sofala NSW",
+   "operator": "Bathurst Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "quote": "Bathurst Rural Waste Transfer Stations are located in Rockley, Sofala, Sunny Corner, Trunkey Creek and the Hill End landfill.",
+   "checked": "2026-12-24",
+   "path": "/nsw/orange-bathurst/sofala-ts/"
+  },
+  {
+   "id": "sunny-corner-ts",
+   "existingSlug": "",
+   "name": "Sunny Corner Rural Transfer Station",
+   "address": "Sunny Corner NSW",
+   "operator": "Bathurst Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "quote": "Bathurst Rural Waste Transfer Stations are located in Rockley, Sofala, Sunny Corner, Trunkey Creek and the Hill End landfill.",
+   "checked": "2026-12-24",
+   "path": "/nsw/orange-bathurst/sunny-corner-ts/"
+  },
+  {
+   "id": "trunkey-creek-ts",
+   "existingSlug": "",
+   "name": "Trunkey Creek Rural Transfer Station",
+   "address": "Trunkey Creek NSW",
+   "operator": "Bathurst Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "quote": "Bathurst Rural Waste Transfer Stations are located in Rockley, Sofala, Sunny Corner, Trunkey Creek and the Hill End landfill.",
+   "checked": "2026-12-24",
+   "path": "/nsw/orange-bathurst/trunkey-creek-ts/"
+  },
+  {
+   "id": "hill-end-landfill",
+   "existingSlug": "",
+   "name": "Hill End Landfill",
+   "address": "Hill End NSW",
+   "operator": "Bathurst Regional Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "quote": "Bathurst Rural Waste Transfer Stations are located in Rockley, Sofala, Sunny Corner, Trunkey Creek and the Hill End landfill.",
+   "checked": "2026-12-24",
+   "path": "/nsw/orange-bathurst/hill-end-landfill/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "o36",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulky waste, white goods and scrap steel",
+   "customer": "household",
+   "load": "",
+   "amount": 14.25,
+   "unit": "per year",
+   "feeYear": "2026-27",
+   "text": "Orange collects white goods, scrap steel and general bulky waste from the kerb once a year on a schedule, funded by a $14.25 yearly charge on rateable properties.",
+   "sourceUrl": "https://orange.infocouncil.biz/Open/2026/05/CCL_05052026_AGN_15985_AT.PDF",
+   "quote": "White Goods, Scrap Steel and General Bulky Waste - collected once per year on a scheduled basis",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o37",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "extra bulky waste collection",
+   "customer": "household",
+   "load": "",
+   "amount": 220.25,
+   "unit": "per ticket",
+   "feeYear": "2026-27",
+   "text": "A user-pay ticket for a bulk waste collection in Orange costs $220.25.",
+   "sourceUrl": "https://orange.infocouncil.biz/Open/2026/05/CCL_05052026_AGN_15985_AT.PDF",
+   "quote": "Bulk waste collection – \"User-Pay\" ticket $220.25",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b1",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "everyone",
+   "load": "Weight Per Tonne or part thereof",
+   "amount": 260,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed household and general waste costs $260 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Mixed Waste Weight Per Tonne or part thereof $242.00 $260.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b2",
+   "kind": "notice",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "minimum",
+   "item": "minimum charge",
+   "customer": "everyone",
+   "load": "20kg minimum",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "All waste charged by the tonne has a minimum charge based on 20 kg.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Based on 20kg minimum for all per tonne waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b3",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "large or bulky waste that is difficult to compact",
+   "customer": "everyone",
+   "load": "Per tonne or part thereof",
+   "amount": 317,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Large, bulky waste that is difficult to compact costs $317 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Per tonne or part thereof $295.00 $317.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b4",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Weight Per Tonne or part thereof",
+   "amount": 197,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean green waste costs $197 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Green Waste Weight Per Tonne or part thereof $183.00 $197.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b5",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or bed base, up to single size",
+   "customer": "everyone",
+   "load": "up to single bed size",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A separated mattress or bed base up to single bed size costs $20.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Separated Mattress or Bed Base up to single bed size Each $15.00 $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b6",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or bed base, above single size",
+   "customer": "everyone",
+   "load": "above single bed size",
+   "amount": 42,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A separated mattress or bed base above single bed size costs $42.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Separated Mattress or Bed Base above single bed size Each $42.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b7",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "Per tyre",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre costs $20.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Car Per tyre $19.00 $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b8",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle or other small tyre",
+   "customer": "everyone",
+   "load": "Per tyre",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A motorcycle or other small tyre costs $20.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Motorcycle & other small tyres Per tyre $19.00 $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b9",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "Per tyre",
+   "amount": 42,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre costs $42.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Truck Per tyre $39.00 $42.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b10",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre",
+   "customer": "everyone",
+   "load": "Per tyre",
+   "amount": 87,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A tractor tyre costs $87.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Tractor Per tyre $81.00 $87.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b11",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos and other waste requiring burial",
+   "customer": "everyone",
+   "load": "Per tonne or part thereof",
+   "amount": 518,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos and other waste that needs burial costs $518 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Per tonne or part thereof $482.00 $518.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b12",
+   "kind": "accepted",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Asbestos must be wetted, double wrapped in plastic and booked 48 hours ahead.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/wmc-brochure-2026-2027.pdf",
+   "quote": "Wetted and double wrapped in plastic.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b13",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "bricks and concrete",
+   "customer": "everyone",
+   "load": "Per tonne or part thereof",
+   "amount": 230,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Bricks and concrete cost $230 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Bricks and Concrete Per tonne or part thereof $230.00 $230.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b14",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "cover material (clean fill)",
+   "customer": "everyone",
+   "load": "Per tonne or part thereof",
+   "amount": 68,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Cover material (clean fill) costs $68 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Cover Material ** Per tonne or part thereof $63.00 $68.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b15",
+   "kind": "accepted",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "cover material (clean fill)",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Cover material needs a soil classification certificate, confirming it is general solid waste, 1 day before drop off.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Soil Classification Certificate (confirming general solid waste) required 1 day prior.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b16",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "weight",
+   "item": "separated metal",
+   "customer": "everyone",
+   "load": "Per tonne or part thereof",
+   "amount": 97,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Separated metal costs $97 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Separated Metal or E-Waste Per tonne or part thereof $90.00 $97.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b17",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "e-waste, including TVs and printers",
+   "customer": "everyone",
+   "load": "Per tonne or part thereof",
+   "amount": 97,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Separated e-waste, including TVs and printers, costs $97 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Separated Metal or E-Waste Per tonne or part thereof $90.00 $97.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b18",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "clothing and textiles",
+   "customer": "everyone",
+   "load": "Per tonne or part thereof",
+   "amount": 260,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clothing and textiles for recycling cost $260 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Textiles Per tonne or part thereof $242.00 $260.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b19",
+   "kind": "price",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "separated commercial recyclables",
+   "customer": "commercial",
+   "load": "Per tonne or part thereof",
+   "amount": 57,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Separated commercial recyclables cost $57 per tonne.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Separated commercial recyclables Per tonne or part thereof $53.00 $57.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b20",
+   "kind": "free-item",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "separated household recyclables",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Separated household recyclables, such as clean cardboard, paper, bottles and cans, are free.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Separated Domestic Recyclables",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b21",
+   "kind": "free-item",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor and gear oil",
+   "customer": "not-stated",
+   "load": "up to 20L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Up to 20 L of separated motor and gear oil is free.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Separated Motor & Gear oil (up to 20L)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b22",
+   "kind": "free-item",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "lead acid (car) batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Separated lead acid batteries are free.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Separated Lead Acid Batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b23",
+   "kind": "free-item",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint, gas bottles, oils, batteries, smoke detectors, fluorescent globes and tubes",
+   "customer": "household",
+   "load": "up to 20L or 20kg",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Community Recycling Centre at the site takes household quantities, up to 20 L or 20 kg, of paint, gas bottles, motor oil, batteries, smoke detectors and fluorescent globes and tubes for free.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "offers a FREE and easy solution for the disposal of household quantities (up to 20L or 20kg) of problem waste such as paints, gas bottles, motor oils, batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b24",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Businesses cannot use the Community Recycling Centre.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/crc_brochure_2026.pdf",
+   "quote": "Businesses are not eligible to use the Community Recycling Centres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b25",
+   "kind": "free-item",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "privet plants",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off privet plants in a private vehicle for free.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Residents disposing of privet plants in their private vehicle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b26",
+   "kind": "voucher",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "mixed waste and green waste vouchers",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Bathurst ratepayers get four mixed waste vouchers and four green waste vouchers with each annual rates notice.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Ratepayers receive four mixed waste vouchers (domestic rubbish) and four green waste vouchers (lawn and garden clippings) with each annual rate assessment.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b27",
+   "kind": "voucher",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Up to four vouchers, 600 kg in total, can be used in one transaction. Standard fees apply above that, no credit is given, and vouchers must be shown when you drop off.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "A maximum of four vouchers (600kg total) can be used in a single transaction.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b28",
+   "kind": "voucher",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers come in the July rates notice. Renters must ask their property manager for them.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "Please contact your property manager to request the vouchers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b29",
+   "kind": "voucher",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers must be redeemed by 31 July of the financial year they are issued in.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "All vouchers need to be redeemed by 31 July of the financial year they are issued in.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b30",
+   "kind": "voucher",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Vouchers must be used in the financial year they are issued in, then they expire.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "Vouchers are to be redeemed in the Financial Year they are issued in, after which they will expire and not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b31",
+   "kind": "voucher",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers cannot be used for soil, bricks and concrete, metal, asbestos, tyres, mattresses, hazardous materials, textiles, e-waste or animals.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "Vouchers cannot be used for other materials, including:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b32",
+   "kind": "voucher",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lost vouchers that have not been used can be reprinted by council administration staff once you identify your property.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "Simply identify your property to the Council administration staff and the misplaced vouchers will be printed out for you.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b33",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Waste from outside the Bathurst Regional Council area is not accepted unless approved beforehand.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/wmc-brochure-2026-2027.pdf",
+   "quote": "No waste will be accepted from outside the Bathurst Regional Council area unless prior approval has been granted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b34",
+   "kind": "hours",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7:30am to 4:30pm and Saturday and Sunday 8:30am to 3:00pm. The last entry is 15 minutes before closing.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Council/News-Media/New-Entry-Cut-off-Times-Introduced-at-Waste-Management-Centre",
+   "quote": "the last customers of the day must enter the Waste Management Centre 15 minutes before close",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b35",
+   "kind": "hours",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Customers must arrive before 4:15pm on weekdays and 2:45pm on weekends to get in.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/wmc-brochure-2026-2027.pdf",
+   "quote": "All customers must arrive before 4.15pm on weekdays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b36",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open on public holidays except Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/wmc-brochure-2026-2027.pdf",
+   "quote": "Open public holidays except Good Friday & Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b37",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Over Christmas 2026 and New Year the centre is closed all day on Christmas Day and open as normal on other days.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/council/media/2026-council-news/2-january-2027.pdf",
+   "quote": "Closed: all-day Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b38",
+   "kind": "refused",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "liquid, medical and hazardous waste, dangerous goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Liquid waste, medical waste, hazardous waste and dangerous goods are not accepted. Asbestos is taken by booking.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "Council is not permitted to accept the following at the Bathurst Waste Management Centre (WMC):",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b39",
+   "kind": "refused",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "petrol",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Community Recycling Centre does not take petrol.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "The CRC is unable to accept petrol.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b40",
+   "kind": "notice",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Loads with more than 10% contamination are charged as mixed waste.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf",
+   "quote": "If your load contains more than 10% contamination, mixed waste charges will apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b41",
+   "kind": "notice",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "All loads must be covered, and fines may apply if they are not.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/wmc-brochure-2026-2027.pdf",
+   "quote": "All loads must be covered.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b42",
+   "kind": "notice",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wear enclosed shoes, keep children and animals in the vehicle, and unload yourself because staff cannot help.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "Enclosed shoes MUST be worn onsite.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b43",
+   "kind": "accepted",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridges and freezers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Fridges and freezers go to the drop off point shared with concrete, bricks, oil and batteries.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/wmc-brochure-2026-2027.pdf",
+   "quote": "Concrete & Bricks; Fridges & Freezers; Oil & Batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b45",
+   "kind": "free-item",
+   "facilityIds": [
+    "bathurst-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "empty farm chemical drums (Drum Muster)",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Drum Muster takes eligible empty farm chemical drums for free on the last Thursday of every month, 9am to 12pm. Bookings are essential.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "Drum Muster is available on the last Thursday of every month (9.00am - 12.00pm) all year round.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b46",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "the-junktion"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Junktion, off College Road just before the Waste Management Centre, takes many items for free to resell.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+   "quote": "The Junktion is located off College Road just before you get to the Waste Management Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b47",
+   "kind": "hours",
+   "facilityIds": [
+    "rockley-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open every Wednesday and Saturday, 2pm to 6pm.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/council/media/2026-council-news/2-january-2027.pdf",
+   "quote": "Each Wednesday and Saturday, 2pm - 6pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b48",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "rockley-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Standard hours apply over the Christmas 2026 period.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/council/media/2026-council-news/2-january-2027.pdf",
+   "quote": "Open: Standard Operating Hours",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b49",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "rockley-ts",
+    "sofala-ts",
+    "sunny-corner-ts",
+    "trunkey-creek-ts",
+    "hill-end-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Rural sites only take domestic quantities of waste from local rural residents.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "quote": "Rural transfer stations are provided to only accept domestic quantities of waste from local rural-related residents.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b50",
+   "kind": "refused",
+   "facilityIds": [
+    "rockley-ts",
+    "sofala-ts",
+    "sunny-corner-ts",
+    "trunkey-creek-ts",
+    "hill-end-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "asbestos, chemicals, liquids, sharps, business waste, building waste, furniture, mattresses, sewage, soil, tyres, white goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Rural sites do not take asbestos, chemicals or liquids, clinical waste or sharps, business waste, building waste, furniture, mattresses, septic waste, soil, tyres or white goods.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Recycling-Locations",
+   "quote": "Items NOT accepted at the Rural Transfer Stations include:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b51",
+   "kind": "notice",
+   "facilityIds": [
+    "rockley-ts",
+    "sofala-ts",
+    "sunny-corner-ts",
+    "trunkey-creek-ts",
+    "hill-end-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "rural waste management levy",
+   "customer": "resident",
+   "load": "",
+   "amount": 110,
+   "unit": "per year",
+   "feeYear": "2026-27",
+   "text": "A $110 waste management levy applies to properties outside the domestic waste collection area and to landowners who have access to the rural sites.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-services-and-bins-charges-fy-2026-2027.pdf",
+   "quote": "This charge is to be applied to all properties outside the Domestic Waste Collection area, and landowners who have access to rural transfer stations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b53",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bathurst kerbside bins are collected as normal on Christmas Day and all other days of the holiday period.",
+   "sourceUrl": "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/council/media/2026-council-news/2-january-2027.pdf",
+   "quote": "Christmas Day collection and all other days will be as normal.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Bathurst waste voucher expiry date",
+   "details": "The Waste Management Centre page says vouchers must be redeemed by 31 July of the financial year they are issued in. The 2026/2027 fees PDF and brochure say they must be redeemed in the financial year they are issued in, after which they expire. A financial year ends 30 June, so the two dates do not match.",
+   "urls": [
+    "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+    "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/waste-management-centre-fees-and-charges-fy-2026-2027.pdf"
+   ]
+  },
+  {
+   "what": "Bathurst Waste Management Centre closing time",
+   "details": "The web page and CRC brochure list 4:15pm weekdays and 2:45pm weekends. The 2026-2027 brochure and the 17 June 2026 news item list 4:30pm and 3:00pm. The news item explains this: 4:15pm and 2:45pm are last entry times, 15 minutes before closing.",
+   "urls": [
+    "https://www.bathurst.nsw.gov.au/Services/Waste-Recycling/Waste-Management-Centre",
+    "https://www.bathurst.nsw.gov.au/files/assets/public/v/1/services/waste-recycling/wmc-brochure-2026-2027.pdf",
+    "https://www.bathurst.nsw.gov.au/Council/News-Media/New-Entry-Cut-off-Times-Introduced-at-Waste-Management-Centre"
+   ]
+  }
+ ],
+ "gaps": [
+  "Orange prices come from the draft 2026/2027 schedule marked FOR EXHIBITION in the 5 May 2026 council agenda (PDF pages 351 to 356). The 16 June 2026 minutes adopt the schedule as exhibited. The final published schedule on orange.nsw.gov.au could not be opened, so a person should check it for later changes.",
+  "The Orange schedule pages are images inside the agenda PDF, so a text search will not find those quotes. They were read from rendered pages, and row quotes list the 25/26 fee, then the 26/27 fee excluding GST, GST and fee including GST.",
+  "The schedule heads the Orange gate fees 'at the Resource Recovery Centre' without naming the site. They are assigned to Ophir Road because the dead animal section of the same schedule names Ophir Road Resource Recovery Centre.",
+  "Ophir Road opening hours, public holiday closures, payment methods, and Recovery Shop hours and location: only found in search summaries of orange.nsw.gov.au pages, which refuse automated access. Not recorded.",
+  "Orange: no fridge, e-waste, TV or paint price found, and no separate concrete or brick price. The schedule gives bricks and concrete as examples of inert waste and says segregated items attract the lower cost.",
+  "Orange: no tip vouchers or free allowance found in the fee schedule. How to book or use the bulky waste collection was not found.",
+  "Orange resolved on 17 November 2026 to accept new waste collection terms for 2028 to 2038, with a fortnightly red bin as standard. A motion to rescind it was lost on 1 December 2026. This is a future change and is not recorded as a fact.",
+  "Euchareena Road Resource Recovery Centre: whether the public can use it is not stated in any page opened, so status is unclear. The street number in the lead was not confirmed. A search summary of the EPA licence register places it at Molong in the Cabonne council area, but the register page could not be opened.",
+  "Rural site street addresses in the leads (Rockley, Sofala, Sunny Corner, Trunkey Creek, Hill End) were not confirmed on an official page. The council map did not load without a browser.",
+  "Opening hours for Sofala, Sunny Corner, Trunkey Creek and Hill End were not found. No rural gate fees were found.",
+  "The lead address 378 College Road, Mount Panorama for the Bathurst site differs from the council's address, 395 College Road, South Bathurst.",
+  "The council lists Hill End as a landfill, not a transfer station.",
+  "The Junktion opening hours and the name of the charity that runs it were not found on an official page.",
+  "Bathurst: no separate fridge or whitegoods price, no dollar figure for the 20 kg minimum charge, no payment methods, and no kerbside bulky collection found.",
+  "Bathurst Anzac Day and Boxing Day are not named separately. The rule is open on public holidays except Good Friday and Christmas Day."
+ ]
+}

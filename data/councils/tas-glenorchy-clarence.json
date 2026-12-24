@@ -1,0 +1,1414 @@
+{
+ "key": "tas-glenorchy-clarence",
+ "name": "Glenorchy City Council and Clarence City Council",
+ "state": "tas",
+ "slug": "glenorchy-clarence",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "jackson-street-landfill",
+   "existingSlug": "",
+   "name": "Jackson Street Landfill and Recycling Centre",
+   "address": "26A Jackson Street, Glenorchy TAS 7010",
+   "operator": "Glenorchy City Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "The Jackson Street Landfill and Recycling Centre is owned and operated by Glenorchy City Council.",
+   "checked": "2026-12-24",
+   "path": "/tas/glenorchy-clarence/jackson-street-landfill/"
+  },
+  {
+   "id": "glenorchy-tip-shop",
+   "existingSlug": "",
+   "name": "The Glenorchy Tip Shop (Recovery Shop)",
+   "address": "26-A Jackson Street Waste Management Centre, Glenorchy 7010",
+   "operator": "The Recovery Circular Hub",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://theglenorchytipshop.com.au/GlenorchyShop/",
+   "sourceUrl": "https://theglenorchytipshop.com.au/GlenorchyShop/2024/12/04/contact-us/",
+   "quote": "26-A Jackson Street Waste Management Centre, Glenorchy 7010",
+   "checked": "2026-12-24",
+   "path": "/tas/glenorchy-clarence/glenorchy-tip-shop/"
+  },
+  {
+   "id": "mornington-park-transfer-station",
+   "existingSlug": "",
+   "name": "Mornington Park Waste Transfer Station",
+   "address": "126 Mornington Road, Mornington TAS 7018",
+   "operator": "Mornington Park Waste Transfer Station (separate operator, Clarence City Council sends residents here)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.morningtonparkwaste.com.au/",
+   "sourceUrl": "https://www.ccc.tas.gov.au/living/waste-recycling/bin-contents/",
+   "quote": "Larger items, excess rubbish and hard waste can be disposed of at the",
+   "checked": "2026-12-24",
+   "path": "/tas/glenorchy-clarence/mornington-park-transfer-station/"
+  },
+  {
+   "id": "second-chance-reuse-shop",
+   "existingSlug": "",
+   "name": "Second Chance Re-Use Shop",
+   "address": "126 Mornington Road, Mornington TAS 7018",
+   "operator": "Mornington Park Waste Transfer Station",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.morningtonparkwaste.com.au/second-chance-reuse-shop",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/second-chance-reuse-shop",
+   "quote": "126 Mornington Rd, Mornington TAS 7018",
+   "checked": "2026-12-24",
+   "path": "/tas/glenorchy-clarence/second-chance-reuse-shop/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum gate fee",
+   "customer": "everyone",
+   "load": "per visit",
+   "amount": 20,
+   "unit": "per visit",
+   "feeYear": "2026-27",
+   "text": "The minimum gate fee at Jackson Street is $20 per visit.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Minimum gate Fee per visit Taxable $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "cars and single axle trailers",
+   "amount": 189,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Glenorchy residents pay $189 per tonne for general waste brought by car or single axle trailer.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "GCC residents (cars & single axle trailers)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "non residents and large vehicles, including tandem trailers",
+   "amount": 239,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "People from outside the Glenorchy council area, and large vehicles including tandem trailers, pay $239 per tonne for domestic general waste.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "Non GCC residents and large vehicles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "cars and single axle trailers",
+   "amount": 167,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Domestic green waste from Glenorchy residents by car or single axle trailer costs $167 per tonne.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "GCC residents (cars & single axle trailers)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "commercial",
+   "load": "commercial and large vehicles, including tandem trailers",
+   "amount": 192,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste from commercial and large vehicles, including tandem trailers, costs $192 per tonne.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "Commercial and large vehicles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial mixed waste",
+   "customer": "commercial",
+   "load": "commercial vehicles and trucks",
+   "amount": 340,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general or construction waste costs $340 per tonne.",
+   "sourceUrl": "https://jacksonstlandfill.com.au/",
+   "quote": "$340 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "per mattress",
+   "amount": 39,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress costs $39 at Jackson Street.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "per mattress Taxable $39.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "per tyre",
+   "amount": 16,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger car tyre without a rim costs $16.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Passenger Vehicle Tyres per tyre Taxable $16.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "everyone",
+   "load": "per wheel",
+   "amount": 28,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger car tyre on its rim costs $28.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Passenger Vehicle Tyres - With Rims per wheel Taxable $28.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "everyone",
+   "load": "per tyre",
+   "amount": 28,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck or 4WD tyre without a rim costs $28.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Light Truck / 4wd Tyres per tyre Taxable $28.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre with rim",
+   "customer": "everyone",
+   "load": "per wheel",
+   "amount": 55,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck or 4WD tyre on its rim costs $55.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Light Truck / 4wd Tyres - With Rims per wheel Taxable $55.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "",
+   "amount": 105,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill costs $105 per tonne and conditions apply.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Clean Fill (condition apply)* per tonne Taxable $105.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "timber and wood",
+   "customer": "everyone",
+   "load": "",
+   "amount": 176,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Timber and wood suitable for recovery and recycling costs $176 per tonne.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Timber & Wood Suitable for recovery and recycling per tonne Taxable $176.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "brick, concrete and rubble",
+   "customer": "everyone",
+   "load": "",
+   "amount": 172,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Brick, concrete and rubble costs $172 per tonne.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Brick/ Concrete/ rubble per tonne Taxable $172.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "weight",
+   "item": "metal and car bodies",
+   "customer": "everyone",
+   "load": "",
+   "amount": 153,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Metal, including car bodies, costs $153 per tonne.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Metal / Car Body per tonne Taxable $153.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "car",
+   "item": "double wrapped asbestos, domestic quantity",
+   "customer": "household",
+   "load": "per boot load",
+   "amount": 62,
+   "unit": "per boot load",
+   "feeYear": "2026-27",
+   "text": "A boot load of double wrapped household asbestos costs $62.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Commercial quantities not accepted per boot load Taxable $62.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "trailer",
+   "item": "double wrapped asbestos, domestic quantity",
+   "customer": "household",
+   "load": "per small trailer load",
+   "amount": 122,
+   "unit": "per small trailer load",
+   "feeYear": "2026-27",
+   "text": "A small trailer load of double wrapped household asbestos costs $122.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Commercial quantities not accepted per small trailer load Taxable $122.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "boot load when the weighbridge is out of service",
+   "customer": "not-stated",
+   "load": "Boot Load (up to a maximum of 0.25m3)",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "When the weighbridge is not working, a boot load of up to 0.25 cubic metres is charged at $20 under the volume rates for vehicles of 3 tonne GVM or greater.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "Boot Load (up to a maximum of 0.25m3) Taxable $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "notice",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "landfill levy",
+   "customer": "everyone",
+   "load": "",
+   "amount": 70.56,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Jackson Street charges include the Tasmanian landfill levy of $70.56 per tonne, except household asbestos, where the levy does not apply.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "All charges include the Tasmanian Government Landfill Levy (unless stated below)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard, paper, aluminium and glass containers",
+   "customer": "household",
+   "load": "deposited prior to weighbridge",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Cardboard, paper, aluminium and glass containers are free when dropped off before the weighbridge.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/05/Schedule-of-Fees-Charges-2026-27.pdf",
+   "quote": "deposited prior to weighbridge Exempt $0.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "plastic containers numbered 1 to 5",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The free drop-off area before the tollbooth takes paper, cardboard, glass bottles and jars, cans, milk and juice cartons and plastic containers numbered 1 to 5.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "The free drop-off area can be found on the left-hand side of the road before the tollbooth, opposite the Recovery Shop.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Batteries can be left at the free recycling drop-off area.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles are accepted at the free recycling drop-off area.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "gas bottles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "oil",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Oil is accepted at the free recycling drop-off area.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "The Jackson Street tip also has a free drop-off area for hard-to-recycle items.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Household Hazardous Waste Facility at the recycling centre accepts paint, vehicle batteries, gas bottles and motor oil.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "Household Hazardous Waste Facility accepts:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There is no separate e-waste area. E-waste may be recycled at the recovery shop or disposed of at the landfill.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "E-waste may be recycled at the recovery shop, or can be disposed of at landfill.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods and metal items",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whitegoods and other metal items go to the whitegoods section of the landfill and are covered by the landfill charges.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "All metal items goes up to the white goods section of the landfill and is included in the landfill charges.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "medical, biohazard, explosive and bulk liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clinical or medical waste, biohazardous materials, large quantities of liquids and explosive or highly dangerous materials are not accepted.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "Clinical or medical waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "commercial asbestos and controlled waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Commercial asbestos, controlled waste and special burial are not accepted at Jackson Street.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "Council NO longer accepts commercial disposal of Asbestos, Controlled Waste or Special Burial",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "notice",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household asbestos must be double wrapped and is not accepted after 2:30pm on any day.",
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "No domestic asbestos accepted after 2:30pm any day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items refused at the free recycling drop-off",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The free recycling drop-off area does not take commercial loads, household rubbish, computers and e-waste, car parts, furniture, wood, garden waste, clothing, soft plastics, polystyrene or medical waste.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "No commercial drop off",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "resident rate",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Show a driver's licence or valid ID to the tollbooth operator to get the discounted general waste rate for Glenorchy residents.",
+   "sourceUrl": "https://jacksonstlandfill.com.au/",
+   "quote": "licence or valid ID will need to be presented to the tollbooth operator to receive the discounted general waste rate.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Jackson Street is open Monday to Friday 7:30am to 4pm, Saturday 9am to 4pm and Sunday 9:30am to 4pm.",
+   "sourceUrl": "https://jacksonstlandfill.com.au/",
+   "quote": "Sunday: 9.30am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "large-trailer",
+   "item": "",
+   "customer": "everyone",
+   "load": "Truck and large trailer loads",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Truck and large trailer loads must arrive before 3:30pm each day.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "Truck and large trailer loads must arrive before the daily cut-off time of 3:30 pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Jackson Street is closed on Christmas Day, Boxing Day and Good Friday.",
+   "sourceUrl": "https://jacksonstlandfill.com.au/",
+   "quote": "Closed Christmas Day, Boxing Day and Good Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Jackson Street closes at 2pm on Thursday 24 December 2026 and reopens on Sunday 27 December 2026.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/2026/12/christmas-waste-collection-important-changes/",
+   "quote": "The Landfill will close at 2:00 pm on Thursday, 24 December 2026, and reopen on Sunday, 27 December 2026.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "jackson-street-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "wind closures",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "High winds can close Jackson Street at short notice. The EPA wind limit for the site is 15 km per hour, so check the landfill website before you go.",
+   "sourceUrl": "https://jacksonstlandfill.com.au/",
+   "quote": "The Environmental Protection Authority (EPA) has set a wind limit of 15kms per hour for the Jackson Street landfill",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "glenorchy-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open for sales and drop-off from 10am to 4pm six days a week. Closed on Tuesdays.",
+   "sourceUrl": "https://theglenorchytipshop.com.au/GlenorchyShop/",
+   "quote": "OPEN FOR SALES & DROP OFF from 10am till 4pm 6 days a week. CLOSED TUESDAYS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "free-item",
+   "facilityIds": [
+    "glenorchy-tip-shop"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "reusable goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Dropping off reusable goods at the Glenorchy Tip Shop is free. Speak to a crew member before you unload.",
+   "sourceUrl": "https://theglenorchytipshop.com.au/GlenorchyShop/drop-off-faqs/",
+   "quote": "You must speak to a crew member first before unloading the drop off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "refused",
+   "facilityIds": [
+    "glenorchy-tip-shop"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items the shop refuses",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Glenorchy Tip Shop does not take mattresses, most sofas, printers, gas bottles, asbestos products, baby car capsules, life jackets, safety helmets, firearms, pesticides, food or x-ray equipment.",
+   "sourceUrl": "https://theglenorchytipshop.com.au/GlenorchyShop/drop-off-faqs/",
+   "quote": "x-ray equipment, mattresses & most sofas, printers, asbestos products",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum gate fee",
+   "customer": "resident",
+   "load": "Any Resident vehicle under 4.9 tonne GVM",
+   "amount": 20,
+   "unit": "per visit",
+   "feeYear": "2026-27",
+   "text": "Clarence residents in a vehicle under 4.9 tonne GVM pay a minimum gate fee of $20 per visit.",
+   "sourceUrl": "https://assets.ccc.tas.gov.au/uploads/2026/09/2026-27-Fees-Charges.pdf",
+   "quote": "per visit $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Any Resident vehicle under 4.9 tonne GVM",
+   "amount": 245.84,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clarence residents pay $245.84 per tonne for general waste in a vehicle under 4.9 tonne GVM.",
+   "sourceUrl": "https://assets.ccc.tas.gov.au/uploads/2026/09/2026-27-Fees-Charges.pdf",
+   "quote": "per tonne $245.84",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed loads of general waste and other items",
+   "customer": "resident",
+   "load": "Any Resident vehicle under 4.9 tonne GVM",
+   "amount": 245.84,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed loads are charged at the general waste rate of $245.84 per tonne.",
+   "sourceUrl": "https://assets.ccc.tas.gov.au/uploads/2026/09/2026-27-Fees-Charges.pdf",
+   "quote": "Mixed Loads (General Waste & Other)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green organic waste",
+   "customer": "resident",
+   "load": "Any Resident vehicle under 4.9 tonne GVM",
+   "amount": 217.6,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clarence residents pay $217.60 per tonne for green organic waste.",
+   "sourceUrl": "https://assets.ccc.tas.gov.au/uploads/2026/09/2026-27-Fees-Charges.pdf",
+   "quote": "per tonne $217.60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "recoverable items",
+   "customer": "resident",
+   "load": "Any Resident vehicle under 4.9 tonne GVM",
+   "amount": 217.6,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clarence residents pay $217.60 per tonne for recoverable items.",
+   "sourceUrl": "https://assets.ccc.tas.gov.au/uploads/2026/09/2026-27-Fees-Charges.pdf",
+   "quote": "per tonne $217.60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p35",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general domestic waste",
+   "customer": "household",
+   "load": "",
+   "amount": 245.84,
+   "unit": "per tonne",
+   "feeYear": "as at 01/07/2026",
+   "text": "The operator charges $245.84 per tonne for general domestic waste, with a minimum fee of $20.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/disposal-fees",
+   "quote": "DISPOSAL FEES PER TONNE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p36",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 28.5,
+   "unit": "per tonne",
+   "feeYear": "as at 01/07/2026",
+   "text": "Clean fill costs $28.50 per tonne including GST.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/disposal-fees",
+   "quote": "DISPOSAL FEES PER TONNE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p37",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete and rubble",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 91.1,
+   "unit": "per tonne",
+   "feeYear": "as at 01/07/2026",
+   "text": "Concrete and rubble costs $91.10 per tonne including GST.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/disposal-fees",
+   "quote": "DISPOSAL FEES PER TONNE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p38",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 25,
+   "unit": "each, plus the general domestic per tonne rate",
+   "feeYear": "as at 01/09/2026",
+   "text": "A mattress costs $25 plus the general domestic per tonne rate.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/disposal-fees",
+   "quote": "DISPOSAL FEES PER ITEM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p39",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 14,
+   "unit": "each, plus the general domestic per tonne rate",
+   "feeYear": "as at 01/09/2026",
+   "text": "A car tyre costs $14 plus the general domestic per tonne rate.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/disposal-fees",
+   "quote": "DISPOSAL FEES PER ITEM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p40",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or light truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 25,
+   "unit": "each, plus the general domestic per tonne rate",
+   "feeYear": "as at 01/09/2026",
+   "text": "A 4WD or light truck tyre costs $25 plus the general domestic per tonne rate.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/disposal-fees",
+   "quote": "DISPOSAL FEES PER ITEM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p41",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 45,
+   "unit": "each, plus the general domestic per tonne rate",
+   "feeYear": "as at 01/09/2026",
+   "text": "A truck tyre costs $45 plus the general domestic per tonne rate.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/disposal-fees",
+   "quote": "DISPOSAL FEES PER ITEM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p42",
+   "kind": "price",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "minimum",
+   "item": "TVs, computers, monitors and printers",
+   "customer": "resident",
+   "load": "minimum charge",
+   "amount": 20,
+   "unit": "minimum charge",
+   "feeYear": "unknown",
+   "text": "Clarence residents can take televisions, monitors, computers and printers to the transfer station. They are charged as recoverables with a $20 minimum.",
+   "sourceUrl": "https://www.ccc.tas.gov.au/living/waste-recycling/bin-contents/",
+   "quote": "This waste is classed as recoverables at the Transfer Station with a minimum charge of $20.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "council set fees",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Council fees cover Clarence domestic residents in vehicles under 4.9 tonne GVM. The operator sets the fees for non residential waste.",
+   "sourceUrl": "https://assets.ccc.tas.gov.au/uploads/2026/09/2026-27-Fees-Charges.pdf",
+   "quote": "Fees for non residential waste set by operator",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "recycling from properties without a bin service",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clarence properties with no general waste collection can take recycling to the transfer station at the council's expense. Quote your address on arrival. General and green waste are charged as normal.",
+   "sourceUrl": "https://www.ccc.tas.gov.au/living/waste-recycling/collection-days-areas/",
+   "quote": "properties where a general waste collection service is not provided, recycling can be taken to the Mornington Park Waste Transfer Station",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a10",
+   "kind": "accepted",
+   "facilityIds": [
+    "second-chance-reuse-shop"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "soft plastics",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clarence residents can drop off clean, dry household soft plastics at the Second Chance Re-Use Shop. Business waste is not accepted there.",
+   "sourceUrl": "https://www.ccc.tas.gov.au/living/waste-recycling/bin-contents/",
+   "quote": "These collection points are for household soft plastics only and not designed for business waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a11",
+   "kind": "accepted",
+   "facilityIds": [
+    "second-chance-reuse-shop"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "mobile phones",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mobile phones can be dropped off at the Second Chance Re-Use Shop.",
+   "sourceUrl": "https://www.ccc.tas.gov.au/living/waste-recycling/bin-contents/",
+   "quote": "Mobile phones can be dropped off at the Second Chance Re-use Shop at the",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a12",
+   "kind": "accepted",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Batteries are accepted and must go in the battery bins on site, never in general waste.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/accepted-materials",
+   "quote": "Please ensure all batteries are placed in the designated battery bins",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r10",
+   "kind": "refused",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted at Mornington Park. The operator refers people to Veolia.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/accepted-materials",
+   "quote": "WHERE TO DISPOSE OF ITEMS NOT ACCEPTED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r11",
+   "kind": "refused",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals, fuels and liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Brake fluid or coolant, controlled waste, fuels, herbicides, insecticides, household or farm chemicals, liquid waste and medical waste are not accepted.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/accepted-materials",
+   "quote": "WASTE TYPES NOT ACCEPTED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h10",
+   "kind": "hours",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station is open weekdays 7:30am to 5pm, and weekends and public holidays 8:30am to 4pm.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/opening-hours",
+   "quote": "7:30AM - 5PM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh10",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station is closed on Christmas Day and Good Friday. It opens 8:30am to 4pm on other public holidays unless notified, and closes at 4pm on Christmas Eve and New Year's Eve.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/opening-hours",
+   "quote": "Christmas Day, and Good Friday. Other days by notification",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t10",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "second-chance-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Second Chance Re-Use Shop is open weekdays 9am to 5pm, and weekends and public holidays 9am to 4pm.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/opening-hours",
+   "quote": "9AM - 5PM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t11",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "second-chance-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Second Chance Re-Use Shop is open weekdays 9am to 4pm.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/",
+   "quote": "9AM -4PM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh11",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "second-chance-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Second Chance Re-Use Shop is closed on Christmas Day, Boxing Day, New Year's Day and Good Friday, and closes at 4pm on Christmas Eve.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/opening-hours",
+   "quote": "Christmas Day, Boxing Day, New Years’ Day, and Good Friday. Other days by notification",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n10",
+   "kind": "notice",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "weather closures",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site may close with limited notice in bad weather such as strong wind gusts.",
+   "sourceUrl": "https://www.morningtonparkwaste.com.au/disposal-fees",
+   "quote": "the site may be closed with limited notice due to adverse weather conditions (such as excessive wind gusts).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip vouchers",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clarence tip vouchers have all expired and cannot be used. The voucher trial ended on 30 June 2026.",
+   "sourceUrl": "https://www.ccc.tas.gov.au/notice/tipvoucher/",
+   "quote": "All vouchers have now expired and can no longer be redeemed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulky waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clarence has no annual kerbside hard waste collection. Residents take larger items to the Mornington Park Waste Transfer Station.",
+   "sourceUrl": "https://www.ccc.tas.gov.au/living/waste-recycling/bin-contents/",
+   "quote": "We no longer have an annual kerbside hard waste collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [
+    "mornington-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "extra kerbside bin collection",
+   "customer": "resident",
+   "load": "per call-back",
+   "amount": 74.33,
+   "unit": "per call-back",
+   "feeYear": "2026-27",
+   "text": "An extra bin collection outside the normal Clarence kerbside schedule costs $74.33 per call-back.",
+   "sourceUrl": "https://assets.ccc.tas.gov.au/uploads/2026/09/2026-27-Fees-Charges.pdf",
+   "quote": "per call-back $74.33",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Second Chance Re-Use Shop weekday closing time",
+   "details": "The operator's opening hours page and shop page give weekdays 9am to 5pm. The operator's home page gives weekdays 9am to 4pm.",
+   "urls": [
+    "https://www.morningtonparkwaste.com.au/opening-hours",
+    "https://www.morningtonparkwaste.com.au/second-chance-reuse-shop",
+    "https://www.morningtonparkwaste.com.au/"
+   ]
+  },
+  {
+   "what": "Jackson Street household asbestos cut-off time",
+   "details": "The 2026-27 Waste Services Guide says no domestic asbestos after 2:30pm on any day. The landfill site's FAQ page says asbestos is accepted Monday to Friday up to 2pm with 24 hours notice, and that commercial asbestos is accepted. The FAQ page was last modified in June 2023, so none of it was recorded as a fact.",
+   "urls": [
+    "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+    "https://jacksonstlandfill.com.au/faqs/"
+   ]
+  }
+ ],
+ "gaps": [
+  "The open data lead for Mornington Park gives 75 Mornington Road. The operator and council both give 126 Mornington Road.",
+  "The open data lead name Jackson Street Waste Management Centre is the same site as the Jackson Street Landfill and Recycling Centre at 26A Jackson Street. The 2026-27 guide still uses the older name.",
+  "Mornington Park prices for clean fill, concrete, tyres and mattresses appear only inside two images on the disposal fees page. They were read by eye, including the note that starred items are charged plus the general domestic per tonne rate. The quotes for those facts are the page headings, so a text search will not confirm the amounts.",
+  "The Glenorchy Tip Shop hours of 10am to 4pm come from a banner image on its home page (page modified June 2025). The page text confirms only the Tuesday closure.",
+  "The car and single axle trailer wording in the Glenorchy resident rates comes from the 2026/27 charges poster on https://www.gcc.tas.gov.au/for-residents/waste-management/annual-waste-charges/ and from the 2026-27 Waste Services Guide. The fee schedule PDF gives only resident and non-resident lines.",
+  "The plain words Commercial or Metal and the matching prices match across the Glenorchy fee schedule, poster, guide and landfill website.",
+  "No payment methods found for the tollbooth at Jackson Street, the Mornington Park weighbridge or either tip shop.",
+  "No separate fridge or whitegoods price found for either tip. No degassing fee found.",
+  "No flat prices by car, ute or trailer found. Both tips charge by weight with a $20 minimum. No separate plasterboard price found.",
+  "Jackson Street hours for New Year's Day and Anzac Day are not stated. Only Christmas Day, Boxing Day and Good Friday are listed as closures.",
+  "Glenorchy Tip Shop public holiday hours not found.",
+  "No tip voucher or free tip day for 2026-27 found for Glenorchy. The only page mentioning Free Waste Weekends and Glenorchy's reasons for having no kerbside hard waste collection was last modified in 2023, so it was not used. No newer Glenorchy bulky collection rule was found.",
+  "Clarence says more bulky waste initiatives will be announced, but no replacement for the ended voucher trial was found.",
+  "Mornington Park non-resident and commercial prices are not published separately. The council schedule says the operator sets non residential fees.",
+  "The operating company behind Mornington Park Waste Transfer Station is not named on the pages opened."
+ ]
+}

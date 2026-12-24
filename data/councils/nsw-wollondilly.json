@@ -1,0 +1,1337 @@
+{
+ "key": "nsw-wollondilly",
+ "name": "Wollondilly Shire Council",
+ "state": "nsw",
+ "slug": "wollondilly",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "bargo-waste-management-centre",
+   "existingSlug": "",
+   "name": "Bargo Waste Management Centre",
+   "address": "Next door to 25 Government Road, Bargo NSW",
+   "operator": "Wollondilly Shire Council",
+   "type": "landfill",
+   "status": "closed",
+   "officialUrl": "https://www.wollondilly.nsw.gov.au/shire-projects/projects/bargo-waste-management-centre",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/shire-projects/projects/bargo-waste-management-centre",
+   "quote": "unfortunately the tip reached full capacity and the site permanently closed on 8 June, 2025",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollondilly/bargo-waste-management-centre/"
+  },
+  {
+   "id": "bargo-hardstand",
+   "existingSlug": "",
+   "name": "Bargo Hardstand (wood chipping event site)",
+   "address": "25 Government Road, Bargo NSW",
+   "operator": "Wollondilly Shire Council",
+   "type": "recycling-centre",
+   "status": "not-public",
+   "officialUrl": "https://www.wollondilly.nsw.gov.au/waste-services/wood-chipping-service",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/wood-chipping-service",
+   "quote": "access via Anthony Road, next to the former Bargo Waste Management Centre",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollondilly/bargo-hardstand/"
+  },
+  {
+   "id": "remondis-picton",
+   "existingSlug": "",
+   "name": "REMONDIS Picton Resource Recovery Facility",
+   "address": "67 Wonga Road, Picton NSW 2571",
+   "operator": "REMONDIS Australia",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "is a public-access transfer station, receiving materials for recycling or safe disposal from the community and local businesses",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollondilly/remondis-picton/"
+  },
+  {
+   "id": "bowral-waste-centre",
+   "existingSlug": "",
+   "name": "Bowral Waste Centre",
+   "address": "8 Kiama Street, Bowral NSW",
+   "operator": "Bowral Waste Centre",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.bowralwastecentre.com.au/prices/",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "8 Kiama Street, Bowral",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollondilly/bowral-waste-centre/"
+  },
+  {
+   "id": "veolia-spring-farm",
+   "existingSlug": "",
+   "name": "Veolia Spring Farm",
+   "address": "20 Barrow Road, Spring Farm NSW",
+   "operator": "Veolia",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/spring-farm-resource-recovery-park",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "20 Barrow Road, Spring Farm",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollondilly/veolia-spring-farm/"
+  },
+  {
+   "id": "cleanaway-kemps-creek",
+   "existingSlug": "",
+   "name": "Cleanaway Kemps Creek Resource Recovery Park (Elizabeth Drive Landfill)",
+   "address": "1725 Elizabeth Drive, Kemps Creek NSW 2178",
+   "operator": "Cleanaway",
+   "type": "landfill",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "Closed to public",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollondilly/cleanaway-kemps-creek/"
+  },
+  {
+   "id": "wollongong-waste-resource-recovery-park",
+   "existingSlug": "",
+   "name": "Wollongong Waste & Resource Recovery Park",
+   "address": "Lot 502 Reddalls Road, Kembla Grange NSW",
+   "operator": "Wollongong City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.wollongong.nsw.gov.au/residents/waste/our-waste-depot",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "Lot 502 Reddalls Road, Kembla Grange",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollondilly/wollongong-waste-resource-recovery-park/"
+  },
+  {
+   "id": "benedict-smeaton-grange",
+   "existingSlug": "",
+   "name": "Benedict Recycling Smeaton Grange",
+   "address": "52 Anderson Road, Smeaton Grange NSW",
+   "operator": "Benedict Recycling",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.benedictrecycling.com.au/locations/smeaton-grange-recycling-facility/",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "52 Anderson Road, Smeaton Grange",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollondilly/benedict-smeaton-grange/"
+  },
+  {
+   "id": "penrith-crc",
+   "existingSlug": "",
+   "name": "Penrith Community Recycling Centre",
+   "address": "Gate 3, 96 Dunheved Circuit, St Marys NSW",
+   "operator": "Cleanaway",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Gate 3, 96 Dunheved Circuit, St Marys",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollondilly/penrith-crc/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "bargo-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bargo Waste Management Centre reached full capacity and closed permanently on 8 June 2025.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/shire-projects/projects/bargo-waste-management-centre",
+   "quote": "unfortunately the tip reached full capacity and the site permanently closed on 8 June, 2025",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "bargo-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The former Bargo tip will become green open space after remediation, but it will not be open to the public.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/shire-projects/projects/bargo-waste-management-centre",
+   "quote": "The site will be inaccessible to the public.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "remondis-picton",
+    "bowral-waste-centre",
+    "veolia-spring-farm",
+    "cleanaway-kemps-creek",
+    "wollongong-waste-resource-recovery-park",
+    "benedict-smeaton-grange"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wollondilly Shire Council refers residents and businesses to nearby facilities run by other operators. Each accepts different items and may charge a fee.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "Please keep in mind that facilities accept different types of items and certain services may charge a fee.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There is no Community Recycling Centre in Wollondilly. The council refers residents to centres in Camden, Moss Vale, Campbelltown, Wollongong, Penrith and Liverpool.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "there isn’t a centre located in Wollondilly, there are nearby facilities available",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste (mixed dry waste)",
+   "customer": "everyone",
+   "load": "",
+   "amount": 580,
+   "unit": "per tonne",
+   "feeYear": "as at 1 July 2026",
+   "text": "Mixed dry waste, including household junk and furniture, costs $580.00 per tonne including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$580.00 $/Tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste (mixed dry waste)",
+   "customer": "everyone",
+   "load": "Under 500kg",
+   "amount": 615,
+   "unit": "per tonne",
+   "feeYear": "as at 1 July 2026",
+   "text": "Mixed dry waste loads under 500 kg are charged at $615.00 per tonne including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$615.00 $/Tonne (Under 500kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste (mixed dry waste)",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 112,
+   "unit": "minimum charge",
+   "feeYear": "as at 1 July 2026",
+   "text": "The minimum charge for mixed dry waste is $112.00 including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$112.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "wet general waste with food or organics",
+   "customer": "everyone",
+   "load": "",
+   "amount": 585,
+   "unit": "per tonne",
+   "feeYear": "as at 1 July 2026",
+   "text": "Putrescible (wet) waste, including food waste, costs $585.00 per tonne including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$585.00 $/Tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "wet general waste with food or organics",
+   "customer": "everyone",
+   "load": "Under 500kg",
+   "amount": 636,
+   "unit": "per tonne",
+   "feeYear": "as at 1 July 2026",
+   "text": "Putrescible (wet) waste loads under 500 kg are charged at $636.00 per tonne including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$636.00 $/Tonne (Under 500kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "wet general waste with food or organics",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 118,
+   "unit": "minimum charge",
+   "feeYear": "as at 1 July 2026",
+   "text": "The minimum charge for putrescible (wet) waste is $118.00 including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$118.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean bricks and concrete",
+   "customer": "everyone",
+   "load": "",
+   "amount": 132,
+   "unit": "per tonne",
+   "feeYear": "as at 1 July 2026",
+   "text": "Clean bricks, concrete, roof tiles and terracotta pipes cost $132.00 per tonne including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$132.00 $/Tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "clean bricks and concrete",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 35,
+   "unit": "minimum charge",
+   "feeYear": "as at 1 July 2026",
+   "text": "The minimum charge for clean bricks and concrete is $35.00 including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$35.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden organics and timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": 305,
+   "unit": "per tonne",
+   "feeYear": "as at 1 July 2026",
+   "text": "Pre-sorted garden organics cost $305.00 per tonne including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$305.00 $/Tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "garden organics and timber",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 70,
+   "unit": "minimum charge",
+   "feeYear": "as at 1 July 2026",
+   "text": "The minimum charge for garden organics is $70.00 including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$70.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 110,
+   "unit": "each",
+   "feeYear": "as at 1 July 2026",
+   "text": "A mattress costs $110.00 each including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$110.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "as at 1 July 2026",
+   "text": "A car tyre costs $40.00 each including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$40.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "as at 1 July 2026",
+   "text": "A motorcycle tyre costs $40.00 each including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$40.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "as at 1 July 2026",
+   "text": "A light truck or 4WD tyre costs $50.00 each including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$50.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "other",
+   "item": "tractor tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": 420,
+   "unit": "",
+   "feeYear": "as at 1 July 2026",
+   "text": "Tractor tyres are listed at $420 including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "Tractor tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "polystyrene",
+   "customer": "resident",
+   "load": "residential quantities only",
+   "amount": 23,
+   "unit": "flat fee",
+   "feeYear": "as at 1 July 2026",
+   "text": "Polystyrene is accepted in domestic quantities only for a flat fee of $23 including GST.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "$23 flat fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "unacceptable waste re-load fee",
+   "customer": "everyone",
+   "load": "",
+   "amount": 315,
+   "unit": "",
+   "feeYear": "as at 1 July 2026",
+   "text": "A re-load fee of $315 including GST applies to unacceptable waste.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "Unacceptable Waste Re-load Fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "as at 1 July 2026",
+   "text": "E-waste such as computers, printers, phones and stereos from residents and small businesses is free.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "computers, computer peripherals, printers, scanners, modems, phones and stereos from residents and small businesses",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "TVs and monitors",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "as at 1 July 2026",
+   "text": "TVs and monitors are free to drop off.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "TVs and monitors",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "as at 1 July 2026",
+   "text": "Scrap metal is free to drop off.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "Scrap metal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper and cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "as at 1 July 2026",
+   "text": "Clean paper, books and cardboard are free, but must not contain plastic packaging or food scraps.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "Must not contain plastic packaging, or food scraps",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Sunday, 7am to 3:30pm.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "Monday to Sunday (7 days): 7am to 3:30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "Public Holidays: Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pay by EFTPOS, Visa or Mastercard. Cash and cheques are not accepted.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "EFTPOS and credit cards (Visa and Mastercard only) are accepted. Cash and cheques are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos, liquids and hazardous materials",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mixed dry waste loads must not contain food waste, liquid waste, asbestos or hazardous materials.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "Loads must not contain food waste, liquid waste, asbestos or hazardous materials.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tree branches must be under 1 metre long and 15 cm in diameter to get the garden organics rate. Unsorted loads are charged as dry waste.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "Tree branches must be less than 1 metre in length and 15cm in diameter.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n5",
+   "kind": "notice",
+   "facilityIds": [
+    "remondis-picton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vehicles are weighed in and out, and the weight is rounded to the nearest 20 kg.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-picton-rrf/",
+   "quote": "All vehicles are weighed in and out to calculate the net weight disposed. Weight is rounded to the nearest 20kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general mixed waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 604.02,
+   "unit": "per tonne",
+   "feeYear": "effective from 1 July 2026",
+   "text": "General mixed waste without food or putrescible waste costs $604.02 per tonne including GST.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "$604.02 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos (fibro sheeting)",
+   "customer": "everyone",
+   "load": "",
+   "amount": 635,
+   "unit": "per tonne",
+   "feeYear": "effective from 1 July 2026",
+   "text": "Asbestos fibro sheeting costs $635.00 per tonne including GST.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "$635.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress surcharge",
+   "customer": "everyone",
+   "load": "",
+   "amount": 120.27,
+   "unit": "each",
+   "feeYear": "effective from 1 July 2026",
+   "text": "A surcharge of $120.27 each including GST applies to mattresses of any size or type.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "$120.27 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n6",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "minimum",
+   "item": "minimum charge",
+   "customer": "everyone",
+   "load": "One tonne for all transactions",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective from 1 July 2026",
+   "text": "The minimum charge is one tonne for every transaction.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "One tonne for all transactions",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hand unloading",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective from 1 July 2026",
+   "text": "Only tipper vehicles can unload. Hand unloading is not permitted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Hand Unloading is not permitted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food waste and liquids",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective from 1 July 2026",
+   "text": "Food waste and gate rate soil are not accepted, and loads must not contain liquids, including rainwater.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Kemps Creek does not accept Food waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay2",
+   "kind": "payment",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective from 1 July 2026",
+   "text": "Pay by Mastercard, Visa or EFTPOS. Cash, cheques and phone card payments are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Only Mastercard, Visa card, and Eftpos accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Business hours are Monday to Friday 6am to 5pm and Saturday 7am to 2pm. Closed Sunday.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "7:00 am - 2:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n7",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A completed site induction is required before entry to Kemps Creek.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "a completed site induction is a mandatory condition of entry into Kemps Creek",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/2027",
+   "text": "Kemps Creek Landfill is closed on Christmas Day 2026, open 8am to 2pm on 26 December, closed on 27 December, and open 8am to 2pm on 28 December.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Closed 8am-2pm Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-kemps-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/2027",
+   "text": "Kemps Creek Landfill is closed on New Year's Day 2027 and open 7am to 2pm on 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Kemps Creek Landfill Closed 7am-2pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "bowral-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household and building waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bowral Waste Centre takes dry waste, garden organics, concrete, brick and tiles, scrap metal, mattresses, tyres, polystyrene and asbestos.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "Polystyrene Asbestos",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "veolia-spring-farm"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household and building waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Veolia Spring Farm takes dry waste, food waste, garden organics, concrete, scrap metal, gas bottles, mattresses, tyres, paper, electronics, motor oil, polystyrene, recyclables and car and household batteries.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "Batteries (car & household)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "wollongong-waste-resource-recovery-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household and building waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wollongong Waste and Resource Recovery Park takes dry waste, food waste, garden organics, concrete, scrap metal, mattresses, tyres, paper and cardboard, electronics, motor oil, polystyrene and recyclables.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "Wollongong Waste & Resource Recovery Park",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "benedict-smeaton-grange"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "building and demolition waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Benedict Recycling Smeaton Grange takes mixed building and demolition waste, concrete and brick, rubble, untreated timber, vegetation, gyprock and cardboard.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "Mixed Building & Demolition Waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "refused",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "pool, garden and household chemicals, fuels and poisons",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Community Recycling Centres do not accept pool, garden or household chemicals, fuels or poisons.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+   "quote": "What items aren't accepted at Community Recycling Centres?",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 8:30am to 2pm. Closed Saturdays, Sundays and public holidays.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "The CRC is closed on Saturdays, Sundays and public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026",
+   "text": "Closed over the holiday period from 23 December 2026 to 4 January 2027.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "closed over the holiday period from 23 December 2026 to 4 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint, batteries, light bulbs, gas bottles and oils",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household amounts of paint, batteries, light bulbs, gas bottles and oils are free. The guide limit is 20 litres or 20 kg per item, with up to 100 litres of paint.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Up to 100L of paint is accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "per financial year",
+   "text": "Each eligible residential property gets two booked clean-ups of 1.5 cubic metres per financial year, or one combined 3 cubic metre collection.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/council-clean-up",
+   "quote": "Each eligible residential property can receive two clean-ups of 1.5 m³ each per financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "per financial year",
+   "text": "Clean-up entitlements reset on 1 July each year, and unused bookings do not roll over.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/council-clean-up",
+   "quote": "Unused bookings do not roll over to the next year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Items can go on the kerb up to 48 hours before the booked collection date.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/council-clean-up",
+   "quote": "Items can be placed out on the kerb up to 48 hours prior to your collection date",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses, furniture, whitegoods and metal",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There are three booking categories: general household items, metal and whitegoods, and mattresses. Large items must be no longer than 1.8 metres, and fridges must be empty.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/council-clean-up",
+   "quote": "There are three different clean-up categories to choose from when booking your Council Clean-up.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "building waste, chemicals, tyres and food waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The clean-up does not take building waste, asbestos, chemicals, paint, gas bottles, batteries, tyres, glass, or food and garden waste such as tree stumps.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/council-clean-up",
+   "quote": "Heavy or oversized items (tyres, engine blocks, large items over the 1.8m limit)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tenants can book if the property has a domestic waste service. The entitlement belongs to the property, not the person.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/council-clean-up",
+   "quote": "The clean-up entitlement is attached to the property, not the person living there.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A clean-up can be cancelled up to 48 business hours (Monday to Friday) before the booking date without losing the booking. Cancel a Monday booking by Friday.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/council-clean-up",
+   "quote": "You can cancel your booking up to 48 hours before your booked collection date without losing your booking.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "additional clean-up booking",
+   "customer": "resident",
+   "load": "",
+   "amount": 210,
+   "unit": "per booking",
+   "feeYear": "2026-27",
+   "text": "An additional on-call bulky waste clean-up booking costs $210.00 in 2026-27.",
+   "sourceUrl": "https://wollondilly.cdn.greenhousecreative.au/assets/Documents-NEW/Council/Corporate-Planning-and-Reporting/Fees-Charges/Updated-Fees_And_Charges_Report-2026_27.pdf",
+   "quote": "Additional on-call bulky waste clean-up booking",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w1",
+   "kind": "free-item",
+   "facilityIds": [
+    "bargo-hardstand"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "tree branches, trunks and large shrubs for wood chipping",
+   "customer": "resident",
+   "load": "Maximum volume per booking: 5 cubic metres of garden material",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can book free wood chipping at Bargo, Wilton and Warragamba, up to 5 cubic metres per booking.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/wood-chipping-service",
+   "quote": "Council offers free wood chipping services in Bargo, Wilton and Warragamba",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bargo-hardstand"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "wood chipping",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wood chipping bookings must be for a Wollondilly property with a waste collection service, and proof of address is needed on the day. Businesses and vacant land are not eligible.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/wood-chipping-service",
+   "quote": "This service is for residents only and is not available to commercial operators, businesses or vacant land",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w3",
+   "kind": "hours",
+   "facilityIds": [
+    "bargo-hardstand"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "wood chipping",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2027",
+   "text": "Bargo wood chipping dates are Saturday 27 February and Saturday 8 May 2027, 8am to 3pm, by booking.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/wood-chipping-service",
+   "quote": "Saturday 27 February 2027 8am - 3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w5",
+   "kind": "refused",
+   "facilityIds": [
+    "bargo-hardstand"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "stumps, vines, weeds, palm leaves and grass clippings",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wood chipping does not take stumps, vines, weeds, grass clippings, hedge trimmings, palm leaves, building materials or general waste.",
+   "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/wood-chipping-service",
+   "quote": "Grass clippings, hedge trimmings, palm leaves, yucca and cycads",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Whether Wollondilly residents can use Cleanaway Kemps Creek",
+   "details": "The council lists Kemps Creek among nearby facilities available to residents. The operator labels the site 'Closed to public', and its price list allows tipper vehicles only, bans hand unloading and charges a one tonne minimum. The label could possibly be tied to the time the page was opened, but the price list rules also point to a site unsuited to household loads.",
+   "urls": [
+    "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+    "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+    "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf"
+   ]
+  },
+  {
+   "what": "Food waste and asbestos at Cleanaway Kemps Creek",
+   "details": "The council lists food waste and 'Bagged asbestos dust only' as accepted. The operator's price list effective 1 July 2026 says food waste is not accepted and gives a price for asbestos fibro sheeting.",
+   "urls": [
+    "https://www.wollondilly.nsw.gov.au/waste-services/disposal-and-recycling-options",
+    "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "The council's 2026-27 fees and charges schedule was not opened. www.wollondilly.nsw.gov.au answered only now and then and timed out on every try for the fees page. The only extra clean-up price recorded ($210) is from the 2025-26 schedule and should be replaced with the 2026-27 figure.",
+  "The lead address, 1 Anthony Road, Bargo, was not confirmed on any page opened. The council places the closed tip next to 25 Government Road, with access via Anthony Road.",
+  "No prices, hours, holiday hours or payment methods were found for Bowral Waste Centre, Veolia Spring Farm, Wollongong Waste and Resource Recovery Park or Benedict Smeaton Grange, because their own sites refused automated access. Their status, address and accepted items come only from the council's list.",
+  "Liverpool and Wollongong Community Recycling Centres are also linked by the council. They are not listed as facilities: the Liverpool page refused automated access and the Wollongong page was not opened.",
+  "Warragamba Waste Management Centre: the only page opened names it as a wood chipping event site. Whether it takes any general drop-off is unknown, and the transfer-station type is a best guess.",
+  "Wilton Recreation Reserve, 30 Broughton Street, Wilton is a wood chipping event site (20 March and 29 May 2027) and is not listed as a facility because it is a reserve, not a tip.",
+  "REMONDIS Picton prices are labelled 'as at 1 July 2026', not '2026-27'. No separate car, ute or trailer prices, resident discounts, fridge price or asbestos price were found there. No holiday hours beyond 'Closed on Public Holidays' were found, and Good Friday and Anzac Day are not named.",
+  "No tip voucher or free tipping allowance was found, and no council tip shop was found.",
+  "The council pages on batteries, chemicals and sharps, and on asbestos removal, were not opened.",
+  "Wollondilly is not mentioned in the text checked from the NSW EPA July to December 2026 Sydney Household Chemical CleanOut brochure. No later event date was found.",
+  "Camden, Campbelltown and Penrith centres refer to 'residents' or household amounts without saying whether people from other council areas are accepted. Moss Vale states that these centres are free for all NSW residents.",
+  "Moss Vale Resource Recovery Centre has its own 2026-27 gate fees. They were not collected because Wollondilly refers its residents only to the Community Recycling Centre at that site."
+ ]
+}

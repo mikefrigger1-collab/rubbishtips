@@ -1,0 +1,1511 @@
+{
+ "key": "nsw-albury",
+ "name": "AlburyCity Council",
+ "state": "nsw",
+ "slug": "albury",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "albury-waste-management-centre",
+   "existingSlug": "",
+   "name": "Albury Waste Management Centre",
+   "address": "565 Mudge Street, Hamilton Valley NSW 2641",
+   "operator": "AlburyCity Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-waste-management-centre",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-waste-management-centre",
+   "quote": "AlburyCity owns and operates the Albury Waste Management Centre (AWMC).",
+   "checked": "2026-12-24",
+   "path": "/nsw/albury/albury-waste-management-centre/"
+  },
+  {
+   "id": "albury-recycling-centre",
+   "existingSlug": "",
+   "name": "Albury Recycling Centre",
+   "address": "Inside the Albury Waste Management Centre, 565 Mudge Street, Hamilton Valley NSW 2641",
+   "operator": "AlburyCity Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "The Albury Recycling Centre is located within the Albury Waste Management Centre.",
+   "checked": "2026-12-24",
+   "path": "/nsw/albury/albury-recycling-centre/"
+  },
+  {
+   "id": "albury-construction-demolition-mrf",
+   "existingSlug": "",
+   "name": "Construction and Demolition Material Recovery Facility",
+   "address": "At the Albury Waste Management Centre, 565 Mudge Street, Hamilton Valley NSW 2641",
+   "operator": "AlburyCity Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/construction-and-demolition-material-recovery-facility",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/construction-and-demolition-material-recovery-facility",
+   "quote": "Drop off eligible construction, demolition and other dry waste for sorting and material recovery at the Albury Waste Management Centre.",
+   "checked": "2026-12-24",
+   "path": "/nsw/albury/albury-construction-demolition-mrf/"
+  },
+  {
+   "id": "albury-upcycle-recycle-shop",
+   "existingSlug": "",
+   "name": "Albury Upcycle and Recycle Shop",
+   "address": "565 Mudge Street, Hamilton Valley NSW 2641",
+   "operator": "Aware Programs",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-upcycle-and-recycle-shop",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-upcycle-and-recycle-shop",
+   "quote": "The shop is operated by not-for-profit organisation Aware Programs.",
+   "checked": "2026-12-24",
+   "path": "/nsw/albury/albury-upcycle-recycle-shop/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "small load of household rubbish",
+   "customer": "resident",
+   "load": "Residential Mixed Waste (up to 100kg)",
+   "amount": 23.5,
+   "unit": "per 115 kg",
+   "feeYear": "2026-27",
+   "text": "A small load of household rubbish costs $23.50. The fee is named for loads up to 100 kg, and loads over 115 kg are charged at the tonnage rate.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Loads greater than 115kg will be charged at applicable tonnage rate.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 250,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Municipal general solid waste costs $250 per tonne.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Charge per tonne for all Municipal General Solid Waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial and industrial general waste",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 250,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial and industrial general solid waste costs $250 per tonne.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Charge per tonne for all Commercial and Industrial General Solid Waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "waste or asbestos from outside the region",
+   "customer": "non-resident",
+   "load": "per tonne",
+   "amount": 604,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Waste or asbestos from out of the region costs $604 per tonne.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Out of Region Waste/Out of Region Asbestos",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "recyclable material sent to landfill",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 460,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Recyclable landfilled material costs $460 per tonne.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Recyclable Landfilled Material",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre",
+    "albury-construction-demolition-mrf"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "construction and demolition waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 200,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Construction and demolition material taken to the material recovery facility costs $200 per tonne.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Charge per tonne for all Construction and Demolition General Solid Waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 65,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Separated green waste costs $65 per tonne for residential and commercial loads.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Residential and Commercial fee for separated green waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete and bricks",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 65,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Concrete and bricks cost $65 per tonne.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Green Waste, Concrete, Bricks, Plasterboard, Wood",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "weight",
+   "item": "plasterboard",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 65,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Plasterboard costs $65 per tonne.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Green Waste, Concrete, Bricks, Plasterboard, Wood",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "wood",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 65,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Wood costs $65 per tonne.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Green Waste, Concrete, Bricks, Plasterboard, Wood",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 10.25,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill costs $10.25 per tonne for residential and commercial loads.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Clean Fill - residential and commercial",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "not-stated",
+   "load": "Single, Double, Queen or King",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress or a base costs $40 each in single, double, queen or king size.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Mattress or Base (Single, Double, Queen or King)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress and base set",
+   "customer": "not-stated",
+   "load": "Single, Double, Queen or King",
+   "amount": 72,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress and base set costs $72.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Mattress and Base",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "foam mattress",
+   "customer": "not-stated",
+   "load": "Single, Double, Queen or King",
+   "amount": 20.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A foam mattress costs $20.50 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Foam mattresses (Single, Double, Queen or King)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "cot mattress",
+   "customer": "not-stated",
+   "load": "small (cot)",
+   "amount": 20.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small cot mattress costs $20.50 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "small (cot)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, motorcycle or 4WD tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 10.4,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car, motorcycle and 4WD tyres cost $10.40 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Car tyres, motorcycle tyres, 4WD tyres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 20.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Truck tyres cost $20.50 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Truck tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre up to 1 m diameter",
+   "customer": "not-stated",
+   "load": "up to 1m diameter",
+   "amount": 133.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Tractor tyres up to 1 metre in diameter cost $133.50 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Tractor tyres (up to 1m diameter)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre over 1 m diameter",
+   "customer": "not-stated",
+   "load": "greater than 1m diameter",
+   "amount": 284,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Tractor tyres more than 1 metre in diameter cost $284 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Tractor tyres (greater than 1m diameter)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre",
+    "albury-recycling-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or other refrigeration unit",
+   "customer": "not-stated",
+   "load": "all refrigeration units",
+   "amount": 18.6,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The refrigeration gas fee is $18.60 for each refrigeration unit.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "all refrigeration units",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos from inside the region",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 250,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos from inside the region costs $250 per tonne and needs approval before disposal.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "This fee applies to all asbestos waste from inside the regional area, approval needs to be obtained prior to disposal.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "one seat soft furnishing",
+   "customer": "not-stated",
+   "load": "1 Seater",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A one seat soft furnishing costs $40 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Soft Furnishing (1 Seater)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "two or three seat sofa, or sofa bed",
+   "customer": "not-stated",
+   "load": "2 Seater, 3 Seater and or Sofa Bed",
+   "amount": 42,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A two or three seat soft furnishing or a sofa bed costs $42 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Soft Furnishing (2 Seater, 3 Seater and or Sofa Bed)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 15.8,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Solar panels separated for recycling cost $15.80 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Solar panels separated for recycling purposes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "weight",
+   "item": "large energy storage battery",
+   "customer": "resident",
+   "load": "per Kg",
+   "amount": 10,
+   "unit": "per kg",
+   "feeYear": "2026-27",
+   "text": "Large energy storage batteries, including lithium and nickel cadmium, cost $10 per kg. Only residents and installers from inside the region can bring them, and commercial quantities are not accepted.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "In region residents and installers only. Commercial quantities not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "commercial separated recycling",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 68.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Separated commercial recycling, polystyrene and cardboard costs $68.50 per tonne.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Commercial recycling charge for separated commercial commingled recycling, polystyrene and cardboard.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "unloading fee",
+   "customer": "not-stated",
+   "load": "per load",
+   "amount": 97,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A one off unloading fee of $97 per load applies when landfill labour and equipment are used.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "one off flat fee that applies to the use of landfill labour and equipment",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "small animal carcass",
+   "customer": "not-stated",
+   "load": "up to 100kg",
+   "amount": 29,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small animal carcass up to 100 kg costs $29 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Animal carcass (small) up to 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "large animal carcass",
+   "customer": "not-stated",
+   "load": "over 100kg",
+   "amount": 72,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A large animal carcass over 100 kg costs $72 each.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "Animal carcass (large) over 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-waste-management-centre",
+    "albury-recycling-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "residential recyclables",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Residents pay nothing for recycling cardboard, polystyrene, commingled recycling, reusable furniture, clothing and steel.",
+   "sourceUrl": "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search",
+   "quote": "No charges for residents' recycling cardboard, polystyrene, commingled recycling, reuse furniture, clothing, steel, community recycling centre items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "household e-waste, including TVs and computers",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household e-waste, including televisions and computers, is free to drop off.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Household e-waste can be dropped off free of charge at the Albury Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-waste-management-centre",
+    "albury-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "first two tyres",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The first two tyres are free for Albury Local Government Area residents. Charges apply to extra tyres.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "The first two tyres are accepted free of charge. Charges apply to additional tyres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "first refrigeration unit",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The first refrigeration unit is free.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/sort-your-load-and-save",
+   "quote": "Refrigeration units (first one free)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "steel",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households can recycle steel for free.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Households can recycle steel free of charge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "A maximum of 100 litres is accepted per visit",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households and trade painters can drop off eligible paint for free, up to 100 litres per visit in containers no larger than 20 litres.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "A maximum of 100 litres is accepted per visit, in containers no larger than 20 litres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "used motor oil or cooking oil",
+   "customer": "household",
+   "load": "up to 20 litres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households can drop off up to 20 litres of used motor oil or cooking oil for free. Fees apply to commercial operators.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Households can drop off up to 20 litres of used motor oil or cooking oil free of charge at the Albury Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households can drop off unwanted gas bottles for free.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Households can drop off unwanted gas bottles free of charge at the Albury Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and vehicle batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off common household problem waste for free, including household and vehicle batteries.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/hazardous-waste",
+   "quote": "Residents can take common household problem waste to the Albury Recycling Centre for free, including:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fire extinguishers and smoke detectors",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households can drop off fire extinguishers and smoke detectors for free. Business items and commercial quantities are not accepted.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Households can drop off unwanted fire extinguishers and smoke detectors free of charge at the Albury Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fluorescent tubes and globes",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households can drop off eligible fluorescent tubes, globes and other waste lights for free.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Households can drop off eligible fluorescent tubes, globes and other waste lights free of charge at the Albury Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "free-item",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean, dry household polystyrene is free to drop off.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Clean, dry household polystyrene can be dropped off free of charge at the Albury Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7am to 5pm.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/contact/all-our-facilities",
+   "quote": "Monday to Friday, 7am to 5pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Saturday and Sunday 9am to 4pm.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/contact/all-our-facilities",
+   "quote": "Saturday & Sunday, 9am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "albury-construction-demolition-mrf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The construction and demolition facility opens Monday to Friday 7am to 4pm. Other times are by appointment only.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/construction-and-demolition-material-recovery-facility",
+   "quote": "Monday to Friday: 7am - 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-waste-management-centre",
+   "quote": "Closed Good Friday and Christmas Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "albury-construction-demolition-mrf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The construction and demolition facility is closed on Good Friday and public holidays.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/construction-and-demolition-material-recovery-facility",
+   "quote": "Good Friday and Public Holidays: CLOSED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "albury-upcycle-recycle-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The shop is closed from Thursday 24 December 2026 and reopens on Sunday 27 December 2026.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/contact/all-our-facilities",
+   "quote": "Reopening Sunday 27 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "albury-upcycle-recycle-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The shop is closed on Monday 28 December 2026.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/contact/all-our-facilities",
+   "quote": "Closed Monday 28 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "albury-upcycle-recycle-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The shop is closed on Thursday 31 December 2026 and Friday 1 January 2027.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/contact/all-our-facilities",
+   "quote": "Closed Thursday 31 December 2026 and Friday 1 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "waste vouchers",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Homeowners and renters in Albury can get four waste and recycling vouchers every 12 months.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/digital-waste-and-recycling-vouchers",
+   "quote": "Homeowners and renters in Albury can access four waste and recycling vouchers every 12 months.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "waste vouchers",
+   "customer": "resident",
+   "load": "up to 500kgs",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each voucher covers up to 500 kg of garden and general household waste. Heavier loads need more vouchers or are charged.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/digital-waste-and-recycling-vouchers",
+   "quote": "Each voucher is valid for up to 500kgs of waste. Loads exceeding this amount will require additional vouchers or charges will apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers cannot be used for commercial or industrial waste, tyres or asbestos.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/digital-waste-and-recycling-vouchers",
+   "quote": "Vouchers cannot be used for commercial or industrial waste, tyres and asbestos.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Get vouchers through AlburyCity's Online Resident Services. Homeowners need their property assessment number and renters need approval for their rental address.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/digital-waste-and-recycling-vouchers",
+   "quote": "Homeowners need their property assessment number. Renters need approval for their rental address.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Show the voucher to staff for scanning as you leave. Save a screenshot first because internet access on site may be limited.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/digital-waste-and-recycling-vouchers",
+   "quote": "Present the relevant voucher to staff for scanning as you leave the centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers last 12 months from the date you first download them.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/digital-waste-and-recycling-vouchers",
+   "quote": "Your vouchers are available for 12 months from the date you first download them.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "albury-waste-management-centre",
+    "albury-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "tyres",
+   "customer": "resident",
+   "load": "up to six tyres per transaction",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Albury Local Government Area residents can bring up to six tyres per transaction.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Albury Local Government Area residents can bring up to six tyres per transaction to the Albury Waste Management Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "albury-waste-management-centre",
+    "albury-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "tyres",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "People from outside the Albury Local Government Area should take tyres to their local waste or transfer facility.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Residents from outside the Albury Local Government Area should use their local waste or transfer facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "notice",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "unsorted loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Unsorted loads may be charged at the general waste rate or refused if the materials cannot be identified.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/sort-your-load-and-save",
+   "quote": "Unsorted loads may be charged at the general-waste rate or refused if the materials cannot be identified.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "less than 100 kilograms",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can bring less than 100 kg of correctly wrapped asbestos. Loads over 100 kg must be managed by an experienced asbestos removalist.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/hazardous-waste/asbestos-disposal",
+   "quote": "Residents can dispose of less than 100 kilograms of asbestos waste at the Albury Waste Management Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residential asbestos is accepted during business hours seven days a week. Call the centre first to confirm requirements, times and fees.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/hazardous-waste/asbestos-disposal",
+   "quote": "Residential asbestos is accepted during business hours seven days a week.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial asbestos is accepted during business hours Monday to Friday, unless otherwise authorised.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/hazardous-waste/asbestos-disposal",
+   "quote": "Commercial asbestos disposal is accepted during business hours between Monday and Friday, unless otherwise authorised.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household whitegoods are accepted for recycling. Remove food and loose contents and clean them first.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "Household whitegoods can be taken to the Albury Recycling Centre for recycling.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "albury-construction-demolition-mrf"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "construction and demolition waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The facility takes eligible dry waste from businesses and construction, such as bricks, timber, metals, concrete, cardboard and hard plastics.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/construction-and-demolition-material-recovery-facility",
+   "quote": "receives eligible dry waste from businesses and construction activities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "albury-waste-management-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "needles and sharps",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household needles and sharps are accepted only in sealed sharps containers.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "sealed sharps containers only",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "albury-waste-management-centre",
+    "albury-recycling-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "commercial quantities of tyres",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial quantities of tyres are not accepted.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "The Albury Waste Management Centre does not accept commercial quantities of tyres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "commercial lithium-ion batteries",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial lithium-ion batteries are not accepted.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-recycling-centre",
+   "quote": "The Albury Recycling Centre does not accept commercial lithium-ion batteries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "albury-upcycle-recycle-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The shop opens Monday to Friday 9.30am to 3.30pm.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/contact/all-our-facilities",
+   "quote": "Monday to Friday, 9.30am to 3.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "albury-upcycle-recycle-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The shop opens Saturday and Sunday 10am to 3pm.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/contact/all-our-facilities",
+   "quote": "Saturday and Sunday, 10am to 3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "albury-upcycle-recycle-shop",
+    "albury-recycling-centre"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "donations",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Take donated goods to the Recycling Centre, not directly to the shop.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-upcycle-and-recycle-shop",
+   "quote": "Please take donations to the Recycling Centre rather than directly to the shop.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "home-based hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents who cannot transport hard waste to the centre themselves or with support may request a home-based collection. Evidence may be required.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/home-based-collection",
+   "quote": "Eligible residents who cannot transport hard waste may request a home-based collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "home-based hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Eligible residents can have one home-based collection in a rolling 12 month period. It uses two vouchers.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/home-based-collection",
+   "quote": "Eligible residents can receive one collection within a rolling 12-month period.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "home-based hard waste collection",
+   "customer": "resident",
+   "load": "no larger than 1 metre high, 2 metres wide and 2 metres deep",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The collection pile can be no larger than 1 metre high, 2 metres wide and 2 metres deep.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/home-based-collection",
+   "quote": "no larger than 1 metre high, 2 metres wide and 2 metres deep",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "home-based hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Keep collection items just inside your front yard, not on the nature strip.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/home-based-collection",
+   "quote": "Waste must not be stored on the nature strip. It must be kept just inside your front yard.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items refused in home-based collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Home-based collection does not take tyres, batteries or gas bottles. It also refuses hazardous waste, liquids, bricks, concrete, soil, demolition waste and steel, including large whitegoods.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/home-based-collection",
+   "quote": "Tyres, batteries or gas bottles of any type",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Free first fridge versus a fee on every unit",
+   "details": "The sort your load page says the first refrigeration unit is free. The 2026-27 fee schedule lists $18.60 each for all refrigeration units and mentions no free first unit.",
+   "urls": [
+    "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/sort-your-load-and-save",
+    "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search"
+   ]
+  },
+  {
+   "what": "Weight limit for the $23.50 small residential load",
+   "details": "Inside the same 2026-27 schedule entry the fee name says up to 100kg, while the unit is per 115 kg and the note says loads greater than 115kg are charged at the tonnage rate.",
+   "urls": [
+    "https://portal.lgsolutions.net.au/Fees/Public/ACC/Duplicated%20Online%20Search"
+   ]
+  },
+  {
+   "what": "Street address of the centre",
+   "details": "The centre page and facilities page give 565 Mudge Street, Hamilton Valley. The new resident guide gives 556 Mudge Street, Lavington.",
+   "urls": [
+    "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-waste-management-centre",
+    "https://www.alburycity.nsw.gov.au/contact/all-our-facilities",
+    "https://www.alburycity.nsw.gov.au/community/support/new-residents/waste-management-and-recycling"
+   ]
+  }
+ ],
+ "gaps": [
+  "Wodonga: no official page opened in this session says Wodonga residents are sent to the Albury centre. Wodonga Council has its own Wodonga Resource Recovery Centre at 29 Kane Rd, Wodonga (https://www.wodonga.vic.gov.au/Services/Recycling-and-Waste/Recycling-centre) with its own July 2026 fee schedule. It is not listed as a facility here because another council runs it. The claim that Albury is also used by Wodonga was not confirmed.",
+  "The fee schedule charges out of region waste $604 per tonne, but the area counted as in region is not defined, so it is unclear which rate Wodonga residents pay.",
+  "The 2026-27 prices come from the council's online fee search, which only shows fees after its scripts run in a browser. The full PDF could not be opened to cross check them.",
+  "No price by vehicle type (car, ute, trailer) found. Charges are by weight or per item.",
+  "No separate minimum charge found for green waste, concrete, soil or asbestos.",
+  "Payment methods not found.",
+  "The council lists only Good Friday and Christmas Day as closures for the centre. No page states explicitly that it opens on Boxing Day, New Year's Day or Anzac Day.",
+  "Separate opening hours for the Albury Recycling Centre not found. Its page refers visitors to the Albury Waste Management Centre hours.",
+  "No separate fee found for whitegoods without refrigeration gas. The steel area lists items such as washing machines and dishwashers, and steel is free for households.",
+  "Good Friday and Anzac Day hours for the Upcycle and Recycle Shop not found.",
+  "The embedded battery trial was scheduled to run until September 2026, so it was left out. Whether it was extended is not known.",
+  "No other AlburyCity landfill or transfer station was found. Community Recycling Stations for small batteries, phones, smoke detectors and globes exist at council buildings and were not listed as tips."
+ ]
+}

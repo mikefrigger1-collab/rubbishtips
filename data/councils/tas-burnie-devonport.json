@@ -1,0 +1,1777 @@
+{
+ "key": "tas-burnie-devonport",
+ "name": "Burnie City Council and Devonport City Council",
+ "state": "tas",
+ "slug": "burnie-devonport",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "burnie-waste-management-centre",
+   "existingSlug": "",
+   "name": "Burnie Waste Management Centre",
+   "address": "289 Mooreville Road, Mooreville 7321 (also written as Burnie 7321)",
+   "operator": "Burnie City Council, with the site run by Dulverton Waste Management subcontractors",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "quote": "The Waste Transfer and Resource Recovery Centre is now operated by Dulverton subcontractors, including toll booth services",
+   "checked": "2026-12-24",
+   "path": "/tas/burnie-devonport/burnie-waste-management-centre/"
+  },
+  {
+   "id": "burnie-resale-tip-shop",
+   "existingSlug": "",
+   "name": "Burnie Resale Tip Shop",
+   "address": "289 Mooreville Rd, Burnie 7321",
+   "operator": "City Mission for Burnie City Council",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Resale-Tip-Shop",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Resale-Tip-Shop",
+   "quote": "Operated by City Mission for Council, the Burnie Tip Shop is open 7 days a week for donations and shopping.",
+   "checked": "2026-12-24",
+   "path": "/tas/burnie-devonport/burnie-resale-tip-shop/"
+  },
+  {
+   "id": "burnie-city-office-recycling-hub",
+   "existingSlug": "",
+   "name": "City Office Recycling Hub",
+   "address": "80 Wilson Street, Burnie",
+   "operator": "Burnie City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Recycling-Hub",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Recycling-Hub",
+   "quote": "Did you know Burnie City Council has a Recycling Hub in its foyer at 80 Wilson Street Burnie?",
+   "checked": "2026-12-24",
+   "path": "/tas/burnie-devonport/burnie-city-office-recycling-hub/"
+  },
+  {
+   "id": "spreyton-waste-transfer-station",
+   "existingSlug": "",
+   "name": "Spreyton Waste Transfer Station",
+   "address": "Bay Drive, off Mersey Road, Spreyton",
+   "operator": "Devonport City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Council manages the Spreyton Waste Transfer Station, which offers both waste disposal and recycling services.",
+   "checked": "2026-12-24",
+   "path": "/tas/burnie-devonport/spreyton-waste-transfer-station/"
+  },
+  {
+   "id": "spreyton-tip-shop",
+   "existingSlug": "",
+   "name": "Tip Shop at Spreyton Waste Transfer Station",
+   "address": "Bay Drive, off Mersey Road, Spreyton",
+   "operator": "Not stated",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "The Tip Shop is open Monday-Friday 9:00am-3:30pm and Saturday-Sunday 9am-1:30pm.",
+   "checked": "2026-12-24",
+   "path": "/tas/burnie-devonport/spreyton-tip-shop/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "bp1",
+   "kind": "free-item",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general and green waste, domestic load under 100 kg",
+   "customer": "household",
+   "load": "loads under 100kg",
+   "amount": 0,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A domestic load of general or green waste under 100 kg is free.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Domestic general and green waste loads under 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp2",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "household",
+   "load": "per tonne greater than 100kg",
+   "amount": 278,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Domestic general waste over 100 kg costs $278 per tonne.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Domestic general and green waste loads per tonne greater than 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp3",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "household",
+   "load": "per tonne greater than 100kg",
+   "amount": 278,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Domestic green waste over 100 kg costs $278 per tonne.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Domestic general and green waste loads per tonne greater than 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp4",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general or green waste, minimum charge",
+   "customer": "commercial",
+   "load": "loads under 100kg - Minimum Charge",
+   "amount": 27.8,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Commercial general or green waste loads under 100 kg have a minimum charge of $27.80.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Commercial general and green waste loads under 100kg - Minimum Charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp5",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general or green waste",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 278,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general or green waste costs $278 per tonne.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Commercial general and green waste loads per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp6",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "mixed soil",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 278,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed soil, including clay, sand and gravel, costs $278 per tonne.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Soils - mixed types (clays, sands, gravel and mixes) per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp7",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress costs $10.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Mattresses (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp8",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos, wrapped, up to 10 m2",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 278,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Properly wrapped asbestos, up to 10 square metres only, costs $278 per tonne.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Asbestos (appropriately wrapped & up to 10m2 only) per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp9",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean separated concrete",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 59,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean, separated concrete costs $59 per tonne.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Concrete - separated clean (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp10",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "clean untreated timber",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 114,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean, untreated, separated timber costs $114 per tonne.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Timber - separated untreated clean (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp11",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "not-stated",
+   "load": "per tyre",
+   "amount": 12,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorcycle tyre costs $12.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Tyres - cars and motor cycles (per tyre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp12",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "not-stated",
+   "load": "per tyre",
+   "amount": 28,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck or 4WD tyre costs $28.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Tyres - light truck 4WD (per tyre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp13",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "per tyre",
+   "amount": 38,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre costs $38.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Tyres truck (per tyre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bp14",
+   "kind": "price",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "extra fee for a tyre on a rim",
+   "customer": "not-stated",
+   "load": "each tyre on rim",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each tyre still on its rim costs an extra $10.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Additional fee for each tyre on rim",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge or freezer",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Fridges and freezers are free to drop off at the recycle loop.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Fridge / Freezers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "domestic e-waste, up to 5 items",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household e-waste such as computers, TVs and laptops is free, with a limit of 5 items.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "E - waste - domestic (Limit 5 items). (e.g. Computer, TV, Laptops)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil, up to 20 L",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Engine oil is free to drop off, up to 20 litres.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Engine oil up to 20L",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle, up to 12 kg",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Gas bottles up to 12 kg are free to drop off.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Gas Bottles (Up to 12kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "steel and whole car bodies",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Steel and whole car bodies are free to drop off.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Car bodies (whole)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and car batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household and automotive batteries are free to drop off.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Automotive batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Paint is free to drop off at the recovery loop.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Paint - recovery loop",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bf8",
+   "kind": "free-item",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard, recyclables and other recovery loop items",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Steel, cardboard, e-waste, batteries, cooking oil, engine oil, BBQ gas bottles, light globes and paint tins are free to drop off, along with mixed food and drink containers.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "quote": "steel, cardboard, e-waste, batteries, cooking oil, engine oil, BBQ gas bottles, light globes, paint tins",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "br1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "free 100 kg allowance",
+   "customer": "resident",
+   "load": "First 100kg per visit",
+   "amount": 0,
+   "unit": "per visit",
+   "feeYear": "unknown",
+   "text": "Burnie residents get the first 100 kg of household waste free on each visit and must show proof of residence.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "quote": "First 100kg per visit is FREE, proof of residence is required",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "br2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "proof of residency",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The resident must be in the vehicle and may be asked for proof of Burnie residency, such as a driver's licence or ID card.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre/Fair-Use",
+   "quote": "The resident must be present in the vehicle and may be asked to show proof of Burnie residency",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "br3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "daily visit limit",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A reasonable number of visits per vehicle applies each day. During a household clean-out, allow about an hour between trips.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre/Fair-Use",
+   "quote": "a reasonable number of visits per vehicle applies each day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "br4",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "non-residents and businesses",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Non-residents and businesses can leave a reasonable amount at the free Recovery Loop, but pay the gate fee for landfill, soil and green waste.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre/Fair-Use",
+   "quote": "landfill, soil and green waste are charged at the gate fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bh1",
+   "kind": "hours",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "weekday hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday from 9am to 4pm.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "quote": "Weekdays 9am-4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bh2",
+   "kind": "hours",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "weekend hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Saturday and Sunday from 10am to 2pm.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "quote": "Weekends 10am-2pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "public holiday closures",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day, Boxing Day, New Year's Day, Good Friday and Anzac Day.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "quote": "Closed: Christmas Day, Boxing Day, New Year's Day, Good Friday, and ANZAC Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "other public holidays",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 10am to 2pm on other public holidays.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/Services/Waste-Management-Centre-Public-Holiday-Closures-2026",
+   "quote": "Other public holiday hours 10:00am - 2:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "24 December 2026 early closure",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council events calendar lists the centre as closed from 12pm on Thursday 24 December 2026.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Community/Whats-On-Events/Services/Waste-Management-Centre-Public-Holiday-Closures-2026",
+   "quote": "Next date: Thursday, 24 December 2026 | 12:00 PM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "burnie-waste-management-centre",
+    "burnie-resale-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Christmas and New Year 2026-27 closures",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The waste centre and the City Mission tip shop are closed on 25 December 2026, 26 December 2026 and 1 January 2027.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Council/News/2026/Christmas-and-New-Year-Arrangements",
+   "quote": "The City Mission Reuse shop will be closed on the following public holidays:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bx1",
+   "kind": "refused",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos over 10 m2",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "More than 10 square metres of asbestos is not accepted and must be handled by licensed contractors.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "quote": "Asbestos >10m2 (must be handled by licensed contractors)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bx2",
+   "kind": "refused",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals, fuels and oil in drums",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Chemicals, fuels and oil in 44 gallon drums are not accepted.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "All Chemicals, Fuels, Oil in 44 gallon drums",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bx3",
+   "kind": "refused",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles over 12 kg",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Gas bottles over 12 kg, hydrogen, oxygen and vehicle LPG bottles are not accepted and should go back to the supplier.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Gas Bottles over 12kg, hydrogen, oxygen, vehicle LPG - return to supplier",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bx4",
+   "kind": "refused",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "tyres larger than truck tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tyres larger than truck tyres are not accepted.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Tyres larger than truck",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bx5",
+   "kind": "refused",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "hotmix, asphalt, controlled, medical and toxic waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Hotmix, asphalt, controlled waste, medical waste and toxic waste are not accepted.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/files/sharedassets/public/v/4/hptrim/financial-management-fees-and-charges-fees-and-charges-schedules/waste-management-fees-and-charges-2026-27.pdf",
+   "quote": "Medical and toxic waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bx6",
+   "kind": "refused",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "explosives and unknown flammables",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Explosives and unknown flammable substances are not accepted.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "quote": "Explosives or flammable unknown substances",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ba1",
+   "kind": "accepted",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Call the centre before bringing small quantities of asbestos. Dampen it, double wrap it in heavy duty plastic, tape it and label it.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Asbestos",
+   "quote": "Double wrap the asbestos in heavy duty plastic and seal with tape",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bpay",
+   "kind": "payment",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "cashless site",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site is cashless. Loads over 100 kg need a cashless payment method before entry.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre",
+   "quote": "The Burnie Waste Management Centre is cashless.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bs1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "burnie-resale-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip shop weekday hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip shop opens Monday to Friday from 9am to 3:50pm.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Resale-Tip-Shop",
+   "quote": "9am to 3:50pm : Monday to Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bs2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "burnie-resale-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip shop weekend and public holiday hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip shop opens Saturday, Sunday and public holidays from 10am to 1:50pm.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Resale-Tip-Shop",
+   "quote": "10am to 1:50pm : Saturday, Sunday and Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bs3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "burnie-resale-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip shop closures",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip shop's standing closures are Christmas Day, Good Friday and Anzac Day.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Resale-Tip-Shop",
+   "quote": "Christmas Day, Good Friday & ANZAC day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bs4",
+   "kind": "refused",
+   "facilityIds": [
+    "burnie-resale-tip-shop"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "TVs and computers as donations",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip shop takes working electrical items but not TVs or computers.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Resale-Tip-Shop",
+   "quote": "working electrical items (no TV's or computers sorry)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bs5",
+   "kind": "accepted",
+   "facilityIds": [
+    "burnie-resale-tip-shop"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress donation",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip shop accepts donated mattresses only if they are in very good condition.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Resale-Tip-Shop",
+   "quote": "mattresses (if they are in very good condition)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bhub",
+   "kind": "accepted",
+   "facilityIds": [
+    "burnie-city-office-recycling-hub"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries, phones, small electronics, globes, ink cartridges and vapes",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The hub takes batteries, mobile phones, small electronics, light globes, ink cartridges, aluminium coffee pods, pill blister packs and vapes.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Recycling-Hub",
+   "quote": "Small electronic items such as game consoles and digital cameras",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk1",
+   "kind": "kerbside",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "extra waste beyond kerbside bins",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Burnie provides one standard three-bin fortnightly service to Inzone properties. For extra waste, residents can use the 100 kg free disposal at the waste centre or arrange a private service.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Kerbside-Collections",
+   "quote": "The 100 kg free disposal available to residents at the Waste Management Centre, or",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bk2",
+   "kind": "kerbside",
+   "facilityIds": [
+    "burnie-waste-management-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Outzone properties",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Outzone properties have no council kerbside collection. Those residents can use a private collector or take waste to the waste management centre, with 100 kg free with ID.",
+   "sourceUrl": "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Kerbside-Collections",
+   "quote": "Not serviced by Council, no kerbside collection charge on rates.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp1",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "landfill waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 270,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Landfill waste costs $270 per tonne.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Landfill waste per tonne $ 24.55 $ 270.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp2",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "separated waste, less than 50% to landfill",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 188,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Separated loads with less than 50% going to landfill cost $188 per tonne.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Separated waste (less than 50% to landfill) per tonne $ 17.09 $ 188.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp3",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum fee, separated waste",
+   "customer": "not-stated",
+   "load": "minimum fee",
+   "amount": 10,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Separated waste has a minimum fee of $10.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "minimum fee $10",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp4",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 130,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $130 per tonne.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Non-landfill waste - Greenwaste & Timber per tonne $ 11.82 $ 130.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp5",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "timber",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 130,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Timber costs $130 per tonne.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Non-landfill waste - Greenwaste & Timber per tonne $ 11.82 $ 130.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp6",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete and bricks",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 110,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Concrete and bricks cost $110 per tonne.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Non-landfill waste - Concrete & Bricks per tonne $ 10.00 $ 110.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp7",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill or soil",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 80,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Soil costs $80 per tonne.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Non-landfill waste - Soil per tonne $ 7.27 $ 80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp8",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "minimum fee, green waste, timber, concrete, bricks and soil",
+   "customer": "not-stated",
+   "load": "minimum fee",
+   "amount": 10,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste, timber, concrete, bricks, clean fill and soil have a minimum fee of $10.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "minimum fee $10",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp9",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 12,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorcycle tyre costs $12.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Car and motorcycle tyres each $ 1.09 $ 12.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp10",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre with rim",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 22,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorcycle tyre with rim costs $22.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Car and motorcycle tyres with Rim each $ 2.00 $ 22.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp11",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck (up to 9.5 GVM) or 4WD tyre costs $20.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Light truck (up to 9.5 GVM) / 4WD each $ 1.82 $ 20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp12",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre with rim",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 39,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck (up to 9.5 GVM) or 4WD tyre with rim costs $39.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Light truck (up to 9.5 GVM) / 4WD with Rim each $ 3.55 $ 39.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp13",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 230,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $230 per tonne.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Asbestos per tonne $ 20.91 $ 230.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp14",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 18,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress costs $18.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Mattresses each $ 1.64 $ 18.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp15",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "waste oil",
+   "customer": "not-stated",
+   "load": "per litre",
+   "amount": 1,
+   "unit": "per litre",
+   "feeYear": "unknown",
+   "text": "Waste oil costs $1 per litre.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "$1 per litre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dp16",
+   "kind": "price",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, including degassing",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A fridge costs $11, including degassing and disposal.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+   "quote": "Fridges (inc. de-gassing & disposal) each $ 1.00 $ 11.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "df1",
+   "kind": "free-item",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard, paper, glass bottles and aluminium cans",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cardboard, paper, glass bottles and aluminium cans are free.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Cardboard & paper",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "df2",
+   "kind": "free-item",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap steel and car bodies",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap steel and car bodies are free.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Scrap steel & car bodies",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "df3",
+   "kind": "free-item",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car batteries are free.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Car batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "df4",
+   "kind": "free-item",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste is free.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "eWaste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "df5",
+   "kind": "free-item",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and cooking oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint and cooking oil are free.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Cooking oil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "df6",
+   "kind": "free-item",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "separated recyclables, including gas cylinders and fluorescent tubes",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Listed recyclables, including gas cylinders and fluorescent tubes, are free if separated in the load and placed in the marked recycling areas.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "These items can be deposited free of charge provided they are separated in your load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "df7",
+   "kind": "free-item",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods and electrical appliances",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "White goods and electrical appliances are on the free recycling list if separated in the load. Fridges have a separate listed fee.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "White goods & electrical appliances",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dh1",
+   "kind": "hours",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "weekday hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday from 7:30am to 4pm.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Monday-Friday: 7.30am to 4pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dh2",
+   "kind": "hours",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "weekend hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Saturday and Sunday from 9am to 2pm.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Saturday-Sunday: 9am to 2pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dh3",
+   "kind": "hours",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "weekend and public holiday hours on the older February 2026 price board",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "February 2026",
+   "text": "The February 2026 price board lists Saturday, Sunday and public holiday hours as 11am to 4pm.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/download/484/waste-recycling/77622/wts-pricing-feb-2026.jpg",
+   "quote": "SATURDAY, SUNDAY & PUBLIC HOLIDAYS 11:00am to 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "public holiday closures",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day, Boxing Day, New Year's Day, Good Friday, Easter Sunday and Anzac Day.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Closed on Christmas Day, Boxing Day, New Year’s Day, Good Friday, Easter Sunday and ANZAC Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "other public holidays",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 9am to 2pm on all other public holidays and Easter Tuesday.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Open 9am to 2pm all other public holidays and Easter Tuesday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Devonport Cup Day",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7:30am to 11am on Devonport Cup Day.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Open Devonport Cup Day 7.30am to 11am.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dh7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "24 December 2026 early closure",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closes at noon on 24 December 2026.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/holiday-closure/",
+   "quote": "24 December: Closes at noon",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dh8",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Christmas 2026 hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on 25 and 26 December 2026, open 9am to 2pm on 27 and 28 December, then normal hours from 29 to 31 December.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/holiday-closure/",
+   "quote": "27–28 December: 9 am–2 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dh9",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "New Year 2027 hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on 1 January 2027, with normal hours on 2 and 3 January.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/holiday-closure/",
+   "quote": "2–3 January: Normal hours",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "da1",
+   "kind": "accepted",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be double bagged in asbestos bags or wrapped in industrial strength plastic before entering the site.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "must be doubled bagged in asbestos bags or wrapped in industrial strength plastic",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "da2",
+   "kind": "accepted",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "agricultural chemical containers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Agricultural chemical containers are taken through the drumMUSTER program, by appointment.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Agricultural chemical containers through the drumMUSTER program. Appointments are necessary.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dx1",
+   "kind": "refused",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals and thinners",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals and thinners are not accepted.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "General Waste (except for chemicals and thinners)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dpay",
+   "kind": "payment",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "payment options",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pay by card, by cash with the correct amount, or by an account arranged beforehand with council.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "Cash (Correct amount must be tendered)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ds1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "spreyton-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip shop hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip shop opens Monday to Friday from 9am to 3:30pm, and Saturday and Sunday from 9am to 1:30pm.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+   "quote": "The Tip Shop is open Monday-Friday 9:00am-3:30pm and Saturday-Sunday 9am-1:30pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "dk1",
+   "kind": "kerbside",
+   "facilityIds": [
+    "spreyton-waste-transfer-station"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "large items",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Devonport residents can take larger or non-standard items that do not suit kerbside collection to the Spreyton Waste Transfer Station.",
+   "sourceUrl": "https://www.devonport.tas.gov.au/contact-us/make-a-request/waste-requests/",
+   "quote": "For larger or non-standard waste items, residents can visit the Spreyton Waste Transfer Station.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Burnie Resale Tip Shop closures on Boxing Day and New Year's Day",
+   "details": "The tip shop page lists closures only on Christmas Day, Good Friday and Anzac Day. The council notice published 7 December 2026 says the City Mission shop is also closed on Boxing Day 26 December 2026 and New Year's Day 1 January 2027. The dated notice is newer and specific to this season.",
+   "urls": [
+    "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Resale-Tip-Shop",
+    "https://www.burnie.tas.gov.au/Council/News/2026/Christmas-and-New-Year-Arrangements"
+   ]
+  },
+  {
+   "what": "Burnie Waste Management Centre on 24 December 2026",
+   "details": "The council events calendar shows a closure from 12pm on 24 December 2026. The centre's own page and the 2026-27 Christmas notice list closures only on 25 December, 26 December and 1 January and do not mention an early close.",
+   "urls": [
+    "https://www.burnie.tas.gov.au/Community/Whats-On-Events/Services/Waste-Management-Centre-Public-Holiday-Closures-2026",
+    "https://www.burnie.tas.gov.au/Council/News/2026/Christmas-and-New-Year-Arrangements",
+    "https://www.burnie.tas.gov.au/Living/Waste-and-Recycling/Burnie-Waste-Management-Centre"
+   ]
+  },
+  {
+   "what": "Spreyton weekend and public holiday hours",
+   "details": "The transfer station web page gives 9am to 2pm on weekends and on public holidays when open. A price board image titled WTS Pricing Feb 2026, still offered for download, gives 11am to 4pm. The June 2026 King's Birthday notice (9am to 2pm) and the December 2026 holiday notice (9am to 2pm on 27 and 28 December) support the web page.",
+   "urls": [
+    "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+    "https://www.devonport.tas.gov.au/download/484/waste-recycling/77622/wts-pricing-feb-2026.jpg",
+    "https://www.devonport.tas.gov.au/kings-birthday-public-holiday-hours/",
+    "https://www.devonport.tas.gov.au/holiday-closure/"
+   ]
+  },
+  {
+   "what": "Spreyton prices on the February 2026 price board",
+   "details": "The February 2026 board still offered for download shows lower prices, such as landfill waste $230 per tonne, mattress $17, car tyre $11 and fridge $10. The 2026/27 schedule and the web page agree on $270, $18, $12 and $11. The board predates the 2026-27 fee year, so its prices were not recorded as facts.",
+   "urls": [
+    "https://www.devonport.tas.gov.au/download/484/waste-recycling/77622/wts-pricing-feb-2026.jpg",
+    "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf",
+    "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/"
+   ]
+  },
+  {
+   "what": "Fridges at Spreyton: $11 or free",
+   "details": "The same page charges $11 each for fridges, including degassing, and also lists white goods and electrical appliances among recyclables that are free if separated. The 2026/27 schedule confirms the $11 fridge fee.",
+   "urls": [
+    "https://www.devonport.tas.gov.au/live/residents/rubbish-waste-recycling/waste-transfer-station/",
+    "https://www.devonport.tas.gov.au/download/478/rates-and-charges/79919/fees-charges-fy2027.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "Spreyton lead: matches the council's Spreyton Waste Transfer Station. Official pages give the address as Bay Drive, off Mersey Road, Spreyton. No council page opened gives the street number 21.",
+  "Neither council publishes prices by car, ute or trailer. Both charge by weight.",
+  "Spreyton: no minimum fee is shown for unsorted landfill waste at $270 per tonne. The $10 minimum is marked only against separated waste and the recoverables. The web page does not state its fee year, and the minimum fee is not in the 2026/27 PDF.",
+  "Spreyton: no resident or non-resident price difference, voucher or free allowance was found on the pages opened.",
+  "Spreyton tip shop: operator and public holiday hours are not stated on the council page. A search summary named Lifeline, but the page opened does not.",
+  "Burnie: green waste vouchers appear to have been replaced by the 100 kg free allowance. No voucher scheme was found for 2026-27.",
+  "Burnie: the 2026-27 PDF sets fees in a table where the item and price extract as separate text in some tools, so quotes give the item line only. Prices were checked against the rendered page.",
+  "Burnie: no plasterboard price, and no price for bricks separate from concrete.",
+  "Burnie: no non-resident minimum charge is stated. The $27.80 minimum is labelled commercial only.",
+  "Burnie City Office Recycling Hub: opening hours were not stated on the hub page.",
+  "No booked bulky or hard waste kerbside collection was found for either council on the pages opened. Neither council states outright that it has none.",
+  "Dulverton landfill receives Devonport kerbside waste but is run by Dulverton Waste Management, and neither council page opened sends residents there for drop-off, so it is not listed.",
+  "The Burnie accepted items brochure (Sort Your Load, 2025) is mostly a site map and its text could not be extracted cleanly."
+ ]
+}

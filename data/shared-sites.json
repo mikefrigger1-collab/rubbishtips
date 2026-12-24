@@ -23,5 +23,22 @@
  "nsw-ryde-ku-ring-gai/northern-sydney-crc": "nsw-willoughby/northern-sydney-crc",
  "vic-knox/cleanaway-lysterfield": "vic-casey/cleanaway-lysterfield",
  "vic-greater-dandenong/monash": "vic-monash/mrwc",
- "wa-perth-vincent/west-metro-recycling-centre": "wa-nedlands-wmrc/west-metro-recycling-centre"
+ "wa-perth-vincent/west-metro-recycling-centre": "wa-nedlands-wmrc/west-metro-recycling-centre",
+ "nsw-liverpool/liverpool-crc": "nsw-fairfield/liverpool-crc",
+ "nsw-hornsby-hills/kimbriki": "nsw-northern-beaches/kimbriki",
+ "nsw-hornsby-hills/kimbriki-buy-back-centre": "nsw-northern-beaches/kimbriki-buy-back-centre",
+ "nsw-hornsby-hills/cleanaway-ryde": "nsw-ryde-ku-ring-gai/cleanaway-ryde",
+ "nsw-hornsby-hills/cleanaway-artarmon": "nsw-willoughby/cleanaway-artarmon",
+ "nsw-liverpool/kemps-creek-landfill": "nsw-penrith/kemps-creek-landfill",
+ "nsw-wollondilly/cleanaway-kemps-creek": "nsw-penrith/kemps-creek-landfill",
+ "nsw-wollondilly/penrith-crc": "nsw-penrith/penrith-crc",
+ "vic-whittlesea/darebin-rrc": "vic-darebin/darebin-resource-recovery-centre",
+ "vic-whittlesea/hume-bolinda-road": "vic-hume/bolinda-road-rrc",
+ "nsw-hornsby-hills/cleanaway-belrose": "nsw-northern-beaches/cleanaway-belrose",
+ "nsw-wollondilly/wollongong-waste-resource-recovery-park": "nsw-wollongong/wollongong-waste-park",
+ "tas-kingborough/jackson-street": "tas-glenorchy-clarence/jackson-street-landfill",
+ "tas-kingborough/mcrobies-gully": "tas-hobart/mcrobies-gully",
+ "sa-port-adelaide-enfield/iws-newton": "sa-campbelltown/newton-transfer",
+ "sa-campbelltown/iws-wingfield": "sa-port-adelaide-enfield/iws-wingfield",
+ "tas-meander-valley/launceston": "tas-launceston/launceston-waste-centre"
 }

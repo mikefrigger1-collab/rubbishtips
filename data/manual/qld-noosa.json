@@ -1,0 +1,1038 @@
+{
+ "key": "qld-noosa",
+ "council": "Noosa Shire Council",
+ "facilities": [
+  {
+   "id": "noosa-rrc",
+   "existingSlug": "",
+   "name": "Noosa Resource Recovery Centre",
+   "address": "561 Eumundi Noosa Rd, Doonan",
+   "operator": "Noosa Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "561 Eumundi Noosa Rd, Doonan"
+  },
+  {
+   "id": "cooroy-ts",
+   "existingSlug": "",
+   "name": "Cooroy Waste Transfer Station",
+   "address": "191 Mary River Rd, Cooroy",
+   "operator": "Noosa Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "191 Mary River Rd, Cooroy."
+  },
+  {
+   "id": "pomona-ts",
+   "existingSlug": "",
+   "name": "Pomona Waste Transfer Station",
+   "address": "14 Pomona Kin Kin Rd (corner Louis Bazzo Dr), Pomona",
+   "operator": "Noosa Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "14 Pomona Kin Kin Rd (Cnr Louis Bazzo Dr), Pomona."
+  },
+  {
+   "id": "reviva-noosa",
+   "existingSlug": "",
+   "name": "Reviva Reuse Shop Noosa",
+   "address": "561 Eumundi-Noosa Road, Doonan QLD 4562",
+   "operator": "Resource Recovery Australia",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://resourcerecovery.org.au/locations/noosa/",
+   "sourceUrl": "https://resourcerecovery.org.au/locations/noosa/",
+   "quote": "We run Reviva Reuse Shops in partnership with local Councils."
+  }
+ ],
+ "facts": [
+  {
+   "id": "n1",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "household",
+   "load": "up to an average sedan boot or half of a small trailer, approximately 0.5m3",
+   "amount": 17,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A small load of domestic waste, up to a sedan boot or half a small trailer, costs $17.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "or half of a small trailer, approximately 0.5m3 $17.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "up to approximately 1 m3; full normal sized trailer body or a full similar size utility tray",
+   "amount": 60,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A medium load of domestic waste, up to about 1 cubic metre or a full normal sized trailer, costs $60.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "up to approximately 1 m3 $60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "household",
+   "load": "a full similar size utility tray, up to approximately 1 m3",
+   "amount": 60,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full ute tray of domestic waste, up to about 1 cubic metre, costs $60.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "up to approximately 1 m3 $60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "any volume larger than 1 m3 but less than 500kg; box trailers, full vans and full utes with trailers",
+   "amount": 120,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A large load of domestic waste, over 1 cubic metre but under 500 kg, costs $120. This covers box trailers, full vans and full utes with trailers.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "but less than 500kg $120.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n5",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Waste OVER 500kg",
+   "amount": 335,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Domestic loads over 500 kg cost $335 per tonne at the Noosa Resource Recovery Centre.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/environment-and-waste/documents/waste-disposal-charges-eumundi-rd-landfill-2026-2027-1.pdf",
+   "quote": "If load weight exceeds 500kg, charges will apply per tonne pro-rata",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n6",
+   "kind": "price",
+   "facilityIds": [
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Waste EXTRA LARGE: any vehicle / waste load not described above",
+   "amount": 224,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Extra large domestic loads cost $224 per cubic metre at Cooroy and Pomona.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/7/environment-and-waste/documents/waste-disposal-charges-cooroy-pomona-2026-2027.pdf",
+   "quote": "Any vehicle / waste load not described above, charges will apply per m3 pro-rata.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n7",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial waste",
+   "customer": "commercial",
+   "load": "Waste OVER 500kg",
+   "amount": 432,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial, construction and demolition loads over 500 kg cost $432 per tonne at the Noosa Resource Recovery Centre.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/environment-and-waste/documents/waste-disposal-charges-eumundi-rd-landfill-2026-2027-1.pdf",
+   "quote": "per tonne $432.00 or part thereof",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n8",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "up to an average sedan boot or half of a small trailer, approximately 0.5 m3",
+   "amount": 5.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A small load of green waste, up to a sedan boot or half a small trailer, costs $5.50.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "half of a small trailer, approximately 0.5 m3 $5.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n9",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "up to approximately 1 m3; full normal sized trailer body or a full similar size utility tray",
+   "amount": 15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A medium load of green waste, up to about 1 cubic metre or a full normal sized trailer or ute tray, costs $15.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "up to approximately 1 m3 $15.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n10",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "any volume larger than 1 m3 but less than 500kg",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A large load of green waste, over 1 cubic metre but under 500 kg, costs $30.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "less than 500kg $30.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n11",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Waste OVER 500kg",
+   "amount": 75,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste loads over 500 kg cost $75 per tonne at the Noosa Resource Recovery Centre.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/environment-and-waste/documents/waste-disposal-charges-eumundi-rd-landfill-2026-2027-1.pdf",
+   "quote": "per tonne $75.00 or part thereof",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n12",
+   "kind": "price",
+   "facilityIds": [
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Waste EXTRA LARGE",
+   "amount": 45,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Extra large green waste loads cost $45 per cubic metre at Cooroy and Pomona.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/7/environment-and-waste/documents/waste-disposal-charges-cooroy-pomona-2026-2027.pdf",
+   "quote": "per m3 $45.00 or part thereof",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n13",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "per item",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses cost $30 each.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Mattress (per item) $30.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n14",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 7,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorcycle tyre costs $7.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Tyre Car / Motorcycle $7.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n15",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "small truck or 4WD tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 17,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small truck or 4WD tyre costs $17.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Tyre Small Truck / 4WD $17.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n16",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck or bobcat tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 35,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck or bobcat tyre costs $35.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Tyre Truck / Bobcat $35.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n17",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre under 2 metres",
+   "customer": "everyone",
+   "load": "<2 metres diameter",
+   "amount": 110,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A tractor tyre under 2 metres across costs $110. Larger tractor tyres cost $250.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Tyre Tractor <2 metres diameter $110.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n18",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer not degassed",
+   "customer": "everyone",
+   "load": "not decommissioned",
+   "amount": 15,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A refrigeration appliance that has not been degassed, or has no certificate, costs $15.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Restricted Refrigerant Recovery Licensee $15.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n19",
+   "kind": "free-item",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Certified degassed fridges, washing machines, dryers and dishwashers are free at all three Noosa sites.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "White goods (certified degassed fridges, washing machines, dryers, dishwashers)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n20",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "pro rata per tonne / m3",
+   "amount": 335,
+   "unit": "per tonne or cubic metre",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $335 per tonne or cubic metre, charged pro rata, at the Noosa Resource Recovery Centre only.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Asbestos (pro rata per tonne / m3) $335.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n21",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "other",
+   "item": "application fee for asbestos, contaminated or special waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 104,
+   "unit": "per application, from",
+   "feeYear": "2026-27",
+   "text": "An application fee from $104 applies to regulated, contaminated or special waste such as asbestos.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/environment-and-waste/documents/waste-disposal-charges-eumundi-rd-landfill-2026-2027-1.pdf",
+   "quote": "asbestos From $104.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n22",
+   "kind": "accepted",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos goes to the Noosa Resource Recovery Centre only. Submit the online Asbestos Disposal form two business days before you go.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "Dispose of asbestos at the Noosa Resource Recovery Centre only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n23",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete and brick",
+   "customer": "everyone",
+   "load": "pro rata per tonne / m3",
+   "amount": 35,
+   "unit": "per tonne or cubic metre",
+   "feeYear": "2026-27",
+   "text": "Clean concrete, brick and asphalt for recycling cost $35 per tonne or cubic metre, charged pro rata, at the Noosa Resource Recovery Centre only.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/environment-and-waste/documents/waste-disposal-charges-eumundi-rd-landfill-2026-2027-1.pdf",
+   "quote": "CLEAN CONCRETE and brick for recycling and CLEAN ASPHALT for recycling $35.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n24",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean earth",
+   "customer": "everyone",
+   "load": "Pro rata per tonne/m3",
+   "amount": 364,
+   "unit": "per tonne or cubic metre",
+   "feeYear": "2026-27",
+   "text": "Clean earth costs $364 per tonne or cubic metre, charged pro rata, at the Noosa Resource Recovery Centre only.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/environment-and-waste/documents/waste-disposal-charges-eumundi-rd-landfill-2026-2027-1.pdf",
+   "quote": "Clean or spreadable material not contaminated with waste or hazardous contaminant $364.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n25",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "everyone",
+   "load": "per panel",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Solar panels cost $10 each.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Solar Panel Disposal Fee (per panel) $10.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n26",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent tube or CFL",
+   "customer": "everyone",
+   "load": "",
+   "amount": 3,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fluorescent tubes and compact fluorescent lights cost $3 each.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/7/environment-and-waste/documents/waste-disposal-charges-cooroy-pomona-2026-2027.pdf",
+   "quote": "FLUORESCENT TUBES or Compact Fluorescent Lights (CFL) $3.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n27",
+   "kind": "price",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "reload fee",
+   "customer": "everyone",
+   "load": "",
+   "amount": 410,
+   "unit": "flat rate",
+   "feeYear": "2026-27",
+   "text": "A $410 reload fee applies when waste is wrongly declared or put in the wrong area.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/7/environment-and-waste/documents/waste-disposal-charges-cooroy-pomona-2026-2027.pdf",
+   "quote": "Charged for reloading any waste incorrectly stated or deposited incorrect area $410.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n28",
+   "kind": "free-item",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste is free at all three Noosa sites, including TVs, computers, printers, cords and other items with a plug or battery.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "E-waste (items with a plug or battery like TVs, electrical appliances, computers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n29",
+   "kind": "free-item",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Scrap metal is free at all three Noosa sites.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/7/environment-and-waste/documents/waste-disposal-charges-cooroy-pomona-2026-2027.pdf",
+   "quote": "Whitegoods, decommissioned appliances etc. $0.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n30",
+   "kind": "free-item",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "domestic oil",
+   "customer": "household",
+   "load": "maximum 100 litres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Domestic oil is free up to 100 litres. Motor oil and cooking oil are both taken at all three Noosa sites.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Domestic Oil (maximum 100 litres) $0.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n31",
+   "kind": "free-item",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and domestic chemicals",
+   "customer": "household",
+   "load": "reasonable domestic quantities",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Pesticides, chemicals and paint are free in reasonable domestic quantities.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Pesticides, chemicals and paints (reasonable domestic quantities). $0.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n32",
+   "kind": "free-item",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "empty gas bottle",
+   "customer": "everyone",
+   "load": "<9kg capacity",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Empty gas bottles under 9 kg capacity are free.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/5/about-council/documents/fees-and-charges-2026-27.pdf",
+   "quote": "Gas Bottles (<9kg capacity) $0.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n33",
+   "kind": "free-item",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic batteries and lead-acid batteries such as car batteries are free at all three Noosa sites.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "Lead-acid batteries (e.g., car batteries)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n34",
+   "kind": "free-item",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard, paper, mixed recycling and domestic polystyrene",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cardboard, paper, mixed recycling and domestic polystyrene are free at all three Noosa sites.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "You can drop off the following items at all three facilities at no charge:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n35",
+   "kind": "refused",
+   "facilityIds": [
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "building material",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pomona and Cooroy do not accept any building material. Take it to the Noosa Resource Recovery Centre.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "The Pomona and Cooroy Transfer Stations do not accept any building material.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n36",
+   "kind": "accepted",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Timber is accepted for a fee at the Noosa Resource Recovery Centre only.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "Timber (Noosa Resource Recovery Centre only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n37",
+   "kind": "refused",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste from fire ant areas",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste from an area with recent fire ant detections is refused. Check the fire ant map before you go.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "If you are bringing green waste from an area with recent fire ant detections, the load will be refused.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n38",
+   "kind": "accepted",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "contaminated soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Contaminated soil goes to the Noosa Resource Recovery Centre only, and needs an approved application. Allow 21 days from the application date.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/files/assets/public/v/2/environment-and-waste/documents/2026-2027-disposal-of-contaminated-soil.pdf",
+   "quote": "allow 21 days from application date",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n39",
+   "kind": "notice",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wear enclosed shoes. Entry is refused to anyone in sandals, thongs or crocs.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "Entry will be refused to anyone wearing sandals, thongs or crocs.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n40",
+   "kind": "hours",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Noosa Resource Recovery Centre is open daily 7am to 5pm.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Christmas-recycling-and-waste-guide",
+   "quote": "Open daily, 7am to 5pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n41",
+   "kind": "hours",
+   "facilityIds": [
+    "cooroy-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cooroy is open Saturday, Sunday and Monday, 8am to 1pm.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Christmas-recycling-and-waste-guide",
+   "quote": "Open Saturday, Sunday and Monday, 8am to 1pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n42",
+   "kind": "hours",
+   "facilityIds": [
+    "pomona-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pomona is open Friday, Saturday and Sunday, 8am to 1pm.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Christmas-recycling-and-waste-guide",
+   "quote": "Open Friday, Saturday and Sunday, 8am to 1pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n43",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "noosa-rrc",
+    "cooroy-ts",
+    "pomona-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All three Noosa waste sites are closed on Christmas Day.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Christmas-recycling-and-waste-guide",
+   "quote": "Closed Christmas Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n44",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "reviva-noosa",
+    "noosa-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reviva Shop is open daily 8.30am to 4pm and closed on public holidays.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "4pm daily (Closed Public Holidays)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n45",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "reviva-noosa"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Drop off usable items in good condition at the Reviva Shop before you enter the weighbridge.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Waste-and-resource-recovery-centres",
+   "quote": "Drop off usable items in good condition at the Reviva Shop before entering the weighbridge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n46",
+   "kind": "refused",
+   "facilityIds": [
+    "reviva-noosa"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items Reviva cannot sell",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Reviva shops do not take mattresses, child car seats, helmets, gas bottles, fire extinguishers, plasterboard, or broken, ripped or stained furniture as donations.",
+   "sourceUrl": "https://resourcerecovery.org.au/services/reuse-shops/making-donations/",
+   "quote": "Broken, ripped, stained or damaged furniture items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n48",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulky items",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Noosa Council does not offer a kerbside collection for bulky items. Take them to one of the three council sites or use the council directory of collection businesses.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Large-household-item-disposal",
+   "quote": "Noosa Council does not offer a bulky items kerbside collection service.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n49",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Noosa kerbside bins are collected as normal over Christmas and New Year, including public holidays. Put bins out before 6am.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Christmas-recycling-and-waste-guide",
+   "quote": "kerbside bin collections continue as normal throughout the Christmas and New Year period, including public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n50",
+   "kind": "free-item",
+   "facilityIds": [
+    "noosa-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "10c drink containers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A Containers for Change machine in the Reviva carpark takes eligible 10 cent containers from 7am to 5pm, seven days a week. Refunds go to a bank account or a donation, not cash.",
+   "sourceUrl": "https://www.noosa.qld.gov.au/Environment-and-Waste/Waste-and-Recycling/Containers-for-change",
+   "quote": "The RVM is located in the Reviva carpark at the Noosa Resource Recovery Centre and is available from 7am to 5pm, seven days a week.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "supersedes": []
+}

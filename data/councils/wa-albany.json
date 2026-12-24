@@ -1,0 +1,1651 @@
+{
+ "key": "wa-albany",
+ "name": "City of Albany",
+ "state": "wa",
+ "slug": "albany",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "hanrahan-road",
+   "existingSlug": "",
+   "name": "Hanrahan Road Waste Facility",
+   "address": "Cnr Hanrahan Road and Cuming Road, Mt Melville WA",
+   "operator": "City of Albany",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "Hanrahan Road Waste Facility is Albany's waste and recycling hub.",
+   "checked": "2026-12-24",
+   "path": "/wa/albany/hanrahan-road/"
+  },
+  {
+   "id": "fossickers-tip-shop",
+   "existingSlug": "",
+   "name": "Fossicker's Tip Shop and Drop Off",
+   "address": "Cnr Hanrahan Road and Cuming Road, Mt Melville WA (at Hanrahan Road Waste Facility)",
+   "operator": "City of Albany",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.albany.wa.gov.au/services/sustainability-and-waste/waste-recycling-and-fogo/fossickers-tip-shop.aspx",
+   "sourceUrl": "https://www.albany.wa.gov.au/services/sustainability-and-waste/waste-recycling-and-fogo/fossickers-tip-shop.aspx",
+   "quote": "Located at the Hanrahan Road Waste Facility",
+   "checked": "2026-12-24",
+   "path": "/wa/albany/fossickers-tip-shop/"
+  },
+  {
+   "id": "bakers-junction",
+   "existingSlug": "",
+   "name": "Bakers Junction Transfer Station",
+   "address": "1206 Chester Pass Road",
+   "operator": "City of Albany",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "1206 Chester Pass Road",
+   "checked": "2026-12-24",
+   "path": "/wa/albany/bakers-junction/"
+  },
+  {
+   "id": "kronkup",
+   "existingSlug": "",
+   "name": "Kronkup Transfer Station",
+   "address": "2392 Lower Denmark Rd (1.5km past Cosy Corner Rd), Kronkup",
+   "operator": "City of Albany",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "2392 Lower Denmark Rd (1.5km past Cosy Corner Rd)",
+   "checked": "2026-12-24",
+   "path": "/wa/albany/kronkup/"
+  },
+  {
+   "id": "redmond",
+   "existingSlug": "",
+   "name": "Redmond Transfer Station",
+   "address": "Lot 50 Redmond Hay River Rd (just before Redmond townsite)",
+   "operator": "City of Albany",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Lot 50 Redmond Hay River Rd (just before Redmond townsite)",
+   "checked": "2026-12-24",
+   "path": "/wa/albany/redmond/"
+  },
+  {
+   "id": "manypeaks",
+   "existingSlug": "",
+   "name": "Manypeaks Transfer Station",
+   "address": "Lot 51 South Coast Highway (opposite Howie Rd), Manypeaks",
+   "operator": "City of Albany",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Lot 51 South Coast Highway (opposite Howie Rd)",
+   "checked": "2026-12-24",
+   "path": "/wa/albany/manypeaks/"
+  },
+  {
+   "id": "south-stirling",
+   "existingSlug": "",
+   "name": "South Stirling Transfer Station",
+   "address": "Lot 324 South Stirling Road (opposite Pfeiffer Rd), South Stirling",
+   "operator": "City of Albany",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Lot 324 South Stirling Road (opposite Pfeiffer Rd)",
+   "checked": "2026-12-24",
+   "path": "/wa/albany/south-stirling/"
+  },
+  {
+   "id": "wellstead",
+   "existingSlug": "",
+   "name": "Wellstead Transfer Station",
+   "address": "Bouer Street (off South Coast Hwy), Wellstead",
+   "operator": "City of Albany",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Bouer Street (off South Coast Hwy)",
+   "checked": "2026-12-24",
+   "path": "/wa/albany/wellstead/"
+  },
+  {
+   "id": "soil-solutions",
+   "existingSlug": "",
+   "name": "Soil Solutions (garden waste drop off)",
+   "address": "100 John St, Milpara WA",
+   "operator": "Soil Solutions",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "No FOGO bins or food waste accepted at this facility.",
+   "checked": "2026-12-24",
+   "path": "/wa/albany/soil-solutions/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general domestic waste",
+   "customer": "household",
+   "load": "per tonne",
+   "amount": 155,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General domestic waste costs $155.00 per tonne, with a $10.00 minimum fee.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "General Domestic Waste - Minimum Fee $10.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general domestic waste, minimum fee",
+   "customer": "household",
+   "load": "Minimum Fee",
+   "amount": 10,
+   "unit": "minimum",
+   "feeYear": "2026-27",
+   "text": "The minimum fee for general domestic waste is $10.00.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "General Domestic Waste - Minimum Fee $10.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general commercial waste",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 185,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General commercial waste costs $185.00 per tonne, with a $20.00 minimum fee.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "General Commercial Waste - Minimum Fee $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "unsorted general waste containing scrap metal, green waste or cardboard",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 297,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General waste that contains scrap metal, green waste or cardboard costs $297.00 per tonne, with a $20.00 minimum fee.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "General waste (containing scrap metal, greenwaste and/or cardboard material)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 20,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill costs $20.00 per tonne. Loads smaller than 1 tonne are free.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Clean Fill per tonne - Minimum Fee (loads smaller than 1 tonne - FREE)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete and masonry",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 50,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean concrete and masonry with no reinforcing bar or contamination costs $50.00 per tonne, with a $5.00 minimum fee. A weighbridge inspection is required.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Concrete and Masonry (Clean, no reinforcing bar or contamination.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete and masonry with reinforcement",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 185,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Concrete and masonry that contains reinforcement and is not suitable as rough road base costs $185.00 per tonne, with a $10.00 minimum fee.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Concrete and Masonry (not suitable as rough road base as contains reinforcement, etc)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car tyres cost $20.00 each.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Car Tyres (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 42,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Truck tyres cost $42.00 each.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Truck Tyres (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 115,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Tractor tyres cost $115.00 each.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Tractor Tyres (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $240.00 per tonne, with a $40.00 minimum fee.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Asbestos - Minimum Fee $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos, minimum fee",
+   "customer": "not-stated",
+   "load": "Minimum Fee",
+   "amount": 40,
+   "unit": "minimum",
+   "feeYear": "2026-27",
+   "text": "The minimum fee for asbestos is $40.00.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Asbestos - Minimum Fee $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 47.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses and bases cost $47.50 each.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Mattresses and Bases (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 18,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fridges and freezers cost $18.00 each.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Fridges/Freezers (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "air conditioner",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 22,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Air conditioners cost $22.00 each.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Air-conditioners (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "not-stated",
+   "load": "per litre",
+   "amount": 0.25,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Auto oil costs $0.25 per litre.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Auto Oil (per litre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "battery",
+   "loadKey": "each",
+   "item": "car battery",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 1,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car batteries cost $1.00 each.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Batteries (each) - Auto - Minimum Fee $1.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "industrial non-biodegradable waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 297,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Industrial non-biodegradable waste costs $297.00 per tonne, with a $20.00 minimum fee.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Industrial Waste (Non-biodegradable) per tonne - Minimum Fee $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "commercial recyclable cardboard",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 110,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial recyclable cardboard costs $110.00 per tonne, with a $10.00 minimum fee.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Commercial Recyclable Cardboard (Per tonne) - Minimum Fee $10.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "commercial e-waste, small item",
+   "customer": "commercial",
+   "load": "per small item",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Commercial e-waste costs $10.00 per small item. Large items are priced on application.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Commercial E-waste - per small item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "any waste when the weighbridge is not working, car or ute",
+   "customer": "not-stated",
+   "load": "Car/Ute - (up to 2 x 140lt bin equivalent)",
+   "amount": 10.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "When the weighbridge is not working, a car or ute load of up to two 140 litre bins costs $10.50, for all waste categories.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Car/Ute - (up to 2 x 140lt bin equivalent) Minimum Fee $10.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "any waste when the weighbridge is not working, truck or trailer",
+   "customer": "not-stated",
+   "load": "Truck or Trailer (per cubic metre)",
+   "amount": 55,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "When the weighbridge is not working, a truck or trailer load costs $55.00 per cubic metre with a $100.00 minimum fee, for all waste categories.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Truck or Trailer (per cubic metre) - Minimum Fee $100.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "extra rural pass card, 40 bins",
+   "customer": "resident",
+   "load": "40 Pass Card - 140 Litre Bin",
+   "amount": 218,
+   "unit": "per 40 pass card",
+   "feeYear": "2026-27",
+   "text": "An extra rural refuse card with 40 passes for 140 litre bins costs $218.00.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "40 Pass Card - 140 Litre Bin",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "extra rural pass card, 2 ute or trailer loads",
+   "customer": "resident",
+   "load": "2 Pass Card - Ute/Trailer (6x4)",
+   "amount": 94,
+   "unit": "per 2 pass card",
+   "feeYear": "2026-27",
+   "text": "An extra rural refuse card with 2 ute or 6x4 trailer passes costs $94.00.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "2 Pass Card - Ute/Trailer (6x4)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "extra rural pass card, 5 ute or trailer loads",
+   "customer": "resident",
+   "load": "5 Pass Card - Ute/Trailer (6x4)",
+   "amount": 234,
+   "unit": "per 5 pass card",
+   "feeYear": "2026-27",
+   "text": "An extra rural refuse card with 5 ute or 6x4 trailer passes costs $234.00.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "5 Pass Card - Ute/Trailer (6x4)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "extra rural pass card, 10 ute or trailer loads",
+   "customer": "resident",
+   "load": "10 Pass Card - Ute/Trailer (6x4)",
+   "amount": 469,
+   "unit": "per 10 pass card",
+   "feeYear": "2026-27",
+   "text": "An extra rural refuse card with 10 ute or 6x4 trailer passes costs $469.00.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "10 Pass Card - Ute/Trailer (6x4)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "replacement of lost free rural waste passes",
+   "customer": "resident",
+   "load": "",
+   "amount": 50,
+   "unit": "per replacement",
+   "feeYear": "2026-27",
+   "text": "Replacing lost free rural waste passes costs $50.00.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Replacement of Rural Refuse Card Passes (for lost free rural waste passes)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "approved charitable organisation waste",
+   "customer": "not-stated",
+   "load": "Per tonne",
+   "amount": 50,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Charitable organisations pay $50.00 per tonne, with a $10.00 minimum fee per entry. The subsidised rate needs a written application and approval.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Per tonne (Minimum fee per entry: $10.00)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Scrap metal is free if it is sorted, uncontaminated and separated from other waste.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "Scrap Metal per tonne - (Sorted & uncontaminated)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "hanrahan-road",
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There is no charge to drop off paint. Fossicker's Drop Off takes household quantities only.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "scrap metal (separated from other waste) and paint.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off household hazardous waste such as batteries, cleaning products, paint and smoke detectors at no charge.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/bulkwastecollection.aspx",
+   "quote": "Household hazardous waste can be deposited at no charge to residents",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "household e-waste, TVs, computers, printers, cables and mobile phones",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household quantities of TVs, computers, printers, keyboards, cables and mobile phones can be dropped off free.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/managing-your-waste.aspx",
+   "quote": "You can drop off household quantities of these items FREE at Fossicker",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "excess household recycling",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Excess household recycling can be dropped off free.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/managing-your-waste.aspx",
+   "quote": "Excess household recycling can be dropped off FREE at Fossicker",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "compostable caddy liners",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can collect a free roll of compostable FOGO caddy liners every six months.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/managing-your-waste.aspx",
+   "quote": "Residents can pick up a FREE roll of compostable liners every six months",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill under 1 tonne",
+   "customer": "not-stated",
+   "load": "loads smaller than 1 tonne",
+   "amount": 0,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean fill loads smaller than 1 tonne are free.",
+   "sourceUrl": "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges",
+   "quote": "(loads smaller than 1 tonne - FREE)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "annual residential waste pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can use their annual waste pass for either one mattress or up to 300kg of domestic general waste.",
+   "sourceUrl": "https://www.albany.wa.gov.au/news/waste-passes-expanded-to-include-mattress-disposal/1543",
+   "quote": "either the disposal of one mattress or up to 300kg of domestic general waste at the Hanrahan Road Waste Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "passes for tenants",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Waste passes go to residential property owners for use by residents of the property. Tenants without a pass should ask their property manager or landlord first.",
+   "sourceUrl": "https://www.albany.wa.gov.au/news/waste-passes-expanded-to-include-mattress-disposal/1543",
+   "quote": "Tenants who have not received a waste pass should contact their property manager or landlord in the first instance.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "items excluded from waste passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Waste passes cannot be used for some items, including tyres, mattresses and fridges or freezers. A City news item of 7 December 2026 says a pass can now cover one mattress.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "used for some items, including tyres, mattresses and fridges/freezers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead",
+    "hanrahan-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "free rural resident waste passes",
+   "customer": "resident",
+   "load": "140L bin (or equivalent) of general waste per token",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each financial year rural ratepayers outside the kerbside bin area receive 40 tokens, each for a 140L bin of general waste, plus 1 ute or trailer pass for larger items up to 300kg.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "for disposal of a 140L bin (or equivalent) of general waste per token",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "buying extra rural passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Extra rural passes can be bought from the City of Albany Administration Office on North Road.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Additional passes can be purchased from the City of Albany Administration Office on North Road.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "soil-solutions"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each year urban residential ratepayers receive a pass for one free entry to Soil Solutions. Extra visits incur a fee.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "Each year urban residential ratepayers receive a pass that entitles them to one free entry to Soil Solutions.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v7",
+   "kind": "voucher",
+   "facilityIds": [
+    "fossickers-tip-shop",
+    "hanrahan-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "donation discount voucher",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "People who donate items to Fossicker's receive a discount voucher to deposit rubbish at the landfill on the same day. Acceptance of items is at staff discretion.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services/sustainability-and-waste/waste-recycling-and-fogo/fossickers-tip-shop.aspx",
+   "quote": "If you donate items you will receive a discount voucher to deposit rubbish at the landfill on the same day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "rural ratepayers",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Rural Waste Transfer Stations provide a domestic waste service for rural ratepayers within the City of Albany.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Rural Waste Transfer Stations provide a domestic waste service for rural ratepayers within the City of Albany.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "present pass on arrival",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Show your pass to the attendant on arrival, who records your address and vehicle registration. Recyclables and hazardous items must be removed from general waste.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Present pass on arrival to Transfer Station attendant who will record your address and vehicle registration.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "soil-solutions"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "rural passes not accepted",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Rural passes are not accepted at Soil Solutions. Bulk garden waste is taken there for a fee.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Bulk garden waste can be taken to Soil Solutions on John Street, Milpara for a fee (rural passes not accepted).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 8.30am to 4.15pm, 7 days a week.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "8:30am - 4:15pm, 7 days a week",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip shop hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip shop is open Sunday, Monday, Wednesday and Friday from 8.30am to 4.15pm.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "8.30am - 4.15pm on Sunday, Monday, Wednesday and Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "drop off hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fossicker's Drop Off is open daily from 8.30am to 4.15pm.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services/sustainability-and-waste/waste-recycling-and-fogo/fossickers-tip-shop.aspx",
+   "quote": "Daily from 8.30am-4.15pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "kronkup"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Tuesday and Wednesday 8.30am to 12.30pm, Thursday 12.30pm to 4.30pm, Saturday 8.30am to 4.30pm (closed 12.30pm to 1pm) and Sunday 12.30pm to 4.30pm.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Saturday 8.30am - 4.30pm (closed 12.30pm - 1pm)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "redmond"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday 12.30pm to 4.30pm, Wednesday 8.30am to 11.30am and Saturday 1.30pm to 4.30pm.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Saturday 1.30pm - 4.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "manypeaks"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Tuesday 8.30am to 11.30am, Thursday 8.30am to 12pm and Sunday 8.30am to 11am.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Sunday 8.30am - 11.00am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "hours",
+   "facilityIds": [
+    "south-stirling"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Thursday 1pm to 4pm and Saturday 9am to 11.30am.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Saturday 9.00am - 11.30am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h8",
+   "kind": "hours",
+   "facilityIds": [
+    "wellstead"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday 9.15am to 11.45am, and Wednesday and Saturday 1pm to 3.45pm.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Monday 9.15am - 11.45am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h9",
+   "kind": "hours",
+   "facilityIds": [
+    "bakers-junction"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Tuesday 8.30am to 12.30pm and Saturday 8.30am to 4.15pm (closed 12.30pm to 1pm).",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Saturday 8.30am - 4.15pm (closed 12.30-1)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h10",
+   "kind": "notice",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "last arrival",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Arrive at least 15 minutes before closing to allow time to unload.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Arrive at least 15 minutes prior to closing to allow time for unloading.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "hanrahan-road",
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed Good Friday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "Closed Good Friday, Christmas Day and New Year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "hanrahan-road",
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Closed 25 December 2026 and 1 January 2027. Open 8.30am to 4.15pm on every other day from 24 December 2026 to 3 January 2027, including Boxing Day. On 24, 26, 29 and 31 December and 2 January the listing is for drop off.",
+   "sourceUrl": "https://www.albany.wa.gov.au/publicnotices/2026-christmas-closure/361/documents/coa-christmas-closure-2026.pdf",
+   "quote": "WASTE FACILITIES AND TRANSFER STATIONS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bakers-junction"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "From 24 December 2026 to 3 January 2027, open only on 26 December 8.30am to 4.15pm, 29 December 8.30am to 12.30pm and 2 January 8.30am to 4.15pm (closed 12.30pm to 1pm).",
+   "sourceUrl": "https://www.albany.wa.gov.au/publicnotices/2026-christmas-closure/361/documents/coa-christmas-closure-2026.pdf",
+   "quote": "WASTE FACILITIES AND TRANSFER STATIONS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "kronkup"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Closed 25 and 28 December 2026 and 1 January 2027. Open 24 December 8.30am to 12.30pm, 26 December 8.30am to 4.30pm, 27 December 12.30pm to 4.30pm, 29 and 30 December 8.30am to 12.30pm, 31 December 12.30pm to 4.30pm, 2 January 8.30am to 4.30pm (closed 12.30pm to 1pm) and 3 January 12.30pm to 4.30pm.",
+   "sourceUrl": "https://www.albany.wa.gov.au/publicnotices/2026-christmas-closure/361/documents/coa-christmas-closure-2026.pdf",
+   "quote": "WASTE FACILITIES AND TRANSFER STATIONS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "redmond"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "From 24 December 2026 to 3 January 2027, open only on 26 December 1.30pm to 4.30pm, 28 December 12.30pm to 4.30pm, 30 December 8.30am to 11.30am and 2 January 1.30pm to 4.30pm.",
+   "sourceUrl": "https://www.albany.wa.gov.au/publicnotices/2026-christmas-closure/361/documents/coa-christmas-closure-2026.pdf",
+   "quote": "WASTE FACILITIES AND TRANSFER STATIONS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "manypeaks"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "From 24 December 2026 to 3 January 2027, open only on 27 and 29 December 8.30am to 11.30am, 31 December 8.30am to 12pm and 3 January 8.30am to 11.30am.",
+   "sourceUrl": "https://www.albany.wa.gov.au/publicnotices/2026-christmas-closure/361/documents/coa-christmas-closure-2026.pdf",
+   "quote": "WASTE FACILITIES AND TRANSFER STATIONS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "south-stirling"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "From 24 December 2026 to 3 January 2027, open only on 26 December 9am to 11.30am, 31 December 1pm to 4pm and 2 January 9am to 11.30am.",
+   "sourceUrl": "https://www.albany.wa.gov.au/publicnotices/2026-christmas-closure/361/documents/coa-christmas-closure-2026.pdf",
+   "quote": "WASTE FACILITIES AND TRANSFER STATIONS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh8",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wellstead"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "From 24 December 2026 to 3 January 2027, open only on 26 December 1pm to 3.45pm, 28 December 9.15am to 11.45am, 30 December 1pm to 3.45pm and 2 January 1pm to 3.45pm.",
+   "sourceUrl": "https://www.albany.wa.gov.au/publicnotices/2026-christmas-closure/361/documents/coa-christmas-closure-2026.pdf",
+   "quote": "WASTE FACILITIES AND TRANSFER STATIONS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "controlled waste, liquid waste and car bodies",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Controlled waste, liquid waste and car bodies are not accepted.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "These items are NOT accepted:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "hazardous waste, mattresses, asbestos, fridges, freezers, batteries and tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Transfer stations do not accept hazardous waste or items with a set fee, such as mattresses, asbestos, fridges, freezers, batteries and tyres.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "This includes hazardous waste and items that have a fee attached at waste facilities, such as mattresses, asbestos, fridges/freezers, batteries and tyres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "soil-solutions"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "FOGO bins and food waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "FOGO bins and food waste are not accepted. Garden organics only.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "No FOGO bins or food waste accepted at this facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "farm chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Farm chemicals are not accepted. Register with ChemClear for safe disposal.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "does not accept farm chemicals",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "fossickers-tip-shop"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles, fire extinguishers, flares, smoke alarms, light globes, batteries, syringes and cooking oil",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households can drop off gas bottles, fire extinguishers, flares, smoke alarms, light globes, batteries, needles and syringes, and up to 20L of cooking oil for recycling or safe disposal.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+   "quote": "We accept for recycling or safe disposal (from households only):",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "hanrahan-road",
+    "kronkup"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "drumMUSTER farm chemical containers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Eligible empty farm chemical containers can be dropped off under the drumMUSTER program.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Eligible containers can be dropped off at the Hanrahan Road Waste Facility or Kronkup Transfer Station.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "bakers-junction",
+    "kronkup",
+    "redmond",
+    "manypeaks",
+    "south-stirling",
+    "wellstead"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "household recycling",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household recycling goes in the recycling bins provided at each transfer station.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+   "quote": "Deposit your household recycling in the recycling bins provided.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulk hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulk hard waste is collected every two years and bulk green waste every year. Dates for each zone are advertised beforehand.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/sustainability-and-wastewaste-information-for-new-residents.aspx",
+   "quote": "The City provides a bulk hard waste collection every two years, and a bulk green waste collection every year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses in bulk hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can put out up to two mattresses free in the next bulk hard waste verge collection, planned for August and September 2027.",
+   "sourceUrl": "https://www.albany.wa.gov.au/news/waste-passes-expanded-to-include-mattress-disposal/1543",
+   "quote": "Residents can also dispose of up to two mattresses free of charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "verge placement rule",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Waste placed on the verge more than 7 days before the scheduled start date for the area, or after the truck has passed, may result in a penalty.",
+   "sourceUrl": "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/bulkwastecollection.aspx",
+   "quote": "Waste placed on the verge more than 7 days prior to your area",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "hanrahan-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "landfill closure in 2032",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill licence ends in 2032. The City plans to turn the Hanrahan Road site into a transfer station.",
+   "sourceUrl": "https://www.albany.wa.gov.au/stay-informed-get-involved/news-community-updates/landfill-waste-futures/closing-our-landfill-and-planning-for-the-future.aspx",
+   "quote": "This will include transitioning the existing Hanrahan Waste Facility into a transfer station",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Whether a residential waste pass covers a mattress",
+   "details": "The waste facilities page says passes cannot be used for mattresses. A City news item published 7 December 2026 says residents can now use an annual pass for one mattress or up to 300kg of domestic general waste. The news item is dated and appears to be the newer rule.",
+   "urls": [
+    "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/waste-drop-off-centres.aspx",
+    "https://www.albany.wa.gov.au/news/waste-passes-expanded-to-include-mattress-disposal/1543"
+   ]
+  },
+  {
+   "what": "Manypeaks Sunday closing time",
+   "details": "The rural waste page gives Sunday 8.30am to 11.00am. The Christmas closure table gives 8.30am to 11.30am for Sundays 27 December 2026 and 3 January 2027.",
+   "urls": [
+    "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+    "https://www.albany.wa.gov.au/publicnotices/2026-christmas-closure/361/documents/coa-christmas-closure-2026.pdf"
+   ]
+  },
+  {
+   "what": "Kronkup hours on Thursday 24 December 2026",
+   "details": "The usual Thursday hours are 12.30pm to 4.30pm. The Christmas closure table gives 8.30am to 12.30pm for Thursday 24 December and the usual afternoon hours for Thursday 31 December. This may be a deliberate Christmas Eve change.",
+   "urls": [
+    "https://www.albany.wa.gov.au/services-infrastructure/waste-recycling-fogo/rural-waste-services.aspx",
+    "https://www.albany.wa.gov.au/publicnotices/2026-christmas-closure/361/documents/coa-christmas-closure-2026.pdf"
+   ]
+  },
+  {
+   "what": "Weighbridge-out minimum fee for cars and utes",
+   "details": "Within the 2026/27 schedule, the car or ute line has a label saying Minimum Fee $10.00 but a listed 2026/27 fee of $10.50. The label seems to be carried over from the 2025/26 fee of $10.00.",
+   "urls": [
+    "https://www.albany.wa.gov.au/documents/16527/annual-budget-2026-to-2027-schedule-of-fees-and-charges"
+   ]
+  }
+ ],
+ "gaps": [
+  "The 2026/27 fee schedule heads its price column Proposed Fee - 2026/27. The council links it from its waste pages as the 2026/2027 Fees and Charges, and the budget document says the 2026/2027 budget was adopted on 28 July 2026, but the schedule itself does not use the word adopted for these fees.",
+  "Fee amounts were read from a rendered image of PDF pages 11 and 12 (printed pages 65 and 66), because text extraction misaligns the price column. Quotes for prices are therefore the row label only. Quotes for Christmas hours are the table heading only, for the same reason.",
+  "Albany Refuse Site, 37 Maxwell Street, Mount Melville: no official page opened uses that name or address. The only City waste facility found in Mt Melville is Hanrahan Road Waste Facility, but no source confirms they are the same site.",
+  "Soil Solutions: no 2026-27 green waste price, opening hours or public holiday hours were found on an official page, and no website for the Milpara operator was found.",
+  "No green waste price for Hanrahan Road was found as a separate line in the fee schedule.",
+  "No normal per-load price by car, ute or trailer was found. Loads are charged by weight, and vehicle prices apply only when the weighbridge is not working.",
+  "Payment methods: the only mention found is in the Rural Waste Guide PDF, an undated guide that the City says was mailed with 2023/24 passes, so it was not recorded.",
+  "The number of waste passes an urban property receives each year was not found.",
+  "Anzac Day hours were not found for any site. Good Friday closure on a live page is stated only for Hanrahan Road and Fossicker's; for the rural transfer stations it appears only in older guides.",
+  "No separate non-resident gate rate or non-resident rule was found.",
+  "No separate price was found for soil other than clean fill, or for timber or plasterboard.",
+  "The fee schedule does not name a facility for each line. Gate fees were assigned to Hanrahan Road because its page links to the schedule as its price list. Whether Bakers Junction charges gate fees by weight was not found.",
+  "Manypeaks Transfer Station was missing from the leads supplied and has been added."
+ ]
+}

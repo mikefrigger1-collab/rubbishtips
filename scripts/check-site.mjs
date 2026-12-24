@@ -3,7 +3,8 @@ import fs from 'fs';
 const base = process.argv[2] || 'http://localhost:3817', SITE = 'https://www.rubbishtips.com.au';
 const errs = [], err = (k, m) => errs.push([k, m]);
 const pool = async (list, fn, n = 16) => { const q = [...list]; await Promise.all(Array.from({ length: n }, async () => { while (q.length) await fn(q.shift()); })); };
-const get = (u, o) => fetch(base + u, { signal: AbortSignal.timeout(20000), ...o });
+// One slow request must not end the run: try three times, and only then fail.
+const get = async (u, o) => { for (let t = 1; ; t++) try { const r = await fetch(base + u, { signal: AbortSignal.timeout(30000), ...o }), body = await r.text(); return { status: r.status, url: r.url, headers: r.headers, text: async () => body, json: async () => JSON.parse(body) }; } catch (e) { if (t === 3) throw new Error(`${u}: ${e.message}`); } };
 if (!/RubbishTips/.test(await (await get('/')).text())) throw new Error(base + ' is not the RubbishTips site');
 const redirects = JSON.parse(fs.readFileSync('data/redirects.json')), legacy = fs.readFileSync('data/legacy-urls.txt', 'utf8').trim().split(/\s+/).map(u => new URL(u).pathname);
 const sm = [...(await (await get('/sitemap.xml')).text()).matchAll(/<loc>([^<]+)/g)].map(m => m[1].replace(SITE, ''));

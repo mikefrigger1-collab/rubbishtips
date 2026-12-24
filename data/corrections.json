@@ -619,5 +619,377 @@
   "mp11": "drop",
   "mp12": "drop",
   "mp13": "drop"
+ },
+ "nsw-albury": {
+  "p2": {
+   "text": "Municipal general solid waste costs $250 per tonne.",
+   "customer": "not-stated"
+  },
+  "p16": {
+   "text": "Car, motorcycle and 4WD tyres cost $10.40 each."
+  },
+  "hh3": {
+   "text": "The shop is closed from Thursday 24 December 2026 and reopens on Sunday 27 December 2026."
+  },
+  "facility:albury-waste-management-centre": {
+   "name": "Albury Waste Management Centre",
+   "address": "565 Mudge Street, Hamilton Valley NSW 2641",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-waste-management-centre"
+  }
+ },
+ "nsw-ballina-lismore": {
+  "l33": {
+   "text": "Clean white polystyrene is free for households.",
+   "customer": "household",
+   "facilityIds": [
+    "lismore-rrc"
+   ]
+  },
+  "facility:ballina-salvage-shed": {
+   "name": "Ballina Salvage Shed (tip shop)",
+   "address": "169 Southern Cross Drive, Ballina NSW 2478"
+  }
+ },
+ "nsw-blue-mountains": {
+  "p9": {
+   "text": "Separated bricks, unreinforced concrete, roof tiles, earthenware pipes and similar demolition waste are $419 per tonne in the draft 2026-27 fee schedule.",
+   "facilityIds": []
+  },
+  "k2": {
+   "text": "An additional kerbside booked waste service is $121 for four cubic metres of bulky waste in the draft 2026-27 fee schedule.",
+   "unit": "per four cubic metres"
+  },
+  "k3": {
+   "text": "The council provides booked bulky waste collection and drop off services, under the draft Operational Plan 2026-27."
+  },
+  "facility:blaxland": {
+   "name": "Blaxland Resource Recovery and Waste Management Facility",
+   "address": "28-30 Attunga Road, Blaxland NSW 2774",
+   "type": "resource-recovery-centre"
+  }
+ },
+ "nsw-byron": {
+  "a9": {
+   "text": "The centre accepts garden waste. Mulch is not available to buy, because it is not being produced during major upgrade works at the site."
+  }
+ },
+ "nsw-hornsby-hills": {
+  "p15": {
+   "text": "Mixed waste up to 100 kg costs $60 for non-residents and trades."
+  },
+  "p42": {
+   "customer": "resident",
+   "text": "Televisions, computers and computer peripherals from residents and small businesses cost $486.36 per tonne at Ryde and Belrose, and a minimum charge applies."
+  },
+  "x8": {
+   "text": "Cleanaway accepts asbestos at Elizabeth Drive and Lucas Heights, with minimum charges. Dry waste loads must not contain asbestos."
+  },
+  "facility:asquith-recycling-centre": {
+   "name": "Asquith Recycling Centre (Renier Group)",
+   "address": "7-9 Brennan Close, Asquith NSW 2077"
+  }
+ },
+ "nsw-lake-macquarie": {
+  "a5": {
+   "text": "Drop-off vouchers cover dryers, washing machines, dishwashers, fridges, freezers and air conditioners."
+  },
+  "k6": {
+   "text": "Stack mattresses, e-waste, tied green waste and other bulky items in four separate piles, and select each waste type when booking.",
+   "sourceUrl": "https://www.lakemac.com.au/files/assets/public/v/1/for-residents/waste/bulky-waste/bulky-waste-terms-and-conditions-september-2026.pdf",
+   "quote": "green waste, and e-waste must be placed in four"
+  }
+ },
+ "nsw-orange-bathurst": {
+  "o10": {
+   "text": "Segregated waste (not mixed, taken to the designated drop off points) costs $148.60 per tonne in bogie trailers and trucks.",
+   "customer": "not-stated"
+  },
+  "o32": {
+   "text": "Non-residents pay double the listed charge for commercial mixed waste, segregated waste, virgin excavated material, commercial green waste, tyres, mattresses, dead animals, asbestos, contaminated waste, and waste charged by volume or textile weight."
+  },
+  "facility:the-junktion": {
+   "name": "The Junktion Reuse and Recovery Centre",
+   "address": "Off College Road, just before the Bathurst Waste Management Centre, Bathurst NSW",
+   "operator": "A local charity"
+  }
+ },
+ "nsw-shoalhaven": {
+  "a1": {
+   "text": "West Nowra and Ulladulla are the only depots that take asbestos. Book at least 24 hours before disposal."
+  },
+  "r2": {
+   "text": "Only loads in small vehicles under 4 tonnes are accepted.",
+   "facilityIds": [
+    "bendalong",
+    "berry",
+    "callala",
+    "kangaroo-valley",
+    "kioloa",
+    "lake-conjola",
+    "sussex-inlet"
+   ]
+  }
+ },
+ "nsw-tamworth": {
+  "f2": {
+   "text": "There is no charge at any site for batteries, mobile phones, fluorescent lights, gas bottles, paint, smoke detectors, fire extinguishers, chemicals under 20L and e-waste. Household chemicals are accepted only at Forest Road Landfill, in domestic quantities."
+  },
+  "v10": {
+   "text": "Where a rental property has a kerbside bin service, the vouchers are for the tenants, not the owner. Where a dwelling has no kerbside bin service, the vouchers go to the property owner, and tenants need to ask the owner for them."
+  },
+  "x7": {
+   "text": "Commercial customers need a waste disposal permit for all soil taken to Forest Road, including clean fill. Residents do not need a permit.",
+   "customer": "commercial"
+  }
+ },
+ "nsw-wagga-wagga": {
+  "p3": {
+   "text": "From 1 October 2026, mixed waste for landfill from other councils and major project waste streams outside the Wagga Wagga council area costs $285.00 per tonne.",
+   "customer": "not-stated"
+  }
+ },
+ "nsw-wollondilly": {
+  "n3": {
+   "text": "Wollondilly Shire Council refers residents and businesses to nearby facilities run by other operators. Each accepts different items and may charge a fee.",
+   "customer": "everyone"
+  },
+  "p20": {
+   "text": "General mixed waste without food or putrescible waste costs $604.02 per tonne including GST.",
+   "customer": "everyone"
+  },
+  "p21": {
+   "text": "Asbestos fibro sheeting costs $635.00 per tonne including GST.",
+   "customer": "everyone"
+  },
+  "p22": {
+   "text": "A surcharge of $120.27 each including GST applies to mattresses of any size or type.",
+   "customer": "everyone"
+  },
+  "n6": {
+   "text": "The minimum charge is one tonne for every transaction.",
+   "customer": "everyone"
+  },
+  "k7": {
+   "text": "A clean-up can be cancelled up to 48 business hours (Monday to Friday) before the booking date without losing the booking. Cancel a Monday booking by Friday."
+  },
+  "k8": {
+   "text": "An additional on-call bulky waste clean-up booking costs $210.00 in 2026-27.",
+   "amount": 210,
+   "unit": "per booking",
+   "feeYear": "2026-27",
+   "sourceUrl": "https://wollondilly.cdn.greenhousecreative.au/assets/Documents-NEW/Council/Corporate-Planning-and-Reporting/Fees-Charges/Updated-Fees_And_Charges_Report-2026_27.pdf"
+  },
+  "facility:bargo-waste-management-centre": {
+   "name": "Bargo Waste Management Centre",
+   "address": "Next door to 25 Government Road, Bargo NSW",
+   "status": "closed"
+  }
+ },
+ "nt-alice-springs": {
+  "r2": {
+   "text": "Grass clippings, leaf waste, cacti and leaf litter go into general waste. Keep palm fronds out of the green waste pile. Council instructions differ on whether palm fronds go in the palm bins or general waste."
+  }
+ },
+ "qld-bundaberg": {
+  "p7": {
+   "text": "A clean domestic load of green waste of 240 L or less costs $12.",
+   "facilityIds": [
+    "bundaberg",
+    "qunaba",
+    "childers",
+    "tirroan",
+    "woodgate",
+    "avondale",
+    "south-kolan",
+    "booyal",
+    "buxton"
+   ]
+  },
+  "f8": {
+   "text": "Household chemicals are free at the Bundaberg facility in containers of 5 L or less. Leaking or broken containers are refused until made safe."
+  },
+  "a4": {
+   "text": "Skip bins are accepted at Bundaberg and Qunaba. At Qunaba the limit is 3 cubic metres per load."
+  },
+  "x8": {
+   "text": "The Cedars Road landfill is not open to the public. It takes waste from household wheelie bins, and commercial general waste and regulated waste as approved loads only."
+  }
+ },
+ "qld-gladstone": {
+  "f8": {
+   "text": "Cardboard is free for households at all sites, up to one single box trailer load. Businesses get the same free limit, but not at Gladstone Transfer Station, which does not accept commercial waste except green waste.",
+   "customer": "household"
+  }
+ },
+ "qld-lockyer-scenic-rim": {
+  "m2": {
+   "text": "Fees must be paid before unloading at Scenic Rim waste facilities where the weighbridge is not used."
+  }
+ },
+ "qld-mackay": {
+  "p20": {
+   "text": "A tyre larger than a truck tyre, with a rim size up to 1 m diameter, costs $265 at the rural transfer stations."
+  },
+  "p21": {
+   "text": "An extra large tyre, with a rim size larger than 1 m diameter, costs $455 at the rural transfer stations."
+  }
+ },
+ "qld-rockhampton": {
+  "a2": {
+   "text": "Asbestos must be thoroughly wetted with water or sprayed with a sealant before wrapping. Sheets must be wrapped in heavy-duty plastic at least 0.2 mm thick, and each package must be labelled. Bundles must be no larger than 2400 mm by 900 mm and must be manageable for manual lifting."
+  }
+ },
+ "qld-toowoomba": {
+  "f7": {
+   "text": "Sorted household recyclables such as cardboard, glass, plastic, steel and aluminium cans are free, including loads over 400 kg.",
+   "facilityIds": [
+    "greater-toowoomba",
+    "kleinton",
+    "greenmount",
+    "oakey",
+    "pittsworth",
+    "crows-nest",
+    "goombungee",
+    "jondaryan",
+    "millmerran",
+    "ravensbourne"
+   ]
+  },
+  "hh2": {
+   "text": "Normal opening hours apply throughout the festive season, except on Christmas Day and Boxing Day, when waste facilities are closed."
+  }
+ },
+ "tas-burnie-devonport": {
+  "bp1": {
+   "customer": "household",
+   "text": "A domestic load of general or green waste under 100 kg is free."
+  },
+  "br3": {
+   "text": "A reasonable number of visits per vehicle applies each day. During a household clean-out, allow about an hour between trips."
+  },
+  "bpay": {
+   "text": "The site is cashless. Loads over 100 kg need a cashless payment method before entry."
+  },
+  "bk1": {
+   "text": "Burnie provides one standard three-bin fortnightly service to Inzone properties. For extra waste, residents can use the 100 kg free disposal at the waste centre or arrange a private service."
+  }
+ },
+ "tas-glenorchy-clarence": {
+  "p2": {
+   "text": "Glenorchy residents pay $189 per tonne for general waste brought by car or single axle trailer.",
+   "amount": 189,
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "GCC residents (cars & single axle trailers)"
+  },
+  "p3": {
+   "text": "People from outside the Glenorchy council area, and large vehicles including tandem trailers, pay $239 per tonne for domestic general waste.",
+   "amount": 239,
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "Non GCC residents and large vehicles"
+  },
+  "p4": {
+   "text": "Domestic green waste from Glenorchy residents by car or single axle trailer costs $167 per tonne.",
+   "amount": 167,
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "GCC residents (cars & single axle trailers)"
+  },
+  "p5": {
+   "text": "Green waste from commercial and large vehicles, including tandem trailers, costs $192 per tonne.",
+   "amount": 192,
+   "sourceUrl": "https://gcc.assets.ionatahosting.net/uploads/2026/10/433431_GCC-Waste-Services-Guide-26-27_PROOF_R3.pdf",
+   "quote": "Commercial and large vehicles"
+  },
+  "p18": {
+   "text": "When the weighbridge is not working, a boot load of up to 0.25 cubic metres is charged at $20 under the volume rates for vehicles of 3 tonne GVM or greater.",
+   "amount": 20
+  },
+  "f3": {
+   "text": "Batteries can be left at the free recycling drop-off area.",
+   "sourceUrl": "https://www.gcc.tas.gov.au/for-residents/waste-management/jackson-street-landfill-and-recycling-centre/",
+   "quote": "batteries",
+   "feeYear": "unknown"
+  },
+  "t1": {
+   "text": "Open for sales and drop-off from 10am to 4pm six days a week. Closed on Tuesdays.",
+   "sourceUrl": "https://theglenorchytipshop.com.au/GlenorchyShop/",
+   "quote": "OPEN FOR SALES & DROP OFF from 10am till 4pm 6 days a week. CLOSED TUESDAYS"
+  }
+ },
+ "tas-kingborough": {
+  "facility:barretta": {
+   "name": "Barretta Waste and Recycling Centre",
+   "address": "1922 Channel Highway, Barretta TAS"
+  },
+  "facility:barretta-reuse-shop": {
+   "name": "Barretta Re-Use Shop",
+   "address": "1922 Channel Highway, Barretta TAS (at Barretta Waste and Recycling Centre)"
+  }
+ },
+ "vic-ballarat": {
+  "a9": {
+   "item": "recalled coloured and decorative sand that may include asbestos",
+   "text": "For Golden Plains Shire, Cleanaway Smythesdale is one of the closest disposal facilities for recalled coloured and decorative sand products that may include asbestos. Call before you go."
+  }
+ },
+ "vic-greater-geelong": {
+  "facility:recycle-north-geelong": {
+   "name": "Recycle North Geelong",
+   "address": "116 Furner Avenue, North Geelong VIC 3215",
+   "operator": ""
+  }
+ },
+ "vic-whittlesea": {
+  "p17": {
+   "customer": "not-stated",
+   "text": "Construction and demolition waste costs $352 per tonne."
+  },
+  "k1": {
+   "text": "Households can book up to two hard rubbish collections each financial year, 1 July to 30 June."
+  },
+  "facility:ecodynamics-epping": {
+   "name": "ecoDynamics, Epping (timber waste recycling)",
+   "address": "480 Cooper Street, Epping VIC 3076"
+  }
+ },
+ "wa-albany": {
+  "f5": {
+   "text": "Excess household recycling can be dropped off free."
+  }
+ },
+ "wa-busselton": {
+  "p62": {
+   "text": "Commercial electronic waste costs $11.50 per item.",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ]
+  },
+  "f4": {
+   "text": "Flat cardboard and paper are free in household loads up to 20kg, and so are glass bottles and jars up to 20kg. Cans and plastic containers are also free. Shredded paper is not accepted for recycling.",
+   "load": "Cardboard and paper up to 20kg, glass bottles and jars up to 20kg"
+  }
+ },
+ "wa-greater-geraldton": {
+  "f2": {
+   "text": "Clean residential green waste is free.",
+   "amount": 0,
+   "unit": "per entry",
+   "feeYear": "2026-27",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Green Waste - Residential"
+  },
+  "f13": {
+   "text": "Mulch is free for residents.",
+   "amount": 0,
+   "feeYear": "2026-27",
+   "sourceUrl": "https://www.cgg.wa.gov.au/documents/1568/fees-and-charges-schedule-2026-27-infrastructure-services",
+   "quote": "Sale of Mulch - Residential"
+  },
+  "r1": {
+   "text": "Access to the Resource Recovery Station is free for City of Greater Geraldton residents all year, but some items have a disposal fee.",
+   "facilityIds": [
+    "meru-rrs"
+   ],
+   "feeYear": "unknown"
+  }
  }
 }

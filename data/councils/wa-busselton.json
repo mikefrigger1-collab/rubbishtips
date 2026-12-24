@@ -1,0 +1,2168 @@
+{
+ "key": "wa-busselton",
+ "name": "City of Busselton",
+ "state": "wa",
+ "slug": "busselton",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "busselton-transfer-station",
+   "existingSlug": "",
+   "name": "Busselton Waste Transfer & Recycling Centre",
+   "address": "39 Rendezvous Road, Vasse WA 6280",
+   "operator": "City of Busselton",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "provides easy and convenient disposal of material from cars or trailers on a user pays basis",
+   "checked": "2026-12-24",
+   "path": "/wa/busselton/busselton-transfer-station/"
+  },
+  {
+   "id": "dunsborough-waste-facility",
+   "existingSlug": "",
+   "name": "Dunsborough Waste Facility",
+   "address": "48 Western Cape Drive, Naturaliste WA 6281 (off Vidler Road)",
+   "operator": "City of Busselton",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/public-health-and-safety/dunsborough-waste-facility.aspx",
+   "quote": "The Dunsborough Waste Facility is located off Vidler Road at 48 Western Cape Drive, Naturaliste.",
+   "checked": "2026-12-24",
+   "path": "/wa/busselton/dunsborough-waste-facility/"
+  },
+  {
+   "id": "busselton-reuse-shop",
+   "existingSlug": "",
+   "name": "City of Busselton Reuse Shop",
+   "address": "39 Rendezvous Road, Vasse WA 6280 (at the Busselton Waste Transfer and Recycling Centre)",
+   "operator": "Workpower, on behalf of the City of Busselton",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/reuse-shop.aspx",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/reuse-shop.aspx",
+   "quote": "The City of Busselton Reuse Shop is OPEN for business!",
+   "checked": "2026-12-24",
+   "path": "/wa/busselton/busselton-reuse-shop/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste, sorted",
+   "customer": "resident",
+   "load": "Up to 240L Wheelie bin or load to 100kg (each)",
+   "amount": 3,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Sorted general waste costs $3 per wheelie bin up to 240L or load up to 100kg with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Up to 240L Wheelie bin or load to 100kg (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste, sorted",
+   "customer": "non-resident",
+   "load": "Up to 240L Wheelie bin or load to 100kg (each)",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Sorted general waste costs $10 per wheelie bin up to 240L or load up to 100kg without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Up to 240L Wheelie bin or load to 100kg (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste, sorted",
+   "customer": "resident",
+   "load": "Light vehicle no tray or trailer (inc: Sedan, Hatchback, 4WD, SUV)",
+   "amount": 5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car load of sorted general waste costs $5 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Light vehicle no tray or trailer (inc: Sedan, Hatchback, 4WD, SUV)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste, sorted",
+   "customer": "non-resident",
+   "load": "Light vehicle no tray or trailer (inc: Sedan, Hatchback, 4WD, SUV)",
+   "amount": 25,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car load of sorted general waste costs $25 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Light vehicle no tray or trailer (inc: Sedan, Hatchback, 4WD, SUV)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste, sorted",
+   "customer": "resident",
+   "load": "Utes or 6x4 trailer (up to 1m height) up to 200kg",
+   "amount": 10,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A ute or 6x4 trailer load of sorted general waste, up to 1m high and 200kg, costs $10 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Utes or 6x4 trailer (up to 1m height) up to 200kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste, sorted",
+   "customer": "non-resident",
+   "load": "Utes or 6x4 trailer (up to 1m height) up to 200kg",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A ute or 6x4 trailer load of sorted general waste, up to 1m high and 200kg, costs $40 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Utes or 6x4 trailer (up to 1m height) up to 200kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, sorted",
+   "customer": "resident",
+   "load": "Tandem axle trailer up to 8x5 (cage up to1m high) up to 300kg",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A tandem axle trailer up to 8x5 of sorted general waste, up to 300kg, costs $20 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer up to 8x5 (cage up to1m high) up to 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, sorted",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer up to 8x5 (cage up to1m high) up to 300kg",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A tandem axle trailer up to 8x5 of sorted general waste, up to 300kg, costs $80 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer up to 8x5 (cage up to1m high) up to 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, sorted",
+   "customer": "resident",
+   "load": "Tandem axle trailer above 8x5 (cage over1m high) up to 450kg",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A tandem axle trailer above 8x5 of sorted general waste, up to 450kg, costs $30 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer above 8x5 (cage over1m high) up to 450kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, sorted",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer above 8x5 (cage over1m high) up to 450kg",
+   "amount": 120,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A tandem axle trailer above 8x5 of sorted general waste, up to 450kg, costs $120 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer above 8x5 (cage over1m high) up to 450kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car-trailer",
+   "item": "unsorted mixed waste",
+   "customer": "resident",
+   "load": "Light vehicles or single axle 6x4 trailer up to 200kg",
+   "amount": 39,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "An unsorted mixed load in a light vehicle or 6x4 trailer up to 200kg costs $39 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Light vehicles or single axle 6x4 trailer up to 200kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car-trailer",
+   "item": "unsorted mixed waste",
+   "customer": "non-resident",
+   "load": "Light vehicles or single axle 6x4 trailer up to 200kg",
+   "amount": 75,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "An unsorted mixed load in a light vehicle or 6x4 trailer up to 200kg costs $75 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Light vehicles or single axle 6x4 trailer up to 200kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "unsorted mixed waste",
+   "customer": "resident",
+   "load": "Tandem axles trailer up to 8x5 (cage up to 1m high), up to 300kg",
+   "amount": 67,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "An unsorted mixed load in a tandem axle trailer up to 8x5 and 300kg costs $67 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axles trailer up to 8x5 (cage up to 1m high), up to 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "unsorted mixed waste",
+   "customer": "non-resident",
+   "load": "Tandem axles trailer up to 8x5 (cage up to 1m high), up to 300kg",
+   "amount": 105,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "An unsorted mixed load in a tandem axle trailer up to 8x5 and 300kg costs $105 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axles trailer up to 8x5 (cage up to 1m high), up to 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "unsorted mixed waste",
+   "customer": "resident",
+   "load": "Tandem axle trailer above 8x5 (cage over 1m high)",
+   "amount": 78,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "An unsorted mixed load in a tandem axle trailer above 8x5 costs $78 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Domestic Unsorted Mixed Waste (containing recyclable material, greens, metal, bricks)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "unsorted mixed waste",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer above 8x5 (cage over 1m high)",
+   "amount": 175,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "An unsorted mixed load in a tandem axle trailer above 8x5 costs $175 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Domestic Unsorted Mixed Waste (containing recyclable material, greens, metal, bricks)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car-trailer",
+   "item": "clean green waste",
+   "customer": "resident",
+   "load": "Light vehicle or single axle 6x4 trailer (up to 1m height) up to 300kg",
+   "amount": 10,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a light vehicle or 6x4 trailer up to 300kg costs $10 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Light vehicle or single axle 6x4 trailer (up to 1m height) up to 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car-trailer",
+   "item": "clean green waste",
+   "customer": "non-resident",
+   "load": "Light vehicle or single axle 6x4 trailer (up to 1m height) up to 300kg",
+   "amount": 27,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a light vehicle or 6x4 trailer up to 300kg costs $27 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Light vehicle or single axle 6x4 trailer (up to 1m height) up to 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "clean green waste",
+   "customer": "resident",
+   "load": "Tandem axle trailer up to 8x5 (with cage) up to 1m height to 700kg",
+   "amount": 17,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a tandem axle trailer up to 8x5 and 700kg costs $17 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer up to 8x5 (with cage) up to 1m height to 700kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "clean green waste",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer up to 8x5 (with cage) up to 1m height to 700kg",
+   "amount": 36,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a tandem axle trailer up to 8x5 and 700kg costs $36 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer up to 8x5 (with cage) up to 1m height to 700kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "clean green waste",
+   "customer": "resident",
+   "load": "Tandem axle trailer 8x5 and over, over 1m height",
+   "amount": 25,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a tandem axle trailer 8x5 and over, loaded above 1m, costs $25 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer 8x5 and over, over 1m height",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "clean green waste",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer 8x5 and over, over 1m height",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a tandem axle trailer 8x5 and over, loaded above 1m, costs $45 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer 8x5 and over, over 1m height",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "bag-or-bin",
+   "item": "grass clippings and sawdust",
+   "customer": "resident",
+   "load": "to 240L wheelie bin or light vehicle",
+   "amount": 3,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Grass clippings and sawdust in a wheelie bin up to 240L or a light vehicle cost $3 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "to 240L wheelie bin or light vehicle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "bag-or-bin",
+   "item": "grass clippings and sawdust",
+   "customer": "non-resident",
+   "load": "to 240L wheelie bin or light vehicle",
+   "amount": 10,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Grass clippings and sawdust in a wheelie bin up to 240L or a light vehicle cost $10 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "to 240L wheelie bin or light vehicle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "grass clippings and sawdust",
+   "customer": "resident",
+   "load": "single axle 6x4 trailer (up to 1m height) up to 200kg",
+   "amount": 5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Grass clippings and sawdust in a 6x4 trailer up to 200kg cost $5 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Grass clippings and sawdust - single axle 6x4 trailer (up to 1m height) up",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "grass clippings and sawdust",
+   "customer": "non-resident",
+   "load": "single axle 6x4 trailer (up to 1m height) up to 200kg",
+   "amount": 15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Grass clippings and sawdust in a 6x4 trailer up to 200kg cost $15 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Grass clippings and sawdust - single axle 6x4 trailer (up to 1m height) up",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "max 2 per load",
+   "amount": 14,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress costs $14 each, up to 2 per load, with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Mattress (each), max 2 per load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "non-resident",
+   "load": "each",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress costs $63 each without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Mattress (each), max 2 per load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress, more than 2 per load",
+   "customer": "resident",
+   "load": "over 2 items",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses over the limit of 2 per load cost $63 each.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Mattress (each), over 2 items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "sofa or sofa chair",
+   "customer": "resident",
+   "load": "max 4 per load",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A sofa or sofa chair costs $11 each, up to 4 per load, with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Sofa/Sofa chair (each) max 4 per load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "sofa or sofa chair",
+   "customer": "non-resident",
+   "load": "each",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A sofa or sofa chair costs $63 each without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Sofa/Sofa chair (each) max 4 per load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer",
+   "customer": "resident",
+   "load": "max 2 per load",
+   "amount": 0,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fridges and freezers are free, up to 2 per load, with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Fridge/Freezer (each), max 2 per load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer",
+   "customer": "non-resident",
+   "load": "each",
+   "amount": 26,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A fridge or freezer costs $26 each without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Fridge/Freezer (each), max 2 per load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer, more than 2 per load",
+   "customer": "resident",
+   "load": "over 2 items",
+   "amount": 26,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fridges and freezers over the limit of 2 per load cost $26 each.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Fridge/Freezer, (each) over 2 items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p35",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "bag-or-bin",
+   "item": "bricks and concrete",
+   "customer": "resident",
+   "load": "Up to 240L wheelie bin or load up to 100kg",
+   "amount": 3,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks and concrete cost $3 for a wheelie bin or load up to 100kg with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Up to 240L wheelie bin or load up to 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p36",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "bag-or-bin",
+   "item": "bricks and concrete",
+   "customer": "non-resident",
+   "load": "Up to 240L wheelie bin or load up to 100kg",
+   "amount": 15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks and concrete cost $15 for a wheelie bin or load up to 100kg without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Up to 240L wheelie bin or load up to 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p37",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car-trailer",
+   "item": "bricks and concrete",
+   "customer": "resident",
+   "load": "Light vehicle or 6x4 trailer up to 400kg",
+   "amount": 19,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks and concrete in a light vehicle or 6x4 trailer up to 400kg cost $19 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Light vehicle or 6x4 trailer up to 400kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p38",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car-trailer",
+   "item": "bricks and concrete",
+   "customer": "non-resident",
+   "load": "Light vehicle or 6x4 trailer up to 400kg",
+   "amount": 37,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks and concrete in a light vehicle or 6x4 trailer up to 400kg cost $37 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Light vehicle or 6x4 trailer up to 400kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p39",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "bricks and concrete",
+   "customer": "resident",
+   "load": "Tandem axle trailer up to 8x5 (cage up to 1m high) up to 750kg",
+   "amount": 37,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks and concrete in a tandem axle trailer up to 8x5 and 750kg cost $37 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer up to 8x5 (cage up to 1m high) up to 750kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p40",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "bricks and concrete",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer up to 8x5 (cage up to 1m high) up to 750kg",
+   "amount": 56,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks and concrete in a tandem axle trailer up to 8x5 and 750kg cost $56 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer up to 8x5 (cage up to 1m high) up to 750kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p41",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "bricks and concrete",
+   "customer": "resident",
+   "load": "Tandem axle trailer above 8x5 (cage over 1m high)",
+   "amount": 56,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks and concrete in a tandem axle trailer above 8x5 cost $56 with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer above 8x5 (cage over 1m high)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p42",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "bricks and concrete",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer above 8x5 (cage over 1m high)",
+   "amount": 108,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks and concrete in a tandem axle trailer above 8x5 cost $108 without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Tandem axle trailer above 8x5 (cage over 1m high)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p43",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, 4WD or light truck tyre without rim",
+   "customer": "everyone",
+   "load": "each (without rim)",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car, 4WD or light truck tyre without a rim costs $11.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Car/ 4WD / Light Truck tyres - each (without rim)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p44",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, 4WD or light truck tyre with rim",
+   "customer": "everyone",
+   "load": "each (with rim)",
+   "amount": 28,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car, 4WD or light truck tyre with the rim costs $28.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Car/ 4WD / Light Truck tyres - each (with rim)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p45",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre without rim",
+   "customer": "everyone",
+   "load": "each (without rim)",
+   "amount": 24,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre without a rim costs $24.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Truck tyres - each (without rim)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p46",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre with rim",
+   "customer": "everyone",
+   "load": "each (with rim)",
+   "amount": 73,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre with the rim costs $73.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Truck tyres - each (with rim)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p47",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "bicycle or motorcycle tyre",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 3,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A bicycle or motorcycle tyre costs $3.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Bicycle or motorcycle tyre (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p48",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos or special burial",
+   "customer": "not-stated",
+   "load": "Amount exceeding 100 kg",
+   "amount": 16.15,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Asbestos and other special burials cost $16.15 per 100kg over the weighbridge at Dunsborough.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Special Burial (e.g. Asbestos, Large Animal Carcasses)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p49",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "other",
+   "item": "asbestos or special burial, weighbridge unavailable",
+   "customer": "not-stated",
+   "load": "per cubic metre",
+   "amount": 176,
+   "unit": "per m3",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $176 per cubic metre at Dunsborough when the weighbridge is out of action.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Special burials (per m3) - prescribed items/ per cubic metre: Asbestos",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p50",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum weighbridge charge",
+   "customer": "commercial",
+   "load": "Up to 100kg",
+   "amount": 33.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum weighbridge charge at Dunsborough is $33.50 for up to 100kg of any material.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Minimum weighbridge charge for all material - Up to 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p51",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial and industrial waste, sorted",
+   "customer": "commercial",
+   "load": "Amount exceeding 100 kg",
+   "amount": 9.42,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Sorted, uncompacted commercial waste costs $9.42 per 100kg over the weighbridge.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Commercial and Industrial Waste (Amount exceeding 100 kg)- Price per",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p52",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial waste, unsorted mixed",
+   "customer": "commercial",
+   "load": "Amount exceeding 100 kg",
+   "amount": 16.15,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Unsorted mixed commercial waste costs $16.15 per 100kg over the weighbridge.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Unsorted, mixed Commercial and Industrial Waste (Amount exceeding",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p53",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "compacted general waste",
+   "customer": "commercial",
+   "load": "Amount exceeding 100 kg",
+   "amount": 10.56,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Compacted general waste costs $10.56 per 100kg over the weighbridge.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Compacted General waste (Amount exceeding 100 kg) - Price per 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p54",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "clean green waste",
+   "customer": "commercial",
+   "load": "Amount exceeding 100 kg",
+   "amount": 5.18,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Commercial clean green waste costs $5.18 per 100kg over the weighbridge.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Clean Green waste (Amount exceeding 100 kg)- Price per 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p55",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "bricks, concrete and rubble",
+   "customer": "commercial",
+   "load": "Amount exceeding 100 kg",
+   "amount": 4.14,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Commercial bricks, concrete and rubble cost $4.14 per 100kg over the weighbridge.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Bricks, Concrete and Rubble (Rocks <1m diameter) (Amount exceeding",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p56",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "fill unsuitable for cover, such as clay",
+   "customer": "commercial",
+   "load": "per 100kg",
+   "amount": 1.55,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Fill that is not suitable for daily cover, such as clay, costs $1.55 per 100kg.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Material that does not exceed the Class I guidelines unsuitable to be",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p57",
+   "kind": "free-item",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill suitable for daily cover",
+   "customer": "not-stated",
+   "load": "per 100kg",
+   "amount": 0,
+   "unit": "per 100 kg",
+   "feeYear": "2026-27",
+   "text": "Clean fill that meets the Class I guidelines and suits daily cover and construction is free at Dunsborough.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Clean Fill (Material that does not exceed the Class I guidelines, suitable",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p58",
+   "kind": "free-item",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "untreated milled timber",
+   "customer": "commercial",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Commercial timber is free at Dunsborough if it is milled, uncontaminated and untreated.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Timber (demolition or new). Must be milled, uncontaminated and",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p60",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car-trailer",
+   "item": "bricks and concrete, commercial light vehicle",
+   "customer": "commercial",
+   "load": "Light Vehicles or single axle 6x4 Trailer up to 1m high, up to 400kg",
+   "amount": 18,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The commercial fee sheet sets $18 for commercial bricks and concrete in a light vehicle or 6x4 trailer up to 400kg.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14039/waste-disposal-fees-and-charges-commercial",
+   "quote": "Light Vehicles or single axle 6x4 Trailer up to 1m high, up to 400kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p61",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "mulch for sale",
+   "customer": "non-resident",
+   "load": "self-load, limit 10m3",
+   "amount": 14.5,
+   "unit": "per m3",
+   "feeYear": "2026-27",
+   "text": "Self-loaded mulch costs $14.50 per cubic metre, limit 10 cubic metres, without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Sale of domestic mulch (self-load, limit 10m",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p62",
+   "kind": "price",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "commercial electronic waste",
+   "customer": "commercial",
+   "load": "per item",
+   "amount": 11.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Commercial electronic waste costs $11.50 per item.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Commercial electronic waste (per item)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p63",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste, sorted, extra volume",
+   "customer": "resident",
+   "load": "Additional cost per m3",
+   "amount": 10,
+   "unit": "per m3",
+   "feeYear": "2026-27",
+   "text": "Extra sorted general waste costs $10 per additional cubic metre with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Additional cost per m",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p64",
+   "kind": "price",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste, sorted, extra volume",
+   "customer": "non-resident",
+   "load": "Additional cost per m3",
+   "amount": 40,
+   "unit": "per m3",
+   "feeYear": "2026-27",
+   "text": "Extra sorted general waste costs $40 per additional cubic metre without proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Additional cost per m",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Scrap metal is free except in commercial quantities, including car and truck bodies, microwaves, roofing iron and star pickets.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "includes car and truck bodies, microwaves, roofing iron, star pickets",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "white goods",
+   "customer": "resident",
+   "load": "limit of 2",
+   "amount": 0,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "White goods are free for residents and ratepayers, limit of 2, with proof of residency.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "limit of 2, proof of residency/ratepayer required",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "electronic waste",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Electronic waste is free except in commercial quantities, including monitors, computers, televisions, printers and photocopiers.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "includes monitors, towers, televisions, keyboards, printers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard, paper, bottles, cans and containers",
+   "customer": "household",
+   "load": "Cardboard and paper up to 20kg, glass bottles and jars up to 20kg",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Flat cardboard and paper are free in household loads up to 20kg, and so are glass bottles and jars up to 20kg. Cans and plastic containers are also free. Shredded paper is not accepted for recycling.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Cardboard and Paper (Only domestic loads up to 20kg accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car batteries and household batteries are free except in commercial quantities, including phone, camera, power drill and smoke alarm batteries.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Household batteries (includes phone, camera, power drill, smoke alarm batteries)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle, damaged or expired",
+   "customer": "household",
+   "load": "Only domestic loads up to 9kg accepted",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Gas bottles are free in household loads up to 9kg.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Gas bottle (Only domestic loads up to 9kg accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "used motor oil",
+   "customer": "household",
+   "load": "containers up to 20L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Used motor oil is free in containers up to 20L. Containers must be labelled.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Used Oil including Oily Water (Only domestic loads up to 20L accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "Only domestic loads up to 20L accepted",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Paint is free in household loads up to 20L. Containers must be labelled.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Paint - (Only domestic loads up to 20L accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "household",
+   "load": "Only domestic loads up to 5L accepted",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household chemicals and vehicle fluids are free in household loads up to 5L. Containers must be labelled.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Household chemicals and other vehicle fluids - (Only domestic loads up",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fire extinguishers, boat flares, EPIRBs, fluorescent lights, aerosol cans and printer cartridges",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Fire extinguishers, boat flares, EPIRBs, fluorescent tubes, CFL globes, aerosol cans and listed printer cartridges are free except in commercial quantities.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "These items are FREE to recycle except in commercial quantities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "mulch",
+   "customer": "resident",
+   "load": "self-load, limit 10m3",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can load their own mulch for free, limit 10 cubic metres, with proof of being a ratepayer or resident.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14038/waste-disposal-fees-and-charges-domestic",
+   "quote": "Sale of domestic mulch (self-load, limit 10m",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste for WA Seniors Card holders",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Green waste is free at either facility for people who show a WA Seniors Card.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "For seniors who present a WA Seniors Card, the disposal of Green Waste at either facility is free.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f13",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "farm and veterinary chemical drums (drumMUSTER)",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cleaned agricultural and veterinary chemical drums are free through drumMUSTER. Triple rinse them, phone ahead and bring them on a Tuesday or Wednesday.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/sorting-your-waste.aspx",
+   "quote": "Drums must be triple rinsed and brought in on a Tuesday or Wednesday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f14",
+   "kind": "free-item",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cooking oil",
+   "customer": "household",
+   "load": "containers up to 20L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cooking oil in containers up to 20L is on the free list for both facilities.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Cooking oil (containers up to 20L)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f15",
+   "kind": "accepted",
+   "facilityIds": [
+    "busselton-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cooking oil",
+   "customer": "household",
+   "load": "containers up to 20L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cooking oil in containers up to 20L goes only to the Busselton Waste Transfer Station, according to the waste sorting guide.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/sorting-your-waste.aspx",
+   "quote": "Only at Busselton Waste Transfer Station, Rendezvous Rd Vasse.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Show proof of being a resident or ratepayer, such as a driver's licence, or a rates notice or utility bill with ID. Higher fees apply without proof.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "when visiting the Busselton or Dunsborough Waste Facilities (without proof, higher fees will apply)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Non-residents can use both the Busselton and Dunsborough facilities, and fees apply.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Non-residents are permitted to utilise both the Busselton and Dunsborough waste facilities (fees would apply).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "notice",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Commercial waste is accepted only at the Dunsborough Waste Facility.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Commercial waste is only accepted at the Dunsborough Waste Facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "notice",
+   "facilityIds": [
+    "busselton-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car-trailer",
+   "item": "commercial clean green waste",
+   "customer": "commercial",
+   "load": "Light Vehicles incl. Utilities or Single Axle 6 x 4 Trailers (loaded to approx. 1m in height) up to 200kg",
+   "amount": 15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The adopted fee schedule lists a $15 fee at Busselton for commercial or non-residential clean green waste in a light vehicle or 6x4 trailer up to 200kg.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "BUSSELTON non-residential or Commercial",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Households with kerbside rubbish and recycling get four tip passes a year. Households outside the collection zone get eight.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Households with kerbside rubbish and recycling are issued with four tip passes per year. Households outside the rubbish/recycling collection zone are issued with eight passes.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tip passes come with the yearly rates notice and are valid until 30 September the following year.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Tip passes are issued yearly with City of Busselton Rates notices and are valid until 30 September the following year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Bring the tip pass on paper from the rates notice. Barcodes on phones are not accepted, so print an emailed notice.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Tip barcodes are no longer acceptable on phones. Paper forms from the rates notice must be used.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "A tip pass covers eligible general waste or green waste. Sort the load first or a fee may apply.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Tip passes are interchangeable for eligible forms of general waste or green waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tip passes are for domestic properties only. Commercial waste contractors removing household waste cannot use them.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Tip passes are for domestic properties only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Owners of vacant land also get tip passes. Passes for new residents are mailed out case by case.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Owners of vacant land also receive tip passes. For new residents, passes are mailed out on a case-by-case basis.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both facilities open 7.30am to 3.30pm, Monday to Sunday.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "7.30am - 3.30pm: Monday to Sunday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both facilities close at 12 noon on the last Tuesday of every month.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Please note the facility closes at 12noon on the last Tuesday of every month",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both facilities close on Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Day and Good Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both facilities are closed on 25 December 2026 and 1 January 2027, and close at 12 noon on Tuesday 29 December 2026.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/publicnotices/waste-facilities-half-day-closure-tuesday-29-december-2026/11953",
+   "quote": "Please note the next half-day closure is at 12.00 noon on Tuesday 29 December 2026.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both facilities open 7.30am to 3.30pm on Boxing Day, Saturday 26 December 2026.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/Profiles/busselton/Assets/ClientData/Images/Public_Notice/2026/December/CoB_Holiday_Opening_Hours_202627.jpg",
+   "quote": "7.30am - 3.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both facilities open 7.30am to 3.30pm on Monday 28 December 2026, Thursday 31 December 2026 and Saturday 2 January 2027.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/Profiles/busselton/Assets/ClientData/Images/Public_Notice/2026/December/CoB_Holiday_Opening_Hours_202627.jpg",
+   "quote": "7.30am - 3.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos goes only to Dunsborough and by appointment. Phone at least 2 hours before drop off.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "Asbestos Containing Material is only accepted at the Dunsborough Waste Facility and by appointment only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Label asbestos CAUTION ASBESTOS in letters at least 50mm high, and double-line or double-bag it in heavy duty plastic at least 2mm thick.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "double-lined or double-bagged in heavy duty plastic at least 2mm thick",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "busselton-transfer-station"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Busselton facility does not take asbestos. Take it to Dunsborough.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+   "quote": "The only exceptions include asbestos and commercial waste which should be taken to the Dunsborough Waste Facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "medical waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Medical waste is not accepted.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "waste, fibreglass insulation and any other hazardous waste (Medical",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "accepted",
+   "facilityIds": [
+    "busselton-transfer-station",
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "vehicle bodies, trailers and boats",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Vehicle bodies, trailers and boats taken as scrap metal must have their wheels removed.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)",
+   "quote": "Scrap Metal (e.g. Vehicle bodies, Trailers, Boats - must have their wheels",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "busselton-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop opens Tuesday to Friday 9am to 3pm and Saturday 8am to 1pm. It is closed on Sunday and closes at 12 noon on the last Tuesday of every month.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/reuse-shop.aspx",
+   "quote": "Tuesday - Friday 9.00am - 3.00pm (please note: the last Tuesday of every month, the Reuse Shop will close at 12noon)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "payment",
+   "facilityIds": [
+    "busselton-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop takes cash and EFTPOS.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/reuse-shop.aspx",
+   "quote": "Cash and EFTPOS are available for you to purchase goods.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "busselton-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop takes lightly used furniture, musical instruments, gardening tools, sporting goods, kitchenware, art and toys for children over 3. Regular disposal fees still apply.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/reuse-shop.aspx",
+   "quote": "Lightly used household items suitable for reuse will be assessed and if in a suitable condition will be diverted from landfill to the reuse shop. Regular disposal fees still apply",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t4",
+   "kind": "refused",
+   "facilityIds": [
+    "busselton-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop cannot take mattresses, cots, prams, helmets, child car seats, toys for children under 3, blinds with cords, aquatic toys, or vehicle jacks and stands.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/reuse-shop.aspx",
+   "quote": "aquatic toys, blinds with cords, child car seats, child (under 3 yrs) play equipment/toys, cots, helmets, mattresses, prams, and vehicle jacks and stands",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t5",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "busselton-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "You can visit the Reuse Shop just to shop, with no disposal fee. Items cannot be held and there is no delivery.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/waste-and-recycling/reuse-shop.aspx",
+   "quote": "You will only need to pay a waste disposal fee if you are disposing of waste or items at the Busselton Waste Transfer and Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "dunsborough-waste-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill cell in use at Dunsborough, Cell 2, is expected to be full in 2027. The City plans to open a new cell on the same site so the facility can keep operating.",
+   "sourceUrl": "https://www.busselton.wa.gov.au/resident/public-health-and-safety/dunsborough-waste-facility.aspx",
+   "quote": "The plan is for Cell 2 to close and Cell 3 to open to enable existing operations to continue.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Commercial bricks and concrete prices at Dunsborough",
+   "details": "The commercial fee sheet lists $18 (light vehicle or 6x4 trailer), $55 (tandem trailer over 8x5) and $18 per additional m3. The adopted 2026-27 schedule lists $19, $56 and $19 for the same lines. Both give $37 for a tandem trailer up to 8x5.",
+   "urls": [
+    "https://www.busselton.wa.gov.au/documents/14039/waste-disposal-fees-and-charges-commercial",
+    "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)"
+   ]
+  },
+  {
+   "what": "Where cooking oil is accepted",
+   "details": "The waste facilities page lists cooking oil up to 20L as free at both sites. The sorting your waste page says only at the Busselton Waste Transfer Station.",
+   "urls": [
+    "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+    "https://www.busselton.wa.gov.au/resident/waste-and-recycling/sorting-your-waste.aspx"
+   ]
+  },
+  {
+   "what": "Commercial waste at Busselton",
+   "details": "The waste facilities page and the commercial fee sheet say commercial waste is accepted only at Dunsborough. The adopted schedule still lists non-residential general waste and commercial green waste, cardboard and e-waste fees under the Busselton Transfer Station.",
+   "urls": [
+    "https://www.busselton.wa.gov.au/resident/waste-and-recycling/waste-facilities-and-tip-passes.aspx",
+    "https://www.busselton.wa.gov.au/documents/14039/waste-disposal-fees-and-charges-commercial",
+    "https://www.busselton.wa.gov.au/documents/14153/202627-adopted-schedule-of-fees-and-charges-(as-amended-and-adopted-november-2026)"
+   ]
+  }
+ ],
+ "gaps": [
+  "Both open data leads match City facilities. The Dunsborough Waste Facility's official address is 48 Western Cape Drive, Naturaliste, off Vidler Road. The Busselton Transfer Station is officially the Busselton Waste Transfer & Recycling Centre.",
+  "Payment methods at the two waste facilities (cash, card or EFTPOS) were not found. Only the Reuse Shop states payment methods.",
+  "Anzac Day hours are not stated. The published closure list is Christmas Day, New Year's Day and Good Friday only.",
+  "Reuse Shop public holiday and Christmas hours were not found on the City or Workpower pages.",
+  "No kerbside bulky, hard waste or verge collection was found on the City pages opened, and no page says outright that there is none.",
+  "No plasterboard price or rule was found.",
+  "No separate price for household asbestos was found. The weighbridge rate of $16.15 per 100kg and the $176 per m3 rate appear in the commercial fee sheet and the schedule, and the $33.50 minimum weighbridge charge may apply.",
+  "No full list of refused items was found beyond asbestos and commercial waste at Busselton, and medical waste.",
+  "The commercial fee sheet PDF and the holiday hours notice are images with no text layer, so a script cannot find quotes for p60, hh3 and hh4. Both were read by eye.",
+  "In the domestic fee sheet PDF, some text extractors shift prices by a row. Prices were checked against the rendered page.",
+  "The A-Z Waste and Recycling Guide is dated September 2024 and was not used. The Recycling Information and Waste Disposal Charges brochure (documents/1140) is dated 1 July 2025 with older prices and was not used."
+ ]
+}

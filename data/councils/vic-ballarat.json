@@ -1,0 +1,353 @@
+{
+ "key": "vic-ballarat",
+ "name": "City of Ballarat",
+ "state": "vic",
+ "slug": "ballarat",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "ballarat-transfer-station",
+   "existingSlug": "",
+   "name": "Ballarat Transfer Station",
+   "address": "119 Gillies Street South, Ballarat",
+   "operator": "City of Ballarat",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.ballarat.vic.gov.au/transfer-station",
+   "sourceUrl": "https://www.centralgoldfields.vic.gov.au/Your-services/Services/Rubbish-and-recycling/Alternative-Waste-Disposal",
+   "quote": "City of Ballarat Transfer Station, 119 Gillies Street South, Ballarat",
+   "checked": "2026-12-24",
+   "path": "/vic/ballarat/ballarat-transfer-station/"
+  },
+  {
+   "id": "ballarat-regional-landfill",
+   "existingSlug": "",
+   "name": "Ballarat Regional Landfill (Cleanaway Smythesdale)",
+   "address": "1380 Glenelg Highway, Smythesdale VIC 3351",
+   "operator": "Ballarat City Council holds the EPA licence; Cleanaway lists the same address as its Smythesdale site",
+   "type": "landfill",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/smythesdale",
+   "sourceUrl": "https://www.cleanaway.com.au/location/smythesdale",
+   "quote": "Closed to public",
+   "checked": "2026-12-24",
+   "path": "/vic/ballarat/ballarat-regional-landfill/"
+  },
+  {
+   "id": "cleanaway-delacombe",
+   "existingSlug": "",
+   "name": "Cleanaway Delacombe Solid Waste Depot",
+   "address": "20 Douglas Street, Delacombe, VIC, 3350",
+   "operator": "Cleanaway",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/delacombe",
+   "sourceUrl": "https://www.cleanaway.com.au/location/delacombe",
+   "quote": "Closed to public",
+   "checked": "2026-12-24",
+   "path": "/vic/ballarat/cleanaway-delacombe/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ballarat Transfer Station is open Monday to Friday 8am to 4pm and weekends 10am to 4pm.",
+   "sourceUrl": "https://www.centralgoldfields.vic.gov.au/Your-services/Services/Rubbish-and-recycling/Alternative-Waste-Disposal",
+   "quote": "Open Monday to Friday 8am to 4pm and weekends 10am to 4pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Non-residents pay higher fees than City of Ballarat residents.",
+   "sourceUrl": "https://www.goldenplains.vic.gov.au/property-planning/waste-management-and-septic-systems/residential-kerbside-collection",
+   "quote": "The City of Ballarat charges higher fees for non-residents.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ballarat Transfer Station is a permanent drop-off site for the Detox Your Home household chemical program.",
+   "sourceUrl": "https://www.hepburn.vic.gov.au/Residents/Waste/Transfer-stations",
+   "quote": "permanent drop-off site for the Detox Your Home program",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ballarat Transfer Station accepts paint, but a cost may apply. Moorabool residents are advised to call ahead to check they are allowed to drop it off.",
+   "sourceUrl": "https://www.moorabool.vic.gov.au/Waste-and-environment/Transfer-stations",
+   "quote": "Ballarat and Melton Councils accept paint at their transfer stations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ballarat Transfer Station generally accepts motor oil and e-waste.",
+   "sourceUrl": "https://www.goldenplains.vic.gov.au/property-planning/waste-management-and-septic-systems/resource-recovery-centre",
+   "quote": "Motor oils and e-waste are generally accepted at the following sites:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ballarat Transfer Station accepts all e-waste, including mobile phones and batteries.",
+   "sourceUrl": "https://www.goldenplains.vic.gov.au/property-planning/waste-management-and-septic-systems/e-waste",
+   "quote": "All e-waste including mobile phones and batteries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries, fluorescent tubes and gas cylinders",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ballarat Transfer Station is a permanent collection point for paint, motor oil, fluorescent tubes, batteries and gas cylinders.",
+   "sourceUrl": "https://www.centralgoldfields.vic.gov.au/Your-services/Services/Rubbish-and-recycling/Alternative-Waste-Disposal",
+   "quote": "A permanent collection point for paint, motor oil, fluorescent tubes, batteries and gas",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "solar panels",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ballarat Transfer Station accepts solar panels for a cost.",
+   "sourceUrl": "https://www.hepburn.vic.gov.au/Residents/Waste/Transfer-stations",
+   "quote": "Ballarat Transfer Station and Macedon Ranges transfer stations are locations nearby and accept panels for a cost.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "hard waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Golden Plains Shire residents can take hard waste to Ballarat Transfer Station for a fee.",
+   "sourceUrl": "https://www.goldenplains.vic.gov.au/property-planning/waste-management-and-septic-systems/residential-kerbside-collection",
+   "quote": "You can take your hard waste to any of the following waste transfer stations for a fee:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "ballarat-transfer-station"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "pharmaceuticals, cosmetics, nail polish remover and business chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ballarat Transfer Station does not accept pharmaceuticals, cosmetics, nail polish remover, or chemicals used by businesses for industrial and commercial purposes.",
+   "sourceUrl": "https://www.hepburn.vic.gov.au/Residents/Waste/Transfer-stations",
+   "quote": "does not accept pharmaceuticals, cosmetics and nail polish remover, or chemicals used by businesses for industrial and commercial purposes.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "ballarat-regional-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Smythesdale landfill is closed to the public.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/smythesdale",
+   "quote": "Closed to public",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a8",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballarat-regional-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ballarat Regional Landfill is on the EPA Victoria list of landfills authorised to accept asbestos. Listed sites may not accept it at all times, so contact the site before visiting.",
+   "sourceUrl": "https://www.epa.vic.gov.au/dispose-asbestos-waste",
+   "quote": "Ballarat Regional Landfill, 1380 Glenelg Hwy Smythesdale VIC 3351",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a9",
+   "kind": "accepted",
+   "facilityIds": [
+    "ballarat-regional-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "recalled coloured and decorative sand that may include asbestos",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "For Golden Plains Shire, Cleanaway Smythesdale is one of the closest disposal facilities for recalled coloured and decorative sand products that may include asbestos. Call before you go.",
+   "sourceUrl": "https://www.goldenplains.vic.gov.au/property-planning/building/asbestos",
+   "quote": "Cleanaway Smythesdale (call prior to attending)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-delacombe"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Cleanaway Delacombe depot is closed to the public.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/delacombe",
+   "quote": "Closed to public",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Public access to the Smythesdale landfill for asbestos",
+   "details": "Cleanaway marks the site closed to the public with no business hours. Golden Plains Shire lists it as a closest asbestos disposal facility, call before attending, and EPA Victoria lists it as authorised to accept asbestos. No opened source explains whether householders can deliver asbestos by arrangement.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/smythesdale",
+    "https://www.goldenplains.vic.gov.au/property-planning/building/asbestos",
+    "https://www.epa.vic.gov.au/dispose-asbestos-waste"
+   ]
+  },
+  {
+   "what": "Who runs the Smythesdale landfill",
+   "details": "EPA Victoria names Ballarat City Council as the permission owner of Ballarat Regional Landfill at 1380 Glenelg Hwy. Cleanaway lists the same address as Cleanaway Smythesdale. The operating arrangement is not stated on either page.",
+   "urls": [
+    "https://www.epa.vic.gov.au/dispose-asbestos-waste",
+    "https://www.cleanaway.com.au/location/smythesdale"
+   ]
+  }
+ ],
+ "gaps": [
+  "No gate prices recorded. www.ballarat.vic.gov.au returned HTTP 403 to both curl and the web fetch tool, so no City of Ballarat page was opened. Every fact comes from a neighbouring council, EPA Victoria or Cleanaway.",
+  "Unverified lead from a search summary only, do not publish: the council fee page is said to show prices updated 1 July 2026, with a car boot of general waste at $27 for residents and $38 for non-residents, and proof of residency needed for the resident rate. A person should open the fee page to confirm.",
+  "2026-27 fees and charges schedule PDF not found.",
+  "Not found: prices for green waste, mattress, tyres, fridge, concrete, soil, asbestos, minimum charge and commercial per-tonne rates.",
+  "Free item list not confirmed from an opened page.",
+  "Public holiday hours not confirmed. Search summaries disagree on whether Australia Day is a closure, so the council page must be checked by a person.",
+  "Not confirmed: resident proof rules, vouchers or free green waste weeks, payment methods, tip shop or resale shed hours, kerbside bulky collection rules.",
+  "Weekly hours for Ballarat Transfer Station come from an undated Central Goldfields Shire page, not from City of Ballarat. Confirm against the council page before publishing.",
+  "The neighbouring council pages for accepted items are mostly undated, so their fee year is unknown.",
+  "Address suburb: opened pages say 119 Gillies Street South, Ballarat. The open data lead and search summaries say Alfredton, which was not confirmed on an opened page.",
+  "The Smythesdale landfill has a Smythesdale address. A search summary of a federal asbestos directory placed it in Golden Plains Shire, but that directory could not be opened.",
+  "Whether the council runs any other tip could not be checked on its own site.",
+  "www.sustainability.vic.gov.au could not be reached because its name did not resolve, so Detox Your Home details were not checked at the source."
+ ]
+}

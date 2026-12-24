@@ -24,7 +24,8 @@
    "n1",
    "f7",
    "k5",
-   "t1"
+   "t1",
+   "p28"
   ],
   "text": {}
  },
@@ -887,7 +888,8 @@
   "intro": "Mandurah ratepayers get four waste vouchers a year, two for green waste and two for general waste, and they expire on 31 August. Renters need to ask their property manager or owner for them. Without a voucher, a sedan boot costs $22 for general waste or $14 for clean green waste. A general waste voucher can also cover one mattress or up to 4 passenger tyres.",
   "drop": [
    "m2",
-   "x1"
+   "x1",
+   "n1"
   ],
   "text": {
    "p25": "Commercial trucks with general waste from the metropolitan area pay $236.00 per tonne plus the state waste levy of $90.00 per tonne.",
@@ -898,8 +900,7 @@
    "h5": "Apart from Christmas Day, regular hours apply over the 2026-27 Christmas and New Year period. That is 7am to 4pm Monday to Friday, and 8am to 5pm on weekends and public holidays.",
    "r1": "Free drop-off is for residential customers only, in a car, ute, van or trailer. The exception is scrap metal, which is also free for commercial businesses.",
    "a2": "Solar panels are accepted.",
-   "m1": "Payment is required in full on entry. Cash is accepted.",
-   "n1": "An extra fee of $50 plus GST per approved non-conforming commercial load was proposed to apply from 1 October 2026. It is non-refundable."
+   "m1": "Payment is required in full on entry. Cash is accepted."
   }
  },
  "wa-mindarie": {
@@ -1069,6 +1070,778 @@
  },
  "tas-tasman": {
   "intro": "Tasman Council runs the Nubeena Waste Transfer Station on Tip Road, open Tuesday, Wednesday, Saturday and Sunday. Household waste costs $7 a bag or $23 per cubic metre, and household green waste is $10 per cubic metre. Household recyclables, oil and batteries are free. Sunday hours are 12pm to 4pm, while the other days are 9am to 1pm.",
+  "drop": [],
+  "text": {}
+ },
+ "nsw-albury": {
+  "intro": "Homeowners and renters in Albury can get four waste and recycling vouchers every 12 months to use at the Hamilton Valley centre. Vouchers do not cover tyres or asbestos, but the first two tyres are free for residents. General waste charged by weight costs $250 per tonne, so take out cardboard, steel and e-waste first. Residents can drop those off for free.",
+  "drop": [
+   "p20",
+   "f4"
+  ],
+  "text": {
+   "f1": "Residents can drop off cardboard, polystyrene, commingled recycling, reusable furniture, clothing and steel for free.",
+   "h3": "Open Monday to Friday, 7am to 4pm. Other times are by appointment only.",
+   "hh2": "Closed on Good Friday and public holidays.",
+   "t1": "Open Monday to Friday, 9.30am to 3.30pm.",
+   "t2": "Open Saturday and Sunday, 10am to 3pm."
+  }
+ },
+ "nsw-ballina-lismore": {
+  "intro": "Ballina charges by weight, with household mixed waste at $34.60 per 100 kg, while sorted scrap metal is free. Lismore households can apply for two $82 waste vouchers per financial year, one for each half. Each lasts 30 days at most and works at East Lismore or Nimbin. Nimbin prices general waste by load size, from $11 for a small tub to $55 for a car load.",
+  "drop": [
+   "b19",
+   "b20",
+   "b21",
+   "b35",
+   "l2",
+   "l3b",
+   "l17"
+  ],
+  "text": {
+   "b8": "Soil costs $45.90 per 100 kg, unless it is uncontaminated soil that is booked ahead with testing results, which is priced on application. Loads over 5 tonnes need approval first.",
+   "b33": "Chemicals and hazardous waste, needles and sharps, and fuel are not accepted.",
+   "b34": "Open every day, 8am to 4pm, except public holidays.",
+   "b36": "Closes at 3pm on Thursday 24 December 2026.",
+   "b37": "Closed on 25, 26 and 28 December 2026 and 1 January 2027. Normal hours apply on all other days of the Christmas period.",
+   "l1": "Unsorted household waste costs $410 per tonne, including the EPA waste levy. A minimum charge applies.",
+   "l3": "Self-sort household waste that is at least 50% recoverable and recyclable costs $300 per tonne. A minimum charge applies.",
+   "l16": "Commercial whitegoods with gas and no certificate cost $116 each.",
+   "l19": "Asbestos from inside the shire costs $616 per tonne. A minimum charge applies.",
+   "l20": "Asbestos from outside the shire costs $653.50 per tonne. A minimum charge applies.",
+   "l39": "Open Monday to Friday, 7:30am to 3:30pm.",
+   "l40": "Open Saturday and Sunday, 9am to 4pm.",
+   "l41": "Closed on public holidays.",
+   "l42": "Closed from 12pm on 24 December to 28 December 2026 inclusive. Reopens at 7.30am on 29 December.",
+   "l43": "Closed on New Year's Day and Australia Day.",
+   "l44": "The shop is temporarily closed for upgrades and is due to reopen in early 2027.",
+   "n15": "Open Tuesday, Thursday and Saturday, 8am to 3pm. Closed on all other days.",
+   "n16": "Closes at 12pm on 24 December 2026 and reopens on 29 December from 8am to 3pm."
+  }
+ },
+ "nsw-blue-mountains": {
+  "intro": "Blaxland opens seven days, while Katoomba is shut on Sundays and public holidays and has short Saturday hours.",
+  "drop": [
+   "n1",
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7",
+   "p9",
+   "p10",
+   "p11",
+   "p12",
+   "p13",
+   "p14",
+   "p15",
+   "p16",
+   "p19",
+   "p8",
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "pay1",
+   "k1",
+   "k2",
+   "k3"
+  ],
+  "text": {
+   "h2": "Katoomba is open Monday to Friday, 8am to 4pm.",
+   "h3": "Katoomba is open Saturday, 10am to 2pm.",
+   "h4": "Katoomba is closed on Sundays.",
+   "hh1": "Katoomba is closed on public holidays.",
+   "a1": "Katoomba and Blaxland are both in the embedded battery trial, which collects products with built-in batteries such as electric toothbrushes, vapes and power banks."
+  }
+ },
+ "nsw-byron": {
+  "intro": "The Myocum tip opens for just three hours a day on Saturday and Sunday, 8.30am to 11.30am, and closes on public holidays. Byron residents can drop off paint, batteries, gas bottles and oils free, up to 20 litres or 20 kilos of each material per visit. Good second hand items can go to the Re-Market on the same site for free if staff judge the quality is good enough.",
+  "drop": [],
+  "text": {}
+ },
+ "nsw-campbelltown-camden": {
+  "intro": "Campbelltown households get four bulky waste entitlements each calendar year, and a double pickup of 4 cubic metres uses two. Book metal separately from general waste. Residents can take e-waste, paint and clean cardboard free to the Hepher Road recycling centre, but not white goods. The pickup rules and fee shown are for Campbelltown, not Camden.",
+  "drop": [
+   "h7"
+  ],
+  "text": {
+   "c5": "Chemicals are not accepted. Take them to a Household Chemical CleanOut event.",
+   "c6": "White goods, CDs and DVDs are not accepted.",
+   "h3": "Open Monday to Saturday, 7am to 4pm. Closed on Sunday.",
+   "h4": "Closed on public holidays.",
+   "h5": "Open 7am to 1pm on Christmas Eve, 24 December 2026.",
+   "h6": "Closed on Christmas Day, Boxing Day, Monday 28 December and New Year's Day.",
+   "k7": "The Campbelltown kerbside clean-up fee for 2026-27 is $100.00 each."
+  },
+  "name": "Campbelltown City Council"
+ },
+ "nsw-central-coast": {
+  "intro": "Buttonderry and Woy Woy are the two tips to use, as Kincumber has closed. Before you pay at the gate, check your 6 bulk kerbside collections a year, each up to 2 cubic metres. They belong to the property and reset on 1 February, so a new tenant only gets what is left.",
+  "drop": [
+   "hh1",
+   "d1",
+   "d2",
+   "d3",
+   "d4",
+   "d5",
+   "d6",
+   "d7",
+   "d8",
+   "d9",
+   "d10",
+   "d11"
+  ],
+  "text": {
+   "hh2": "Open 8am to 4pm on public holidays. Closed on Christmas Day, New Year's Day and Good Friday.",
+   "n1": "The Kincumber waste transfer station is closed. Residents can use the Woy Woy and Buttonderry facilities or the bulk kerbside collection service instead."
+  }
+ },
+ "nsw-coffs-harbour": {
+  "intro": "Eligible homes can request two free bulky waste vouchers a year, each for up to 200 kg, but only for Englands Road. They come by post, so allow at least two weeks. Without one, sorted mixed waste of 40 kg or less is $21 there. The three transfer stations open weekends only and charge from $27 for mixed waste. Englands Road is not taking asbestos until mid February 2027.",
+  "drop": [
+   "n1",
+   "f13"
+  ],
+  "text": {
+   "n2": "Englands Road is not taking asbestos until mid February 2027. Confirm the restart date before you go.",
+   "a1": "When asbestos is being accepted, it is taken only at Englands Road by prior arrangement, on Thursday and Friday from 1pm to 3pm, and not on public holidays.",
+   "p16": "Wrapped asbestos of 40 kg or less costs $26 per load at Englands Road, but the site is not taking asbestos until mid February 2027.",
+   "p17": "Wrapped asbestos of 60 kg or more costs $440 per tonne at Englands Road, but the site is not taking asbestos until mid February 2027.",
+   "p32": "Clean organics up to 50 kg cost $20 per load at Coramba and Woolgoolga, in a small vehicle up to a double-axle trailer.",
+   "p33": "Clean organics of 50 to 150 kg cost $40 per load at Coramba and Woolgoolga, in a small vehicle up to a double-axle trailer.",
+   "p34": "Clean organics of 150 to 300 kg cost $80 per load at Coramba and Woolgoolga, in a small vehicle up to a double-axle trailer.",
+   "p35": "Clean organics of 300 to 500 kg cost $120 per load at Coramba and Woolgoolga, in a small vehicle up to a double-axle trailer. 500 kg is the maximum allowed.",
+   "p31": "Sorted mixed waste of 300 to 500 kg costs $162 per load at the transfer stations, in a small vehicle up to a double-axle trailer. 500 kg is the maximum allowed.",
+   "h1": "Open Monday to Friday, 7:30am to 5pm.",
+   "h2": "Open weekends and public holidays, 8am to 4pm. Check with the council for public holiday changes.",
+   "h3": "Open Monday to Friday 7:30am to 5pm, and weekends and public holidays 8am to 4pm.",
+   "h4": "Open Saturday and Sunday only, 8am to 4pm.",
+   "h5": "Open Saturday and Sunday, 8am to 4pm.",
+   "h6": "Open Saturday and Sunday only, 8am to 4pm.",
+   "hh1": "Closed on Christmas Day, 25 December 2026.",
+   "hh2": "Open 8am to 4pm on 26, 27 and 28 December 2026 and on 1, 2 and 3 January 2027.",
+   "hh3": "Open 7:30am to 5pm on 24, 29, 30 and 31 December 2026.",
+   "hh4": "Closed on 24 and 25 December 2026 and from 28 December 2026 to 1 January 2027.",
+   "hh5": "Open 8am to 4pm on 26 and 27 December 2026 and on 2 and 3 January 2027.",
+   "hh6": "Open 8am to 4pm on Australia Day, Tuesday 26 January 2027.",
+   "hh7": "Closed on Australia Day, Tuesday 26 January 2027.",
+   "m1": "Pay by cash or green waste voucher. Bulky goods vouchers are not accepted.",
+   "m2": "Cash only. Bulky goods vouchers are not accepted.",
+   "m3": "Pay by cash, EFTPOS or green waste voucher. Bulky goods vouchers are not accepted.",
+   "v1": "Eligible households can ask for up to two free bulky waste tipping vouchers each year, counted from March to February. Each covers up to 200 kg and works only at Englands Road."
+  }
+ },
+ "nsw-hornsby-hills": {
+  "intro": "Kimbriki at Ingleside charges Hornsby and Hills residents its non-resident price: $60 for up to 100 kg of mixed waste. Cleanaway's minimum for dry general waste is $128.62 at Belrose and $129.86 at Ryde or Artarmon. Kimbriki does not take cash. It does take wrapped bonded asbestos in packages of 20 kg at most.",
+  "drop": [],
+  "text": {
+   "p35": "Pre-sorted garden organics cost $370.21 per tonne at Ryde."
+  }
+ },
+ "nsw-lake-macquarie": {
+  "intro": "Households that pay the Domestic Waste Management Charge get two bulky waste services every 12 months. Take them as kerbside pickups, tip vouchers or one of each. A voucher covers up to 250 kg at Awaba, and renters can book too. Without one, mixed waste costs at least $25. Drop free recycling at the Community Recycling Centre before you cross the weighbridge.",
+  "drop": [
+   "p15",
+   "p19",
+   "f12",
+   "k7",
+   "k8"
+  ],
+  "text": {
+   "a2": "Plasterboard (Gyprock) is accepted as building material and fees apply.",
+   "r3": "Asbestos is accepted only from within the Lake Macquarie local government area."
+  }
+ },
+ "nsw-liverpool": {
+  "intro": "The Rose Street centre in Liverpool is for problem waste, not a general tip. Householders can drop off paint, oils, batteries and gas bottles free, Monday to Saturday, but it turns away general rubbish, white goods, building materials and green waste. Do not head for the Kemps Creek landfill instead: it is closed to the public and takes tipper vehicles only.",
+  "drop": [],
+  "text": {
+   "h1": "Open Monday to Saturday, 7am to 3pm.",
+   "h2": "Closed on Sundays.",
+   "hh1": "Closed on public holidays.",
+   "f1": "NSW householders can drop off common household problem waste all year, free of charge.",
+   "a7": "This centre is an embedded battery trial site. The program collects products with built-in batteries such as electric toothbrushes, vapes and power banks.",
+   "a8": "Household quantities only. As a guide, the limit is a 20 litre or 20 kilogram container for each waste type.",
+   "r1": "Household chemicals and cleaners, poisons, solvents and motor fuels are not accepted. Take them to an EPA Chemical CleanOut event instead.",
+   "r2": "White goods such as fridges, washing machines and air conditioners are not accepted.",
+   "r3": "Building and renovation materials such as bricks, tiles and gyprock are not accepted.",
+   "r4": "General household rubbish, cardboard, plastics and green waste are not accepted.",
+   "r5": "Medical waste is not accepted.",
+   "r6": "Marine flares and distress beacons are not accepted.",
+   "rr1": "You do not have to be a local resident to use this centre.",
+   "rr2": "Businesses cannot use this centre.",
+   "kn1": "The Cleanaway Kemps Creek site is closed to the public.",
+   "kh1": "Business hours are Monday to Friday 6am to 5pm and Saturday 7am to 2pm. Closed Sunday."
+  }
+ },
+ "nsw-maitland": {
+  "intro": "Check the wind before you load up for the East Maitland tip. Above 27 km/h, consider delaying a trip with mixed waste or metals, as stronger wind can cause delays or close the site. Residents can drop off e-waste free, but only if nothing else is in the load. Opening hours end at 3.45pm, and everyone must be off site by 4pm.",
+  "drop": [
+   "h2"
+  ],
+  "text": {
+   "a5": "This site is listed as accepting household asbestos from the public. Phone first to confirm it will be accepted and whether a booking is needed.",
+   "f2": "NSW householders can drop off problem waste free at the Community Recycling Centre on this site all year.",
+   "a6": "The Community Recycling Centre at this site takes paint, motor oils, other oils, gas bottles, car batteries, household batteries, fire extinguishers, smoke detectors, fluoro globes and tubes, and aerosols.",
+   "r1": "The Community Recycling Centre takes household quantities only. As a guide, the limit is a container of 20 litres or 20 kilograms for each waste type.",
+   "r2": "You do not have to be a Maitland local to use the Community Recycling Centre. It is open to all NSW residents."
+  }
+ },
+ "nsw-orange-bathurst": {
+  "intro": "Bathurst ratepayers get four mixed waste and four green waste vouchers with each annual rates notice. Without one, mixed waste costs $260 per tonne at the Bathurst tip, which refuses waste from outside the Bathurst Regional Council area unless approved beforehand. In Orange, white goods, scrap steel and bulky waste are collected from the kerb once a year.",
+  "drop": [
+   "b29",
+   "b30"
+  ],
+  "text": {
+   "b34": "Open Monday to Friday 7:30am to 4:30pm, and Saturday and Sunday 8:30am to 3pm. Last entry is 15 minutes before closing.",
+   "b35": "Arrive before 4:15pm on weekdays or 2:45pm on weekends to get in.",
+   "b45": "Eligible empty farm chemical drums are free to drop off through Drum Muster on the last Thursday of every month, 9am to 12pm. Bookings are essential."
+  }
+ },
+ "nsw-port-macquarie-hastings": {
+  "intro": "Residents who pay rates for a full domestic waste service get two free waste vouchers a year. Each covers one car, ute or small trailer load, or one mattress. Without one, a car load of household general waste is $16 at Wauchope, Kew or Comboyne, while Port Macquarie charges by weight with a $10 minimum. Comboyne opens Sundays only and takes only cash.",
+  "drop": [
+   "p11",
+   "p12"
+  ],
+  "text": {
+   "h1": "Open daily, 8am to 4pm. Arrive at least 10 minutes before closing.",
+   "h2": "Open Sunday only, 10am to 4pm.",
+   "h3": "Open Monday to Friday 7am to 4pm and Saturday 8am to 4pm. Closed Sunday. Arrive at least 10 minutes before closing.",
+   "hh1": "Closed on Christmas Day.",
+   "hh2": "Closed on Good Friday and Christmas Day.",
+   "hh3": "Closed on Good Friday and Christmas Day.",
+   "hh4": "Closed on Christmas Day.",
+   "p28": "Certified and approved VENM or ENM clay is free at Cairncross.",
+   "p32": "Paint in amounts over 100 litres or 100 kg costs $2.00 per litre, with a $5 minimum charge.",
+   "r1": "At Wauchope, Kew and Comboyne, attendants set the charge for household loads by the size of the load at entry.",
+   "m1": "Pay by cash, card or cheque. Credit card or EFTPOS is preferred.",
+   "m2": "Cash only."
+  }
+ },
+ "nsw-shoalhaven": {
+  "intro": "Eligible Shoalhaven ratepayers get two household waste and two garden waste vouchers each July. Each covers up to 300 kg at West Nowra, Huskisson or Ulladulla, or 1 cubic metre at the seven smaller depots. Without one, the three weighbridge depots have a $10 minimum for most waste, while a car load of mixed waste is $30 at the smaller depots. No depot takes cash.",
+  "drop": [
+   "p23",
+   "p24",
+   "p29"
+  ],
+  "text": {
+   "p21": "A ute or van load of mixed waste costs $113 at the depots without a weighbridge.",
+   "p22": "A level single axle trailer load of mixed waste costs $113 at the depots without a weighbridge. Ask about the price first if your trailer is heaped or full.",
+   "p25": "A level double axle trailer load of domestic or commercial waste, in an 8 by 5 foot trailer, costs $169.50.",
+   "p26": "A full double axle trailer load of domestic or commercial waste, in an 8 by 5 foot trailer, costs $226.",
+   "r1": "The Sussex Inlet depot is unable to accept green waste."
+  }
+ },
+ "nsw-tamworth": {
+  "intro": "Each residential property can get four digital waste vouchers a financial year. One voucher covers up to 2 cubic metres of non-recyclable bulky household waste or a standard box trailer. Without a voucher, a car or ute load up to 1 cubic metre costs $20 at rural sites, or $10 if half is sorted recyclables. Forest Road charges by weight: unsorted waste costs $300 per tonne, general mixed waste $173.",
+  "drop": [
+   "h12",
+   "x10"
+  ],
+  "text": {
+   "v5": "One voucher covers one mattress of any size, and extra mattresses are charged. Each voucher can be used for only one of these limits: the mattress, the tyres, the solar panels or the fridge.",
+   "h1": "Open every day, 8:00am to 4:30pm.",
+   "h2": "Mulch loading runs Monday to Sunday, 9:00am to 12:00pm and 2:00pm to 4:00pm.",
+   "hh6": "Open 8am to 1pm on 24 and 31 December 2026. Closed on 25 December and 1 January. Open 8am to 4.30pm on 26 to 30 December and 2 to 4 January.",
+   "x9": "Triple rinsed drumMUSTER chemical containers can go to Tamworth, Barraba and Manilla landfills all year. Drop-off at Tamworth is 8am to 12pm and 2pm to 4pm.",
+   "s1": "Composted mulch sells for $60.00 per tonne at Tamworth Landfill. It is not sold in commercial quantities.",
+   "s2": "Composted soil conditioner sells for $85.00 per tonne at Tamworth Landfill. It is not sold in commercial quantities.",
+   "k1": "The book-in Waste Wagon bulky collection costs $25 per booking, including GST, and also uses one waste voucher.",
+   "h3": "Open Tuesday and Friday 8:30am to 11:30am and Sunday 1:00pm to 4:00pm. Closed on other days.",
+   "h4": "Open Wednesday 1:00pm to 4:00pm and Saturday 8:30am to 11:30am. Closed on other days.",
+   "h5": "Open Wednesday 8:30am to 11:30am and Sunday 1:00pm to 4:00pm. Closed on other days.",
+   "h6": "Open Monday 8:30am to 11:30am and Saturday 1:00pm to 4:00pm. Closed on other days.",
+   "h7": "Open Tuesday and Friday 1:00pm to 4:00pm and Sunday 8:30am to 11:30am. Closed on other days.",
+   "h8": "Open Tuesday and Saturday 1:00pm to 4:00pm. Closed on other days.",
+   "h9": "Open Wednesday 1:00pm to 4:00pm and Sunday 8:30am to 11:30am. Closed on other days.",
+   "h10": "Open Wednesday 8:30am to 11:30am and Saturday 1:00pm to 4:00pm. Closed on other days.",
+   "hh7": "From 24 December 2026 to 4 January 2027, open only on Sunday 27 December 1pm to 4pm, Tuesday 29 December 8:30am to 11:30am and Sunday 3 January 1pm to 4pm.",
+   "hh8": "From 24 December 2026 to 4 January 2027, open only on Saturday 26 December 8:30am to 11:30am, Wednesday 30 December 1pm to 4pm and Saturday 2 January 8:30am to 11:30am.",
+   "hh9": "From 24 December 2026 to 4 January 2027, open only on Sunday 27 December 1pm to 4pm, Wednesday 30 December 8:30am to 11:30am and Sunday 3 January 1pm to 4pm.",
+   "hh10": "From 24 December 2026 to 4 January 2027, open only on Sunday 27 December 1pm to 4pm, Wednesday 30 December 8:30am to 11:30am and Sunday 3 January 1pm to 4pm.",
+   "hh11": "From 24 December 2026 to 4 January 2027, open only on Saturdays 26 December and 2 January 1pm to 4pm and Mondays 28 December and 4 January 8:30am to 11:30am.",
+   "hh12": "From 24 December 2026 to 4 January 2027, open only on Sunday 27 December 8:30am to 11:30am, Tuesday 29 December 1pm to 4pm and Sunday 3 January 8:30am to 11:30am.",
+   "hh13": "From 24 December 2026 to 4 January 2027, open only on Saturday 26 December, Tuesday 29 December and Saturday 2 January, 1pm to 4pm.",
+   "hh14": "From 24 December 2026 to 4 January 2027, open only on Sunday 27 December 8:30am to 11:30am, Wednesday 30 December 1pm to 4pm and Sunday 3 January from 8:30am.",
+   "hh15": "From 24 December 2026 to 4 January 2027, open only on Sunday 27 December 8:30am to 11:30am, Wednesday 30 December 1pm to 4pm and Sunday 3 January 8:30am to 11:30am.",
+   "hh16": "From 24 December 2026 to 4 January 2027, open only on Saturday 26 December 1pm to 4pm, Wednesday 30 December 8:30am to 11:30am and Saturday 2 January 1pm to 4pm."
+  }
+ },
+ "nsw-wagga-wagga": {
+  "intro": "A load under 100 kg at Gregadoo costs $20.00, while mixed waste is $190.00 per tonne. The seven rural transfer stations charge $10.00 per bin, bag or box of general waste, but you must show proof of residence. If you have a kerbside service, you can also book one hard waste collection of under 2 cubic metres each calendar year.",
+  "drop": [
+   "p21",
+   "h2",
+   "f12"
+  ],
+  "text": {
+   "p7": "Clean fill at Gregadoo costs $85 per tonne, unless council's senior management has approved the $0 fee beforehand.",
+   "p16": "Gas removal from a fridge or other refrigerative equipment costs $33.00 per unit at Gregadoo.",
+   "p26": "Gas removal from a fridge or other refrigerative equipment costs $33.00 per unit at the rural transfer stations.",
+   "p19": "Household asbestos under 150 kg or 10 square metres costs $200.00, charged pro rata by weight, with a $20.00 minimum charge.",
+   "f8": "Up to 20 litres of household motor oil is free at Gregadoo. This does not include cooking oil.",
+   "h1": "Open daily, 7am to 4.30pm, excluding public holidays.",
+   "t1": "The Relove It Wagga Wagga reuse shop opens Thursday to Sunday.",
+   "a4": "Gregadoo takes products with embedded batteries, such as vapes, electric toothbrushes, power packs and e-scooters.",
+   "x1": "Items with embedded batteries that are over 20 kg are not accepted, except e-bikes whose battery cannot be removed.",
+   "x2": "Businesses cannot use the Community Recycling Centre for problem waste. They should contact a waste disposal service.",
+   "r2": "NSW householders do not have to be local residents to use the Community Recycling Centre at Gregadoo.",
+   "v2": "Local charities, community groups and individuals providing a community benefit can apply to council for relief from Gregadoo disposal fees.",
+   "k1": "Each household can have one booked bulky waste collection from home per calendar year, January to December.",
+   "n1": "A charge of $35.00 plus actual cost may apply for breaking site rules, where problems are continual, deliberate or malicious."
+  }
+ },
+ "nsw-wollondilly": {
+  "intro": "Wollondilly has no Community Recycling Centre, and the Bargo tip has closed for good. The privately run REMONDIS site at Picton opens seven days but takes cards only, with a $112 minimum for mixed dry waste and $35 for clean bricks and concrete. Eligible homes also get two booked clean-ups of 1.5 cubic metres each financial year, and residents can book free wood chipping.",
+  "drop": [],
+  "text": {
+   "p15": "Tractor tyres cost $420 including GST.",
+   "n7": "A completed site induction is required before entry.",
+   "hh2": "Closed on Christmas Day 2026, open 8am to 2pm on 26 December, closed on 27 December, and open 8am to 2pm on 28 December.",
+   "hh3": "Closed on New Year's Day 2027 and open 7am to 2pm on 2 January 2027.",
+   "a2": "Accepts dry waste, garden organics, concrete, brick and tiles, scrap metal, mattresses, tyres, polystyrene and asbestos.",
+   "a3": "Accepts dry waste, food waste, garden organics, concrete, scrap metal, gas bottles, mattresses, tyres, paper, electronics, motor oil, polystyrene, recyclables and car and household batteries.",
+   "a4": "Accepts dry waste, food waste, garden organics, concrete, scrap metal, mattresses, tyres, paper and cardboard, electronics, motor oil, polystyrene and recyclables.",
+   "a5": "Accepts mixed building and demolition waste, concrete and brick, rubble, untreated timber, vegetation, gyprock and cardboard.",
+   "r5": "Pool, garden and household chemicals, fuels and poisons are not accepted."
+  }
+ },
+ "nt-alice-springs": {
+  "intro": "Alice Springs has no kerbside recycling, but residents can drop off clean, sorted recyclables and green waste free at the tip. A residential load of general waste in a domestic vehicle costs $6.50. Building materials or a commercial vehicle put it on commercial fees, which are $176 per tonne for general waste. Each adult can drop off one clean, empty whitegoods item free on the first Saturday of the month.",
+  "drop": [
+   "o1",
+   "o2",
+   "o3",
+   "o4",
+   "o5",
+   "o6",
+   "o7",
+   "p21",
+   "h4",
+   "h6"
+  ],
+  "text": {
+   "p2": "Household general waste in a 1.8m by 1.2m single axle box trailer with no caged sides costs $17.50.",
+   "f1": "Residents can drop off whitegoods free on the first Saturday of every month, limited to 1 per adult.",
+   "f2": "For the free first Saturday drop-off, whitegoods must be empty and clean. Only one item per person is free.",
+   "f4": "Excavated fill and muddy water count as clean fill and have no charge.",
+   "p24": "Commercial e-waste costs $26 per item.",
+   "h1": "Open 7 days, 8am to 4pm.",
+   "h2": "Closed on Good Friday, Christmas Day, Boxing Day and New Year's Day.",
+   "h3": "Open 8am to 12 noon on Thursday 24 December 2026.",
+   "h5": "Open 8am to 12 noon on Sunday 27 December 2026.",
+   "h7": "Open Wednesday to Sunday, 8am to 4pm.",
+   "h8": "Closed on Good Friday, during Christmas week and on New Year's Day.",
+   "h9": "Closed from Monday 21 December 2026. Reopens on Saturday 2 January 2027."
+  }
+ },
+ "qld-bundaberg": {
+  "intro": "Residential properties get two waste disposal vouchers a year with the July rates notice, each good for one domestic load of up to 500 kg. Without one, a sedan or wagon load of general waste costs $20, or $15 for 240 L or less. Domestic mattresses are free at all ten public facilities. Booyal and Buxton are cash only and open just one Sunday a month.",
+  "drop": [
+   "p6"
+  ],
+  "text": {
+   "p5": "Domestic general waste in a vehicle of 4 t GVM and over costs $225 per tonne. A minimum charge applies.",
+   "p13": "Commercial clean loads of concrete cost $240 per tonne with a minimum charge of $45. Only the Bundaberg facility takes them.",
+   "p14": "Commercial asbestos and material containing asbestos costs $208 per tonne. It must be correctly wrapped.",
+   "f12": "Commercial clean fill is free when it is natural earth no greater than 100 mm diameter with no waste, concrete or other contaminants.",
+   "h1": "Open Monday to Friday 7am to 5pm, and Saturday and Sunday 8am to 5pm.",
+   "h2": "Open 6 days, 8.30am to 3pm. Closed Wednesday.",
+   "h3": "Open Wednesday and Saturday, 9am to 2pm. Closed other days.",
+   "h4": "Open Saturday, 1pm to 5pm. Closed other days.",
+   "h5": "Open Saturday, 8am to 11.30am. Closed other days.",
+   "h6": "Open Monday to Saturday 7.30am to 12pm, and Sunday 11am to 2pm.",
+   "h7": "Open the first Sunday of every month, 8am to 11am.",
+   "h8": "Open the first Sunday of every month, 1pm to 4pm.",
+   "h9": "Open Monday to Friday 7.30am to 12.15pm, and Saturday and Sunday 9am to 12.15pm.",
+   "h10": "Open Tuesday, Thursday, Saturday and Sunday, 2pm to 5pm. Closed Monday, Wednesday and Friday.",
+   "hh1": "Open 7am to 12pm on Christmas Day 2026. Normal hours apply every other day, including public holidays.",
+   "hh3": "Closed on the Boxing Day public holiday. Open instead on Sunday 27 December 2026, 1pm to 5pm.",
+   "hh4": "Closed on the Boxing Day public holiday. Open instead on Sunday 27 December 2026, 8am to 11.30am.",
+   "hh5": "Closed after Wednesday 23 December 2026. Reopens Wednesday 30 December 2026, when normal operating days resume.",
+   "a2": "Friable asbestos is accepted between 8.30am and 3.30pm. It must be wet down and a special burial applies.",
+   "t2": "The Recycled Goods Shop is open Friday and Saturday, 9am to 1.30pm.",
+   "t3": "The Recycled Goods Shop is open Wednesday, 10am to 12pm."
+  }
+ },
+ "qld-fraser-coast": {
+  "intro": "Domestic waste under 25 kg that fits a 240 L wheelie bin costs $13.00, and residents can drop off up to 4 cubic metres or 1 tonne of clean garden waste free at any council waste facility except Aramara. Bring cash to Toogoom, Howard, Aramara, Boonooroo and Bauple, which have no EFTPOS. Asbestos goes only to Maryborough.",
+  "drop": [
+   "pay3"
+  ],
+  "text": {
+   "p11": "In a vehicle under 4.5 tonne GVM, a load with up to 2 passenger or 4x4 tyres and/or one mattress does not attract the separate charge for those items. Extra tyres or mattresses are charged.",
+   "p20": "Wrapped and sealed asbestos over 10 square metres or 100 kg from outside the Fraser Coast council area costs $551.65 per tonne plus a site preparation charge. A Waste Transport Certificate is required.",
+   "f5": "Up to 1 kg of household batteries (lead acid, lithium or alkaline only) per visit is free.",
+   "h1": "Open 7 days, 7.30am to 5pm.",
+   "hh2": "The tip shops are closed all day on Good Friday and Anzac Day.",
+   "n2": "Burrum Heads Transfer Station is permanently closed. Use Toogoom Transfer Station, 13 km away.",
+   "n3": "Yengarie Transfer Station is permanently closed. Use Maryborough Landfill, 12 km away.",
+   "n4": "Granville Landfill is permanently closed. Use Maryborough Landfill, 9 km away.",
+   "n5": "Tinana Landfill is permanently closed. Use Maryborough Landfill, 13 km away."
+  }
+ },
+ "qld-gladstone": {
+  "intro": "Household general waste is priced by size: $10 for up to 240L, such as half a trailer, $15 for a full trailer or ute tray, and $25 for loads over 1 cubic metre. Uncontaminated household green waste under 500 kg is $5 a load. Benaraby Landfill and the Gladstone, Agnes Water and Mount Larcom transfer stations take EFTPOS only. Waste from outside the region attracts a surcharge.",
+  "drop": [
+   "hh17",
+   "a3"
+  ],
+  "text": {
+   "h1": "Open 7 days, 7.30am to 5pm.",
+   "h2": "Open 7 days, 7.30am to 5pm.",
+   "h3": "Open Monday to Friday 8am to 12 noon, Saturday and Sunday 8am to 12 noon and 1pm to 4pm.",
+   "h4": "Open Thursday to Monday, 1pm to 4pm. Closed Tuesday and Wednesday.",
+   "h5": "Open Thursday, Friday and Saturday, 8am to 12 noon.",
+   "h6": "Open 7 days, 12.30pm to 4.30pm.",
+   "h7": "Open Tuesday to Saturday, 8am to 11am.",
+   "h8": "Open Wednesday and Saturday 8am to 11am, Sunday 1pm to 4pm.",
+   "h9": "Open Thursday to Monday, 8am to 11am. Closed Tuesday and Wednesday.",
+   "h10": "Open Sunday and Monday, 8am to 11am.",
+   "t1": "Open Thursday and Sunday, 8am to 3pm.",
+   "t2": "Open Tuesday and Saturday, 8am to 3pm.",
+   "hh4": "Closed on Christmas Day and Good Friday.",
+   "hh5": "Closed on Christmas Day and Good Friday.",
+   "hh6": "Closed on Christmas Day and Good Friday.",
+   "hh7": "Closed on Christmas Day and Good Friday.",
+   "hh8": "Closed on Christmas Day and Good Friday.",
+   "hh9": "Closed on Christmas Day and Good Friday.",
+   "hh10": "Closed on Christmas Day and Good Friday.",
+   "hh11": "Closed on Christmas Day and Good Friday.",
+   "hh12": "Closed on Christmas Day and Good Friday.",
+   "hh13": "Closed on Christmas Day and Good Friday.",
+   "hh16": "Closed on Christmas Day and Good Friday. Hours may vary on other public holidays.",
+   "hh15": "Closed on Christmas Day and Good Friday. Hours may vary on other public holidays.",
+   "hh1": "Open 7.30am to 3pm on Christmas Day 2026, with normal hours over the rest of the Christmas and New Year period.",
+   "hh2": "Closed on Christmas Day. Open as normal on Boxing Day and on public holidays in December and January.",
+   "hh3": "Open on all public holidays, including Christmas Day unless it falls on a Saturday or Sunday.",
+   "hh14": "Closed on Christmas Day, reopening from Boxing Day.",
+   "f7": "Automotive batteries from households are free. This does not include lithium or EV batteries.",
+   "f11": "Clean fill from households is free at Benaraby Landfill and the Gladstone and Agnes Water transfer stations.",
+   "f14": "Household polystyrene is recycled for free at Gladstone Transfer Station only.",
+   "r1": "Vehicles over the 4.5 GVM limit cannot use Gladstone Transfer Station and must go to Benaraby Landfill.",
+   "r2": "Gladstone Transfer Station does not accept commercial waste, except green waste.",
+   "v1": "The council can offer free green waste periods of up to two weeks, twice a year. They are at the discretion of the Chief Executive Officer."
+  }
+ },
+ "qld-lockyer-scenic-rim": {
+  "intro": "Scenic Rim residents can drop off their own household general waste free in vehicles under 4.5 tonnes, but only with proof of residency at the time. Without it, non-resident charges apply, such as $74 for a ute load at any site except Bromelton. Bromelton charges non-residents by weight and is temporarily not taking asbestos. Kalbar does not take green waste or tyres.",
+  "drop": [
+   "h11",
+   "a13",
+   "x5"
+  ],
+  "text": {
+   "h7": "Open 7 days, 9am to 5pm.",
+   "h8": "Open 9am to 5pm every day except Thursday. Closed Thursday.",
+   "h9": "Open 9am to 5pm every day except Wednesday. Closed Wednesday.",
+   "h10": "Open Monday, Thursday and Saturday, 9am to 5pm. Closed on other days.",
+   "h12": "Waste receptacles are provided from 7am to 9am on Mondays, for domestic household waste only.",
+   "h13": "Open Wednesday 9am to 12pm, and Saturday and Sunday 1pm to 5pm. Closed on other days.",
+   "h14": "Open Wednesday 1pm to 5pm, and Saturday and Sunday 9am to 12pm. Closed on other days.",
+   "h15": "Last entry is 10 minutes before closing.",
+   "hh1": "Closed on Christmas Day, Good Friday and Anzac Day.",
+   "p6": "Non-residents pay $277.00 for a light commercial vehicle (under 4.5 tonnes GVM) load of domestic general waste at Scenic Rim sites other than Bromelton.",
+   "p11": "Non-residents pay $24.00 for a car and trailer load of green waste. Hire trailers and trucks are charged at the same rate.",
+   "p12": "Non-residents pay $20.00 for a trailer only load of green waste. Hire trailers and trucks are charged at the same rate.",
+   "p29": "Lawfully transported asbestos costs $256.00 per tonne, but Bromelton is temporarily not accepting asbestos.",
+   "p30": "The minimum fee for lawfully transported asbestos is $77.00, but Bromelton is temporarily not accepting asbestos.",
+   "a12": "Kalbar accepts only general waste, co-mingled recyclables and agricultural chemical drums."
+  }
+ },
+ "qld-mackay": {
+  "intro": "Residential property owners get three waste vouchers with each rates notice, and tenants can use them too. One voucher covers household waste in a sedan or station wagon, while a ute or trailer load takes two. Without vouchers those loads cost $10 and $19. Paget opens every day but does not take tyres, so take household tyres to a rural transfer station.",
+  "drop": [
+   "p28",
+   "r5"
+  ],
+  "text": {
+   "h1": "Open Monday to Sunday, 6.15am to 5.45pm.",
+   "h2": "Open 7 days, 7am to 5pm.",
+   "h3": "Open Thursday to Sunday, 9am to 4pm.",
+   "h4": "Open Thursday to Sunday, 7am to 11.30am.",
+   "h5": "Open Saturday to Monday, 10am to 2pm.",
+   "h6": "Open Saturday to Tuesday, 10am to 5pm.",
+   "h7": "Open Thursday to Sunday, 10am to 3pm.",
+   "h8": "Open Wednesday to Sunday, 12.30pm to 5pm.",
+   "h9": "Open Saturday and Sunday, 11am to 3pm.",
+   "h10": "Open Wednesday to Sunday, 8am to 4pm.",
+   "h11": "Open Saturday to Wednesday, 10am to 5pm.",
+   "h12": "Open Thursday to Sunday, 7am to 5pm.",
+   "h13": "Open Saturday and Sunday, 7am to 5pm.",
+   "p13": "The minimum charge for asbestos at Paget is $33, including GST.",
+   "p14": "A gas bottle costs $16 at the Paget recycling and resource recovery area. The maximum size is 20 kg."
+  }
+ },
+ "qld-rockhampton": {
+  "intro": "Mount Morgan, Alton Downs, Bajool, Bouldercombe and Bushley take cash only, while Lakes Creek Road and Gracemere also take EFTPOS. A ute or 6x4 trailer of household general waste costs $42, but green waste up to 170 kg is only $7. Keep the two apart, because an unsorted mixed load is $387 per tonne. Customers from outside the region may be refused.",
+  "drop": [
+   "p3b",
+   "f8",
+   "hh2"
+  ],
+  "text": {
+   "p11": "A ute, tray back or van load of household green waste costs $7.",
+   "f8b": "Household motor oil is free up to 20 L per drop off, in a labelled container.",
+   "f11": "Paper, cardboard, glass and plastic bottles, and steel and aluminium cans are free at the Community Recycling Centre at Lakes Creek Road for vehicles under 4.5 tonnes GVM.",
+   "h1": "Open 7 days, 7am to 5pm.",
+   "h2": "Open Monday to Friday 9am to 3pm, Saturday and Sunday 7am to 3pm.",
+   "h3": "Open Monday, Wednesday, Friday, Saturday and Sunday, 9am to 3pm. Closed Tuesday and Thursday.",
+   "h4": "Open Tuesday and Thursday 2pm to 5pm, Saturday and Sunday 9am to 3pm.",
+   "hh1": "Closed on Christmas Day. Open at the usual hours on all other public holidays.",
+   "hh3": "Closed on Christmas Day.",
+   "t1": "Open Friday, Saturday and Sunday, 8am to 4pm.",
+   "t2": "Open Thursday, Friday and Sunday, 9am to 3pm. Tell gatehouse staff that you want to visit the shop.",
+   "t3": "EFTPOS is available.",
+   "r2": "A load counts as commercial if it comes from a business, if the driver is paid to deliver it, or if it does not come from the customer's principal place of residence. This includes waste in a vehicle with business signage or registered for commercial use. Gatehouse staff make the final decision.",
+   "a4": "Tyres must be clean. A tyre still on its rim costs more.",
+   "n2": "Gracemere does not accept commercial cardboard or commercial scrap metal."
+  }
+ },
+ "qld-toowoomba": {
+  "intro": "Household general waste from the council area is free up to 400 kg a load, about a ute or 7 x 5 trailer stacked a little over 300 mm high. At staffed sites you then pay $207.30 per tonne, only on the weight above 400 kg. Bring a card, as cash is not accepted. Cecil Plains, Cooyar, Evergreen and Ravensbourne are for local residents with a PIN, and each PIN opens one site only.",
+  "drop": [
+   "p14",
+   "p16",
+   "a4",
+   "c8"
+  ],
+  "text": {
+   "a5": "Asbestos is not accepted at Kleinton, Greenmount, Oakey, Crows Nest, Clifton, Jondaryan, Cecil Plains, Cooyar, Evergreen or Ravensbourne.",
+   "p3": "A household load of general waste plus separated recyclables that you recycle on site costs $161.60 per tonne for the weight above 400 kg.",
+   "n3": "Tipper trucks and trailers must not unload directly onto the tipping floor in the residual waste area. Waste must go over the barriers.",
+   "h11": "Open Monday and Friday 1pm to 5pm, Tuesday 8am to 1pm, Wednesday 8am to 12 noon, Thursday 12 noon to 5pm, Saturday and Sunday 10am to 5pm. These are extended trial hours.",
+   "h12": "Open 7 days, 7am to 5pm, except Christmas Day, Boxing Day, Good Friday and Anzac Day. You must leave before 5.30pm.",
+   "h13": "Open 7 days, 7am to 5pm, except Christmas Day, Boxing Day, Good Friday and Anzac Day. You must leave before 5.30pm.",
+   "h14": "Open 7 days, 7am to 5pm, except Christmas Day, Boxing Day, Good Friday and Anzac Day. You must leave before 5.30pm.",
+   "h15": "Open Sunday to Friday 7am to 5pm and Saturday 12 noon to 5pm, except Christmas Day, Boxing Day, Good Friday and Anzac Day.",
+   "hh1": "Over Christmas 2026, closed only on Friday 25 December and Saturday 26 December 2026."
+  }
+ },
+ "tas-burnie-devonport": {
+  "intro": "Burnie residents get the first 100 kg of household waste free on every visit to the Mooreville Road centre, with proof of residence. Above that it costs $278 per tonne, and the site takes no cash. At Devonport's Spreyton station, landfill waste costs $270 per tonne. Loads with less than 50% going to landfill cost $188 and green waste costs $130, so sort your load first.",
+  "drop": [
+   "dh3"
+  ],
+  "text": {
+   "bf8": "Cardboard, mixed food and drink containers, cooking oil, light globes and paint tins are free to drop off.",
+   "bh5": "Closes at 12pm on Thursday 24 December 2026.",
+   "bh6": "Closed on 25 December 2026, 26 December 2026 and 1 January 2027.",
+   "bs1": "Open Monday to Friday, 9am to 3:50pm.",
+   "bs2": "Open Saturday, Sunday and public holidays, 10am to 1:50pm.",
+   "bs3": "Closed on Christmas Day, Good Friday and Anzac Day.",
+   "bk2": "Burnie properties in the Outzone have no council kerbside collection. Those residents can use a private collector or take waste to the waste management centre, with 100 kg free with ID.",
+   "df6": "Gas cylinders, fluorescent tubes and other listed recyclables are free if they are separated in the load and placed in the marked recycling areas.",
+   "df7": "White goods and electrical appliances are free if separated in the load, except fridges, which have their own fee.",
+   "ds1": "Open Monday to Friday, 9am to 3:30pm, and Saturday and Sunday, 9am to 1:30pm."
+  }
+ },
+ "tas-glenorchy-clarence": {
+  "intro": "Glenorchy residents pay $189 per tonne for general waste at Jackson Street if they show ID and come by car or single axle trailer. Outsiders and tandem trailers pay $239. Clarence residents pay $245.84 per tonne at Mornington Park, where old tip vouchers no longer work. Both have a $20 minimum. Jackson Street takes double wrapped household asbestos until 2:30pm. Mornington Park takes none.",
+  "drop": [
+   "p35",
+   "t11"
+  ],
+  "text": {
+   "p42": "Clarence residents can take televisions, monitors, computers and printers to the transfer station. They are charged as recoverable items, with a $20 minimum.",
+   "h1": "Open Monday to Friday 7:30am to 4pm, Saturday 9am to 4pm and Sunday 9:30am to 4pm.",
+   "hh1": "Closed on Christmas Day, Boxing Day and Good Friday.",
+   "hh2": "Closes at 2pm on Thursday 24 December 2026 and reopens on Sunday 27 December 2026.",
+   "h10": "Open weekdays 7:30am to 5pm, and weekends and public holidays 8:30am to 4pm.",
+   "hh10": "Closed on Christmas Day and Good Friday. Open 8:30am to 4pm on other public holidays unless notified. Closes at 4pm on Christmas Eve and New Year's Eve.",
+   "t10": "Open weekdays from 9am, and weekends and public holidays from 9am to 4pm.",
+   "hh11": "Closed on Christmas Day, Boxing Day, New Year's Day and Good Friday. Closes at 4pm on Christmas Eve.",
+   "v1": "Clarence tip vouchers have all expired and can no longer be used."
+  }
+ },
+ "tas-kingborough": {
+  "intro": "Kingborough has two tips, at Barretta and on Bruny Island. Dropping off recycling alone is free at both. Bruny Island opens only Friday to Monday and charges by volume, from $9 for one garbage bag, while Barretta weighs your vehicle in and out. Neither takes asbestos or building rubble. Kingborough residents can drop off up to five cubic metres of green waste free on 27 and 28 February 2027.",
+  "drop": [
+   "hh5"
+  ],
+  "text": {
+   "p12": "Waste motor oil costs $1.20 per litre at Barretta and Bruny Island.",
+   "p23": "A boot load (3 garbage bags, 55 litre) in a light vehicle without a trailer costs $17.00 at Bruny Island.",
+   "p27": "A boot load (3 garbage bags, 55 litre) of green waste in a light vehicle without a trailer costs $13.00 at Bruny Island.",
+   "v1": "Kingborough residents can drop off green waste free at Barretta and Bruny Island on the weekend of 27 and 28 February 2027.",
+   "v2": "Free green waste weekends have a limit of five cubic metres per household. Commercial operators pay standard rates.",
+   "r4": "Kingborough residents with demolition rubble or clean fill can take it to McRobies Gully in South Hobart or Jackson Street in Glenorchy.",
+   "v3": "The free green waste weekends are open to Kingborough residents, based on their postcode.",
+   "h3": "Open 8am to 3.30pm on Mondays, Fridays, Saturdays and Sundays only.",
+   "hh2": "Closed on Good Friday and Christmas Day."
+  }
+ },
+ "vic-ballarat": {
+  "intro": "Take loads to the Ballarat Transfer Station on Gillies Street South, because the Smythesdale landfill is closed to the public. City of Ballarat residents pay lower fees than non-residents. The gates open later on weekends, at 10am. The station is also a permanent Detox Your Home drop-off site for household chemicals.",
+  "drop": [
+   "a3"
+  ],
+  "text": {
+   "h1": "Open Monday to Friday 8am to 4pm, and weekends 10am to 4pm.",
+   "a8": "Ballarat Regional Landfill is authorised to accept asbestos, but it may not accept it at all times. Contact the site before visiting."
+  }
+ },
+ "vic-greater-geelong": {
+  "intro": "Drysdale Landfill takes asbestos only with a prior booking, in small domestic amounts no larger than a six by four trailer load. Recycle North Geelong never takes asbestos. It is card only, you pay in full before unloading, and it is closed on Sundays. Greater Geelong residents who register online get a discount there.",
+  "drop": [
+   "d4"
+  ],
+  "text": {
+   "n1": "Unsorted construction and demolition loads go to Sycle at Fyansford, not to Recycle North Geelong.",
+   "d3": "Car batteries, e-waste, gas bottles, cooking oil, motor oil, household batteries and paint are free at the Drysdale Resource Recovery Centre for Borough of Queenscliffe residents."
+  }
+ },
+ "vic-melton": {
+  "intro": "Each household with a council kerbside bin service gets a yearly choice of two tip drop-offs, two hard waste collections, or one of each. Unused entitlements expire on 30 June. Renters must request a voucher first, which usually takes 5 to 10 business days. Residents, with proof of residency, can drop off garden waste free until 12 January 2027.",
+  "drop": [
+   "c1",
+   "p30"
+  ],
+  "text": {
+   "p6": "Mixed waste costs residents $97 per cubic metre for loads up to 1 tonne.",
+   "p7": "Mixed waste costs non-residents $125 per cubic metre for loads up to 1 tonne.",
+   "p10": "A car boot load of garden waste up to 0.25 cubic metres costs residents $17, which is also the minimum charge.",
+   "p11": "A car boot load of garden waste up to 0.25 cubic metres costs non-residents $22, which is also the minimum charge.",
+   "p14": "Garden waste costs residents $90 per cubic metre for loads up to 1 tonne.",
+   "p15": "Garden waste costs non-residents $118 per cubic metre for loads up to 1 tonne.",
+   "p22": "Soil or mixed inert material, such as concrete and bricks together, costs residents $125 per cubic metre for loads up to 1 tonne.",
+   "p23": "Soil or mixed inert material, such as concrete and bricks together, costs non-residents $150 per cubic metre for loads up to 1 tonne.",
+   "h1": "Open 7 days, 8am to 4.30pm. Gates lock at 4.30pm sharp and later arrivals are turned away."
+  }
+ },
+ "vic-mildura": {
+  "intro": "The rural tips charge less than Mildura Landfill: a 0.5 cubic metre household trailer of general waste costs $41.10, compared with $48.20. The rural sites are cashless, take only Visa or Mastercard, and open only on set days. Asbestos can only go to Mildura Landfill. There is no hard rubbish collection, but AroundAgain takes clean, working household goods for free.",
+  "drop": [
+   "p49",
+   "p50"
+  ],
+  "text": {
+   "p24": "A double, queen or king inner spring mattress costs $45.50 at Ouyen Landfill.",
+   "p25": "A single or cot inner spring mattress costs $34.30 at Ouyen Landfill.",
+   "h1": "Open Monday to Friday, 8:15am to 4:45pm. The tip face closes at 4:30pm.",
+   "h2": "Open weekends and public holidays, 9:30am to 4:45pm. The tip face closes at 4:30pm.",
+   "h3": "Open Monday and Thursday 8am to 12 noon, Tuesday and Friday 1pm to 6pm, and Sunday 10am to 2pm.",
+   "h4": "Open Wednesday 1:30pm to 5pm and Sunday 9am to 12:30pm.",
+   "h5": "Open Thursday 3pm to 5pm and Sunday 10am to 12pm.",
+   "h6": "Open Tuesday and Thursday midday to 5pm, and Sunday 1pm to 4pm.",
+   "h7": "Open Tuesday 3:45pm to 5:45pm and Sunday 2pm to 4pm.",
+   "h8": "Open Tuesday 1pm to 3pm and Sunday 3pm to 5pm.",
+   "h9": "Open Wednesday 9am to 12:30pm and Sunday 1:30pm to 5pm.",
+   "hh4": "Rural waste facilities cannot open before 1pm on Anzac Day.",
+   "t1": "The AroundAgain shop and sale yard are open Tuesday to Friday 9:30am to 3:30pm, and Saturday 10am to 2pm.",
+   "t2": "Drop off donations to AroundAgain Monday to Friday 8:30am to 4pm, and Saturday 9:30am to 3pm.",
+   "k3": "E-waste cannot go in any bin or be sent to landfill. Take it to an e-waste drop-off point, such as the ones at council landfills and transfer stations."
+  }
+ },
+ "vic-whittlesea": {
+  "intro": "Each household can get one voucher a year that sets a general waste load at Wollert Landfill at $30. Without it, even a car boot costs $57. Separate yearly vouchers cover free garden waste and brick and rubble drop-offs at Repurpose It in Epping. Renters qualify, but you must attend in person with ID showing your Whittlesea address.",
+  "drop": [
+   "p20",
+   "p21",
+   "p22",
+   "p23",
+   "h2",
+   "h11"
+  ],
+  "text": {
+   "h1": "Open to the public Monday to Friday 7am to 4:45pm and Saturday 7am to 3pm. Closed Sunday. Weekday site hours start at 3am, but public access starts at 7am.",
+   "hh1": "Open 7am to 3pm on public holidays, but closed on New Year's Day, Good Friday, Anzac Day and Christmas Day.",
+   "hh2": "Christmas 2026 hours: 24 December 7am to 3:30pm, 25 December closed, 26 December 7am to 3pm, 27 December closed, 28 December 7am to 3pm, 29 and 30 December 7am to 4:30pm.",
+   "hh3": "New Year hours: 31 December 2026 7am to 3:30pm, 1 January 2027 closed, 2 January 2027 7am to 3pm.",
+   "hh5": "Closed on Christmas Day, 25 December 2026.",
+   "hh9": "Closed on Christmas Day, Boxing Day and New Year's Day.",
+   "h3": "Open Monday to Saturday 8am to 3:45pm. Closed Sunday.",
+   "h5": "Open 7 days, 7am to 7pm.",
+   "h7": "Open Monday to Friday 8am to 4pm, and Saturday 8am to 12pm.",
+   "h10": "Open 7 days, 8am to 3pm. Closed public holidays."
+  }
+ },
+ "vic-wyndham": {
+  "intro": "All ratepayers get one waste disposal voucher a year, on their first rates instalment notice. Renters and homeowners can also swap their three free hard and green waste collections for tip vouchers. Without one, a car boot of household mixed waste costs $30, or $15 for green waste only. The transfer station closes when it reaches 38 degrees.",
+  "drop": [
+   "s2",
+   "s3",
+   "s4",
+   "s7",
+   "s8",
+   "s12",
+   "c5",
+   "c6",
+   "v3"
+  ],
+  "text": {
+   "p24": "A trailer of residential brick, concrete or rubble costs $77.",
+   "f2": "Fridges and washing machines are taken free as e-waste, but fees may apply for fridges. Check before you go.",
+   "v5": "Renters and homeowners can exchange their three free booked hard and green waste collections for tip vouchers to use at the Refuse Disposal Facility."
+  }
+ },
+ "wa-albany": {
+  "intro": "An annual residential waste pass covers either one mattress, normally $47.50, or up to 300kg of domestic general waste at Hanrahan Road. Without a pass, domestic general waste has a $10.00 minimum fee. Rural ratepayers outside the kerbside bin area get 40 bin tokens and 1 ute or trailer pass each financial year, but rural transfer stations do not take mattresses, fridges or tyres.",
+  "drop": [],
+  "text": {
+   "v3": "Waste passes cannot be used for some items, including tyres and fridges or freezers.",
+   "h1": "Open 7 days, 8.30am to 4.15pm.",
+   "hh2": "Closed 25 December 2026 and 1 January 2027. Open 8.30am to 4.15pm on every other day from 24 December 2026 to 3 January 2027, including Boxing Day. On 24, 26, 29 and 31 December and 2 January, Fossicker's is open for drop off."
+  }
+ },
+ "wa-bunbury-harvey": {
+  "intro": "General waste fees at Stanley Road depend on where you live. With proof of residence, City of Bunbury and Shire of Harvey residents pay $15.00 for up to 3 bins of up to 240 litres, while everyone else pays $20.00. Shire of Harvey homes with 240 litre bins get a tip pass card with four free light vehicle entries. The site closes on all public holidays.",
+  "drop": [
+   "x2",
+   "x3",
+   "z1"
+  ],
+  "text": {
+   "h1": "Open Monday to Sunday, 8:00am to 5:00pm.",
+   "h2": "The Trash and Treasure Shop is open Monday to Sunday, 8:00am to 4:30pm. It is closed on public holidays.",
+   "h3": "The container deposit refund point is open Monday to Saturday 8:30am to 4:30pm and Sunday 1:00pm to 4:30pm. It is closed on public holidays.",
+   "v3": "The Shire of Harvey tip pass must be shown to the attendant. Commercial operators trying to use one are refused.",
+   "z2": "Bunbury residents can take household hazardous waste such as paint, chemicals and gas bottles to Stanley Road."
+  }
+ },
+ "wa-busselton": {
+  "intro": "Bring proof that you are a resident or ratepayer: a wheelie bin or load up to 100kg of sorted general waste costs $3 with it and $10 without. Households with kerbside rubbish and recycling get four tip passes a year, and those outside the collection zone get eight. Passes must be on paper, as phone barcodes are refused. Asbestos goes only to Dunsborough, by appointment.",
+  "drop": [
+   "p60",
+   "f14",
+   "r4"
+  ],
+  "text": {
+   "p48": "Asbestos and other special burials over 100kg cost $16.15 per 100kg over the weighbridge at Dunsborough.",
+   "p51": "Sorted, uncompacted commercial waste over 100kg costs $9.42 per 100kg over the weighbridge.",
+   "p52": "Unsorted mixed commercial waste over 100kg costs $16.15 per 100kg over the weighbridge.",
+   "p53": "Compacted general waste over 100kg costs $10.56 per 100kg over the weighbridge.",
+   "p54": "Commercial clean green waste over 100kg costs $5.18 per 100kg over the weighbridge.",
+   "p55": "Commercial bricks, concrete and rubble over 100kg cost $4.14 per 100kg over the weighbridge. Rocks must be under 1m in diameter.",
+   "f15": "Cooking oil is accepted at the Busselton Waste Transfer Station in containers up to 20L.",
+   "h1": "Open Monday to Sunday, 7.30am to 3.30pm.",
+   "h2": "Closes at 12 noon on the last Tuesday of every month."
+  }
+ },
+ "wa-greater-geraldton": {
+  "intro": "Residents can tip general waste, mattresses, furniture and whitegoods free at Meru if they come in an unmarked car or ute, with or without a trailer. Marked or bigger vehicles pay commercial fees, starting at $43 for general waste. Residents pay $5 for up to 30L of clean concrete or rubble. Mullewa and surrounding residents have their own free transfer station, but it refuses asbestos and building waste.",
+  "drop": [
+   "c1",
+   "c2",
+   "h3"
+  ],
+  "text": {
+   "r4": "Residents pay the commercial rate for anything that has no residential rate, such as asbestos.",
+   "h4": "Open 9am to 4.30pm from 26 December 2026 to 3 January 2027, but closed on New Year's Day.",
+   "h5": "Closed from 25 December 2026 to 5 January 2027. Reopens on Wednesday 6 January 2027.",
+   "t1": "Open Wednesday to Sunday, 9am to 3pm. Closed Monday and Tuesday.",
+   "k1": "There is no verge-side collection for bulky waste. Residents must take it to Meru."
+  }
+ },
+ "qld-noosa": {
+  "intro": "Noosa charges by load size: $17 for a car boot, $60 for a full normal trailer and $120 for a big load under 500 kg. E-waste, scrap metal and small amounts of paint are free. The Noosa Resource Recovery Centre opens daily, but Cooroy and Pomona open three days a week and refuse building material.",
   "drop": [],
   "text": {}
  }

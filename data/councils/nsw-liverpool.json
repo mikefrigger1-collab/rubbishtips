@@ -1,0 +1,757 @@
+{
+ "key": "nsw-liverpool",
+ "name": "Liverpool City Council",
+ "state": "nsw",
+ "slug": "liverpool",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "liverpool-crc",
+   "existingSlug": "",
+   "name": "Liverpool Community Recycling Centre",
+   "address": "99 Rose Street, Liverpool NSW 2170",
+   "operator": "Liverpool City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.liverpool.nsw.gov.au/services/waste-and-recycling/community-recycling-centre",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "99 Rose Street, Liverpool NSW 2170",
+   "checked": "2026-12-24",
+   "path": "/nsw/liverpool/liverpool-crc/"
+  },
+  {
+   "id": "kemps-creek-landfill",
+   "existingSlug": "",
+   "name": "Elizabeth Drive Landfill (Cleanaway Kemps Creek Resource Recovery Park)",
+   "address": "1725 Elizabeth Drive, Kemps Creek NSW 2178",
+   "operator": "Cleanaway",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "Closed to public",
+   "checked": "2026-12-24",
+   "path": "/nsw/liverpool/kemps-creek-landfill/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Liverpool Community Recycling Centre opens Monday to Saturday from 7am to 3pm.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Monday to Saturday: 7:00 am to 3:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Liverpool Community Recycling Centre is closed on Sundays.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Sunday: Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Liverpool Community Recycling Centre is closed on public holidays.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Public Holidays: Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household problem waste",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "NSW householders can drop off common household problem wastes at Community Recycling Centres year round, free of charge.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/community-recycling-centres",
+   "quote": "NSW householders can drop off problem wastes at these centres year round, free of charge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint",
+   "customer": "household",
+   "load": "Max 20L per customer per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Water and oil based paint is accepted, up to 20 litres per customer per day, in containers no larger than 20 litres.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Max 20L per customer per day (in containers no larger than 20L)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor and cooking oil",
+   "customer": "household",
+   "load": "Max 20L per customer per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor and cooking oils are accepted, up to 20 litres per customer per day.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Motor and Cooking Oils: Max 20L per customer per day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and car batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household batteries and lead-acid car or motorbike batteries are accepted.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Household and lead-acid (car/motorbike).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles, aerosols and fire extinguishers",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles, aerosols and fire extinguishers are accepted in household quantities.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Gas bottles, aerosols, and fire extinguishers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "light globes and tubes",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fluorescent, halogen and LED globes and tubes are accepted in household quantities.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Fluorescent, halogen, and LED globes/tubes.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "smoke detectors",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Smoke detectors and alarms are accepted in household quantities.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Smoke detectors and alarms.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "accepted",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "items with embedded batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Liverpool centre is an embedded battery trial site, a program collecting products with built-in batteries such as electric toothbrushes, vapes and power banks.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Embedded Battery Trial Site",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a8",
+   "kind": "accepted",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "household quantity limit",
+   "customer": "household",
+   "load": "maximum container of 20 litres or 20 kilograms",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Community Recycling Centres take household quantities only, with a guide of a maximum 20 litre or 20 kilogram container for each waste type.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/community-recycling-centres",
+   "quote": "this is a maximum container of 20 litres or 20 kilograms for each waste type",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals, poisons, solvents and motor fuels",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household chemicals and cleaners, poisons, solvents and motor fuels are not accepted at Community Recycling Centres and go to EPA Chemical CleanOut events instead.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Household chemicals and cleaners, poisons, solvents, or motor fuels",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "White goods such as fridges, washing machines and air conditioners are on the not accepted list for Community Recycling Centres in the region.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "White goods (fridges, washing machines, air conditioners).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "building and renovation materials",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Building and renovation materials such as bricks, tiles and gyprock are on the not accepted list for Community Recycling Centres in the region.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Building and renovation materials (bricks, tiles, gyprock).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general rubbish, cardboard, plastics and green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General household rubbish, cardboard, plastics and green waste are on the not accepted list for Community Recycling Centres in the region.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "General household rubbish, cardboard, plastics, or green waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "refused",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "medical waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Medical waste is not accepted at Community Recycling Centres in the region.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Medical waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r6",
+   "kind": "refused",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "marine flares",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Marine flares and distress beacons are not accepted at Community Recycling Centres in the region.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Marine flares and distress beacons.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "You do not have to be a local resident to use a NSW Community Recycling Centre, except at Leichhardt and Cumberland.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/community-recycling-centres",
+   "quote": "With the exception of Leichhardt and Cumberland, you do not have to be a local resident to use a centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Businesses cannot use Community Recycling Centres.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/community-recycling-centres",
+   "quote": "eligible to use Community Recycling Centres and should contact a waste disposal service directly",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Visitors must unload their own vehicle and should bring someone to help if needed.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Self-unloading is required; please bring someone to assist if necessary.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Visitors must wait in their vehicle until staff direct them.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Wait in your vehicle until directed by staff.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kn1",
+   "kind": "notice",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cleanaway marks its Kemps Creek site as closed to the public.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "Closed to public",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kn2",
+   "kind": "notice",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective 1 July 2026",
+   "text": "Hand unloading is not permitted at the Kemps Creek landfill, which takes tipper vehicles only.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Hand Unloading is not permitted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kn3",
+   "kind": "notice",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A completed site induction is a mandatory condition of entry at Kemps Creek.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "completed site induction is a mandatory condition of entry",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kh1",
+   "kind": "hours",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kemps Creek business hours are Monday to Friday 6am to 5pm and Saturday 7am to 2pm, closed Sunday.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "6:00 am - 5:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "khh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Kemps Creek landfill opens 6am to 5pm on 24 December 2026, is closed on 25 and 27 December, and opens 8am to 2pm on 26 and 28 December.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Christmas 24–31 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "khh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Kemps Creek landfill is closed on 1 January 2027 and opens 7am to 2pm on 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Kemps Creek Landfill Closed 7am-2pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "khh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Kemps Creek landfill opens 8am to 2pm on Australia Day, 26 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf",
+   "quote": "8:00am - 2:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kp1",
+   "kind": "price",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general mixed waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 604.02,
+   "unit": "per tonne",
+   "feeYear": "effective 1 July 2026",
+   "text": "General mixed waste costs $604.02 per tonne at the Kemps Creek landfill, with no putrescible or food waste accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "$604.02 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kp2",
+   "kind": "price",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos (fibro sheeting)",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 635,
+   "unit": "per tonne",
+   "feeYear": "effective 1 July 2026",
+   "text": "Asbestos fibro sheeting costs $635.00 per tonne at the Kemps Creek landfill.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "$635.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kp3",
+   "kind": "price",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress surcharge",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 120.27,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "A surcharge of $120.27 applies to each mattress of any size or type at the Kemps Creek landfill.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "$120.27 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kp4",
+   "kind": "price",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum charge",
+   "customer": "not-stated",
+   "load": "One tonne for all transactions",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective 1 July 2026",
+   "text": "The minimum charge at the Kemps Creek landfill is one tonne for every transaction.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "One tonne for all transactions",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kr1",
+   "kind": "refused",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food waste, gate rate soil and liquids",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective 1 July 2026",
+   "text": "The Kemps Creek landfill does not accept food waste, gate rate soil or liquids.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Kemps Creek does not accept Food waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ka1",
+   "kind": "accepted",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective 1 July 2026",
+   "text": "Asbestos loads must be double wrapped in plastic 200 microns (0.2mm) thick or sealed in containers.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Asbestos loads must be doubled wrapped in 200micron (or 0.2mm) thick plastic or sealed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "kpay",
+   "kind": "payment",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective 1 July 2026",
+   "text": "The Kemps Creek landfill takes Mastercard, Visa and EFTPOS only, with no cash, cheques or phone card payments.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Only Mastercard, Visa card, and Eftpos accepted",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Whether the public can use the Kemps Creek landfill",
+   "details": "Cleanaway's site page marks Kemps Creek as closed to the public, while the NSW EPA lists Elizabeth Drive Landfill Kemps Creek on its page of facilities that accept household asbestos. The Cleanaway price list limits entry to tipper vehicles with a one tonne minimum charge.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+    "https://www.epa.nsw.gov.au/Your-environment/Household-building-and-renovation/dealing-with-household-asbestos/facilities-accept-household-asbestos"
+   ]
+  },
+  {
+   "what": "Kemps Creek public holiday opening",
+   "details": "Cleanaway's charges brochure effective 1 May 2026 says Kemps Creek is closed on all public holidays. Its newer holiday schedules show the landfill open 8am to 2pm on 26 and 28 December 2026 and on 26 January 2027. The dated schedules were used.",
+   "urls": [
+    "https://cleanaway.bynder.com/m/1ab902619b128cd4/original/CW_Web_Asset_Waste-charges-and-services_brochure.pdf",
+    "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+    "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "WRONG AREA: all seven open data leads (Werris Creek, Premer, Spring Ridge, Caroona, Pine Ridge, Quirindi, Willow Tree) belong to Liverpool Plains Shire Council, not Liverpool City Council. The Liverpool Plains page https://www.liverpoolplains.nsw.gov.au/Services/Waste-and-recycling/Waste-management-facilities names all seven places. They were left out of facilities here and should be researched under Liverpool Plains Shire Council. That page opened normally with curl.",
+  "That Liverpool Plains page calls the Caroona, Pine Ridge, Premer and Spring Ridge sites transfer stations rather than landfills, and gives Spring Ridge as Silo Road (Railway Ave), not Darby Road.",
+  "The Liverpool City Council website and its listens subdomain returned 403 to automated requests, so no council page or PDF was opened. All Liverpool centre facts come from the NSW EPA and the Outer Western Sydney Alliance.",
+  "The accepted and refused lists for the Liverpool centre are the regional alliance's general list for all its centres. The alliance says a local centre may take other problem waste, so the council page should be checked for extras such as e-waste, mattresses or polystyrene.",
+  "Kerbside clean-up rules not confirmed. Search summaries of council pages gave differing yearly limits (four free clean-ups on one page, two general plus two mattress collections in a 2025 guide). These are leads only and were not recorded as facts.",
+  "Council mattress shredder service not confirmed. It appears in search results as a council page that could not be opened.",
+  "Not confirmed whether the council runs, or sends residents to, any site that takes general waste, green waste, tyres, fridges, concrete or soil. No council gate prices, vouchers or tip shop were found in the sources that could be opened.",
+  "The 2026-27 fees and charges could not be opened. Search found only a draft version, so the adopted schedule still needs to be located.",
+  "The Liverpool centre's hours for the Christmas and New Year period were not found beyond the general rule that it is closed on public holidays. Good Friday and Anzac Day are not named separately.",
+  "Kemps Creek landfill appears to be in the Penrith council area according to a search summary of its EPA licence. The licence page did not load, so this is unconfirmed. No source opened says Liverpool council sends residents there.",
+  "Benedict Recycling Centre at Chipping Norton is a private site that appeared in search results as a likely public tip in the Liverpool area. The operator's website returned 403, so it was not listed as a facility and its hours and prices were not recorded.",
+  "The Kemps Creek Christmas hours were read from the table image in the PDF, because text extraction scrambles that table. The quote for that fact is the table heading, not the row.",
+  "No other private tips or scrap metal yards in the Liverpool area were confirmed from an operator's own page."
+ ]
+}

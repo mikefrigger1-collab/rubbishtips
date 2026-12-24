@@ -1,0 +1,425 @@
+{
+ "key": "nsw-campbelltown-camden",
+ "name": "Campbelltown City Council and Camden Council",
+ "state": "nsw",
+ "slug": "campbelltown-camden",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "campbelltown-crc",
+   "existingSlug": "",
+   "name": "Campbelltown Community Recycling Centre",
+   "address": "Hepher Road, Campbelltown NSW 2560",
+   "operator": "Campbelltown City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "quote": "CRC provides a FREE and easy solution for residents to safely dispose of household problem waste",
+   "checked": "2026-12-24",
+   "path": "/nsw/campbelltown-camden/campbelltown-crc/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "c1",
+   "kind": "free-item",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household problem waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off household problem waste free, including paint, aerosols, motor and cooking oil, batteries, gas bottles, fire extinguishers, fluorescent globes, smoke detectors and X-rays.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "quote": "FREE and easy solution for residents to safely dispose of household problem waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "free-item",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Televisions, computers and accessories, printers and small appliances are accepted free from residents.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "quote": "Electronic Waste (televisions, computers and accessories, printers and small appliances)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "kind": "free-item",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "clean cardboard and paper",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean, empty cardboard and paper is accepted free, but not shredded paper.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "quote": "Cardboard and paper (clean and empty - no shredded paper)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Only residential quantities are accepted, up to 20 litres or 20kg per item type.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "quote": "Residential quantities accepted (up to 20 litres or 20kg per item type)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c5",
+   "kind": "refused",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals are not accepted at the Campbelltown centre. Take them to a Household Chemical CleanOut event.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "quote": "not accepted at the CRC - take chemicals to your next",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c6",
+   "kind": "refused",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods, CDs and DVDs",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "White goods, CDs and DVDs are not accepted at the Campbelltown centre.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/Waste-and-recycling-programs/E-waste-drop-off",
+   "quote": "accept white goods, CDs or DVDs.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c7",
+   "kind": "notice",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Customers must unload their own items, so bring a support person for anything heavy or bulky.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "quote": "required to unload their own items and place them in the correct disposal areas",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Campbelltown centre opens Monday to Saturday 7am to 4pm and is closed on Sunday.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/News/CRC-Operation-Hours",
+   "quote": "Campbelltown Community Recycling Centre will now open Monday to Saturday 7am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Campbelltown centre is closed on public holidays.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "quote": "Closed Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Campbelltown centre opens 7am to 1pm on Christmas Eve, 24 December 2026.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Alerts/Festive-Season-Operating-Hours",
+   "quote": "Open Thursday 24 December 2026 7am - 1pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Campbelltown centre is closed on Christmas Day, Boxing Day, Monday 28 December and New Year's Day.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+   "quote": "Monday 28 December: Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "hours",
+   "facilityIds": [
+    "campbelltown-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The NSW EPA centre finder lists Campbelltown as open Monday to Friday 8am to 3pm and Saturday 7am to 12 noon.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco",
+   "quote": "7am - 12noon",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Campbelltown bulky waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each Campbelltown household gets four bulky waste entitlements per calendar year.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/Kerbside-clean-up",
+   "quote": "Each household receives four entitlements per calendar year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Campbelltown collection size",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "In Campbelltown a single 2 cubic metre collection uses 1 entitlement and a double 4 cubic metre collection uses 2.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/Kerbside-clean-up",
+   "quote": "A single collection uses 1 entitlement, and a double collection uses 2 entitlements.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "Campbelltown metal collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "In Campbelltown general waste and metal items must be booked as separate collections.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/Kerbside-clean-up",
+   "quote": "General waste and metal items must be booked separately",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "Campbelltown refused at kerbside",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Campbelltown bulky waste does not take building materials such as asbestos, concrete, gyprock and bricks, or car batteries, car parts and tyres.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/Kerbside-clean-up",
+   "quote": "Car batteries, car parts or tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Campbelltown placing items out",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "In Campbelltown put items on the kerb by 6am on the booked day, but no more than 24 hours before.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/Kerbside-clean-up",
+   "quote": "Place items on the kerb by 6am on your scheduled collection day, but no more than 24 hours before",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Campbelltown Christmas break",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Campbelltown bulky waste collections stop from Monday 21 December 2026 to Friday 1 January 2027 and resume on Monday 4 January 2027.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/Kerbside-clean-up",
+   "quote": "Bulky waste collections will be unavailable from Monday 21 December to Friday 1 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "each",
+   "item": "Campbelltown kerbside clean-up fee",
+   "customer": "household",
+   "load": "each",
+   "amount": 100,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Campbelltown's 2026-27 fee schedule lists a kerbside clean-up at $100.00 each.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/files/sharedassets/public/v/1/council-and-councillors/documents/rates-forms-and-policies/fees-and-charges-2026-27.pdf",
+   "quote": "Kerbside clean-up",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "free Christmas recycling drop off days",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Campbelltown runs free recycling drop off days on 29, 30 and 31 December 2026, 9am to 1pm, at Coronation Park Netball and Soccer Complex, Redfern Road, Minto.",
+   "sourceUrl": "https://www.campbelltown.nsw.gov.au/Whats-On/Christmas-Recycling-Drop-Off",
+   "quote": "Coronation Park Netball and Soccer Complex, Redfern Road, Minto, 2566",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Campbelltown Community Recycling Centre weekly hours",
+   "details": "Council's page and its 29 April 2026 notice give Monday to Saturday 7am to 4pm. The NSW EPA finder still lists Monday to Friday 8am to 3pm and Saturday 7am to 12 noon. The council notice announces extended hours, so the EPA listing looks out of date.",
+   "urls": [
+    "https://www.campbelltown.nsw.gov.au/News/CRC-Operation-Hours",
+    "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC",
+    "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco"
+   ]
+  },
+  {
+   "what": "Year printed on Campbelltown Community Recycling Centre festive closure dates",
+   "details": "The council festive hours page prints 25 to 28 December 2027 for the closures although the period starts on 24 December 2026. The weekdays match 2026 and the CRC page lists the same closures without a year, so 2027 looks like a typing error.",
+   "urls": [
+    "https://www.campbelltown.nsw.gov.au/Alerts/Festive-Season-Operating-Hours",
+    "https://www.campbelltown.nsw.gov.au/Services-and-Facilities/Waste-and-Recycling/CRC"
+   ]
+  }
+ ],
+ "gaps": [
+  "Rangers Road Tipping Facility: no official page uses this name. It was matched by location to the former tip at Lynwood Park, which a council history page says is now a soccer ground. The council as former operator is assumed, not stated, and no closure date was found.",
+  "The same history page mentions a second former tip, at the Woodland Road Baseball Complex, St Helens Park, converted in 1976. It was not listed as a facility.",
+  "No general waste tip run by either council was found. The Veolia site at Spring Farm is the only general waste site found in the area.",
+  "Spring Farm: no prices by vehicle type (car, ute, trailer). Charges are by weight with a minimum charge.",
+  "Spring Farm: no price or rule found for tyres, clean concrete and bricks, clean soil, scrap metal or plasterboard in the 2026-27 brochure.",
+  "Spring Farm: exact hours for Christmas Day, Boxing Day, New Year's Day, Good Friday and Anzac Day not found. The brochure says only that restricted hours may apply. Veolia's own site refused automated access. Its live status and any building works notices were not checked, so the open status rests on Camden Council's pages.",
+  "Spring Farm: no resident discount, tip voucher or free tipping allowance found for either council. The brochure does not mention separate resident and non-resident prices.",
+  "Narellan Community Recycling Centre: no public holiday or Christmas hours seen. Camden's Christmas pages could not be opened. The centre does not appear in the NSW EPA finder data opened.",
+  "No proof of residency rule found for either Community Recycling Centre.",
+  "No council tip shop found in either area.",
+  "Camden kerbside: the refused items list is an image, not text, so no searchable quote is available. It lists timber, concrete, bricks, tiles, plasterboard, glass, mirrors, paint, oil, gas bottles, batteries, food and medical waste, items over 2m, tree stumps, and small loose items: https://www.camden.nsw.gov.au/assets/Uploads/Kerbside-Cleanup-2023-Website-Diagram3.png",
+  "Camden fees: version 2 of the adopted 2026-27 schedule was read. A version 3 PDF exists but could not be opened. The council fees web page also shows $199.00 for an additional kerbside collection.",
+  "Campbelltown's $100.00 kerbside clean-up fee: the schedule does not say whether it covers extra collections beyond the four entitlements.",
+  "Campbelltown's embedded battery trial was described as running from September 2024 to September 2026. Whether it continues was not confirmed, so it was left out of the facts.",
+  "Glenfield Waste Services, a possible private landfill at Glenfield: the web address tried did not respond and no official page was opened, so it is not listed."
+ ]
+}

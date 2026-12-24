@@ -1,0 +1,893 @@
+{
+ "key": "nsw-blue-mountains",
+ "name": "Blue Mountains City Council",
+ "state": "nsw",
+ "slug": "blue-mountains",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "blaxland",
+   "existingSlug": "",
+   "name": "Blaxland Resource Recovery and Waste Management Facility",
+   "address": "28-30 Attunga Road, Blaxland NSW 2774",
+   "operator": "Blue Mountains City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.bmcc.nsw.gov.au/facility-drop-off/blaxland-resource-recovery-and-waste-management-facility",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "28-30 Attunga Road, Blaxland 2774",
+   "checked": "2026-12-24",
+   "path": "/nsw/blue-mountains/blaxland/"
+  },
+  {
+   "id": "katoomba",
+   "existingSlug": "",
+   "name": "Katoomba Resource Recovery and Waste Management Facility",
+   "address": "49-89 Woodlands Road, Katoomba NSW 2780",
+   "operator": "Blue Mountains City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.bmcc.nsw.gov.au/community-recycling-centre",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "49-89 Woodlands Road, Katoomba 2780",
+   "checked": "2026-12-24",
+   "path": "/nsw/blue-mountains/katoomba/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum charge",
+   "customer": "resident",
+   "load": "includes small vehicles with load of 100kg or less",
+   "amount": 55,
+   "unit": "per transaction",
+   "feeYear": "2026-27",
+   "text": "The minimum charge in the draft 2026-27 fee schedule is $55, which covers small vehicles with a load of 100kg or less.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Minimum Charge (includes small vehicles with load of 100kg or less)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "per tonne",
+   "amount": 546,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed waste from inside the council area is $546 per tonne in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "All Other Mixed Waste (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed unsorted waste containing recyclables or mattresses",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 599,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Unsorted waste containing recyclables or mattresses is $599 per tonne in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Mixed Unsorted Waste - containing recyclables or mattresses (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "tree trunks, branches and prunings",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 272,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Tree trunks, branches and prunings are $272 per tonne in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Tree Trunks, Branches and Prunings (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "large logs and stumps",
+   "customer": "not-stated",
+   "load": "greater than 3.0m x 0.5m, per tonne",
+   "amount": 280,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Logs and stumps larger than 3.0m x 0.5m are $280 per tonne in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Large Logs and Stumps (greater than 3.0m x 0.5m, per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "separated treated or untreated timber",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 399,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Separated treated or untreated timber is $399 per tonne in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Separated Treated / Untreated Timber (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 118,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill is $118 per tonne in the draft 2026-27 fee schedule. It is taken at Blaxland only, subject to need, with no organic material, building rubble, asphalt or rocks larger than 300mm.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Clean Fill - no organic material, building rubble, asphalt or rocks larger than 300mm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "certified virgin excavated natural material",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Certified virgin excavated natural material is free at Blaxland only, subject to need, and the certification must be approved by Council before you bring it in (draft 2026-27 fee schedule).",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "VENM - Certification must be supplied to and approved by Council before bringing VENM into",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "separated bricks, unreinforced concrete, roof tiles and earthenware pipes",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 419,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Separated bricks, unreinforced concrete, roof tiles, earthenware pipes and similar demolition waste are $419 per tonne in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Separated Bricks, Unreinforced Concrete, Roof Tiles, Earthenware Pipes or Similar",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or 4WD tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 17,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whole car and four wheel drive tyres are $17 each, maximum 5 tyres, in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Whole Car and 4 Wheel Drive Tyres (Maximum 5 Tyres)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or 4WD tyre on a metal rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 24,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whole car or four wheel drive tyres on metal rims are $24 each in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Whole Car or 4 Wheel Drive Tyres - Metal Rims",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 33,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whole truck tyres are $33 each in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Whole Truck Tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre on a metal rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 37,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whole truck tyres on metal rims are $37 each in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Whole Truck Tyres - Metal Rims",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "large truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 173,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Large whole truck tyres are $173 each in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Large Whole Truck Tyres (per tyre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor or earthmoving tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 524,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Tractor, earthmoving and similar heavy plant tyres are $524 each in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Heavy Plant Tyres - Tractor / Earthmoving or similar",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "inner spring mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 44,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Inner spring mattresses are $44 each if delivered separately, in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Inner Spring Mattresses (each, if delivered separately)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "vehicle weighing service",
+   "customer": "not-stated",
+   "load": "per vehicle",
+   "amount": 22,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "Weighing a vehicle as a service is $22 per vehicle in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Service Charge for Weighing Vehicles (per vehicle)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal and car bodies",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated scrap metal and car bodies are free in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Scrap Metal and Car Bodies (uncontaminated)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "waste motor oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated waste motor oil is free in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Waste Motor Oils (uncontaminated)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "expanded polystyrene",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated expanded polystyrene is free in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Expanded Polystyrene (uncontaminated)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "household recycling",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated household recycling of the kind collected at the kerbside, such as paper, cardboard, glass containers, rigid plastic containers and cans, is free in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Household recyclable materials as collected at kerbside (uncontaminated)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions, computers and computer peripherals",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated televisions, computers and computer peripherals are free in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Televisions, Computers and Computer Peripherals (uncontaminated)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "Max 20L per customer per day",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household water and oil based paint is free at the Community Recycling Centre, up to 20L per customer per day in containers no larger than 20L.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Max 20L per customer per day (in containers no larger than 20L).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor and cooking oils",
+   "customer": "household",
+   "load": "Max 20L per customer per day",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household motor and cooking oils are free at the Community Recycling Centre, up to 20L per customer per day.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Max 20L per customer per day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and car batteries",
+   "customer": "household",
+   "load": "household quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household batteries and lead-acid car or motorbike batteries are free at the Community Recycling Centre in household quantities.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Household and lead-acid (car/motorbike).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles, aerosols and fire extinguishers",
+   "customer": "household",
+   "load": "household quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles, aerosols and fire extinguishers are free at the Community Recycling Centre in household quantities.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Gas bottles, aerosols, and fire extinguishers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "light globes and tubes",
+   "customer": "household",
+   "load": "household quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fluorescent, halogen and LED globes and tubes are free at the Community Recycling Centre in household quantities.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Fluorescent, halogen, and LED globes/tubes.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "smoke detectors and alarms",
+   "customer": "household",
+   "load": "household quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Smoke detectors and alarms are free at the Community Recycling Centre in household quantities.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Smoke detectors and alarms.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "products with embedded batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both sites are in the embedded battery trial, which collects products with built-in batteries such as electric toothbrushes, vapes and power banks.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "*Embedded Battery Trial Site",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals, poisons, solvents and motor fuels",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Community Recycling Centres do not take household chemicals and cleaners, poisons, solvents or motor fuels. These go to EPA Chemical CleanOut events.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Household chemicals and cleaners, poisons, solvents, or motor fuels",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "medical waste, marine flares and distress beacons",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Community Recycling Centres do not take medical waste, marine flares or distress beacons.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Marine flares and distress beacons.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "blaxland"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Blaxland Waste Management Facility is open Monday to Sunday, 8am to 4:45pm.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Monday to Sunday: 8:00 am to 4:45 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "katoomba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Katoomba Waste Management Facility is open Monday to Friday, 8am to 4pm.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Monday to Friday: 8:00 am to 4:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "katoomba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Katoomba Waste Management Facility is open Saturday, 10am to 2pm.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Saturday: 10:00 am to 2:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "katoomba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Katoomba Waste Management Facility is closed on Sundays.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco",
+   "quote": "Closed Sundays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both facilities are listed as closed on public holidays by the Outer Western Sydney Alliance.",
+   "sourceUrl": "https://owsa.nsw.gov.au/community-recycling-centres/",
+   "quote": "Public Holidays: Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "blaxland"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Blaxland Waste Management Facility is closed on Christmas Day.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco",
+   "quote": "Closed Christmas Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Credit card payments at council waste management sites carry a fee of 0.78% of the payment in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Applicable to all credit card transactions including rate payments",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "booked bulky waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The standard residential waste service includes 2 booked services per financial year (draft Operational Plan 2026-27).",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326304/download",
+   "quote": "2 booked services per financial year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "additional kerbside booked waste",
+   "customer": "household",
+   "load": "Four cubic metres of bulky waste",
+   "amount": 121,
+   "unit": "per four cubic metres",
+   "feeYear": "2026-27",
+   "text": "An additional kerbside booked waste service is $121 for four cubic metres of bulky waste in the draft 2026-27 fee schedule.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326305/download",
+   "quote": "Four cubic metres of bulky waste as per service guidelines.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [
+    "blaxland",
+    "katoomba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "booked bulky waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The council provides booked bulky waste collection and drop off services, under the draft Operational Plan 2026-27.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326304/download",
+   "quote": "booked bulky waste collection and drop off services",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "katoomba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The draft Operational Plan 2026-27 includes starting construction to finalise the Katoomba landfill closure plan, while the Katoomba facility keeps operating.",
+   "sourceUrl": "https://yoursay.bmcc.nsw.gov.au/106534/widgets/485789/documents/326304/download",
+   "quote": "Commence construction to finalise the Katoomba Landfill closure",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Blaxland public holiday closures",
+   "details": "The Outer Western Sydney Alliance lists Blaxland as closed on public holidays. The NSW EPA finder lists only Closed Christmas Day for Blaxland. They agree on Christmas Day but not on Boxing Day, New Year's Day, Good Friday or Anzac Day. A search summary of the council's own Blaxland page (not opened, access refused) suggested closures on Good Friday and Christmas Day only, so a person should check that page.",
+   "urls": [
+    "https://owsa.nsw.gov.au/community-recycling-centres/",
+    "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco"
+   ]
+  }
+ ],
+ "gaps": [
+  "IMPORTANT: every price here comes from the DRAFT 2026-27 fee schedule exhibited 1 to 28 May 2026 on the council's Your Say site. The council planned to adopt its plans on 30 June 2026. The adopted schedule is on the main council site, which refused access, so compare the prices with that PDF before publishing them as final.",
+  "The fee schedule heads these fees as council waste management facilities and does not name a site, except VENM and clean fill, which are Blaxland only. General prices are applied to both sites on that basis.",
+  "Asbestos and brick or concrete prices are applied to Blaxland only as a precaution. Search summaries of unopened council pages suggested Katoomba does not take building waste and that asbestos must go to Blaxland by booking. This was not confirmed on an opened page.",
+  "Hours come from the Outer Western Sydney Alliance and NSW EPA pages, which list the sites as Community Recycling Centres. Neither page dates its hours, and the council's own hours page could not be opened. An older 2020 council notice, seen only in search summaries, gave different Katoomba weekday hours.",
+  "The items listed as refused (r1, r2) apply to the Community Recycling Centre drop-off, not necessarily to the whole facility. That page also excludes white goods, building materials, general rubbish and green waste from the Community Recycling Centre service, but the facilities have separate gate fees for some of those.",
+  "No separate gate prices by car, ute or trailer were found: the schedule charges a minimum for loads of 100kg or less, then per tonne.",
+  "No fridge, whitegoods, plasterboard or furniture price was found.",
+  "No non-resident price or proof of residency rule was found. The section heading is residents and mixed waste from inside council area.",
+  "Rules for the two booked services, including how to book, volume limits and drop off at the facility, were not confirmed because the council pages refused access.",
+  "Tip shop or reuse shed hours were not found. Search summaries mention reuse sheds at both sites, but this was not confirmed on an opened page.",
+  "Accepted payment types, such as cash or EFTPOS, were not found. Only the credit card fee was found.",
+  "No Christmas and New Year 2026-27 operating notice was found.",
+  "Both open data addresses are confirmed and are in the Blue Mountains council area. No other council-run tip was found: the draft Operational Plan 2026-27 names only the Blaxland and Katoomba facilities."
+ ]
+}

@@ -1,0 +1,1508 @@
+{
+ "key": "vic-melton",
+ "name": "Melton City Council",
+ "state": "vic",
+ "slug": "melton",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "melton-recycling-facility",
+   "existingSlug": "",
+   "name": "Melton Recycling Facility",
+   "address": "33 Ferris Road, Cobblebank VIC 3338",
+   "operator": "Melton City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "consists of three services all at the one convenient location, open 7 days",
+   "checked": "2026-12-24",
+   "path": "/vic/melton/melton-recycling-facility/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "240L bag",
+   "amount": 17,
+   "unit": "per bag",
+   "feeYear": "2026-27",
+   "text": "Mixed waste in a 240L bag costs City of Melton residents $17. This rate is not available to non-residents.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Waste - Resident - 240L bag",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Min Charge / Boot Load / Up to 0.25m3",
+   "amount": 24,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car boot load of mixed waste up to 0.25 cubic metres costs residents $24, which is also the minimum charge.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Waste - Resident (Min Charge / Boot Load / Up to 0.25m3)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Min Charge / Boot Load / Up to 0.25m3",
+   "amount": 35,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car boot load of mixed waste up to 0.25 cubic metres costs non-residents $35, which is also the minimum charge.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Waste - Non Resident (Min Charge / Boot Load / Up to 0.25m3)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Station Wagon or Equivalent",
+   "amount": 35,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A station wagon load of mixed waste costs residents $35.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Waste - Resident (Station Wagon or Equivalent)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Station Wagon or Equivalent",
+   "amount": 56,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A station wagon load of mixed waste costs non-residents $56.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Waste - Non-Resident (Station Wagon or Equivalent)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "m3 rate, loads up to 1 tonne",
+   "amount": 97,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Mixed waste costs residents $97 per cubic metre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Waste - Resident (m3 rate, loads up to 1 tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "m3 rate, loads up to 1 tonne",
+   "amount": 125,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Mixed waste costs non-residents $125 per cubic metre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Waste - Non Resident (m3 rate, loads up to 1 tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "per tonne rate, loads over 3m3",
+   "amount": 246,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed waste loads over 3 cubic metres cost residents $246 per tonne.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Waste - Resident (per tonne rate, loads over 3m3)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "per tonne rate, loads over 3m3",
+   "amount": 304,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed waste loads over 3 cubic metres cost non-residents $304 per tonne.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Waste - Non Resident (per tonne rate, loads over 3m3)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "garden waste",
+   "customer": "resident",
+   "load": "Min Charge / Boot Load / Up to 0.25m3",
+   "amount": 17,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car boot load of garden waste costs residents $17.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Green Waste - Resident (Min Charge / Boot Load / Up to 0.25m3)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "garden waste",
+   "customer": "non-resident",
+   "load": "Min Charge / Boot Load / Up to 0.25m3",
+   "amount": 22,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car boot load of garden waste costs non-residents $22.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Green Waste - Non Resident (Min Charge / Boot Load / Up to 0.25m3)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "garden waste",
+   "customer": "resident",
+   "load": "Station Wagon or Equivalent",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A station wagon load of garden waste costs residents $30.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Green Waste - Resident - Station Wagon or Equivalent",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "garden waste",
+   "customer": "non-resident",
+   "load": "Station Wagon or Equivalent",
+   "amount": 43,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A station wagon load of garden waste costs non-residents $43.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Green Waste - Non Resident - Station Wagon or Equivalent",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "garden waste",
+   "customer": "resident",
+   "load": "m3 rate, loads up to 1 tonne",
+   "amount": 90,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Garden waste costs residents $90 per cubic metre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Green Waste - Resident (m3 rate, loads up to 1 tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "garden waste",
+   "customer": "non-resident",
+   "load": "m3 rate, loads up to 1 tonne",
+   "amount": 118,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Garden waste costs non-residents $118 per cubic metre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Green Waste - Non Resident (m3 rate, loads up to 1 tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden waste",
+   "customer": "resident",
+   "load": "per tonne rate, loads over 3m3",
+   "amount": 225,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Garden waste loads over 3 cubic metres cost residents $225 per tonne.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Green Waste - Resident (per tonne rate, loads over 3m3)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden waste",
+   "customer": "non-resident",
+   "load": "per tonne rate, loads over 3m3",
+   "amount": 299,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Garden waste loads over 3 cubic metres cost non-residents $299 per tonne.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Green Waste - Non Resident (per tonne rate, loads over 3m3)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "clean concrete, bricks or tiles",
+   "customer": "resident",
+   "load": "1 Cubic Metre",
+   "amount": 75,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "A clean load of a single inert material, such as just concrete or just bricks, costs residents $75 per cubic metre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Clean Inert Materials (clean loads of either brick, concrete or tiles)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "clean concrete, bricks or tiles",
+   "customer": "non-resident",
+   "load": "1 Cubic Metre",
+   "amount": 97,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "A clean load of a single inert material, such as just concrete or just bricks, costs non-residents $97 per cubic metre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Clean Inert Materials (clean loads of either brick, concrete or tiles) - Non",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete, bricks or tiles",
+   "customer": "resident",
+   "load": "Per Tonne (over 3m3)",
+   "amount": 184,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean inert loads over 3 cubic metres cost residents $184 per tonne.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Clean Inert Materials (clean loads of either brick, concrete or tiles)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete, bricks or tiles",
+   "customer": "non-resident",
+   "load": "Per Tonne (over 3m3)",
+   "amount": 230,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean inert loads over 3 cubic metres cost non-residents $230 per tonne.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Clean Inert Materials (clean loads of either brick, concrete or tiles) - Non",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "soil or mixed inert material",
+   "customer": "resident",
+   "load": "m3 rate, loads up to 1 tonne",
+   "amount": 125,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Soil or mixed inert material, such as concrete and bricks together, costs residents $125 per cubic metre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Inert Material or Soil - Resident (m3 rate, loads up to 1 tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "soil or mixed inert material",
+   "customer": "non-resident",
+   "load": "m3 rate, loads up to 1 tonne",
+   "amount": 150,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Soil or mixed inert material, such as concrete and bricks together, costs non-residents $150 per cubic metre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Inert Material or Soil - Non Resident (m3 rate, loads up to 1 tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "soil or mixed inert material",
+   "customer": "resident",
+   "load": "per tonne rate, loads over 3m3",
+   "amount": 312,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Soil or mixed inert loads over 3 cubic metres cost residents $312 per tonne.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Inert Material or Soil - Resident (per tonne rate, loads over 3m3)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "soil or mixed inert material",
+   "customer": "non-resident",
+   "load": "per tonne rate, loads over 3m3",
+   "amount": 361,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Soil or mixed inert loads over 3 cubic metres cost non-residents $361 per tonne.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mixed Inert Material or Soil - Non Resident (per tonne rate, loads over",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "resident",
+   "load": "Per mattress/base",
+   "amount": 36,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each mattress or bed base costs residents $36.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mattresses / Base - Resident",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "non-resident",
+   "load": "Per mattress/base",
+   "amount": 49,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each mattress or bed base costs non-residents $49.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Mattresses/ Base - Non Resident",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger vehicle tyre",
+   "customer": "resident",
+   "load": "Per tyre",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each passenger vehicle tyre costs residents $10.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Tyre - Resident - Passenger Vehicle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger vehicle tyre",
+   "customer": "non-resident",
+   "load": "Per tyre",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each passenger vehicle tyre costs non-residents $20.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Tyre - Non Resident - Passenger Vehicle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "minimum",
+   "item": "commercial vehicle tyre, minimum charge",
+   "customer": "everyone",
+   "load": "Rate per Kilo (with the minimum charge",
+   "amount": 27,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "Commercial vehicle tyres are charged by the kilogram with a minimum charge of $27.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Tyre - Commercial Vehicle - Rate per Kilo (with the minimum charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "weight",
+   "item": "commercial vehicle tyre",
+   "customer": "everyone",
+   "load": "Commercial Vehicle",
+   "amount": 2,
+   "unit": "per kg",
+   "feeYear": "unknown",
+   "text": "Commercial vehicle tyres cost $2 per kilogram for residents and non-residents, with a minimum of $27.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "$2/kg (min $27)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "bicycle tyre",
+   "customer": "resident",
+   "load": "Per tyre",
+   "amount": 7,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each bicycle tyre costs residents $7.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Bicycle Tyre - Resident",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "bicycle tyre",
+   "customer": "non-resident",
+   "load": "Per tyre",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each bicycle tyre costs non-residents $11.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Bicycle Tyre - Non Resident",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or portable air conditioner",
+   "customer": "non-resident",
+   "load": "Per item",
+   "amount": 27,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each fridge or portable air conditioner costs non-residents $27.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Fridges & Air Conditioners - Non Resident",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p35",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "LPG gas bottle up to 9kg",
+   "customer": "non-resident",
+   "load": "Per Gas Bottle",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each LPG gas bottle up to 9kg costs non-residents $11. Car gas bottles are excluded.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf",
+   "quote": "Gas Bottles - (up to 9kgs, excludes car gas bottles) - Non Resident",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Fridges and freezers are free for residents with proof of residency. Doors must be removed.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Fridges or freezers (doors removed)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "LPG gas bottle up to 9kg",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "LPG gas bottles up to 9kg are free for residents with proof of residency, taken through the gatehouse.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "proof of residency or payment, and must be taken through the gatehouse",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste such as computers, power tools and small appliances is free to drop off in household quantities. Non-residents pay for fridges, freezers and portable air conditioners.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/E-waste",
+   "quote": "Fridges and freezers (charges apply for non-residents)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "television",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Televisions are free to drop off in household quantities.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/E-waste",
+   "quote": "Televisions, DVD players, CD players",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whitegoods are free to drop off, but non-residents pay for fridges and freezers. Commercial quantities are not accepted.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/E-waste",
+   "quote": "Please note this facility cannot accept commercial quantities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint is free to drop off in containers up to 20L, with a limit of 100L. Spray paint is not included.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Paint (max 20L containers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor oil is free to drop off in containers up to 10L, with a limit of 40L.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Motor oil (max 10L containers, up to 40L)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car and household batteries are free to drop off at the Recycle Centre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Batteries (car and household)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is free to drop off at the Recycle Centre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Scrap metal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard, paper and mixed recycling",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cardboard, paper and mixed recycling are free to drop off at the Recycle Centre. Magazines are excluded from the cardboard and paper stream.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Cardboard and paper (excludes magazines)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "solar panels, textiles, fluorescent tubes, cooking oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Solar panels, textiles, fluorescent tubes, mobile phones, household vapes and cooking oil (20L containers, up to 40L) are free to drop off at the Recycle Centre.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Cooking oil (max 20L containers, up to 40L)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "free-item",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "household garden waste, seasonal",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents, including renters, can drop off green garden waste free from 13 November 2026 to 12 January 2027. Proof of residency is required: photo ID with address, or photo ID and a utility bill.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Free-green-waste-disposal",
+   "quote": "13 November 2026 and 12 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "free garden waste conditions",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free garden waste loads must contain garden waste only, with branches up to 30cm in diameter. Food waste, mixed loads, commercial loads and trucks are not allowed.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Free-green-waste-disposal",
+   "quote": "Limbs and branches must be up to 30cm in diameter",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "up to 1 cubic metre each",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each household with a council kerbside bin service gets a yearly choice of two tip drop-offs of up to 1 cubic metre each, two hard waste collections of up to 3 cubic metres each, or one of each.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Kerbside-bins-and-waste-entitlements",
+   "quote": "a combination of one of each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Property owners named on the rates notice do not need a voucher. They show a rates notice or rates assessment number and matching photo ID at the gatehouse.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Property owners whose name is listed on a rates notice, do not require a voucher.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Renters, new owners without a rates notice, and people disposing of waste for someone else must request a waste voucher from the council with proof of residency. Vouchers usually take 5 to 10 business days.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "business days to process",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Unused waste entitlements expire on 30 June each year.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Kerbside-bins-and-waste-entitlements",
+   "quote": "waste entitlements expire at the end of each financial year at 30 June",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "more than 1 cubic metre",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A load over 1 cubic metre uses two entitlements, or charges may apply.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "If your load is considered more than 1 cubic metre, two waste entitlements will be used, or charges may apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7 days a week from 8am to 4.30pm. Gates lock at 4.30pm sharp and later arrivals are turned away.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "The gates are locked at 4.30pm sharp.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on New Year's Day, Good Friday, Anzac Day and Christmas Day.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Good Friday, Anzac Day and Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Over the 2026 to 2027 festive season the facility closes on 25 December 2026 and 1 January 2027 and opens as normal every other day, including Boxing Day.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "closed on 25 December 2026 and 1 January 2027. Open as normal every other day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site can close at short notice because of strong winds, high temperatures or emergencies.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Closures occur with short notice due to weather conditions, including strong winds, high temperatures and emergencies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Only cars, vans and trailers are allowed. Trucks and vehicles longer than 7 metres are not.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Cars, vans and trailers only. No trucks (council vehicles exempt).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Loads must be unloaded by hand and tipping is not allowed. Drivers go through the free Recycle Centre first, then the Transfer Station.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Hand unloading of materials only and, where possible, into the correct sections for recycling. No tipping.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Enclosed footwear must be worn, and children and pets must stay inside vehicles.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/1/services/waste-and-recycling/melton-recycling-facility/transfer-station-conditions-of-entry-2026-27.png",
+   "quote": "Children and pets must remain inside vehicles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Asbestos is not accepted.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/1/services/waste-and-recycling/melton-recycling-facility/transfer-station-conditions-of-entry-2026-27.png",
+   "quote": "Asbestos will not be accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals, commercial quantities and contaminated loads are refused.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Contaminated loads will be refused entry.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "nitrous oxide canister",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Nitrous oxide canisters are not accepted at the facility or in household bins.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Hazardous-waste-and-chemicals",
+   "quote": "Nitrous Oxide Canisters cannot be disposed of in your household bins, or at the Melton Recycling Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge containing hazardous chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges and freezers containing ammonia, sodium chromate or other hazardous chemicals are rejected.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Fridges and freezers containing ammonia, sodium chromate or other chemicals deemed hazardous will be rejected",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Plasterboard is accepted using a waste entitlement, otherwise costs apply.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Waste-A-Z/Plasterboard",
+   "quote": "Do not place plasterboard in your kerbside bin.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "treated timber or engineered wood",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Treated timber and engineered wood are accepted using waste entitlements, otherwise costs apply.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Waste-A-Z/Treated-timber-or-engineered-wood",
+   "quote": "or costs apply",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mattresses can be dropped off using waste entitlements, otherwise costs apply.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Waste-A-Z/Mattresses",
+   "quote": "(use waste entitlements, otherwise costs apply)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All payable items, including tyres and mattresses, must be declared and paid for at the gatehouse on entry.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "must be declared and the correct fee paid at the gatehouse at time of entry",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The on-site Resale Shop sells second-hand furniture, home and garden items, clothing, books and toys, and takes donations in good condition. The site is open 7 days from 8am to 4.30pm.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Items must be in good condition (and working where applicable)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Resale Shop does not take baby capsules, car seats or cots, bicycle or motorbike helmets, kitchen knives, weapons, alcohol or tobacco.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+   "quote": "Baby capsules, baby car seats, baby cots",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "up to 3 cubic metres each",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste collections must be booked online. Items go inside the property, within 5 metres of the boundary, the night before, and not on the nature strip.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Hard-waste",
+   "quote": "items must be presented from within your property boundary, such as a driveway or front yard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tenants must email a utility bill or lease within 24 hours of booking a hard waste collection, or the booking is cancelled.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Hard-waste",
+   "quote": "Without this proof of residency, your booking will be cancelled.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses and tyres",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each hard waste entitlement covers up to two mattresses or bed bases and up to four tyres without rims.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Hard-waste",
+   "quote": "Mattresses and bed bases (up to two per Waste Entitlement being used)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste collections do not take building materials, carpet, gas bottles, batteries, paint, chemicals, asbestos or household garbage, or items longer than 1.5 metres.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Hard-waste",
+   "quote": "items which are longer than 1.5 metres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Request a hard waste collection by 16 June to guarantee it happens before entitlements expire on 30 June.",
+   "sourceUrl": "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Kerbside-bins-and-waste-entitlements",
+   "quote": "must be submitted by 16 June to guarantee collection before entitlement expiry",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There are no hard waste collections between 25 December 2026 and 3 January 2027.",
+   "sourceUrl": "https://www.melton.vic.gov.au/News-Media/Festive-season-opening-hours",
+   "quote": "There will be no hard waste collections between 25 December and 3 January.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "price",
+   "facilityIds": [
+    "melton-recycling-facility"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste (older PDF price list)",
+   "customer": "resident",
+   "load": "Car boot load",
+   "amount": 22.8,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The undated PDF price list gives $22.80 for a resident car boot load of mixed waste, which matches the 2025-26 fee in the council budget.",
+   "sourceUrl": "https://www.melton.vic.gov.au/files/assets/public/v/4/services/waste-and-recycling/melton-recycling-facility/transfer-station-pricing-and-conditions-ofentry.pdf",
+   "quote": "Car boot load $22.80 $33.50",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Gate prices: PDF price list differs from the web page and 2026-27 budget",
+   "details": "The PDF price list on the council site shows older prices, for example resident mixed waste $22.80 boot load, $93.50 per cubic metre and $238.50 per tonne, and resident mattress $36.50. The facility web page and the 2026-27 budget schedule show $24, $97, $246 and $36. The PDF figures match the 25/26 column of the budget and the file was created in April 2026, so the web page and budget figures should be used. Only the boot load price from the PDF is recorded as a fact (c1); do not publish it as a 2026-27 price.",
+   "urls": [
+    "https://www.melton.vic.gov.au/files/assets/public/v/4/services/waste-and-recycling/melton-recycling-facility/transfer-station-pricing-and-conditions-ofentry.pdf",
+    "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility",
+    "https://www.melton.vic.gov.au/files/assets/public/v/2/council/about-council/council-plan-and-budgets/2026/2027-melton-city-council-budget.pdf"
+   ]
+  },
+  {
+   "what": "Public holiday closures",
+   "details": "The free green waste page says the facility is open 7 days except Christmas Day and New Year's Day. The facility page also lists Good Friday and Anzac Day as closed. The green waste offer runs only from November to January, which may explain the shorter list.",
+   "urls": [
+    "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Free-green-waste-disposal",
+    "https://www.melton.vic.gov.au/Services/Waste-and-recycling/Melton-Recycling-Facility"
+   ]
+  }
+ ],
+ "gaps": [
+  "The open data lead (Melton Recycling Centre, 33-41 Ferris Road, Cobblebank) matches the Melton Recycling Facility, which the council lists at 33 Ferris Road, Cobblebank 3338. The council uses both names.",
+  "No other tip run by the council was found on the pages opened.",
+  "No single price by ute or trailer was found for general or garden waste. Prices are by bag, boot load, station wagon, cubic metre or tonne. Ute, van and trailer prices exist only for insulation and ducting and were not recorded.",
+  "Accepted payment types (card, cash) were not found.",
+  "No separate Resale Shop hours were found. The whole site is listed as 8am to 4.30pm, 7 days.",
+  "The operator is not named separately. The council budget funds the operation of the facility, so the council is recorded as operator; any contractor was not checked.",
+  "No separate commercial per-tonne prices were found, and commercial quantities are not accepted.",
+  "Tyre rims: the 2026-27 budget lists the non-resident fee as $0.00, but the web page price table has no rims line, so no price was recorded.",
+  "The facility web page does not state a fee year. Its prices match the 2026-27 budget schedule. In the budget PDF, label and price sit in separate table columns, so the price quotes contain the row label only.",
+  "No official page was found that names an asbestos disposal site for Melton residents. The council refers people to asbestos.vic.gov.au and EPA Victoria.",
+  "The asbestos refusal comes from an image on the council site, so its quote cannot be found by a text search."
+ ]
+}

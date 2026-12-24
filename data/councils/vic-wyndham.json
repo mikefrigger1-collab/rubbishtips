@@ -1,0 +1,1765 @@
+{
+ "key": "vic-wyndham",
+ "name": "Wyndham City Council",
+ "state": "vic",
+ "slug": "wyndham",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "wyndham-rdf",
+   "existingSlug": "",
+   "name": "Wyndham Refuse Disposal Facility (RDF), Werribee tip",
+   "address": "470 Wests Road, Werribee, VIC 3030",
+   "operator": "Wyndham City Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/other-waste-and-recycling-services-initiatives/other-waste-recycling-services",
+   "quote": "The Wyndham City Municipal Tip (Refuse Disposal Facility) is located at 470 Wests Road, Werribee.",
+   "checked": "2026-12-24",
+   "path": "/vic/wyndham/wyndham-rdf/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "household",
+   "load": "Car Boot",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car boot of household mixed waste costs $30.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Car Boot $30 $15",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "household",
+   "load": "Car/SUV",
+   "amount": 60,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car or SUV load of household mixed waste costs $60.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Car/SUV $60 $31",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "mixed waste",
+   "customer": "household",
+   "load": "Ute Water Level",
+   "amount": 154,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A water level ute load of household mixed waste costs $154.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Ute Water Level $154 $52",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "mixed waste",
+   "customer": "household",
+   "load": "Ute Heaped",
+   "amount": 245,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A heaped ute load of household mixed waste costs $245.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Ute Heaped $245 $92",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "mixed waste",
+   "customer": "household",
+   "load": "Van",
+   "amount": 195,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A van load of household mixed waste costs $195.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Van $195 $72",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "mixed waste",
+   "customer": "household",
+   "load": "Trailer Single Axle Water Level",
+   "amount": 154,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A water level single axle trailer of household mixed waste costs $154.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Trailer Single Axle Water Level $154 $52",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "mixed waste",
+   "customer": "household",
+   "load": "Trailer Single Axle Heaped",
+   "amount": 245,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A heaped single axle trailer of household mixed waste costs $245.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Trailer Single Axle Heaped $245 $92",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "mixed waste",
+   "customer": "household",
+   "load": "Trailer Tandem Water Level",
+   "amount": 245,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A water level tandem trailer of household mixed waste costs $245.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Trailer Tandem Water Level $245 $92",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "mixed waste",
+   "customer": "household",
+   "load": "Trailer Tandem Heaped",
+   "amount": 390,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A heaped tandem trailer of household mixed waste costs $390.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Trailer Tandem Heaped $390 $195",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Car Boot",
+   "amount": 15,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car boot of green waste costs $15.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Car Boot $30 $15",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Car/SUV",
+   "amount": 31,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car or SUV load of green waste costs $31.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Car/SUV $60 $31",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Ute Water Level",
+   "amount": 52,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A water level ute load of green waste costs $52.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Ute Water Level $154 $52",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Ute Heaped",
+   "amount": 92,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A heaped ute load of green waste costs $92.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Ute Heaped $245 $92",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Van",
+   "amount": 72,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A van load of green waste costs $72.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Van $195 $72",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Trailer Single Axle Water Level",
+   "amount": 52,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A water level single axle trailer of green waste costs $52.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Trailer Single Axle Water Level $154 $52",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Trailer Single Axle Heaped",
+   "amount": 92,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A heaped single axle trailer of green waste costs $92.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Trailer Single Axle Heaped $245 $92",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Trailer Tandem Water Level",
+   "amount": 92,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A water level tandem trailer of green waste costs $92.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Trailer Tandem Water Level $245 $92",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Trailer Tandem Heaped",
+   "amount": 195,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A heaped tandem trailer of green waste costs $195.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Trailer Tandem Heaped $390 $195",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 43,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A mattress costs $43.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Mattress / Mattress Base $43 / $33",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress base",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 33,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A mattress base costs $33.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Mattress / Mattress Base $43 / $33",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A passenger car tyre costs $10.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Tyre passenger $10",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or light truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 26,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A 4WD or light truck tyre costs $26.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Tyre 4WD/light truck $26",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 72,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A truck tyre costs $72.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Tyre truck $72",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "brick, concrete and rubble",
+   "customer": "resident",
+   "load": "in Trailer",
+   "amount": 77,
+   "unit": "per trailer",
+   "feeYear": "unknown",
+   "text": "A trailer of residential brick, concrete, rubble or clean fill soil costs $77.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Brick, Concrete, Rubble / Clean Fill Residential Soil in Trailer $77",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean fill soil",
+   "customer": "resident",
+   "load": "in Trailer",
+   "amount": 77,
+   "unit": "per trailer",
+   "feeYear": "unknown",
+   "text": "A trailer of residential clean fill soil costs $77.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Brick, Concrete, Rubble / Clean Fill Residential Soil in Trailer $77",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "domestic gas cylinder up to 9kg",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 13,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A domestic gas cylinder up to 9kg costs $13.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Gas cylinder domestic up to 9kg $13",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "domestic gas cylinder 9kg to 45kg",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 31,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A domestic gas cylinder from 9kg to 45kg costs $31.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Gas cylinder domestic 9kg to 45kg $31",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A solar panel costs $50.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Solar Panel $50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fire extinguisher",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 31,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A fire extinguisher costs $31.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Fire extinguisher $31",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "LPG auto tank",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 36,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "An LPG auto tank costs $36.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "LPG auto tanks $36",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste to landfill",
+   "customer": "commercial",
+   "load": "Trucks/heavy vehicles Mixed Waste to Landfill",
+   "amount": 334,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Trucks and heavy vehicles taking mixed waste to the landfill pay $334 per tonne, with a $100 minimum charge.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "$334 per tonne - minimum charge $100",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste to transfer station",
+   "customer": "commercial",
+   "load": "Commercial vehicles Mixed Waste to Transfer Station including tipper trailers and large caged trailers",
+   "amount": 334,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Commercial vehicles, including tipper trailers and large caged trailers, pay $334 per tonne for mixed waste at the transfer station, with a $60 minimum charge.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "$334 per tonne - minimum charge $60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "commercial",
+   "load": "Commercial Green Waste to Transfer Station",
+   "amount": 195,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Commercial green waste costs $195 per tonne, with a $100 minimum charge.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "$195 per tonne - minimum charge $100",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "timber",
+   "customer": "commercial",
+   "load": "Commercial Timber to Transfer Station",
+   "amount": 334,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Commercial timber costs $334 per tonne, with a $100 minimum charge.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Commercial Timber to Transfer Station $334 per tonne - minimum charge $100",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c5",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste to landfill, minimum charge",
+   "customer": "commercial",
+   "load": "minimum charge",
+   "amount": 100,
+   "unit": "minimum charge",
+   "feeYear": "unknown",
+   "text": "The minimum charge for trucks and heavy vehicles taking mixed waste to the landfill is $100.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "$334 per tonne - minimum charge $100",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c6",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste to transfer station, minimum charge",
+   "customer": "commercial",
+   "load": "minimum charge",
+   "amount": 60,
+   "unit": "minimum charge",
+   "feeYear": "unknown",
+   "text": "The minimum charge for commercial vehicles taking mixed waste to the transfer station is $60.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "$334 per tonne - minimum charge $60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "car or station wagon load",
+   "customer": "not-stated",
+   "load": "Car Station Wagon",
+   "amount": 60,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The 2026-27 fee for a car or station wagon load is $60.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/2026%20-%202027%20Adopted%20Fees%20and%20Charges.pdf",
+   "quote": "Car Station Wagon each Y 60.00 61.50 60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "single axle trailer or ute load",
+   "customer": "not-stated",
+   "load": "Trailer Single Axle Ute",
+   "amount": 154,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The 2026-27 fee for a single axle trailer or ute load is $154.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/2026%20-%202027%20Adopted%20Fees%20and%20Charges.pdf",
+   "quote": "Trailer Single Axle Ute Each Y 150.00 153.75 154.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "heaped single axle trailer load",
+   "customer": "not-stated",
+   "load": "Trailer Single Axle heaped",
+   "amount": 245,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The 2026-27 fee for a heaped single axle trailer is $245.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/2026%20-%202027%20Adopted%20Fees%20and%20Charges.pdf",
+   "quote": "Trailer Single Axle heaped Each Y 280.00 287.00 245.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s7",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Green Waste Only - Car Station Wagon",
+   "amount": 31,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The 2026-27 fee for a car or station wagon of green waste is $31.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/2026%20-%202027%20Adopted%20Fees%20and%20Charges.pdf",
+   "quote": "Green Waste Only - Car Station Wagon each Y 30.00 30.75 31.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s8",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Green W Only - Trailer Single Axle Water Level",
+   "amount": 52,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The 2026-27 fee for a water level single axle trailer of green waste is $52.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/2026%20-%202027%20Adopted%20Fees%20and%20Charges.pdf",
+   "quote": "Trailer Single Axle Water Level each Y 50.00 51.25 52.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s12",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "Clean Fill Trailer",
+   "amount": 77,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The 2026-27 fee for a trailer of clean fill is $77.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/2026%20-%202027%20Adopted%20Fees%20and%20Charges.pdf",
+   "quote": "Clean Fill Trailer each Y 75.00 76.88 77.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s13",
+   "kind": "price",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "panel van load",
+   "customer": "commercial",
+   "load": "Commercial Panel Van",
+   "amount": 195,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The 2026-27 fee for a commercial panel van is $195.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/2026%20-%202027%20Adopted%20Fees%20and%20Charges.pdf",
+   "quote": "Commercial Panel Van each Y 190.00 194.75 195.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Separated white goods are free to drop off.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "White goods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges and washing machines are taken free as e-waste.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/other-waste-and-recycling-services-initiatives/other-waste-recycling-services",
+   "quote": "Includes large items like washing machines and fridges, as well as smaller appliances and devices.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste, meaning anything with a plug, battery or power cord, is free to drop off.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/other-waste-and-recycling-services-initiatives/other-waste-recycling-services",
+   "quote": "Take your e-waste for FREE disposal at the Wyndham Landfill and Resource Recovery Centre at 470 Wests Road, Werribee.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "television",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Televisions, computers and mobile phones are free to drop off.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "E-waste: mobile phones, computer and accessories, televisions",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor oil is free to recycle, up to 30 litres.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Motor oil (up to 30 litres)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint is free to recycle, up to 100 litres per visit in containers of up to 20 litres.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Paint up to 100 litres per visit in containers / cans of up to 20 litres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car batteries are free to drop off.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Car batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "steel",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Steel is free to recycle, except old car bodies, which incur a fee.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Steel - except old car bodies",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Separated cardboard is free to drop off.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Cardboard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "light globes and tubes",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household quantities of light globes and tubes are free to recycle.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Light globes and tubes (Household quantities)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "hard plastics",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard plastics of types 1, 2 and 5 are free to recycle.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Hard plastics - Types 1, 2 & 5",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "free-item",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "yellow bin recycling",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Items that can go in the yellow recycling bin can be dropped off for free.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/a-z-interactive-residential-waste-guide",
+   "quote": "Items that can go in your yellow recycling bin can be dropped off for free.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station opens Monday to Friday 8am to 4pm.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Monday to Friday: 8am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station opens Saturday and Sunday 8:30am to 4pm.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Saturday: 8:30am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill opens Monday to Friday 4am to 4pm.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Monday to Friday: 4am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill opens Saturday 6am to 4pm.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Saturday: 6am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill opens Sunday 8am to 4pm.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Sunday: 8am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station closes on Good Friday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Closed: Good Friday, Christmas Day and New Year’s Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill closes on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Closed: Good Friday and Christmas Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h8",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip is closed on Friday 25 December (Christmas Day).",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/contact-us/festive-season-operating-hours",
+   "quote": "Friday 25 December (Christmas Day) – Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h9",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip is closed on Friday 1 January (New Year's Day).",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/contact-us/festive-season-operating-hours",
+   "quote": "Friday 1 January (New Years Day) – Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h10",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "On public holidays when it is open, the tip opens 8:30am to 4pm.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2025-09/86015_Hard%20and%20Green%20Waste%20Collection_DL_2025%20August_FA_01%20%28Spread%29%20%281%29.pdf",
+   "quote": "Saturdays, Sundays, Public Holidays: 8:30am - 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station closes on hot days when the temperature reaches 38 degrees.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Transfer station will also be closed on hot days when the temperature reaches 38 degrees.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station and landfill may close at short notice for strong winds, high temperatures or emergencies, with updates on the Wyndham City Facebook page.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Please check the Wyndham City Facebook page for updates.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "one car, ute or trailer load",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A tip token pays for one car, ute or trailer load of rubbish.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "The token can be used as payment for one car, ute or trailer load of rubbish",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All ratepayers receive one waste disposal voucher a year, found on the first instalment notice of their rates. Extra charges may apply depending on items and quantity.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2025-09/86015_Hard%20and%20Green%20Waste%20Collection_DL_2025%20August_FA_01%20%28Spread%29%20%281%29.pdf",
+   "quote": "All rate payers receive 1 waste disposal voucher for use",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A booked hard and green waste collection can be exchanged for a tip voucher to use at the Wests Road facility.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/hard-and-green-waste-collection-service",
+   "quote": "Exchange a booked hard and green waste collection for a waste disposal voucher to use at the Wests Road Refuse Disposal Facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A tip token can be swapped for an extra hard and green waste collection, using the council's exchange form.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Residents have the option to exchange a waste disposal voucher/tip token for an additional hard and green waste collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Renters and homeowners can exchange their three free booked hard and green waste collections for tip vouchers.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/Waste%20Calendar%202026-27.pdf",
+   "quote": "These can be exchanged for tip vouchers to use at the Refuse Disposal Facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The facility is not licensed to accept asbestos or liquid waste such as chemicals.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "The facility is not licensed to accept ASBESTOS OR LIQUID WASTE (chemicals etc.)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "petrol, thinners and acetone",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals such as petrol, thinners and acetone are not accepted at the transfer station.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Chemicals such as petrol, thinners and acetone can not be disposed of at the Transfer Station.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Plasterboard can go to the municipal tip. Fees may apply and tip tokens can be used.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/a-z-interactive-residential-waste-guide",
+   "quote": "Fees may apply, tip tokens can be used.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "furniture",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Furniture, including couches and sofas, can go to the municipal tip. Fees may apply and tip tokens can be used.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/a-z-interactive-residential-waste-guide",
+   "quote": "Fees may apply, tip tokens can be used.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Polystyrene can be dropped off for a fee.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "Polystyrene drop off will incur a fee.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "ebike or escooter battery",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ebike and escooter batteries can go to the municipal tip. Fees may apply.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/a-z-interactive-residential-waste-guide",
+   "quote": "Battery - ebike or escooter",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "clothing",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip has a clothing drop-off hub.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/other-waste-and-recycling-services-initiatives/other-waste-recycling-services",
+   "quote": "Wyndham Refuse Disposal Facility, 470 Wests Road Werribee (Clothing only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Credit card payments are not accepted over the phone.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "We do not accept Credit Card payments over the phone",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "wyndham-rdf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The resale shed at the tip is closed indefinitely.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+   "quote": "The resale shed is closed indefinitely.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard and green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Most Wyndham households, including renters, can book up to three free hard and green waste collections each financial year.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/hard-and-green-waste-collection-service",
+   "quote": "can book up to three hard and green waste collection services for free each financial year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard and green waste collection",
+   "customer": "resident",
+   "load": "up to 3 cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each collection takes up to 3 cubic metres, and the three can be combined up to 9 cubic metres.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/hard-and-green-waste-collection-service",
+   "quote": "The total must be in multiples of 3m³, up to 9m³.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard and green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Items must not weigh more than 55kg and must be able to be lifted safely by two people.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/hard-and-green-waste-collection-service",
+   "quote": "Items must not weigh more than 55kg and must be able to safely be lifted by two people.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard and green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Items must not be longer than 1.5 metres.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/hard-and-green-waste-collection-service",
+   "quote": "Items must not be longer than 1.5 metres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard and green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put items out the day before collection, inside the property boundary on the driveway or front yard with clear access.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/hard-and-green-waste-collection-service",
+   "quote": "Place items within your property boundary, on the driveway or front yard with clear access.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "additional hard and green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": 111.5,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Extra hard and green waste collections cost $111.50 each, including for homes without the standard waste service.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/hard-and-green-waste-collection-service",
+   "quote": "Collections are available for $111.50 each.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "No more than two mattresses are permitted per hard waste collection.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/a-z-interactive-residential-waste-guide",
+   "quote": "No more than 2 mattresses permitted per hard waste collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard and green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Book a hard waste collection at least 2 weeks ahead. The wait is between 2 and 5 weeks depending on location.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/a-z-interactive-residential-waste-guide",
+   "quote": "You will need to book your collection day at least 2 weeks in advance with collection waiting time between 2-5 weeks depending on your location.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k9",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard and green waste collection",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial properties and properties with private waste collection are not eligible for hard and green waste collections.",
+   "sourceUrl": "https://www.wyndham.vic.gov.au/services/waste-recycling/hard-and-green-waste-collection-service",
+   "quote": "These properties do not receive Wyndham City garbage collection service and hence are ineligible for hard and green waste collection.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Unit for brick, concrete and rubble at $77",
+   "details": "The council tip page lists $77 for brick, concrete, rubble or clean fill residential soil in a trailer. The adopted 2026-27 fee schedule lists brick, concrete and rubble at $77 per tonne, and clean fill at $77 per trailer.",
+   "urls": [
+    "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+    "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/2026%20-%202027%20Adopted%20Fees%20and%20Charges.pdf"
+   ]
+  },
+  {
+   "what": "Landfill on New Year's Day",
+   "details": "The tip page lists only Good Friday and Christmas Day as landfill closures. The festive season page lists the RDF/Tip as closed on Friday 1 January without separating landfill from transfer station.",
+   "urls": [
+    "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+    "https://www.wyndham.vic.gov.au/contact-us/festive-season-operating-hours"
+   ]
+  },
+  {
+   "what": "Fees for fridges and white goods",
+   "details": "The tip page lists white goods as free, and the e-waste section says fridges and washing machines are free. The same e-waste page also says fridges and white goods can only go to the transfer station (fees may apply) or hard waste, and the A to Z guide says fees may apply for fridges.",
+   "urls": [
+    "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+    "https://www.wyndham.vic.gov.au/services/waste-recycling/other-waste-and-recycling-services-initiatives/other-waste-recycling-services",
+    "https://www.wyndham.vic.gov.au/services/waste-recycling/a-z-interactive-residential-waste-guide"
+   ]
+  },
+  {
+   "what": "Van load at $195: household or commercial",
+   "details": "The tip page lists a van at $195 under residential and household mixed waste. The 2026-27 fee schedule labels the $195 fee Commercial Panel Van.",
+   "urls": [
+    "https://www.wyndham.vic.gov.au/venues/municipal-tiprdf-refuse-disposal-facility",
+    "https://www.wyndham.vic.gov.au/sites/default/files/2026-06/2026%20-%202027%20Adopted%20Fees%20and%20Charges.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "No existing site pages were listed in the task for this area, so there was nothing to match.",
+  "The tip page fee table does not state its fee year, so those facts are marked unknown. Where the adopted 2026-27 schedule has the same line, the amounts match. The schedule has no matching line for car boot green waste, van green waste, mattress base, solar panel, or the $334, $195 per tonne commercial lines (it lists commercial tipping trailers at $334 with no unit shown in the extracted text).",
+  "The expiry date of the 2026-27 tip token was not found. The tip page only gives the 2025-26 token expiry of 30 September 2026, which has passed, so it was not recorded as a fact.",
+  "No separate non-resident prices or proof of residency rule were found.",
+  "Accepted payment methods at the gate (cash, EFTPOS, card) and any surcharge were not found.",
+  "No fee was found for polystyrene, old car bodies, plasterboard, household timber or ebike batteries.",
+  "No specific Boxing Day or Anzac Day line was found for the tip. The council flyer uploaded in September 2025 gives public holiday hours of 8:30am to 4pm.",
+  "No council statement was found naming a tip that takes asbestos. The A to Z guide refers to the Environment Protection Authority.",
+  "The tip page has a notice of a heat closure from 12pm on Tuesday 22 December at a temperature above 36 degrees, while its standing rule says 38 degrees. The event is past, so it was not recorded.",
+  "No other council-run tip was found on the pages opened. Community recycling stations and e-waste and clothing hubs at community centres were not listed as facilities because they are not tips. Private operators in the area were not researched.",
+  "Quotes from fee tables and the PDF join adjacent cells with single spaces, so a matching script needs to strip tags and collapse whitespace."
+ ]
+}

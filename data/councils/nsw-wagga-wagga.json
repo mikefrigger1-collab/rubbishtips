@@ -1,0 +1,1418 @@
+{
+ "key": "nsw-wagga-wagga",
+ "name": "Wagga Wagga City Council",
+ "state": "nsw",
+ "slug": "wagga-wagga",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "gregadoo",
+   "existingSlug": "",
+   "name": "Gregadoo Waste Management Centre",
+   "address": "132 Ashfords Road, Gregadoo NSW",
+   "operator": "Wagga Wagga City Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/gwmc",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "GWMC is open daily from 7.00am to 4.30pm excluding public",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/gregadoo/"
+  },
+  {
+   "id": "relove-it",
+   "existingSlug": "",
+   "name": "Relove It Wagga Wagga (reuse shop at Gregadoo Waste Management Centre)",
+   "address": "Gregadoo Waste Management Centre, 132 Ashfords Road, Gregadoo NSW",
+   "operator": "Wagga Wagga City Council",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/gwmc/reloveit",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Relove It Wagga Wagga (Reuse Shop) is open Thursday",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/relove-it/"
+  },
+  {
+   "id": "collingullie",
+   "existingSlug": "",
+   "name": "Collingullie Rural Transfer Station",
+   "address": "Collingullie NSW",
+   "operator": "Wagga Wagga City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/gwmc/rural-transfer-stations",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Rural Waste Transfer Stations are operated in Collingullie, Currawarna,",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/collingullie/"
+  },
+  {
+   "id": "currawarna",
+   "existingSlug": "",
+   "name": "Currawarna Rural Transfer Station",
+   "address": "Currawarna NSW",
+   "operator": "Wagga Wagga City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/gwmc/rural-transfer-stations",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Rural Waste Transfer Stations are operated in Collingullie, Currawarna,",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/currawarna/"
+  },
+  {
+   "id": "galore",
+   "existingSlug": "",
+   "name": "Galore Rural Transfer Station",
+   "address": "Galore NSW",
+   "operator": "Wagga Wagga City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/gwmc/rural-transfer-stations",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Galore, Humula, Mangoplah, Tarcutta and Uranquinty.",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/galore/"
+  },
+  {
+   "id": "humula",
+   "existingSlug": "",
+   "name": "Humula Rural Transfer Station",
+   "address": "Humula NSW",
+   "operator": "Wagga Wagga City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/gwmc/rural-transfer-stations",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Galore, Humula, Mangoplah, Tarcutta and Uranquinty.",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/humula/"
+  },
+  {
+   "id": "mangoplah",
+   "existingSlug": "",
+   "name": "Mangoplah Rural Transfer Station",
+   "address": "Mangoplah NSW",
+   "operator": "Wagga Wagga City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/gwmc/rural-transfer-stations",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Galore, Humula, Mangoplah, Tarcutta and Uranquinty.",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/mangoplah/"
+  },
+  {
+   "id": "tarcutta",
+   "existingSlug": "",
+   "name": "Tarcutta Rural Transfer Station",
+   "address": "Tarcutta NSW",
+   "operator": "Wagga Wagga City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/gwmc/rural-transfer-stations",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Galore, Humula, Mangoplah, Tarcutta and Uranquinty.",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/tarcutta/"
+  },
+  {
+   "id": "uranquinty",
+   "existingSlug": "",
+   "name": "Uranquinty Rural Transfer Station",
+   "address": "Uranquinty NSW",
+   "operator": "Wagga Wagga City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/gwmc/rural-transfer-stations",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Galore, Humula, Mangoplah, Tarcutta and Uranquinty.",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/uranquinty/"
+  },
+  {
+   "id": "civic-centre",
+   "existingSlug": "",
+   "name": "Wagga Wagga Civic Centre small item recycling drop-off",
+   "address": "Corner Baylis and Morrow Streets, Wagga Wagga NSW 2650",
+   "operator": "Wagga Wagga City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://wagga.nsw.gov.au/services/waste-and-recycling/community-recycling-services/community-recycling-centres",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Wagga Wagga Civic Centre accepts small items such as household",
+   "checked": "2026-12-24",
+   "path": "/nsw/wagga-wagga/civic-centre/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "load under 100 kg",
+   "itemKey": "general-waste",
+   "customer": "not-stated",
+   "load": "less than 100kg",
+   "loadKey": "minimum",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A load of less than 100 kg at Gregadoo costs $20.00.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "less than 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "mixed waste",
+   "itemKey": "general-waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 190,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed waste at Gregadoo costs $190.00 per tonne.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Mixed waste per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "mixed waste from outside the council area",
+   "itemKey": "general-waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 285,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "From 1 October 2026, mixed waste for landfill from other councils and major project waste streams outside the Wagga Wagga council area costs $285.00 per tonne.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/07/OC_27072026_MIN_5057.PDF",
+   "quote": "out of region fee is for Waste that is to be landfilled from other Councils",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "municipal green waste",
+   "itemKey": "green-waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 155,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Municipal green waste at Gregadoo costs $155.00 per tonne.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Municipal green waste per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "commercial green waste and FOGO",
+   "itemKey": "green-waste",
+   "customer": "commercial",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 170,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial green waste and food organics at Gregadoo cost $170.00 per tonne.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Commercial green waste/FOGO per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "clean separated rubble or recyclable materials",
+   "itemKey": "concrete-bricks",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 85,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean and separated rubble or recyclable materials at Gregadoo cost $85.00 per tonne.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Clean & separated rubble or recyclable",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "clean fill",
+   "itemKey": "soil",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 85,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill at Gregadoo costs $85 per tonne unless council's senior management has approved the $0 fee beforehand.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/12/OC_14122026_MIN_5067.PDF",
+   "quote": "continue to apply the existing $85 per tonne disposal fee for clean fill",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "approved certified clean fill",
+   "itemKey": "soil",
+   "customer": "not-stated",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "When Gregadoo is short of clean fill, council may accept certified clean fill from within the Wagga Wagga council area for $0, but only in exceptional circumstances and with prior approval from senior management.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/12/OC_14122026_MIN_5067.PDF",
+   "quote": "The $0 disposal fee is not automatically available and may only be",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "passenger tyre",
+   "itemKey": "tyre-car",
+   "customer": "not-stated",
+   "load": "each",
+   "loadKey": "each",
+   "amount": 21,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger tyre at Gregadoo costs $21.00 each.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Passenger",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "small truck tyre",
+   "itemKey": "tyre-other",
+   "customer": "not-stated",
+   "load": "each",
+   "loadKey": "each",
+   "amount": 36,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small truck tyre at Gregadoo costs $36.00 each.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Truck small",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "truck tyre",
+   "itemKey": "tyre-other",
+   "customer": "not-stated",
+   "load": "each",
+   "loadKey": "each",
+   "amount": 70,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre at Gregadoo costs $70.00 each.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Truck",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "super single tyre",
+   "itemKey": "tyre-other",
+   "customer": "not-stated",
+   "load": "each",
+   "loadKey": "each",
+   "amount": 95,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A super single tyre at Gregadoo costs $95.00 each.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Super single",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "small tractor tyre",
+   "itemKey": "tyre-other",
+   "customer": "not-stated",
+   "load": "each",
+   "loadKey": "each",
+   "amount": 155,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small tractor tyre at Gregadoo costs $155.00 each.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Small tractor",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "large tractor tyre",
+   "itemKey": "tyre-other",
+   "customer": "not-stated",
+   "load": "each",
+   "loadKey": "each",
+   "amount": 195,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A large tractor tyre at Gregadoo costs $195.00 each.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Large tractor",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "bicycle tyre",
+   "itemKey": "tyre-other",
+   "customer": "not-stated",
+   "load": "each",
+   "loadKey": "each",
+   "amount": 16,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A bicycle tyre at Gregadoo costs $16.00 each.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Bicycle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "mattress",
+   "itemKey": "mattress",
+   "customer": "not-stated",
+   "load": "each",
+   "loadKey": "each",
+   "amount": 36,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress at Gregadoo costs $36.00 each.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Mattresses",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "fridge or other refrigerative equipment, gas removal",
+   "itemKey": "fridge",
+   "customer": "not-stated",
+   "load": "per unit",
+   "loadKey": "each",
+   "amount": 33,
+   "unit": "per unit",
+   "feeYear": "2026-27",
+   "text": "CFC gas removal from refrigerative equipment at Gregadoo costs $33.00 per unit.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Refrigerative equipment CFC removal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "scrap steel",
+   "itemKey": "scrap-metal",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 33,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Scrap steel at Gregadoo costs $33.00 per tonne.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Scrap steel",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "solar panel",
+   "itemKey": "other",
+   "customer": "not-stated",
+   "load": "per panel",
+   "loadKey": "each",
+   "amount": 12,
+   "unit": "per panel",
+   "feeYear": "2026-27",
+   "text": "A solar panel at Gregadoo costs $12.00 per panel.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Solar panels",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "household asbestos under 150 kg or 10 square metres",
+   "itemKey": "asbestos",
+   "customer": "household",
+   "load": "Domestic <150kg/10m2",
+   "loadKey": "other",
+   "amount": 200,
+   "unit": "each, charged pro rata by weight",
+   "feeYear": "2026-27",
+   "text": "Household asbestos under 150 kg or 10 square metres is listed at $200.00, charged pro rata by weight with a $20.00 minimum charge.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Charged pro rata based on weight. Minimum charge of $20.00 applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "commercial asbestos",
+   "itemKey": "asbestos",
+   "customer": "commercial",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 250,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial asbestos costs $250.00 per tonne, charged pro rata by weight with a $20.00 minimum charge.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Charged pro rata based on weight. Minimum charge of $20.00 applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "asbestos minimum charge",
+   "itemKey": "asbestos",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "loadKey": "minimum",
+   "amount": 20,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for household or commercial asbestos is $20.00.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Minimum charge of $20.00 applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "medical and other hazardous waste, not asbestos",
+   "itemKey": "other",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 375,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Medical and other hazardous wastes, not including asbestos, cost $375.00 per tonne.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "medical and other hazardous wastes not including",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "general waste, bin, bag or box",
+   "itemKey": "general-waste",
+   "customer": "resident",
+   "load": "per bin, bag or box (approximately 40kg)",
+   "loadKey": "bag-or-bin",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "General waste at the rural transfer stations costs $10.00 per bin, bag or box of about 40 kg, with proof of residence.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "general putrescible waste - per bin, bag or box",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "general waste, ute or single axle trailer",
+   "itemKey": "general-waste",
+   "customer": "not-stated",
+   "load": "utility, single axle trailer (1.8m × 1.2m)",
+   "loadKey": "ute-van",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "General waste in a ute or a single axle trailer (1.8 m by 1.2 m) costs $40.00 at the rural transfer stations.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "utility, single axle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "general waste, ute with single axle trailer",
+   "itemKey": "general-waste",
+   "customer": "not-stated",
+   "load": "large loads, utility with single axel trailer",
+   "loadKey": "ute-van-trailer",
+   "amount": 60,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A large load of general waste in a ute with a single axle trailer costs $60.00 at the rural transfer stations.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "with single axel trailer",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "fridge or other refrigerative equipment, gas removal",
+   "itemKey": "fridge",
+   "customer": "not-stated",
+   "load": "per unit",
+   "loadKey": "each",
+   "amount": 33,
+   "unit": "per unit",
+   "feeYear": "2026-27",
+   "text": "CFC gas removal from refrigerative equipment costs $33.00 per unit at the rural transfer stations.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Refrigerative equipment CFC removal (per unit)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "scrap steel",
+   "itemKey": "scrap-metal",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "loadKey": "weight",
+   "amount": 33,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Scrap steel costs $33.00 per tonne at the rural transfer stations.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Scrap steel",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "general waste, bin, bag or box",
+   "itemKey": "general-waste",
+   "customer": "resident",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Bring proof of residence to use the per bin, bag or box rate at the rural transfer stations.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "proof of residence required",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "recyclables",
+   "itemKey": "cardboard-recycling",
+   "customer": "not-stated",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Recyclables are free at the Tarcutta, Mangoplah, Uranquinty, Galore, Humula, Collingullie and Currawarna transfer stations.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Galore, Humula, Collingullie and Currawarna only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "reusable furniture",
+   "itemKey": "furniture",
+   "customer": "not-stated",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Reusable furniture is free to drop off at the rural transfer stations.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Reusable Furniture",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "cardboard, paper, bottles and cans",
+   "itemKey": "cardboard-recycling",
+   "customer": "everyone",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Cardboard, paper, bottles and cans are free at Gregadoo for residents and businesses.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Cardboard and paper, bottles and cans",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "commingled recycling",
+   "itemKey": "cardboard-recycling",
+   "customer": "everyone",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Commingled recycling is free at Gregadoo for residents and businesses.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Commingled recycling (Residential/",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "clean polystyrene",
+   "itemKey": "other",
+   "customer": "everyone",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Clean polystyrene is free at Gregadoo for residents and businesses.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Polystyrene (Clean) (Residential/Business)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "car and truck batteries",
+   "itemKey": "battery",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household car and truck batteries are free at Gregadoo.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Batteries (car, trucks etc) (Residential)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "motor oil",
+   "itemKey": "motor-oil",
+   "customer": "household",
+   "load": "up to 20L",
+   "loadKey": "other",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Up to 20 litres of household motor oil is free at Gregadoo; this free line does not cover cooking oil.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Oil (up to 20L motor oil etc, does not",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo",
+    "relove-it"
+   ],
+   "item": "reusable furniture",
+   "itemKey": "furniture",
+   "customer": "not-stated",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Reusable furniture for the tip shop is free to drop off at Gregadoo.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Reusable furniture (The Tip Shop)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "soft plastics",
+   "itemKey": "other",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household soft plastics are free at Gregadoo.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Soft plastics (Residential)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "paint",
+   "itemKey": "paint-chemicals",
+   "customer": "not-stated",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Paint is free to drop off at Gregadoo.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "Gregadoo Waste Disposal - Paint",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "gas bottle",
+   "itemKey": "gas-bottle",
+   "customer": "household",
+   "load": "up to & including 45kg",
+   "loadKey": "other",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household LPG and propane gas bottles up to and including 45 kg are free at Gregadoo.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "LPG & Propane Gas Bottles up to &",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f13",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "TV and computer",
+   "itemKey": "tv",
+   "customer": "not-stated",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "TVs and computers covered by the National Television Recycling Scheme are free at Gregadoo.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "TV and computer under the National",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f14",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "small household e-waste",
+   "itemKey": "e-waste",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Small household e-waste items are free at Gregadoo.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "E Waste - small household items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "",
+   "itemKey": "none",
+   "customer": "everyone",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Gregadoo Waste Management Centre is open daily from 7.00am to 4.30pm, excluding public holidays.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "GWMC is open daily from 7.00am to 4.30pm excluding public",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "",
+   "itemKey": "none",
+   "customer": "everyone",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The daily 7.00am to 4.30pm hours at Gregadoo do not apply on public holidays.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "GWMC is open daily from 7.00am to 4.30pm excluding public",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "relove-it",
+    "gregadoo"
+   ],
+   "item": "",
+   "itemKey": "none",
+   "customer": "everyone",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Relove It Wagga Wagga reuse shop is open Thursday to Sunday.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "Relove It Wagga Wagga (Reuse Shop) is open Thursday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "relove-it",
+    "gregadoo"
+   ],
+   "item": "reusable household goods",
+   "itemKey": "furniture",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household items in good order, such as furniture, books, toys and clothes, can be dropped at the Relove It Wagga shop at Gregadoo.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/05/OC_25052026_AGN_5053_AT_ExternalAttachments/OC_25052026_AGN_5053_AT_Attachment_23898_1.PDF",
+   "quote": "toys, clothes that are still in good order can",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "household problem waste",
+   "itemKey": "paint-chemicals",
+   "customer": "household",
+   "load": "up to 20kg or 20L",
+   "loadKey": "other",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Gregadoo accepts household quantities of problem wastes, up to 20 kg or 20 litres.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "GWMC accepts household quantities of problem wastes (up to 20kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f15",
+   "kind": "free-item",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "household problem waste",
+   "itemKey": "other",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can take household and vehicle batteries, paint cans, gas bottles, fire extinguishers, light bulbs and tubes, smoke alarms, and motor and other oils to Gregadoo for free.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/05/OC_25052026_AGN_5053_AT_ExternalAttachments/OC_25052026_AGN_5053_AT_Attachment_23898_1.PDF",
+   "quote": "problem waste for free to GWMC",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "civic-centre"
+   ],
+   "item": "household batteries, soft plastics, smoke detectors, globes and mobile phones",
+   "itemKey": "battery",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Wagga Wagga Civic Centre accepts small items such as household batteries, soft plastics, smoke detectors, globes and mobile phones.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+   "quote": "batteries, soft plastics, smoke detectors, globes and mobile phones.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "gregadoo",
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "soft plastics",
+   "itemKey": "other",
+   "customer": "not-stated",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soft plastics can be dropped off at Gregadoo and all seven rural transfer stations.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/05/OC_25052026_AGN_5053_AT_ExternalAttachments/OC_25052026_AGN_5053_AT_Attachment_23898_1.PDF",
+   "quote": "Soft plastic drop-off options are at GWMC",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "products with embedded batteries, including vapes",
+   "itemKey": "e-waste",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gregadoo is a participating Community Recycling Centre for products with embedded batteries, such as vapes, electric toothbrushes, power packs and e-scooters.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/embedded-batteries",
+   "quote": "Gregadoo Waste Management Centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "embedded battery items over 20 kg",
+   "itemKey": "e-waste",
+   "customer": "household",
+   "load": "larger than 20kg",
+   "loadKey": "other",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Embedded battery items over 20 kg are not accepted at participating Community Recycling Centres, except e-bikes whose battery cannot be removed.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/embedded-batteries",
+   "quote": "Oversize items (larger than 20kg) are also not accepted at participating Community Recycling Centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "business problem waste",
+   "itemKey": "paint-chemicals",
+   "customer": "commercial",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Businesses cannot use NSW Community Recycling Centre drop-offs for problem waste and should contact a waste disposal service.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/your-environment/recycling-and-reuse/household-recycling-overview/community-recycling-centres",
+   "quote": "eligible to use Community Recycling Centres and should contact a waste disposal service directly",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "household problem waste",
+   "itemKey": "paint-chemicals",
+   "customer": "everyone",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "NSW householders do not have to be local residents to use a Community Recycling Centre, except at Leichhardt and Cumberland.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/your-environment/recycling-and-reuse/household-recycling-overview/community-recycling-centres",
+   "quote": "you do not have to be a local resident to use a centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "gregadoo",
+    "collingullie",
+    "currawarna",
+    "galore",
+    "humula",
+    "mangoplah",
+    "tarcutta",
+    "uranquinty"
+   ],
+   "item": "severe weather waste",
+   "itemKey": "other",
+   "customer": "resident",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Waste directly caused by a severe weather event in the council area may be accepted free for an advertised period with management approval, on proof of residency and a signed declaration.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "waste directly caused by a severe weather event in the Wagga Wagga local government area may be disposed of free of",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "charity and community group fee relief",
+   "itemKey": "general-waste",
+   "customer": "not-stated",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Local charities, community groups and individuals providing a community benefit can apply to council for relief from Gregadoo disposal fees, from a 2026-27 budget of $10,300.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/10/OC_12102026_AGN_5058_AT.htm",
+   "quote": "outlines a budget allocation of $10,300 for the 2026/27 financial year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "bulky waste collection",
+   "itemKey": "furniture",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each household can have one booked home-based bulky waste collection per calendar year, January to December.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/08/OC_10082026_AGN_5059_AT.htm",
+   "quote": "eligibility is based on the calendar year (January to December), not the financial year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "bulky waste collection",
+   "itemKey": "furniture",
+   "customer": "resident",
+   "load": "<2m3",
+   "loadKey": "other",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents with a kerbside collection service can pre-book one hard waste collection a year for larger items, under 2 cubic metres.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/05/OC_25052026_AGN_5053_AT_ExternalAttachments/OC_25052026_AGN_5053_AT_Attachment_23898_1.PDF",
+   "quote": "service can annually pre-book one hard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "bulky waste collection",
+   "itemKey": "furniture",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Booked bulky waste collections run each Wednesday and are booked through JJ's Waste & Recycling.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/08/OC_10082026_AGN_5059_AT.htm",
+   "quote": "Collections are undertaken each Wednesday using two trucks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "bulky waste collection",
+   "itemKey": "furniture",
+   "customer": "household",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Items put out without an approved booking, or after the yearly collection has been used, are not collected and are treated as dumped rubbish once reported.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/08/OC_10082026_AGN_5059_AT.htm",
+   "quote": "those items will not be collected as part of the home-based collection service",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "gregadoo"
+   ],
+   "item": "",
+   "itemKey": "none",
+   "customer": "everyone",
+   "load": "",
+   "loadKey": "none",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "A non compliance charge of $35.00 plus actual cost may apply where problems are continual, deliberate or malicious.",
+   "sourceUrl": "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+   "quote": "This may be charged when non compliance issues require additional council resources",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Size limit for gas bottles at Gregadoo",
+   "details": "The 2026/27 fees schedule lists household LPG and propane gas bottles up to and including 45 kg as free. The 2026-27 Operational Plan says Gregadoo accepts household problem wastes up to 20 kg or 20 litres, and the NSW EPA guide for Community Recycling Centres is also 20 litres or 20 kilograms per waste type.",
+   "urls": [
+    "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_1.PDF",
+    "https://meetings.wagga.nsw.gov.au/Open/2026/06/OC_22062026_AGN_5055_AT_ExternalAttachments/OC_22062026_AGN_5055_AT_Attachment_24000_2.PDF",
+    "https://www.epa.nsw.gov.au/your-environment/recycling-and-reuse/household-recycling-overview/community-recycling-centres"
+   ]
+  },
+  {
+   "what": "Whether Gregadoo still takes products with embedded batteries",
+   "details": "The council waste strategy describes the embedded battery service at Gregadoo as a trial from September 2024 until September 2026. The NSW EPA page updated 18 December 2026 still lists Gregadoo as a participating site.",
+   "urls": [
+    "https://meetings.wagga.nsw.gov.au/Open/2026/05/OC_25052026_AGN_5053_AT_ExternalAttachments/OC_25052026_AGN_5053_AT_Attachment_23898_1.PDF",
+    "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/embedded-batteries"
+   ]
+  },
+  {
+   "what": "Street name spelling for Gregadoo",
+   "details": "A council business paper uses 132 Ashfords Road, Gregadoo. The NSW EPA list uses 132 Ashford Road, Gregadoo.",
+   "urls": [
+    "https://meetings.wagga.nsw.gov.au/Open/2026/12/OC_14122026_AGN_5067_AT.htm",
+    "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/embedded-batteries"
+   ]
+  }
+ ],
+ "gaps": [
+  "The main council website, its news site and its Have Your Say site refused automated access (HTTP 403), so no council web page was read. Council facts come from council's open business papers site: the 2026/27 Fees and Charges and Operational Plan put to council for adoption on 22 June 2026, the waste strategy in the 25 May 2026 papers, and 2026 agendas and minutes. The final published fees document was not checked against these.",
+  "No opening hours could be confirmed for any of the seven rural transfer stations (Collingullie, Currawarna, Galore, Humula, Mangoplah, Tarcutta, Uranquinty). They are on the blocked rural transfer stations page.",
+  "No street addresses could be confirmed for the seven rural transfer stations. The open data addresses (180 Connorton Street Uranquinty, Spring Street Tarcutta, Kerfoot Road Currawarna, Hall Road Galore, Eight Mile Road Humula, 211 Holbrook Road Mangoplah, Lockhart Road Collingullie) remain leads only.",
+  "The two Gregadoo leads (132 Ashfords Road and 102 Ashfords Road, Lake Albert) appear to be the same site. Only number 132 was confirmed; nothing opened mentions number 102.",
+  "The lead called Mangoplah Waste Management Centre matches the council's Mangoplah rural transfer station.",
+  "Specific public holiday closures (Christmas Day, Boxing Day, New Year's Day, Good Friday, Anzac Day) and Christmas 2026 hours were not confirmed for any site. The Operational Plan only says Gregadoo is open daily excluding public holidays.",
+  "Relove It Wagga Wagga opening times were not found, only the days Thursday to Sunday. An unverified search summary of the blocked council pages gave different days (Saturday to Monday), so check this by hand.",
+  "No payment methods were found for any site.",
+  "No full refused items list was found for Gregadoo or the rural transfer stations, and no asbestos wrapping or booking rules.",
+  "No resident tip vouchers or free tip passes were found in the documents opened.",
+  "Gregadoo prices are by weight. No separate car, ute or trailer rates exist in the 2026/27 schedule for Gregadoo.",
+  "The 2026/27 schedule has no separate Gregadoo price for timber, plasterboard or whitegoods other than refrigerative equipment.",
+  "The fees PDF has a scrambled text layer on schedule page 49 (mattresses, fridges, scrap steel, solar panels, household asbestos). Amounts were read from the rendered page, so a text search may pair labels with the wrong prices.",
+  "Accepted items for the booked bulky waste collection were not confirmed because the home-based collection page is blocked."
+ ]
+}

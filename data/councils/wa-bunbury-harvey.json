@@ -1,0 +1,1678 @@
+{
+ "key": "wa-bunbury-harvey",
+ "name": "City of Bunbury and Bunbury Harvey Regional Council",
+ "state": "wa",
+ "slug": "bunbury-harvey",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "stanley-road",
+   "existingSlug": "",
+   "name": "Stanley Road Waste Management Facility",
+   "address": "Stanley Road, Australind WA",
+   "operator": "Bunbury Harvey Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://bhrc.wa.gov.au/waste-management/",
+   "sourceUrl": "https://bhrc.wa.gov.au/waste-management/",
+   "quote": "The site is located in Stanley Road, Australind.",
+   "checked": "2026-12-24",
+   "path": "/wa/bunbury-harvey/stanley-road/"
+  },
+  {
+   "id": "trash-and-treasure",
+   "existingSlug": "",
+   "name": "Trash and Treasure Shop (Stanley Road)",
+   "address": "Stanley Road, Australind WA",
+   "operator": "Bunbury Harvey Regional Council",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://bhrc.wa.gov.au/opening-hours/",
+   "sourceUrl": "https://bhrc.wa.gov.au/waste-management/",
+   "quote": "The Trash and Treasure Shop has items for sale that have been diverted from landfill.",
+   "checked": "2026-12-24",
+   "path": "/wa/bunbury-harvey/trash-and-treasure/"
+  },
+  {
+   "id": "mccombe-road",
+   "existingSlug": "",
+   "name": "McCombe Road Resource Drop Off Centre",
+   "address": "21 McCombe Road, Davenport WA",
+   "operator": "City of Bunbury",
+   "type": "recycling-centre",
+   "status": "closed",
+   "officialUrl": "https://www.bunbury.wa.gov.au/news/mccombe-road-resource-drop-off-centre-transition",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/news/mccombe-road-resource-drop-off-centre-transition",
+   "quote": "The City of Bunbury will close the McCombe Road Resource Drop Off Centre on Thursday 30 July 2026, following a review of the service.",
+   "checked": "2026-12-24",
+   "path": "/wa/bunbury-harvey/mccombe-road/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Contained bin up to 240 Litres (up to 3 bins)",
+   "amount": 15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in contained bins up to 240 litres (up to 3 bins) costs $15.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Contained bin up to 240 Litres (up to 3 bins) $ 15.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Car, station wagon, small enclosed vehicle",
+   "amount": 31,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste by car, station wagon or small enclosed vehicle costs $31.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Car, station wagon, small enclosed vehicle $ 31.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Utility, van or trailer (to 1.8m x 1.2m and under 600mm side)",
+   "amount": 44,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste by ute, van or trailer up to 1.8m x 1.2m with sides under 600mm costs $44.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Utility, van or trailer (to 1.8m x 1.2m and under 600mm side) $ 44.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Trailer, lorry, horse float, large utility (to 2.3m x 1.2m), trailer sides at or under 600mm",
+   "amount": 67,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste by larger trailer, lorry, horse float or large ute up to 2.3m x 1.2m with trailer sides at or under 600mm costs $67.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Trailer, lorry, horse float, large utility (to 2.3m x 1.2m), trailer sides at or under 600mm $ 67.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Vehicles exceeding the above dimensions up to 3 metres long",
+   "amount": 110.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in vehicles above the listed sizes and up to 3 metres long costs $110.50 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Vehicles exceeding the above dimensions up to 3 metres long $ 110.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Vehicles exceeding the above dimensions over 3 metres long",
+   "amount": 175,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in vehicles over 3 metres long costs $175.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Vehicles exceeding the above dimensions over 3 metres long $ 175.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "Mattress sprung (all sizes)",
+   "amount": 76,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A sprung mattress of any size costs $76.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Mattress sprung (all sizes) $ 76.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer, air conditioner or hot water system, degassed with certificate",
+   "customer": "resident",
+   "load": "degassed with certificate",
+   "amount": 22,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A fridge, freezer, air conditioner or hot water system degassed with a certificate costs $22.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Fridges, freezers, aircon and hot water systems - degassed with certificate $ 22.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer, air conditioner or hot water system, gassed or without certificate",
+   "customer": "resident",
+   "load": "gassed or without certificate",
+   "amount": 35,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A fridge, freezer, air conditioner or hot water system that is gassed or has no certificate costs $35.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Fridges, freezers, aircon and hot water systems - gassed or without certificate $ 35.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "couch, one or two seater",
+   "customer": "resident",
+   "load": "one or two seater",
+   "amount": 36.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A one or two seater couch costs $36.50 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Couches (one or two seater) $ 36.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "couch, three seater",
+   "customer": "resident",
+   "load": "three seater",
+   "amount": 44,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A three seater couch costs $44.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Couches (three seater) $ 44.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "couch suite, 2 or more pieces",
+   "customer": "resident",
+   "load": "suite, 2 or more pieces",
+   "amount": 76,
+   "unit": "per suite",
+   "feeYear": "2026-27",
+   "text": "A couch suite of 2 or more pieces costs $76.00 for City of Bunbury and Shire of Harvey residents.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Couches (suite, 2 or more pieces) $ 76.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Contained bin up to 240 Litres (up to 3 bins)",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in contained bins up to 240 litres (up to 3 bins) costs $20.00 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Contained bin up to 240 Litres (up to 3 bins) $ 20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Car, station wagon, small enclosed vehicle",
+   "amount": 49,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste by car, station wagon or small enclosed vehicle costs $49.00 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Car, station wagon, small enclosed vehicle $ 49.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Utility, van or trailer (to 1.8m x 1.2m and under 600mm side)",
+   "amount": 71,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste by ute, van or trailer up to 1.8m x 1.2m with sides under 600mm costs $71.00 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Utility, van or trailer (to 1.8m x 1.2m and under 600mm side) $ 71.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Trailer, lorry, horse float, large utility (to 2.3m x 1.2m), trailer sides at or under 600mm",
+   "amount": 106.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste by larger trailer, lorry, horse float or large ute up to 2.3m x 1.2m with trailer sides at or under 600mm costs $106.50 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Trailer, lorry, horse float, large utility (to 2.3m x 1.2m), trailer sides at or under 600mm $ 106.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n5",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Vehicles exceeding the above dimensions up to 3 metres long",
+   "amount": 177,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in vehicles above the listed sizes and up to 3 metres long costs $177.00 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Vehicles exceeding the above dimensions up to 3 metres long $ 177.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n6",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Vehicles exceeding the above dimensions over 3 metres long",
+   "amount": 232.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in vehicles over 3 metres long costs $232.50 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Vehicles exceeding the above dimensions over 3 metres long $ 232.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n7",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "non-resident",
+   "load": "Mattress sprung (all sizes)",
+   "amount": 87,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A sprung mattress of any size costs $87.00 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Mattress sprung (all sizes) $ 87.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n8",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer, air conditioner or hot water system, degassed with certificate",
+   "customer": "non-resident",
+   "load": "degassed with certificate",
+   "amount": 29.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A fridge, freezer, air conditioner or hot water system degassed with a certificate costs $29.50 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Fridges, freezers, aircon and hot water systems - degassed with certificate $ 29.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n9",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer, air conditioner or hot water system, gassed or without certificate",
+   "customer": "non-resident",
+   "load": "gassed or without certificate",
+   "amount": 46.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A fridge, freezer, air conditioner or hot water system that is gassed or has no certificate costs $46.50 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Fridges, freezers, aircon and hot water systems - gassed or without certificate $ 46.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n10",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "couch, one or two seater",
+   "customer": "non-resident",
+   "load": "one or two seater",
+   "amount": 51,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A one or two seater couch costs $51.00 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Couches (one or two seater) $ 51.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n11",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "couch, three seater",
+   "customer": "non-resident",
+   "load": "three seater",
+   "amount": 61,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A three seater couch costs $61.00 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Couches (three seater) $ 61.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n12",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "couch suite, 2 or more pieces",
+   "customer": "non-resident",
+   "load": "suite, 2 or more pieces",
+   "amount": 107.5,
+   "unit": "per suite",
+   "feeYear": "2026-27",
+   "text": "A couch suite of 2 or more pieces costs $107.50 for people from outside Bunbury and Harvey.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Couches (suite, 2 or more pieces) $ 107.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g1",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "bag-or-bin",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Contained bin up to 240 Litres (up to 3 bins)",
+   "amount": 12,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste under 300mm diameter in contained bins up to 240 litres (up to 3 bins) costs $12.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Contained bin up to 240 Litres (up to 3 bins) $ 12.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g2",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Car, station wagon, enclosed light vehicle",
+   "amount": 14,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste under 300mm diameter by car, station wagon or enclosed light vehicle costs $14.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Car, station wagon, enclosed light vehicle $ 14.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g3",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Utility, van or trailer (up to 1.8m x1.2m and under 600mm sides)",
+   "amount": 23,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste under 300mm diameter by ute, van or trailer up to 1.8m x 1.2m with sides under 600mm costs $23.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Utility, van or trailer (up to 1.8m x1.2m and under 600mm sides) $ 23.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g4",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer or large utility (up to 2.3m x 1.2m) or trailer with sides under 600mm)",
+   "amount": 37.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste under 300mm diameter by trailer or large ute up to 2.3m x 1.2m, or trailer with sides under 600mm, costs $37.50.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Trailer or large utility (up to 2.3m x 1.2m) or trailer with sides under 600mm) $ 37.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g5",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Vehicles exceeding the above dimensions up to 3 metres long",
+   "amount": 60.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste in vehicles above the listed sizes and up to 3 metres long costs $60.50.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Vehicles exceeding the above dimensions up to 3 metres long $ 60.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g6",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Vehicles exceeding the above dimensions over 3 metres long",
+   "amount": 89.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste in vehicles over 3 metres long costs $89.50.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Vehicles exceeding the above dimensions over 3 metres long $ 89.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s1",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "ute-van",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "Light vehicle, ute, van or trailer to 1.8m x 1.2m with sides under 600mm",
+   "amount": 5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean fill by light vehicle, ute, van or trailer up to 1.8m x 1.2m with sides under 600mm costs $5.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Light vehicle, ute, van or trailer to 1.8m x 1.2m with sides under 600mm $ 5.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "Large utility or trailer up to 2.3m x 1.2m with sides at or under 600mm",
+   "amount": 5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean fill by large ute or trailer up to 2.3m x 1.2m with sides at or under 600mm costs $5.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Large utility or trailer up to 2.3m x 1.2m with sides at or under 600mm $ 5.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "Above listed dimensions",
+   "amount": 10,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean fill in light vehicles above the listed dimensions costs $10.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Above listed dimensions $ 10.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill, heavy vehicles, weighed",
+   "customer": "not-stated",
+   "load": "Per tonne",
+   "amount": 8,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill in heavy vehicles is weighed and costs $8.00 per tonne.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Per tonne $ 8.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "minimum",
+   "item": "clean fill, heavy vehicles, minimum charge",
+   "customer": "not-stated",
+   "load": "Minimum charge",
+   "amount": 5,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for weighed clean fill in heavy vehicles is $5.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Minimum charge $ 5.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "construction and demolition waste",
+   "customer": "not-stated",
+   "load": "Light vehicle, ute or trailer (up to 1.8m x 1.2m with side at or under 600mm)",
+   "amount": 17,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Construction and demolition waste under 300mm diameter by light vehicle, ute or trailer up to 1.8m x 1.2m with sides at or under 600mm costs $17.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Light vehicle, ute or trailer (up to 1.8m x 1.2m with side at or under 600mm) $ 17.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "construction and demolition waste",
+   "customer": "not-stated",
+   "load": "Trailer, large utility (to 2.3m x 1.2m or trailer with sides exceeding 600mm)",
+   "amount": 20.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Construction and demolition waste under 300mm diameter by trailer or large ute up to 2.3m x 1.2m, or trailer with sides exceeding 600mm, costs $20.50.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Trailer, large utility (to 2.3m x 1.2m or trailer with sides exceeding 600mm) $ 20.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre, no rim",
+   "customer": "not-stated",
+   "load": "per tyre",
+   "amount": 17.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre without a rim costs $17.50.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Car (per tyre) No rims $ 17.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle tyre, no rim",
+   "customer": "not-stated",
+   "load": "per tyre",
+   "amount": 16.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A motorcycle tyre without a rim costs $16.50.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Motorcycle (per tyre) No rims $ 16.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD tyre, no rim",
+   "customer": "not-stated",
+   "load": "per tyre",
+   "amount": 18.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4WD tyre without a rim costs $18.50.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "4WD (per tyre) No rims TRUCK TYRES NOT PERMITTED $ 18.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o1",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "caravan",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 88.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A caravan costs $88.50.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Caravan $ 88.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o2",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "watercraft up to 3m",
+   "customer": "not-stated",
+   "load": "up to 3m",
+   "amount": 78,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A watercraft up to 3 metres costs $78.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Watercraft (up to 3m) $ 78.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o3",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 16,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Solar panels cost $16.00 each.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Solar Panels (each) $ 16.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o4",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "trailer disposal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 42,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Disposing of a trailer itself costs $42.00.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Trailer $ 42.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o5",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "used motor oil",
+   "customer": "not-stated",
+   "load": "Max. 100 litres",
+   "amount": 1,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Used motor oil costs $1.00 per litre, with a maximum of 100 litres.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Used Motor Oil (/litre) Max. 100 litres $ 1.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e1",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "tv",
+   "loadKey": "each",
+   "item": "flat screen television, monitor or display",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 10.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A flat screen television, monitor or display costs $10.50.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Flat screen Televisions, Monitors, Displays $ 10.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e2",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "dishwasher, dryer, washing machine",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 10.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whitegoods such as dishwashers, dryers and washing machines cost $10.50 per item.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Whitegoods: dishwashers, dryers, washing machines, etc. $ 10.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e3",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "desktop or laptop computer",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 10.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Desktop and laptop computers cost $10.50 each.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Desktops, Laptop computers (each) $ 10.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e4",
+   "kind": "price",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "all other e-waste",
+   "customer": "not-stated",
+   "load": "per item",
+   "amount": 6.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "All other e-waste costs $6.50 per item.",
+   "sourceUrl": "https://www.harvey.wa.gov.au/refuse-sites",
+   "quote": "All other e-waste (per item)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household hazardous waste can be dropped off for free, even by people who do not live in the area.",
+   "sourceUrl": "https://bhrc.wa.gov.au/household-hazardous-waste-program/",
+   "quote": "At this site the public can drop off their unwanted HHW for free, even if they are not a resident of the area.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "small household gas cylinders",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Small household gas cylinders are accepted free through the Household Hazardous Waste Program.",
+   "sourceUrl": "https://bhrc.wa.gov.au/household-hazardous-waste-program/",
+   "quote": "Gas cylinders (small household)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household batteries are accepted free through the Household Hazardous Waste Program.",
+   "sourceUrl": "https://bhrc.wa.gov.au/household-hazardous-waste-program/",
+   "quote": "Batteries (household)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint is accepted free through the Household Hazardous Waste Program using the Paintback scheme.",
+   "sourceUrl": "https://bhrc.wa.gov.au/household-hazardous-waste-program/",
+   "quote": "Paint (through the PAINTBACK program)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a0",
+   "kind": "accepted",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste limit",
+   "customer": "household",
+   "load": "no larger than 20kg/20L per material type",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household hazardous waste is limited to domestic quantities no larger than 20kg or 20L per material type.",
+   "sourceUrl": "https://bhrc.wa.gov.au/household-hazardous-waste-program/",
+   "quote": "The Program can only accept domestic quantities of materials (no larger than 20kg/20L per material type)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Sunday 8:00am to 5:00pm.",
+   "sourceUrl": "https://bhrc.wa.gov.au/opening-hours/",
+   "quote": "Stanley Road Opening Hours Monday 8:00am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "trash-and-treasure"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Trash and Treasure Shop is open Monday to Sunday 8:00am to 4:30pm and closed on public holidays.",
+   "sourceUrl": "https://bhrc.wa.gov.au/opening-hours/",
+   "quote": "Trash and Treasure Shop Opening Hours Monday 8:00am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "container deposit scheme",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The container deposit refund point is open Monday to Saturday 8:30am to 4:30pm and Sunday 1:00pm to 4:30pm, and closed on public holidays.",
+   "sourceUrl": "https://bhrc.wa.gov.au/opening-hours/",
+   "quote": "Container Deposit Scheme Operating Hours Monday 8:30am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "stanley-road",
+    "trash-and-treasure"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day Friday 25 December 2026, Boxing Day Saturday 26 December 2026, the additional Boxing Day holiday Monday 28 December 2026 and New Year's Day Friday 1 January 2027.",
+   "sourceUrl": "https://bhrc.wa.gov.au/opening-hours/",
+   "quote": "We will be closed on the following public holiday dates:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on all public holidays.",
+   "sourceUrl": "https://www.harvey.wa.gov.au/refuse-sites",
+   "quote": "Closed all public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The lower member council prices for general waste are for people who live in the City of Bunbury or the Shire of Harvey, and proof of residence is required.",
+   "sourceUrl": "https://www.harvey.wa.gov.au/refuse-sites",
+   "quote": "Member Councils are those residents who reside in the City of Bunbury or the Shire of Harvey",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Shire of Harvey homes with 240 litre bins receive a tip pass card with four free entries for vehicles in the light category only.",
+   "sourceUrl": "https://www.harvey.wa.gov.au/refuse-sites",
+   "quote": "Residences serviced with 240l mobile rubbish bins will receive a tip pass card with four (4) free entries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "rural tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Shire of Harvey rural residents with a habitable dwelling and no kerbside collection are eligible for a tip pass with 26 entries, and a rural waste service charge applies.",
+   "sourceUrl": "https://www.harvey.wa.gov.au/refuse-sites",
+   "quote": "are eligible to receive a tip pass with 26 entries, equivalent to a fortnightly pick-up.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Shire of Harvey tip pass must be shown to the attendant and commercial operators trying to use one are refused.",
+   "sourceUrl": "https://www.harvey.wa.gov.au/refuse-sites",
+   "quote": "Commercial operators attempting to use these passes at the Stanley Road and Richardson Road facilities will be refused.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress on tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Shire of Harvey tip pass covers one mattress per clip.",
+   "sourceUrl": "https://www.harvey.wa.gov.au/refuse-sites",
+   "quote": "Mattress (one item per clip)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyre",
+   "customer": "household",
+   "load": "max 5",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car tyres are accepted without rims, up to a maximum of 5.",
+   "sourceUrl": "https://bhrc.wa.gov.au/waste-management/",
+   "quote": "Car tyres (no rims)(max 5)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is accepted in large skip bins, with separate areas for general waste and green waste.",
+   "sourceUrl": "https://bhrc.wa.gov.au/transfer-station/",
+   "quote": "Large skip bins are provided for scrap metal, and areas allocated for general waste and greenwaste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos and HardieFlex are not accepted.",
+   "sourceUrl": "https://bhrc.wa.gov.au/waste-management/",
+   "quote": "We do not accept Asbestos or HardieFlex",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "commercial waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial waste is not accepted.",
+   "sourceUrl": "https://bhrc.wa.gov.au/waste-management/",
+   "quote": "BHRC can not accept any form of commercial waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "accepted",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "clean fill and demolition rubble",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial customers can bring only clean fill and demolition rubble.",
+   "sourceUrl": "https://bhrc.wa.gov.au/fees-and-charges/",
+   "quote": "only accepting Clean Fill and Demolition Rubble from commercial customers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Truck tyres are not permitted.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "TRUCK TYRES NOT PERMITTED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard in construction loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Construction and demolition loads must not contain gyprock or concrete type fencing.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "NO GYPROCK OR CONCRETE TYPE FENCING",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x6",
+   "kind": "notice",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "commercial waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Commercial waste is not permitted, except clean fill.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "COMMERCIAL WASTE NOT PERMITTED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Pay by cash or eftpos unless otherwise stated.",
+   "sourceUrl": "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf",
+   "quote": "Payments by cash or eftpos unless otherwise stated",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard and green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Bunbury collects hard waste and green waste from residential verges twice a year each, including e-waste.",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/live/waste-services/waste-collections/hard-and-green-waste-collections",
+   "quote": "The City of Bunbury provides twice annual hard and green waste collections for residents.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "Maximum three cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "City of Bunbury verge collections are limited to three cubic metres.",
+   "sourceUrl": "https://cdnng.bunbury.wa.gov.au/wp-content/uploads/2026/07/2026-2027-Hardwaste-Greenwaste-Calendar.pdf",
+   "quote": "Maximum three cubic metres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "All items on the verge, including branches, must be no longer than 1.5 metres.",
+   "sourceUrl": "https://cdnng.bunbury.wa.gov.au/wp-content/uploads/2026/07/2026-2027-Hardwaste-Greenwaste-Calendar.pdf",
+   "quote": "All items (including branches) maximum 1.5 metres long",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Do not put hard waste or green waste out more than two weeks before the collection date. A $400 infringement may apply to waste left on the verge outside the set dates.",
+   "sourceUrl": "https://cdnng.bunbury.wa.gov.au/wp-content/uploads/2026/07/2026-2027-Hardwaste-Greenwaste-Calendar.pdf",
+   "quote": "$400 INFRINGEMENT MAY APPLY TO WASTE BEING LEFT ON VERGE OUTSIDE THESE DATES",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The 2027 City of Bunbury verge collections are hard waste in March 2027 and green waste in March to April 2027.",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/live/payments/pay-your-rates/budget-and-rates-2026-2027",
+   "quote": "& March 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whole mattresses are not collected from Bunbury verges. They are collected only if broken into smaller pieces with the metal frame separated from the fibres.",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/live/waste-services/waste-collections/hard-and-green-waste-collections",
+   "quote": "Mattresses can be collected if they are broken down into smaller pieces with the metal frame separated from fibres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges put out for Bunbury hard waste collection must have their doors removed.",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/live/waste-services/waste-collections/hard-and-green-waste-collections",
+   "quote": "Fridges must have their doors removed for safety.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "building materials",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bunbury hard waste collection does not take building materials such as bricks, rubble, sand, concrete or cement, nor tyres, asbestos, flammable or chemical liquids, or gas bottles.",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/live/waste-services/waste-collections/hard-and-green-waste-collections",
+   "quote": "Building materials such as bricks, rubble, sand, concrete or cement",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k9",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bunbury hard waste collection is for residential properties only and does not apply to businesses.",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/live/waste-services/waste-collections/hard-and-green-waste-collections",
+   "quote": "Hard waste collection is for residential properties only, and does not apply to businesses.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "z1",
+   "kind": "notice",
+   "facilityIds": [
+    "stanley-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Bunbury and Shire of Harvey have agreed in principle to dissolve the regional council that runs Stanley Road. The site stays open and there are no immediate changes for customers.",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/live/waste-services/sorting-your-waste/waste-services-update",
+   "quote": "Stanley Road remains open, and customers can keep using the facility as they do now.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "z2",
+   "kind": "notice",
+   "facilityIds": [
+    "mccombe-road",
+    "stanley-road"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bunbury residents are sent to Stanley Road for household hazardous waste such as paint, chemicals and gas bottles.",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/news/mccombe-road-resource-drop-off-centre-transition",
+   "quote": "This can be taken to the Stanley Road Waste Management Facility, run by the Bunbury Harvey Regional Council, which is open every day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "z3",
+   "kind": "notice",
+   "facilityIds": [
+    "mccombe-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The McCombe Road Resource Drop Off Centre is closed. Its last day was Thursday 30 July 2026.",
+   "sourceUrl": "https://www.bunbury.wa.gov.au/news/mccombe-road-resource-drop-off-centre-transition",
+   "quote": "The McCombe Road Resource Drop Off Centre will close on Thursday 30 July 2026.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "What commercial customers can bring to Stanley Road",
+   "details": "The waste management page says no form of commercial waste is accepted. The fees page says clean fill and demolition rubble are accepted from commercial customers. The 2026-27 fee schedule says commercial waste is not permitted except clean fill, with no mention of rubble.",
+   "urls": [
+    "https://bhrc.wa.gov.au/waste-management/",
+    "https://bhrc.wa.gov.au/fees-and-charges/",
+    "https://bhrc.wa.gov.au/wp-content/uploads/sites/166/2026/06/Fees-and-Charges-SRWMF-2026-27.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "Area note: Stanley Road is in the Shire of Harvey, not the City of Bunbury. It is run by Bunbury Harvey Regional Council. The official operator address is Stanley Road, Australind. The Lot 45 and Wellesley address was not confirmed on a page opened in this session, because the state licence page refused access.",
+  "No official page found saying City of Bunbury residents receive tip passes or free entries. The regional council schedule marks member council general waste, green waste and light vehicle clean fill as tip pass eligible, but only the Shire of Harvey describes a tip pass scheme.",
+  "The fee schedule prints Tip pass eligible beside the member council, green waste and light vehicle clean fill headings, and Cash, card only beside the non-member heading. Green waste, clean fill, construction, tyre and e-waste prices do not say whether non-residents pay the same.",
+  "No price found for scrap metal, cardboard, untreated timber, foam mattresses, or fridges taken by the tip pass from Bunbury residents. No general waste price by weight is listed.",
+  "No official disposal site for asbestos was found on the City of Bunbury or regional council pages opened. Stanley Road refuses it.",
+  "Good Friday and Anzac Day are not named individually. The rule given is closed on all public holidays.",
+  "No City of Bunbury bin collection notice for Christmas 2026 was found. The notice online is dated December 2025 and was not used.",
+  "The hard waste page does not say whether collections need booking. Area by area dates are in the 2026-2027 calendar PDF, where the text layout does not clearly label hard waste and green waste columns.",
+  "The regional council 2026-27 statutory budget PDF gave no extractable text, so it was not checked.",
+  "The other all other e-waste price of $6.50 is in both the regional council schedule and the Shire of Harvey table. The quote given is the label from the Shire of Harvey table.",
+  "Richardson Road Waste Management Facility in Uduc is run by the Shire of Harvey and is left out, as Bunbury does not send residents there. Banksia Road in Dardanup is a private Cleanaway site mentioned only for bulk FOGO material, not public drop off.",
+  "The two McCombe Road notice pages and other City of Bunbury news pages load their text by script. The text was read from the site's own page data, so a simple download of the page address shows only Loading.",
+  "Recycling Near Me on the City of Bunbury site showed no list of locations in the downloaded page."
+ ]
+}

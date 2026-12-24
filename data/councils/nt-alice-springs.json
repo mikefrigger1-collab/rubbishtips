@@ -1,0 +1,1387 @@
+{
+ "key": "nt-alice-springs",
+ "name": "Alice Springs Town Council",
+ "state": "nt",
+ "slug": "alice-springs",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "alice-springs-rwmf",
+   "existingSlug": "",
+   "name": "Alice Springs Regional Waste Management Facility",
+   "address": "Commonage Road, Alice Springs NT",
+   "operator": "Alice Springs Town Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/-general-infoopen-hours.aspx",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/-general-infoopen-hours.aspx",
+   "quote": "The Regional Waste Management Facility is located on Commonage Road.",
+   "checked": "2026-12-24",
+   "path": "/nt/alice-springs/alice-springs-rwmf/"
+  },
+  {
+   "id": "alice-springs-rediscovery-centre",
+   "existingSlug": "",
+   "name": "Rediscovery Centre",
+   "address": "Commonage Road, Alice Springs NT",
+   "operator": "Alice Springs Town Council",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rediscovery-centre.aspx",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rediscovery-centre.aspx",
+   "quote": "The Rediscovery Centre is a retail recycling centre and salvage yard",
+   "checked": "2026-12-24",
+   "path": "/nt/alice-springs/alice-springs-rediscovery-centre/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Domestic Vehicle",
+   "amount": 6.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residential general waste in a domestic vehicle costs $6.50. The commercial fee applies if building materials are present or if the load is in a commercial vehicle.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "General waste disposal - Residential. Domestic Vehicle.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "1.8m by 1.2m single axle box trailer with no caged sides, small domestic vehicle",
+   "amount": 17.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-commercial general waste in a 1.8m by 1.2m single axle box trailer with no caged sides costs $17.50. The schedule notes this fee is rounded up to the nearest whole dollar.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "General waste disposal - Fee per 1.8m by 1.2m single axle box trailer with no caged sides, small",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "per bin",
+   "amount": 3.15,
+   "unit": "per bin",
+   "feeYear": "2026-27",
+   "text": "General waste disposal for rural residents costs $3.15 per bin.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "General waste disposal for rural residents. Fee per bin.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial general waste",
+   "customer": "commercial",
+   "load": "Fee per tonne",
+   "amount": 176,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste costs $176 per tonne. Commercial vehicles including flatbed and dual axle vehicles, vans and caged trailers are weighed and charged.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "General waste disposal - Commercial. Fee per tonne. (Rounded down to nearest whole dollar).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residential green waste is free to drop off.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Green Waste disposal- Residential.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "commercial green waste",
+   "customer": "commercial",
+   "load": "Fee per tonne",
+   "amount": 93,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial green waste costs $93 per tonne.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Green Waste - Commercial. Fee per tonne.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "mixed commercial green waste",
+   "customer": "commercial",
+   "load": "Cost per tonne",
+   "amount": 170.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial green waste that is mixed or unsorted with rubbish present costs $170.50 per tonne.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Green Waste - Commercial Mixed/Unsorted where mixed/rubbish is present. Cost per tonne.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 41.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Any mattress costs $41.50 to drop off.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "All mattresses and couches (up to 3 seater). Fee per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "couch up to 3 seater",
+   "customer": "everyone",
+   "load": "",
+   "amount": 41.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A couch of up to 3 seats costs $41.50 to drop off.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "All mattresses and couches (up to 3 seater). Fee per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 46.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A domestic car or motorcycle tyre costs $46.50.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Tyres disposal - Domestic car and motor cycle. Fee per tyre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "other vehicle tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 111.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A tyre from any other vehicle, not including mining or industrial truck tyres, costs $111.50.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Tyres disposal - all other vehicles (not mining/industrial truck tyres). Fee per tyre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "weight",
+   "item": "tyres by weight",
+   "customer": "not-stated",
+   "load": "Fee per tonne",
+   "amount": 1346,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Tyres of all types, not including mining or industrial truck tyres, cost $1,346 per tonne.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Tyres disposal - all types (not mining/industrial truck tyres). Fee per tonne.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "whitegoods with refrigerant",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 93,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whitegoods with refrigerant cost $93 per item.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Whitegoods disposal - With Refridgerant - Fee per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "whitegoods without refrigerant",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 17.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whitegoods without refrigerant cost $17.50 per item and must come with a certificate of degassing.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Whitegoods disposal - No Refridgerant - Fee per item. Must come with the certificate of degassing",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "notice",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods with food waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 400,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Whitegoods must be clean and free of food waste, otherwise a $400 burial fee applies.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "White goods must be clean and free of food waste, otherwise $400 burial fee will occur due to",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "whitegoods on the first Saturday of the month",
+   "customer": "resident",
+   "load": "1 per adult person",
+   "amount": 0,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whitegoods can be dropped off free on the first Saturday of every month, limited to 1 per adult.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Free Drop-off for Whitegoods at the RWMF - 1st Saturday of every month. 1 per adult person.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "For the free first Saturday drop-off for residents, whitegoods must be empty and clean and only one item per person is free.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "Whitegoods must be empty and clean and only one item per person is free.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "Fee per tonne",
+   "amount": 517.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $517.50 per tonne and needs 24 hours' notice.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Confidential information/asbestos. 24 hours' notice is required at the RWMF. A minimum charge of",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos minimum charge",
+   "customer": "not-stated",
+   "load": "minimum charge",
+   "amount": 500,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for asbestos is $500.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/fees/",
+   "quote": "24 hours' notice is required at RWMF. A minimum charge of $500 applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "separated demolition waste, concrete, metals, timber or rocks over 10cm",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 176.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Separated, clean construction and demolition waste, concrete, metals, timber or rocks over 10cm costs $176.50 per tonne.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Separated/Clean. Fee per tonne.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "mixed demolition waste, concrete, metals, timber or rocks over 10cm",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 258.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed construction and demolition waste, concrete, metals, timber or rocks over 10cm costs $258.50 per tonne.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Mixed. Fee per tonne.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "clean fill and rocks under 10cm",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean fill and rocks less than 10cm in diameter are free for both residents and commercial operators.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "can be disposed of for free for both residents and commercial operators.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Clean fill, including excavated fill, muddy water and rocks under 10cm, has no charge.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Clean Fill disposal - Excavated / Muddy Water / Rocks < 10 cm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "household chemicals",
+   "customer": "resident",
+   "load": "per 20L or part thereof",
+   "amount": 13,
+   "unit": "per 20L or part thereof",
+   "feeYear": "2026-27",
+   "text": "Residential chemicals, including motor oil, coolant and shed chemicals, cost $13 per 20L or part of 20L, up to 20L.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/fees/",
+   "quote": "Chemicals disposal. Fee per 20L or part thereof. Residential chemical disposal up to 20L (includes motor oil, coolant, any household chemicals, shed chemicals etc.)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "resident",
+   "load": "per 20L or part thereof",
+   "amount": 13,
+   "unit": "per 20L or part thereof",
+   "feeYear": "2026-27",
+   "text": "Residential motor oil is charged as chemicals at $13 per 20L or part of 20L, up to 20L.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Chemicals disposal. Fee per 20L or part thereof. Residential chemical disposal up to 20L (includes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "empty gas bottle",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 77.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "An empty gas cylinder costs $77.50.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Gas Bottles disposal. Fee per empty gas cylinder",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car batteries are free to drop off for residential and commercial customers.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Car batteries disposal - Residential/Commercial",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "domestic lithium battery",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Domestic lithium batteries are free to drop off, but residential power bank batteries are excluded.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Domestic Lithium Batteries (excludes residential power bank batteries)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residential cardboard has no charge.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Cardboard - Residential.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "commercial cardboard",
+   "customer": "commercial",
+   "load": "Fee per tonne",
+   "amount": 109.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial cardboard costs $109.50 per tonne.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Cardboard - Commercial. Fee per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "mobile phones, digital cameras and iPods",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mobile phones, digital cameras and iPods have no charge.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Mobile phones/Digital Cameras & iPods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "commercial e-waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": 26,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Commercial e-waste has a listed fee of $26 per item.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/fees/",
+   "quote": "E Waste- Commerical. Handling fee $25 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "clean sorted recyclables",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can recycle clean, separated items free, including glass bottles and jars, HDPE plastics, flattened cardboard, aluminium and steel cans, paint and batteries.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "There is no charge for residential recycling of clean items listed below but commercial disposal fees will be charged where applicable.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "TVs, printers, computers and data cables",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can recycle e-waste such as TVs, printers, data cables and computers free.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "There is no charge for residential recycling of clean items listed below",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fluorescent bulbs and HID lamps",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Unbroken fluorescent light bulbs and HID lamps from homes have no charge.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Fluorescent light bulbs, HID lamps (unbroken) - Residential",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "recyclables",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents must separate recyclable items at the Transfer Station.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "residents must separate items at the Transfer Station.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "notice",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste sorting",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Grass clippings, leaf waste, cacti and leaf litter go into general waste. Keep palm fronds out of the green waste pile. Council instructions differ on whether palm fronds go in the palm bins or general waste.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "leaf litter into general waste. Palm fronds into palm bins)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o1",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "household",
+   "load": "car boot / station wagon / domestic car",
+   "amount": 6,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "An older council fees page marked as undergoing updates lists general waste by car at $6, which conflicts with the full schedule.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/services/resident-info/fees.aspx",
+   "quote": "Disposal of general waste, Fee per car boot / station wagon / domestic car - Non-commercial",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o2",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "1.8m by 1.2m single axle box trailer with no caged sides, small utility (Holden or Ford size)",
+   "amount": 16,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "An older council fees page marked as undergoing updates lists general waste by small trailer or small utility at $16, which conflicts with the full schedule.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/services/resident-info/fees.aspx",
+   "quote": "Fee per 1.8m by 1.2m single axle box trailer with no caged sides, small utility (Holden or Ford size)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o3",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "double mattress or couch",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 43,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "An older council fees page marked as undergoing updates lists a double mattress or couch at $43, which conflicts with the full schedule.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/services/resident-info/fees.aspx",
+   "quote": "Disposal of Mattress/Couch- Double - Fee per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o4",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "single mattress or couch",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 22.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "An older council fees page marked as undergoing updates lists a single mattress or couch at $22.50, which conflicts with the full schedule.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/services/resident-info/fees.aspx",
+   "quote": "Disposal of Mattress/Couch- Singe-Fee per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o5",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 42,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "An older council fees page marked as undergoing updates lists car and motorcycle tyres at $42, which conflicts with the full schedule.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/services/resident-info/fees.aspx",
+   "quote": "Disposal of car and motor cycle tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o6",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial general waste",
+   "customer": "commercial",
+   "load": "Per tonne",
+   "amount": 161.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "An older council fees page marked as undergoing updates lists commercial general waste at $161.50 per tonne, which conflicts with the full schedule.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/services/resident-info/fees.aspx",
+   "quote": "Disposal of general waste - Commercial. Per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o7",
+   "kind": "price",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos from within Alice Springs",
+   "customer": "not-stated",
+   "load": "Fee per tonne within Alice Springs",
+   "amount": 376.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "An older council fees page marked as undergoing updates lists asbestos from within Alice Springs at $376.50 per tonne with a $358.50 minimum, which conflicts with the full schedule.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/services/resident-info/fees.aspx",
+   "quote": "A minimum charge of $358.50 applies. Fee per tonne within Alice Springs",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Regional Waste Management Facility is open 8am to 4pm, 7 days a week.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/-general-infoopen-hours.aspx",
+   "quote": "Open 8am — 4pm 7 days (closed Good Friday, Christmas Day, Boxing Day and New Year’s Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Regional Waste Management Facility is closed on Good Friday, Christmas Day, Boxing Day and New Year's Day.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/-general-infoopen-hours.aspx",
+   "quote": "closed Good Friday, Christmas Day, Boxing Day and New Year’s Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Regional Waste Management Facility opens 8am to 12 noon on Thursday 24 December 2026.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/news/council-christmas-and-new-year-closures/38",
+   "quote": "Reduced hours Thursday 24 December 2026 (8:00am to 12noon)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Regional Waste Management Facility is closed on Friday 25 December 2026 and Saturday 26 December 2026.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/news/council-christmas-and-new-year-closures/38",
+   "quote": "Closed Friday 25 December 2026 (Christmas Day) and Saturday 26 December (Boxing Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Regional Waste Management Facility opens 8am to 12 noon on Sunday 27 December 2026.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/news/council-christmas-and-new-year-closures/38",
+   "quote": "Reduced hours Sunday 27 December 2026 (8:00am to 12noon)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Regional Waste Management Facility is closed on Friday 1 January 2027.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/news/council-christmas-and-new-year-closures/38",
+   "quote": "Closed Friday 1 January 2027 (New Years Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "hours",
+   "facilityIds": [
+    "alice-springs-rediscovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Rediscovery Centre is open Wednesday to Sunday, 8am to 4pm.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rediscovery-centre.aspx",
+   "quote": "is open Wednesday to Sunday from 8:00am‑4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h8",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "alice-springs-rediscovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Rediscovery Centre is closed on Good Friday, during Christmas week and on New Year's Day.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rediscovery-centre.aspx",
+   "quote": "(Closed Good Friday, Christmas Week and New Years Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h9",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "alice-springs-rediscovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Rediscovery Centre closes from Monday 21 December 2026 and reopens on Saturday 2 January 2027.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/news/council-christmas-and-new-year-closures/38",
+   "quote": "Closes from Monday 21 December and reopens on Saturday 2 January.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "alice-springs-rediscovery-centre"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Books, bicycles, building material, timber, household items, tools, toys and furniture in working order can be dropped off free. The centre can reject items based on type or condition.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rediscovery-centre.aspx",
+   "quote": "there is no charge to drop-off the above items at The Rediscovery Centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "refused",
+   "facilityIds": [
+    "alice-springs-rediscovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "gas items, helmets, clothes, whitegoods, ladders and tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Rediscovery Centre does not accept gas items, safety helmets, clothes, whitegoods, ladders or tyres.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "The Rediscovery Centre does not accept gas items, safety helmets, clothes, whitegoods, ladders or tyres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rediscovery-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "small recyclables and batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mobile phones and tablets, household and automotive batteries, printer cartridges, coffee pods, razors, toothbrushes and fluorescent globes can be taken to the Rediscovery Centre free.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "The following items can be taken to The Rediscovery Centre to be recycled for free:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t4",
+   "kind": "free-item",
+   "facilityIds": [
+    "alice-springs-rediscovery-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "reusable mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mattresses that are clean and in good condition can be taken to the Rediscovery Centre free.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "small appliances and mattresses that are clean and in good condition.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t5",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "alice-springs-rediscovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "mulch for sale",
+   "customer": "everyone",
+   "load": "per 1m3",
+   "amount": 40,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Mulch costs $40 per cubic metre and is sold at the Rediscovery Centre.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+   "quote": "Mulch. Cost per 1m3",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "hours",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Chemical Disposal Centre at the facility is open 7 days a week, 8am to 4pm.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rubbish.aspx",
+   "quote": "Open 7 days a week, 8am-4pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "accepted",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Chemical Disposal Centre takes up to 20 litres of household chemicals, as four containers of 5 litres. Report to weighbridge staff first and use original containers.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rubbish.aspx",
+   "quote": "The maximum quantity to be received is 20 litres (4 x 5L containers).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "kind": "refused",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "containers over 5 litres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemical containers larger than 5 litres are not accepted.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rubbish.aspx",
+   "quote": "No container larger than five (5) litres will be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "kind": "refused",
+   "facilityIds": [
+    "alice-springs-rwmf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "business chemical waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Business chemical waste and large quantities of containers are not accepted.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rubbish.aspx",
+   "quote": "Business chemical waste or large quantities of containers will not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "pensioner green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Aged pensioners can register for a free green waste collection in May and November each year. An application form and evidence of aged pensioner status are required.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/community/seniors/pensioner-green-waste-collection.aspx",
+   "quote": "Council offers a FREE collection service for senior residents in May and November of each year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "pensioner green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The May 2027 pensioner green waste collection runs from Tuesday 4 May to Friday 7 May, and applications close at 4.30pm on Thursday 29 April 2027.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/community/seniors/pensioner-green-waste-collection.aspx",
+   "quote": "Applications close at 4.30pm Thursday 29 April 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "pensioner green waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The November 2027 pensioner green waste collection runs from Tuesday 9 November to Friday 12 November, and applications close at 4.30pm on Thursday 4 November 2027.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/community/seniors/pensioner-green-waste-collection.aspx",
+   "quote": "Applications close at 4.30pm Thursday 4 November 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "extra bags beside the bin",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Extra bags or boxes placed beside the kerbside bin are not collected.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/kerbside-bin-collection.aspx",
+   "quote": "Additional bags or boxes placed on the kerbside next to your bin will not be collected.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "kerbside bin collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kerbside bins due on 25 December 2026 are collected on Saturday 26 December 2026.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/news/council-christmas-and-new-year-closures/38",
+   "quote": "collection on Saturday, 26 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "kerbside bin collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kerbside bins due on 1 January 2027 are collected on Saturday 2 January 2027.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/news/council-christmas-and-new-year-closures/38",
+   "quote": "collection on Saturday, 2 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "kerbside recycling",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Alice Springs has no kerbside recycling service.",
+   "sourceUrl": "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+   "quote": "there is no kerbside recycling service available in Alice Springs",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "2026-27 tip fees differ between the council's web pages",
+   "details": "The resident-info Fees page is headed 'Fees & Charges: 2026-27' but says it is undergoing updates and sends readers to the full FY26/27 list. Its table shows lower or different amounts: car $6, trailer $16, rural bin $3, commercial general waste $161.50 per tonne, double mattress $43, single mattress $22.50, car tyre $42, whitegoods with CFC $85.50, whitegoods without CFC $16, gas bottle $69, commercial green waste $81, asbestos $376.50 within and $730.50 outside Alice Springs. The Municipal Plan 2026/27 schedule, the stand-alone Fees and Charges FY26-27 PDF and the /fees/ page agree with each other: car $6.50, trailer $17.50, rural bin $3.15, commercial $176, any mattress $41.50, car tyre $46.50, whitegoods with refrigerant $93, without $17.50, gas bottle $77.50, commercial green waste $93, asbestos $517.50. The council itself points to the full schedule as the up-to-date one. Facts o1 to o8 are from the older table.",
+   "urls": [
+    "https://www.alicesprings.nt.gov.au/residents/services/resident-info/fees.aspx",
+    "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/Documents/Fees___Charges_FY26-27.pdf",
+    "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/ASTC_Municipal_Plan_2026-2027_compressed.pdf",
+    "https://www.alicesprings.nt.gov.au/fees/"
+   ]
+  },
+  {
+   "what": "Commercial e-waste handling fee",
+   "details": "The line label says 'handling fee $25 per item' but the amount column shows $26.00.",
+   "urls": [
+    "https://www.alicesprings.nt.gov.au/Profiles/alicesprings/Assets/ClientData/Documents/Fees___Charges_FY26-27.pdf",
+    "https://www.alicesprings.nt.gov.au/fees/"
+   ]
+  },
+  {
+   "what": "Rediscovery Centre Christmas closure",
+   "details": "The centre page says it closes for Christmas Week and New Year's Day. The dated 2026-27 notice says it is closed continuously from Monday 21 December and reopens Saturday 2 January. The dated notice is more specific.",
+   "urls": [
+    "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/rediscovery-centre.aspx",
+    "https://www.alicesprings.nt.gov.au/news/council-christmas-and-new-year-closures/38"
+   ]
+  },
+  {
+   "what": "Household paint and chemicals: free or charged",
+   "details": "The recycling page lists paint among items with no charge for residential recycling. The fee schedule charges $13 per 20L or part thereof for residential chemicals. Neither page says whether paint falls under the chemicals fee.",
+   "urls": [
+    "https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/recycling.aspx",
+    "https://www.alicesprings.nt.gov.au/fees/"
+   ]
+  }
+ ],
+ "gaps": [
+  "The lead gives the suburb as Ilparpa. Council pages opened give only 'Commonage Road', with no street number or suburb, so Ilparpa is not confirmed.",
+  "No other council-run tip or transfer station was found on the pages opened. The transfer station, landfill and Chemical Disposal Centre are all at the one Commonage Road site.",
+  "Payment methods at the weighbridge or the Rediscovery Centre: not found.",
+  "No tip vouchers or annual free tip allowance found. The free first Saturday whitegoods drop-off is the only free allowance found.",
+  "No general non-resident gate fee or proof of residency rule found. The full 2026-27 schedule has no outside-Alice-Springs rate; the /fees/ page labels its asbestos fee 'within Alice Springs' and gives no outside rate.",
+  "No separate ute price in the full 2026-27 schedule. Only the older conflicting page mentions a small utility, in the trailer line.",
+  "No minimum charge for general waste found, only the asbestos minimum.",
+  "Anzac Day hours: not listed as a closure and not addressed on the pages opened.",
+  "No kerbside bulky or hard rubbish collection was found on the pages opened; none states whether one exists.",
+  "The 'How do I dispose of' page returned no item content to an automated request. A person could open it in a browser: https://www.alicesprings.nt.gov.au/residents/facilities/regional-waste-management-facility/-how-do-i-dispose-of.aspx",
+  "The council's Residential Recycling Directory (private recyclers, scrap yards, container depot) is dated July 2019, so nothing from it was used. Private operators were not researched.",
+  "No plasterboard price or tip shop item prices beyond mulch, glass, firewood and rocks found.",
+  "The amounts in the Municipal Plan PDF do not line up with their labels when text is extracted, so prices were checked against page images of the matching Fees and Charges FY26-27 PDF and the /fees/ page. Schedule quotes carry the fee label only."
+ ]
+}

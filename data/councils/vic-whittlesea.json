@@ -1,0 +1,2027 @@
+{
+ "key": "vic-whittlesea",
+ "name": "City of Whittlesea",
+ "state": "vic",
+ "slug": "whittlesea",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "wollert-landfill",
+   "existingSlug": "",
+   "name": "Wollert Landfill (Heidelberg Materials, formerly Hanson)",
+   "address": "55 Bridge Inn Road, Wollert VIC 3750",
+   "operator": "Heidelberg Materials Australia",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill",
+   "quote": "Your closest rubbish tip is Heidelberg Materials (Wollert landfill).",
+   "checked": "2026-12-24",
+   "path": "/vic/whittlesea/wollert-landfill/"
+  },
+  {
+   "id": "repurpose-it-epping",
+   "existingSlug": "",
+   "name": "Repurpose It, Epping (green waste and brick recycling)",
+   "address": "480 Cooper Street, Epping VIC 3076",
+   "operator": "Repurpose It",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://repurposeit.com.au",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "The green waste and brick recycling facility in Epping accepts the green",
+   "checked": "2026-12-24",
+   "path": "/vic/whittlesea/repurpose-it-epping/"
+  },
+  {
+   "id": "ecodynamics-epping",
+   "existingSlug": "",
+   "name": "ecoDynamics, Epping (timber waste recycling)",
+   "address": "480 Cooper Street, Epping VIC 3076",
+   "operator": "ecoDynamics",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.ecodynamics.com.au/contact/",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "The EcoDynamics facility in Epping accepts the following timber waste items for recycling",
+   "checked": "2026-12-24",
+   "path": "/vic/whittlesea/ecodynamics-epping/"
+  },
+  {
+   "id": "srs-metals-thomastown",
+   "existingSlug": "",
+   "name": "SRS Metals Thomastown (scrap metal and e-waste)",
+   "address": "304 Mahoneys Road, Thomastown VIC 3074",
+   "operator": "SRS Metals",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.srsmetals.com.au/",
+   "sourceUrl": "https://www.srsmetals.com.au/",
+   "quote": "Residential and business customers are welcome to drop off recyclable metals at our Melbourne, Hobart and Burnie locations during trading hours.",
+   "checked": "2026-12-24",
+   "path": "/vic/whittlesea/srs-metals-thomastown/"
+  },
+  {
+   "id": "visy-campbellfield",
+   "existingSlug": "",
+   "name": "Visy Campbellfield (cardboard and paper)",
+   "address": "13 Reo Crescent, Campbellfield VIC 3061",
+   "operator": "Visy",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.visy.com/",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "The Campbellfield Visy recycling facility accepts paper and cardboard for recycling.",
+   "checked": "2026-12-24",
+   "path": "/vic/whittlesea/visy-campbellfield/"
+  },
+  {
+   "id": "nwc-recycling-epping",
+   "existingSlug": "",
+   "name": "NWC Recycling, Epping (PVC pipe)",
+   "address": "5 Gipps Court, Epping VIC 3076",
+   "operator": "Nationwide Connect (NWC) Recycling",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.nwcrecycling.com.au",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "Please call to arrange a drop-off.",
+   "checked": "2026-12-24",
+   "path": "/vic/whittlesea/nwc-recycling-epping/"
+  },
+  {
+   "id": "hume-bolinda-road",
+   "existingSlug": "",
+   "name": "Bolinda Road Resource Recovery Centre, Campbellfield",
+   "address": "71 Bolinda Road, Campbellfield VIC 3061",
+   "operator": "Hume City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill",
+   "quote": "The following sites also accept car and trailer loads of waste.",
+   "checked": "2026-12-24",
+   "path": "/vic/whittlesea/hume-bolinda-road/"
+  },
+  {
+   "id": "nillumbik-recycling-centre",
+   "existingSlug": "",
+   "name": "Nillumbik Recycling Centre, Plenty",
+   "address": "290 Yan Yean Road, Plenty VIC 3090",
+   "operator": "Nillumbik Shire Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.nillumbik.vic.gov.au/Residents/Waste-and-recycling/Recycling-and-waste-disposal/Recycling-Centre",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill",
+   "quote": "The following sites also accept car and trailer loads of waste.",
+   "checked": "2026-12-24",
+   "path": "/vic/whittlesea/nillumbik-recycling-centre/"
+  },
+  {
+   "id": "darebin-rrc",
+   "existingSlug": "",
+   "name": "Darebin Resource Recovery Centre, Reservoir",
+   "address": "30 Kurnai Avenue, Reservoir VIC 3073",
+   "operator": "Darebin City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill",
+   "quote": "The following sites also accept car and trailer loads of waste.",
+   "checked": "2026-12-24",
+   "path": "/vic/whittlesea/darebin-rrc/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste with resident voucher",
+   "customer": "resident",
+   "load": "City of Whittlesea Resident’s Voucher",
+   "amount": 30,
+   "unit": "per voucher load",
+   "feeYear": "from 1 July 2026",
+   "text": "General waste costs $30 with a valid City of Whittlesea resident voucher QR code. Trucks and commercial loads are not accepted on a voucher.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "A valid resident voucher QR Code must be presented.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Carboot Load",
+   "amount": 57,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A car boot load costs $57 without a voucher.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Carboot Load $57.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "SUV or 4WD",
+   "amount": 72,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "An SUV or 4WD load costs $72 without a voucher.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "SUV or 4WD $72.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Dual Cab Ute (water level)",
+   "amount": 120,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A dual cab ute loaded to water level costs $120 without a voucher.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Dual Cab Ute (water level) $120.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Single Axle Trailer, Small Van or Ute – Low Level",
+   "amount": 218,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A low level single axle trailer, small van or ute load costs $218 without a voucher.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Single Axle Trailer, Small Van or Ute – Low Level $218.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Single Axle Trailer, Large Van or Ute – High Level",
+   "amount": 298,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A high level single axle trailer, large van or ute load costs $298 without a voucher.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Single Axle Trailer, Large Van or Ute – High Level $298.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Tandem Axle Trailer – Low Level",
+   "amount": 298,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A low level tandem axle trailer load costs $298 without a voucher.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Tandem Axle Trailer – Low Level $298.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Tandem Axle Trailer – High Level",
+   "amount": 352,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A high level tandem axle trailer load costs $352 without a voucher.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Tandem Axle Trailer – High Level $352.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "Tyre - Car",
+   "amount": 21,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A car tyre costs $21.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Tyre - Car $21.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "everyone",
+   "load": "Tyre - Light Truck/4WD",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A light truck or 4WD tyre costs $40.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Tyre - Light Truck/4WD $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "Tyre - Truck",
+   "amount": 70,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A truck tyre costs $70.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Tyre - Truck $70.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "Mattress",
+   "amount": 62,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A mattress costs $62.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Mattress $62.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "couch",
+   "customer": "everyone",
+   "load": "Couch",
+   "amount": 75,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A couch costs $75.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Couch $75.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "household asbestos",
+   "customer": "household",
+   "load": "Household Asbestos <0.5T",
+   "amount": 130,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "Household asbestos under 0.5 tonnes costs $130. Larger amounts are charged as Type 1 asbestos waste.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Household Asbestos <0.5T, otherwise classed as Asbestos Waste Type 1 $130.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos waste (Type 1 and Type 3)",
+   "customer": "everyone",
+   "load": "Asbestos Waste* (Type 1 - Non-Friable AC Sheets & Pipes & Type 3 – Friable in Drums)",
+   "amount": 260,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Asbestos waste charged by weight costs $260 per tonne, with a minimum charge of 0.5 tonne.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Type 1 Asbestos packages <1 metre high.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial and industrial waste",
+   "customer": "commercial",
+   "load": "Commercial & Industrial Waste",
+   "amount": 352,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Commercial and industrial waste costs $352 per tonne.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Commercial & Industrial Waste $352.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "construction and demolition waste",
+   "customer": "not-stated",
+   "load": "Construction & Demolition Waste",
+   "amount": 352,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Construction and demolition waste costs $352 per tonne.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Construction & Demolition Waste $352.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "waste in light vehicles over 5 tonnes gross mass",
+   "customer": "everyone",
+   "load": "Light Vehicles with Gross Vehicle Mass/Gross Combined Mass >5.0T",
+   "amount": 352,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Light vehicles with a gross vehicle or combined mass over 5 tonnes are charged $352 per tonne.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Light Vehicles with Gross Vehicle Mass/Gross Combined Mass >5.0T $352.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "notice",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "minimum",
+   "item": "weighed loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Loads charged by weight have a minimum charge of 0.5 tonne.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Minimum 0.5 Tonne charge applies for all loads <0.5T.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste, council comparison figure",
+   "customer": "everyone",
+   "load": "Car boot load",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The council voucher FAQ gives the usual car boot fee as $55, which differs from the operator's $57.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "Car boot load - $30 instead of $55",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste, council comparison figure",
+   "customer": "everyone",
+   "load": "SUV / 4WD load",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The council voucher FAQ gives the usual SUV or 4WD fee as $70, which differs from the operator's $72.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "SUV / 4WD load - $30 instead of $70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste, council comparison figure",
+   "customer": "everyone",
+   "load": "Small trailer or ute",
+   "amount": 198,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The council voucher FAQ gives the usual small trailer or ute fee as $198, which differs from the operator's $218.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "Small trailer or ute - $30 instead of $198",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, council comparison figure",
+   "customer": "everyone",
+   "load": "Large trailer or van",
+   "amount": 282,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The council voucher FAQ gives the usual large trailer or van fee as $282, which differs from the operator's $298.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "Large trailer or van - $30 instead of $282",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g1",
+   "kind": "notice",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wollert Landfill has no reduced fee for green waste because it is not a green waste recycling facility.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "No, the Wollert landfill is not a green waste recycling facility and there is no reduced fee for this waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g2",
+   "kind": "notice",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean fill such as garden soil is accepted but is charged as hard waste.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "This is treated as hard waste and is a paid disposal product.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Operator hours: Monday to Friday 3:00 am to 4:45 pm with public access from 7:00 am, Saturday 7:00 am to 3:00 pm, closed Sunday.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "(Public access from 7:00 am)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Council listed hours: Monday to Friday 7am to 4:30pm, Saturday 7am to 2:45pm, closed Sunday.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill",
+   "quote": "Monday to Friday: 7am – 4:30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7:00 am to 3:00 pm on public holidays, but closed on New Year's Day, Good Friday, Anzac Day and Christmas Day.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "New Year’s Day, Good Friday, ANZAC Day and Christmas Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Christmas 2026 hours: 24 December 7:00 am to 3:30 pm, 25 December closed, 26 December 7:00 am to 3:00 pm, 27 December closed, 28 December 7:00 am to 3:00 pm, 29 and 30 December 7:00 am to 4:30 pm.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Saturday 26 December (Boxing Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "New Year hours: 31 December 2026 7:00 am to 3:30 pm, 1 January 2027 closed, 2 January 2027 7:00 am to 3:00 pm.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Thursday 31 December (New Year’s Eve)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "clean fill site",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The clean fill site is closed from 18 December and reopens on 11 January.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "The clean fill site is closed from 18 December and will re-open on 11 January.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wollert-landfill",
+    "repurpose-it-epping",
+    "ecodynamics-epping",
+    "visy-campbellfield",
+    "nwc-recycling-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All five local sites are closed on Christmas Day, 25 December 2026.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Public-holiday-waste-disposal-calendar",
+   "quote": "No collection – bins emptied on Saturday, 26 December",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "repurpose-it-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Repurpose It opens 6am to 3:45pm on Boxing Day, 26 December 2026.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Public-holiday-waste-disposal-calendar",
+   "quote": "6am - 3:45pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "repurpose-it-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Repurpose It opens 8am to 3:45pm on New Year's Day, 1 January 2027.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Public-holiday-waste-disposal-calendar",
+   "quote": "8am - 3:45pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh8",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ecodynamics-epping"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "ecoDynamics is closed on Boxing Day 2026 and New Year's Day 2027, but timber can be taken to Repurpose It on those days.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Public-holiday-waste-disposal-calendar",
+   "quote": "Closed – but you can take timber to Repurpose It",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh9",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "visy-campbellfield",
+    "nwc-recycling-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Visy and NWC Recycling are closed on Christmas Day, Boxing Day and New Year's Day.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Public-holiday-waste-disposal-calendar",
+   "quote": "Recycling facility times of operation are subject to change without notice.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "repurpose-it-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Saturday 8am to 3:45 pm, closed Sunday.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "Monday to Saturday: 8am to 3:45 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "ecodynamics-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 8am to 3:45 pm and Saturday 8am to midday, closed Sunday.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "Saturday: 8am to midday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "visy-campbellfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Sunday 7 am to 7 pm.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "Monday to Sunday: 7 am to 7 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "nwc-recycling-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7am to 3pm, and Saturday by appointment only. Call to arrange a drop-off.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "Monday to Friday: 7am-3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "hours",
+   "facilityIds": [
+    "srs-metals-thomastown"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 8.00am to 4.00pm and Saturday 8.00am to 12.00pm.",
+   "sourceUrl": "https://www.srsmetals.com.au/",
+   "quote": "Monday - Friday: 8.00am - 4.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h8",
+   "kind": "hours",
+   "facilityIds": [
+    "hume-bolinda-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Sunday 8am to 4pm. Closed on Anzac Day, Good Friday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Our Resource Recovery Centres in Campbellfield and Sunbury are open 8am until 4pm, Monday to Sunday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh10",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "hume-bolinda-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed 25 December, open 7am to 1pm on 31 December, closed 1 January.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "31 December – New Year's Eve, 7am – 1pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ts1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "hume-bolinda-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The resale shop at Bolinda Road is temporarily closed.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Bolinda rd Resource Recovery Centre (Resale Shop) is temporarily closed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "hume-bolinda-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Payment is by EFTPOS only. Cash is not accepted.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Payment is by EFTPOS only. We are not currently accepting any cash transactions.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h9",
+   "kind": "hours",
+   "facilityIds": [
+    "nillumbik-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Friday, Saturday, Sunday and Monday from 8am to 4pm. Closed public holidays.",
+   "sourceUrl": "https://www.nillumbik.vic.gov.au/Residents/Waste-and-recycling/Recycling-and-waste-disposal/Recycling-Centre",
+   "quote": "Friday, Saturday, Sunday and Monday from 8am to 4pm. Closed public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h10",
+   "kind": "hours",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Darebin Council lists the centre as open 7 days a week from 8am to 3pm, closed public holidays.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "quote": "Open 7 days a week from 8am–3pm. Closed public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h11",
+   "kind": "hours",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whittlesea Council lists the Darebin site as open Monday to Sunday 8 am to 3:30 pm.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill",
+   "quote": "Opening hours: Monday to Sunday, 8 am – 3:30 pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh11",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed from Friday 25 December 2026 to Sunday 3 January 2027, and closed on Saturday 9 January for electrical works.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "quote": "The DRRC will be closed from Friday 25 December 2026 to Sunday 3 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ts2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Recycled Goods Shop is open 7 days a week from 8.30am to 3pm, closed public holidays.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "quote": "Open 7 days a week from 8.30am–3pm. Closed public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each Whittlesea household can get one general waste voucher a year, for a $30 general waste drop-off at Wollert Landfill.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "One general waste voucher",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "repurpose-it-epping"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each Whittlesea household can get four vouchers a year for free garden waste disposal at Repurpose It.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "These vouchers allow you free disposal of garden waste at our Repurpose It green waste facility in Epping.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "ecodynamics-epping"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "timber waste voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each Whittlesea household can get four vouchers a year for free timber waste disposal at ecoDynamics.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "These vouchers allow you free disposal of your timber waste at EcoDynamics, Epping.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "repurpose-it-epping"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "brick and rubble voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each Whittlesea household can get two vouchers a year for free disposal of brick and rubble such as asphalt, rock and concrete at Repurpose It.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "Two vouchers for brick and rubble waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "wollert-landfill",
+    "repurpose-it-epping",
+    "ecodynamics-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Get vouchers online through the council Customer Portal by creating an account and entering your Whittlesea residential address. They are issued on 1 July and expire on 30 June.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "Annual vouchers are issued on 1 July each year and are available within the customer portal.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "wollert-landfill",
+    "repurpose-it-epping",
+    "ecodynamics-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A car boot, station wagon or standard single axle trailer load uses 1 voucher. A dual axle trailer uses 2 vouchers for recycling or 1 for landfill, and an excess ute tray load uses 2. Trucks cannot use vouchers.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "Vouchers not accepted. Charges apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "wollert-landfill",
+    "repurpose-it-epping",
+    "ecodynamics-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Voucher users must attend in person with the voucher and identification showing their Whittlesea residential address.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "The resident must attend when using waste and recycling disposal vouchers to drop off materials.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "wollert-landfill",
+    "repurpose-it-epping",
+    "ecodynamics-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ratepayers who live outside the City of Whittlesea cannot use the vouchers. Renters living in the area can.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+   "quote": "Ratepayers who do not live in the City of Whittlesea cannot use the vouchers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollert-landfill",
+    "srs-metals-thomastown"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whittlesea residents can drop off e-waste free of charge at Wollert Landfill and SRS Metals.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/E-waste",
+   "quote": "City of Whittlesea residents can drop off their e-waste free of charge at",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollert-landfill",
+    "srs-metals-thomastown"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges can be recycled free at Wollert Landfill and SRS Metals.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/A-Z-guide-to-waste-and-recycling/Fridges",
+   "quote": "Recycle for free at:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollert-landfill",
+    "srs-metals-thomastown"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "television",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Televisions can be recycled free at Wollert Landfill and SRS Metals.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/A-Z-guide-to-waste-and-recycling/Televisions",
+   "quote": "Recycle for free at:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wollert Landfill is a free battery recycling drop-off point.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "Take to a free battery recycling drop-off point.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station takes domestic engine oil, up to 20 litres per person.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Engine oil in domestic quantities (maximum of twenty litres per person)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cardboard is accepted from City of Whittlesea householders only and must be flattened with plastic and polystyrene removed.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Yes cardboard is accepted from City of Whittlesea householders only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "household asbestos",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be double-wrapped in 0.2mm builder's plastic with taped joints, in packages one person can lift into the special bin at the transfer station.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "All asbestos must be double-wrapped in heavy-grade builder's plastic (0.2mm thickness), with the joints taped.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "recyclables",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wollert Landfill's transfer station recycles engine oil, car batteries, tyres, cardboard, metals, e-waste, household batteries and mattresses. Charges apply for tyres and mattresses.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "Mattresses (charges apply)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "repurpose-it-epping"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste and rubble",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Repurpose It accepts branches, prunings, tree stumps, shrubs, lawn clippings, common weeds, asphalt, rock, concrete and bricks.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "tree branches and prunings",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "ecodynamics-epping"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "untreated timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "ecoDynamics accepts pallets and crates made with screws or nails, and timber off-cuts that are not stained, painted or treated.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "timber off-cuts (not stained, painted or treated)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "accepted",
+   "facilityIds": [
+    "visy-campbellfield"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and paper",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Visy takes paper and flattened cardboard with all polystyrene and plastic packaging removed.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "Cardboard must be flattened, with all polystyrene and plastic packaging removed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a8",
+   "kind": "accepted",
+   "facilityIds": [
+    "nwc-recycling-epping"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "PVC pipe",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "NWC Recycling takes lengths of PVC products over 1.5m long.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "will recycle lengths of PVC products (over 1.5m long)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a9",
+   "kind": "accepted",
+   "facilityIds": [
+    "srs-metals-thomastown"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "SRS Metals accepts ferrous and non-ferrous metals, mixed metals and certain types of e-waste from residents and businesses.",
+   "sourceUrl": "https://www.srsmetals.com.au/",
+   "quote": "We accept a wide range of ferrous and non-ferrous metals, mixed metals and certain types of e-waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint is not accepted at Wollert Landfill.",
+   "sourceUrl": "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+   "quote": "No, the Wollert site does not accept paint.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles, liquid waste and other items",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wollert Landfill does not accept gas bottles, liquid waste, fluorescent light globes, cameras, printer cartridges, household chemicals or syringes.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill",
+   "quote": "any kind of liquid waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "repurpose-it-epping"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil, tree roots, garbage and metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Repurpose It does not accept tree roots, soil, diseased material, garbage or metal items, including mesh in reinforced concrete.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "metal items including mesh within reinforced concrete",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "ecodynamics-epping"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "treated or painted timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "ecoDynamics does not accept fence palings, laminated or painted timber, melamine, MDF, treated pine or plaster.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "medium-density fibreboard (MDF)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "repurpose-it-epping",
+    "ecodynamics-epping",
+    "visy-campbellfield",
+    "nwc-recycling-epping"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The privately owned recycling facilities take only certain items and no mixed loads. Charges may apply.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Environment/Recycling/Recycling-facilities",
+   "quote": "These facilities are only licensed to accept certain items, and do not accept mixed loads. Charges may apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "wollert-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All trailer and vehicle loads must be covered with a properly secured tarpaulin.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill",
+   "quote": "all trailer and vehicle loads must be covered with a properly secured tarpaulin",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard rubbish",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households can book up to two hard rubbish collections each financial year, 1 July to 30 June.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Hard-rubbish",
+   "quote": "Households can book up to two hard rubbish collections each financial year (1 July to 30 June).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard rubbish",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each hard rubbish collection is limited to three cubic metres (3 m x 1 m x 1 m). Put it on the nature strip no earlier than the night before.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Hard-rubbish",
+   "quote": "Your hard rubbish must fit within an area of up to three cubic metres (3 m x 1 m x 1 m) of acceptable hard rubbish items.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mattresses and bed bases are accepted in the hard rubbish collection.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Hard-rubbish",
+   "quote": "mattresses and bed bases (exempt from height and length restrictions)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "items kept out of hard rubbish",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard rubbish collections do not take e-waste, tyres, car parts, building materials, concrete, soil, carpet, cardboard, garden waste, fence palings, polystyrene or chemicals.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Hard-rubbish",
+   "quote": "E-waste can't be put in any bin or hard rubbish collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "bundled branches",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can book a free bundled branch collection. Bundles can be up to 1.8 metres long and 30 centimetres wide, tied with cotton string, jute or twine. Real Christmas trees are also collected free.",
+   "sourceUrl": "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Bundled-branch-collection",
+   "quote": "Residents can have their small branches collected from their nature strip with our free collection service.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hu1",
+   "kind": "price",
+   "facilityIds": [
+    "hume-bolinda-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Car boot",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "from 1 August 2026",
+   "text": "Mixed waste by car boot costs $45 for people who live outside Hume, including Whittlesea residents.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "disposal charges effective as of 1 August 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hu2",
+   "kind": "price",
+   "facilityIds": [
+    "hume-bolinda-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Single axle trailer, ute, van (standard/low level)",
+   "amount": 150,
+   "unit": "per load",
+   "feeYear": "from 1 August 2026",
+   "text": "Mixed waste in a low level single axle trailer, ute or van costs $150 for non-residents of Hume.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (standard/low level)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hu3",
+   "kind": "price",
+   "facilityIds": [
+    "hume-bolinda-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Single axle trailer, ute, van (standard/low level)",
+   "amount": 100,
+   "unit": "per load",
+   "feeYear": "from 1 August 2026",
+   "text": "Green waste in a low level single axle trailer, ute or van costs $100 for non-residents of Hume.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (standard/low level)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hu4",
+   "kind": "price",
+   "facilityIds": [
+    "hume-bolinda-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or mattress base",
+   "customer": "everyone",
+   "load": "any size",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "from 1 August 2026",
+   "text": "A mattress or mattress base of any size costs $40.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Mattress or mattress base (any size)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ni1",
+   "kind": "price",
+   "facilityIds": [
+    "nillumbik-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "load of waste",
+   "customer": "non-resident",
+   "load": "Minimum charge",
+   "amount": 54,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge is $54 for non-residents of Nillumbik, including Whittlesea residents.",
+   "sourceUrl": "https://www.nillumbik.vic.gov.au/Residents/Waste-and-recycling/Recycling-and-waste-disposal/Recycling-Centre/Recycling-Centre-prices",
+   "quote": "Non-resident: $54",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ni2",
+   "kind": "price",
+   "facilityIds": [
+    "nillumbik-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "load of waste",
+   "customer": "non-resident",
+   "load": "Car boot",
+   "amount": 99,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A car boot load costs $99 for non-residents of Nillumbik.",
+   "sourceUrl": "https://www.nillumbik.vic.gov.au/Residents/Waste-and-recycling/Recycling-and-waste-disposal/Recycling-Centre/Recycling-Centre-prices",
+   "quote": "Non-resident: $99",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ni3",
+   "kind": "price",
+   "facilityIds": [
+    "nillumbik-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "load of waste",
+   "customer": "non-resident",
+   "load": "6ft trailer",
+   "amount": 195,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A 6ft trailer load costs $195 for non-residents of Nillumbik.",
+   "sourceUrl": "https://www.nillumbik.vic.gov.au/Residents/Waste-and-recycling/Recycling-and-waste-disposal/Recycling-Centre/Recycling-Centre-prices",
+   "quote": "Non-resident: $195",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ni4",
+   "kind": "price",
+   "facilityIds": [
+    "nillumbik-recycling-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress (king, queen or double)",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 100,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A king, queen or double mattress costs $100 for non-residents of Nillumbik.",
+   "sourceUrl": "https://www.nillumbik.vic.gov.au/Residents/Waste-and-recycling/Recycling-and-waste-disposal/Recycling-Centre/Recycling-Centre-prices",
+   "quote": "Mattress (king, queen or double)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "da1",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Half-boot load (minimum charge)",
+   "amount": 29.85,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The minimum charge is $29.85 for a half-boot load.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "quote": "Half-boot load (minimum charge)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "da2",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Boot load",
+   "amount": 59.5,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A boot load of general waste costs $59.50.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "quote": "Boot load $59.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "da3",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Per cubic metre rate",
+   "amount": 162.5,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "General waste costs $162.50 per cubic metre.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "quote": "Per cubic metre rate $162.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "da4",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Per cubic metre rate",
+   "amount": 77,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "Green waste costs $77.00 per cubic metre.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "quote": "Per cubic metre rate $162.50 $77.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "da5",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 37,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A mattress costs $37.00.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "quote": "Mattress $37.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "da6",
+   "kind": "refused",
+   "facilityIds": [
+    "darebin-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos and mixed building materials",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Darebin Resource Recovery Centre does not accept asbestos or mixed building materials.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+   "quote": "We do not accept asbestos or mixed building materials at Darebin Resource Recovery Centre",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Wollert Landfill standard weekly hours",
+   "details": "The operator lists Monday to Friday until 4:45 pm (public access from 7:00 am) and Saturday until 3:00 pm. The council lists Monday to Friday until 4:30pm and Saturday until 2:45pm. Facts h1 and h2. The operator runs the site.",
+   "urls": [
+    "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+    "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill"
+   ]
+  },
+  {
+   "what": "Wollert Landfill prices without a voucher",
+   "details": "The council voucher FAQ compares the $30 voucher with usual fees of $55, $70, $198 and $282 and gives no date. The operator's schedule effective 1 July 2026 lists $57, $72, $218 and $298 for the closest load types. The council figures look out of date. Facts p2, p3, p5, p7 and p20 to p23.",
+   "urls": [
+    "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill",
+    "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers"
+   ]
+  },
+  {
+   "what": "What a resident pays with a waste voucher",
+   "details": "The council A-Z pages for mattresses, soil and concrete say voucher holders pay only the State landfill levy. The council voucher and landfill pages and the operator give a flat $30. It is not clear whether the $62 mattress charge applies on top of a voucher.",
+   "urls": [
+    "https://www.whittlesea.vic.gov.au/Environment/Recycling/A-Z-guide-to-waste-and-recycling/Mattresses",
+    "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Waste-and-recycling-disposal-vouchers",
+    "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill"
+   ]
+  },
+  {
+   "what": "Oil at Wollert Landfill",
+   "details": "The council landfill page lists motor oil up to 20 litres as accepted, and also lists household chemicals including oil as not accepted. The operator accepts domestic engine oil up to 20 litres per person.",
+   "urls": [
+    "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill",
+    "https://www.heidelbergmaterials.com.au/en/services/wollert-landfill"
+   ]
+  },
+  {
+   "what": "Darebin Resource Recovery Centre closing time",
+   "details": "Darebin Council, which runs the site, lists 8am to 3pm. Whittlesea Council lists 8 am to 3:30 pm. Facts h10 and h11.",
+   "urls": [
+    "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre-Tip/DRRC-opening-hours-and-location",
+    "https://www.whittlesea.vic.gov.au/Services/Rubbish-and-bins/Landfill"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pioneer Concrete, Cooper Street, Epping: no official page found naming this site, so it is not listed as a facility and its status is unconfirmed. A council position paper on Cooper Street West (file dated 2019) describes former quarries and closed putrescible and solid inert landfills in that precinct, but a search of its text found no mention of Pioneer or Hanson. Do not publish it as an open tip.",
+  "No council-run landfill, transfer station or tip shop was found. The council sends residents to privately run sites and lists three sites in neighbouring council areas under Other landfills.",
+  "The council Adopted Budget 2026-27 PDF was downloaded and its text searched. It has kerbside waste and landfill levy charges but no tip gate prices were found.",
+  "Repurpose It: no gate prices without a voucher and no payment methods found, because the operator website timed out.",
+  "ecoDynamics Epping: no gate prices without a voucher found. The operator confirms the Epping depot takes timber, but hours come only from the council.",
+  "Wollert Landfill: no payment methods, no separate concrete price and no tip shop found.",
+  "Visy Campbellfield, NWC Recycling and SRS Metals: no prices found. The Visy and NWC sites were not opened, so their hours come only from the council. No holiday hours were found for SRS Metals.",
+  "SRS Metals accepts only certain types of e-waste and does not say which on the page read. The council says residents can drop e-waste there free.",
+  "Darebin prices carry no effective date or fee year, and the page does not separate residents from non-residents.",
+  "Hume, Nillumbik and Darebin prices are a short selection using non-resident rates where they exist. Full lists are on the linked pages.",
+  "The council A-Z guide also refers residents to Banyule Waste Recovery Centre for paint and gas bottles. It was not researched here.",
+  "A Veolia organic waste facility in Epping appeared in search results, but its page was blocked, so it is not listed."
+ ]
+}

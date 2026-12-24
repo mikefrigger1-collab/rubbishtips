@@ -1,0 +1,1887 @@
+{
+ "key": "nsw-coffs-harbour",
+ "name": "City of Coffs Harbour",
+ "state": "nsw",
+ "slug": "coffs-harbour",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "englands-road",
+   "existingSlug": "",
+   "name": "Englands Road Waste Management Facility",
+   "address": "31a Englands Road, Coffs Harbour",
+   "operator": "City of Coffs Harbour",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.coffscoastwaste.com.au/info/101379",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101379",
+   "quote": "Address: 31a Englands Road, Coffs Harbour",
+   "checked": "2026-12-24",
+   "path": "/nsw/coffs-harbour/englands-road/"
+  },
+  {
+   "id": "coffs-crc",
+   "existingSlug": "",
+   "name": "Coffs Harbour Community Recycling Centre",
+   "address": "31a Englands Road, Coffs Harbour",
+   "operator": "City of Coffs Harbour",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Resident-services/Your-property/Bins-and-rubbish",
+   "quote": "Visit the Coffs Harbour Community Recycling Centre at 31a Englands Road Coffs Harbour",
+   "checked": "2026-12-24",
+   "path": "/nsw/coffs-harbour/coffs-crc/"
+  },
+  {
+   "id": "coramba",
+   "existingSlug": "",
+   "name": "Coramba Transfer Station",
+   "address": "East Bank Road, Coramba",
+   "operator": "City of Coffs Harbour",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.coffscoastwaste.com.au/info/101381",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101381",
+   "quote": "Address: East Bank Road, Coramba",
+   "checked": "2026-12-24",
+   "path": "/nsw/coffs-harbour/coramba/"
+  },
+  {
+   "id": "lowanna",
+   "existingSlug": "",
+   "name": "Lowanna Transfer Station",
+   "address": "Lowanna Road, Lowanna",
+   "operator": "City of Coffs Harbour",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.coffscoastwaste.com.au/info/101382",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101382",
+   "quote": "Address: Lowanna Road, Lowanna",
+   "checked": "2026-12-24",
+   "path": "/nsw/coffs-harbour/lowanna/"
+  },
+  {
+   "id": "woolgoolga",
+   "existingSlug": "",
+   "name": "Woolgoolga Transfer Station",
+   "address": "11 Willis Road, Woolgoolga",
+   "operator": "City of Coffs Harbour",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.coffscoastwaste.com.au/info/101383",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101383",
+   "quote": "Address: 11 Willis Road, Woolgoolga",
+   "checked": "2026-12-24",
+   "path": "/nsw/coffs-harbour/woolgoolga/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "sorted mixed waste, small load",
+   "customer": "everyone",
+   "load": "40kg or less",
+   "amount": 21,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Sorted mixed waste of 40 kg or less costs $21 per load at Englands Road, for domestic, commercial and industrial customers.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Industrial - sorted mixed waste 1 LOAD YES C 20.00 21.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "sorted mixed waste",
+   "customer": "everyone",
+   "load": "60kg or more",
+   "amount": 395,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Sorted mixed waste of 60 kg or more costs $395 per tonne at Englands Road, for domestic, commercial and industrial customers.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Industrial - sorted mixed waste 1 TONNE YES C 380.00 395.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "domestic organics, small load",
+   "customer": "household",
+   "load": "40kg or less",
+   "amount": 14,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Domestic organics of 40 kg or less cost $14 per load at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Domestic organics 40kg or less 1 LOAD YES C 13.00 14.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "domestic organics",
+   "customer": "household",
+   "load": "60kg or more",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Domestic organics of 60 kg or more cost $240 per tonne at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Domestic organics 60kg or more 1 TONNE YES C 230.00 240.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "commercial organics, under 3% contamination",
+   "customer": "commercial",
+   "load": "Class 01 - Sorted <3% Contamination",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial and industrial organics sorted to less than 3% contamination cost $240 per tonne at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "- Class 01 - Sorted <3% 1 TONNE YES C 230.00 240.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "stumps, palms and logs, small load",
+   "customer": "not-stated",
+   "load": "40kg or less",
+   "amount": 18,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Large organic material such as stumps, palms and logs costs $18 per load for 40 kg or less at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Large organic materials e.g. 1 LOAD YES C 17.00 18.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "stumps, palms and logs",
+   "customer": "not-stated",
+   "load": "60kg or more",
+   "amount": 312,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Large organic material such as stumps, palms and logs costs $312 per tonne for 60 kg or more at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Large organic materials e.g. 1 TONNE YES C 300.00 312.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or mattress base",
+   "customer": "not-stated",
+   "load": "per piece",
+   "amount": 42,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress or mattress base costs $42 per piece at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Mattress or mattress base per 1 EACH YES C 40.00 42.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off rim",
+   "customer": "not-stated",
+   "load": "up to 5kg each",
+   "amount": 8,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre off the rim, up to 5 kg, costs $8 at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Car tyres off rim up to 5kg each 1 EACH YES C 8.00 8.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "not-stated",
+   "load": "up to 10kg each",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre with its rim, up to 10 kg, costs $20 at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Car tyres and rim up to 10kg 1 EACH YES C 20.00 20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 or light truck tyre off rim",
+   "customer": "not-stated",
+   "load": "up to 10kg each",
+   "amount": 17,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4x4 or light truck tyre off the rim, up to 10 kg, costs $17 at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "4x4 / light trucks tyres off rim and 1 EACH YES C 17.00 17.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 or light truck tyre on rim",
+   "customer": "not-stated",
+   "load": "up to 20kg each",
+   "amount": 37,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4x4 or light truck tyre on the rim, up to 20 kg, costs $37 at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "4x4 / light trucks tyres on rim and 1 EACH YES C 37.00 37.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle tyre",
+   "customer": "not-stated",
+   "load": "up to 4kg each",
+   "amount": 8,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A motorcycle tyre up to 4 kg costs $8 at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Motorcycle tyres up to 4kg each 1 EACH YES C 8.00 8.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "heavy truck tyre off rim",
+   "customer": "not-stated",
+   "load": "up to 40kg",
+   "amount": 37,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A heavy truck tyre off the rim, up to 40 kg, costs $37 at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Heavy truck tyres off rim and up 1 EACH YES C 37.00 37.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre off rim",
+   "customer": "not-stated",
+   "load": "up to 150kg",
+   "amount": 287,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A tractor tyre off the rim, up to 150 kg, costs $287 at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Tractor tyres off rim and up to 1 EACH YES C 287.00 287.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "wrapped asbestos, small load",
+   "customer": "not-stated",
+   "load": "40kg or less",
+   "amount": 26,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Wrapped asbestos of 40 kg or less is listed at $26 per load at Englands Road, but the site has deferred taking asbestos until February 2027.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Asbestos wrapped 40kg or less 1 LOAD YES C 24.00 26.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "wrapped asbestos",
+   "customer": "not-stated",
+   "load": "60kg or more",
+   "amount": 440,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Wrapped asbestos of 60 kg or more is listed at $440 per tonne at Englands Road, but the site has deferred taking asbestos until February 2027.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Asbestos wrapped 60kg or more 1 TONNE YES C 410.00 440.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "sorted concrete, stone, bricks or blocks, small load",
+   "customer": "not-stated",
+   "load": "100kg or less",
+   "amount": 32,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Sorted concrete, stone, bricks or blocks cost $32 per load for 100 kg or less at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Concrete/stone/bricks/blocks 1 LOAD YES C 26.00 32.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "sorted concrete, stone, bricks or blocks",
+   "customer": "not-stated",
+   "load": "120kg or more",
+   "amount": 280,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Sorted concrete, stone, bricks or blocks cost $280 per tonne for 120 kg or more at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Concrete/stone/bricks/blocks 1 TONNE YES C 240.00 280.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "minimum",
+   "item": "soil except clean clay, small load",
+   "customer": "not-stated",
+   "load": "100kg or less",
+   "amount": 26,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Soil other than clean clay costs $26 per load for 100 kg or less at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Soils except clean clay 100kg or 1 LOAD YES C 22.00 26.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "soil except clean clay",
+   "customer": "not-stated",
+   "load": "120kg or more",
+   "amount": 220,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Soil other than clean clay costs $220 per tonne for 120 kg or more at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Soils except clean clay 120kg or 1 TONNE YES C 190.00 220.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "minimum",
+   "item": "clean clay, small load",
+   "customer": "not-stated",
+   "load": "100kg or less",
+   "amount": 22,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean clay costs $22 per load for 100 kg or less at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Clean Clay VNM 100kg or less 1 LOAD YES C 19.00 22.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean clay",
+   "customer": "not-stated",
+   "load": "120kg or more",
+   "amount": 190,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean clay costs $190 per tonne for 120 kg or more at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Clean Clay VNM 120kg or more 1 TONNE YES C 160.00 190.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "minimum",
+   "item": "contaminated soil, small load",
+   "customer": "not-stated",
+   "load": "100kg or less",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Contaminated soil classed as general solid waste costs $50 per load for 100 kg or less at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Contaminated soil general solid 1 LOAD YES C 45.00 50.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "contaminated soil",
+   "customer": "not-stated",
+   "load": "120kg or more",
+   "amount": 440,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Contaminated soil classed as general solid waste costs $440 per tonne for 120 kg or more at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Contaminated soil general solid 1 TONNE YES C 410.00 440.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A solar panel costs $20 at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Solar Panel (solar photovoltaic 1 EACH YES C 20.00 20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "minimum",
+   "item": "dead animal, small load",
+   "customer": "not-stated",
+   "load": "40kg or less",
+   "amount": 26,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Dead animal disposal costs $26 per load for 40 kg or less at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Dead animal disposal 40kg or 1 LOAD YES C 24.00 26.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "sorted mixed waste",
+   "customer": "not-stated",
+   "load": "Small vehicle up to double-axle trailer, up to 50kg",
+   "amount": 27,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Sorted mixed waste up to 50 kg costs $27 per load at the transfer stations, in a small vehicle up to a double-axle trailer.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "trailer - Sorted Mixed Waste up 1 LOAD YES C 26.00 27.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "sorted mixed waste",
+   "customer": "not-stated",
+   "load": "Small vehicle up to double-axle trailer, 50 to 150kg",
+   "amount": 54,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Sorted mixed waste of 50 to 150 kg costs $54 per load at the transfer stations, in a small vehicle up to a double-axle trailer.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "trailer - Sorted Mixed Waste 50 1 LOAD YES C 52.00 54.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "sorted mixed waste",
+   "customer": "not-stated",
+   "load": "Small vehicle up to double-axle trailer, 150 to 300kg",
+   "amount": 108,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Sorted mixed waste of 150 to 300 kg costs $108 per load at the transfer stations, in a small vehicle up to a double-axle trailer.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "trailer - Sorted Mixed Waste 150 1 LOAD YES C 104.00 108.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "sorted mixed waste",
+   "customer": "not-stated",
+   "load": "Small vehicle up to double-axle trailer, 300 to 500kg max allowed",
+   "amount": 162,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Sorted mixed waste of 300 to 500 kg costs $162 per load at the transfer stations. 500 kg is the maximum allowed.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "trailer - Sorted Mixed Waste 300 1 LOAD YES C 156.00 162.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "woolgoolga"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "clean organics",
+   "customer": "not-stated",
+   "load": "Small vehicle up to double-axle trailer, up to 50kg",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean organics up to 50 kg cost $20 per load at the transfer stations that take green waste.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "trailer - Clean Organics up to 1 LOAD YES C 19.00 20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "woolgoolga"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "clean organics",
+   "customer": "not-stated",
+   "load": "Small vehicle up to double-axle trailer, 50 to 150kg",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean organics of 50 to 150 kg cost $40 per load at the transfer stations that take green waste.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "trailer - Clean Organics 50 to 1 LOAD YES C 38.00 40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "woolgoolga"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "clean organics",
+   "customer": "not-stated",
+   "load": "Small vehicle up to double-axle trailer, 150 to 300kg",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean organics of 150 to 300 kg cost $80 per load at the transfer stations that take green waste.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "trailer - Clean Organics 150 to 1 LOAD YES C 76.00 80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p35",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "woolgoolga"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "clean organics",
+   "customer": "not-stated",
+   "load": "Small vehicle up to double-axle trailer, 300 to 500kg max allowed",
+   "amount": 120,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean organics of 300 to 500 kg cost $120 per load at the transfer stations that take green waste. 500 kg is the maximum allowed.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "trailer - Clean Organics 300 to 1 LOAD YES C 114.00 120.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p36",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off rim",
+   "customer": "not-stated",
+   "load": "off rim only",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre costs $11 at the transfer stations and must be off the rim.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Car Tyre off rim only Any tyre 1 EACH YES C 10.00 11.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p37",
+   "kind": "price",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A motorcycle tyre costs $11 at the transfer stations.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Motorcycle Tyre 1 EACH YES C 10.00 11.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "tyres larger than a car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The transfer stations do not take any tyre larger than a car tyre.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "larger than car tyre not accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "recyclables",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "All recyclables are free to drop off at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "All recyclables 1 EACH YES C 0.00 0.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "domestic waste oil",
+   "customer": "household",
+   "load": "up to 20 litres",
+   "amount": 0,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Domestic waste oil is free at Englands Road, up to 20 litres.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Domestic waste oil up to 20 litres 1 EACH YES C 0.00 0.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "clean sorted metal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Clean, sorted recyclable metal is free at Englands Road.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "sorted (car bodies not accepted 1 EACH YES C 0.00 0.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "car bodies",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Englands Road does not take car bodies.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "car bodies not accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whitegoods such as washing machines, ovens and fridges are free to drop off at Englands Road.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101379",
+   "quote": "white goods (washing machines, ovens, fridges etc)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge or freezer",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges and freezers are free to drop off at Englands Road.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "quote": "Fridges and freezers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Electronic goods are free to drop off at Englands Road.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "quote": "Electronic Goods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "expanded polystyrene",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean expanded polystyrene is free to drop off at Englands Road.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101379",
+   "quote": "clean expanded polystyrene",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "coffs-crc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles",
+   "customer": "household",
+   "load": "domestic quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles, smoke alarms, fire extinguishers, light globes and tubes are free at the Community Recycling Centre in domestic quantities.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "quote": "The following items can be taken to the Community Recycling Centre for FREE (domestic quantities only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "coffs-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "domestic quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint is free at the Community Recycling Centre in domestic quantities.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "quote": "The following items can be taken to the Community Recycling Centre for FREE (domestic quantities only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "coffs-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household, car and boat batteries",
+   "customer": "household",
+   "load": "domestic quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household, car and boat batteries are free at the Community Recycling Centre in domestic quantities.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "quote": "Batteries (household, car and boat)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "coffs-crc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "cooking and motor oil",
+   "customer": "household",
+   "load": "domestic quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cooking oil and motor oil are free at the Community Recycling Centre in domestic quantities.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "quote": "Oil (cooking and motor)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "free-item",
+   "facilityIds": [
+    "englands-road",
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cans, paper, cardboard, glass bottles and jars, scrap metal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cans, paper, cardboard, glass bottles and jars and scrap metal are free at Englands Road and all three transfer stations.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "quote": "The following items can be dropped off FREE at the Englands Road Waste Management Facility, Lowanna Transfer Station, Coramba Transfer Station and Woolgoolga Transfer Station",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f13",
+   "kind": "free-item",
+   "facilityIds": [
+    "englands-road",
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is free at Englands Road and all three transfer stations.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "quote": "The following items can be dropped off FREE at the Englands Road Waste Management Facility, Lowanna Transfer Station, Coramba Transfer Station and Woolgoolga Transfer Station",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Englands Road opens Monday to Friday from 7:30am to 5:00pm.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101379",
+   "quote": "Monday to Friday - 7:30am to 5:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Englands Road opens on weekends and public holidays from 8:00am to 4:00pm. Check with the council for public holiday changes.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101379",
+   "quote": "Weekends/Public Holidays* - 8:00am to 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "coffs-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Community Recycling Centre opens Monday to Friday from 7:30am to 5:00pm, and weekends and public holidays from 8:00am to 4:00pm.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101391",
+   "quote": "7:30am to 5:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "coramba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Coramba Transfer Station opens Saturday and Sunday only, from 8:00am to 4:00pm.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101381",
+   "quote": "Saturday & Sunday only - 8:00am to 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "lowanna"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lowanna Transfer Station opens Saturday and Sunday from 8:00am to 4:00pm.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101382",
+   "quote": "Saturday & Sunday - 8:00am to 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "woolgoolga"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Woolgoolga Transfer Station opens Saturday and Sunday only, from 8:00am to 4:00pm.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101383",
+   "quote": "Saturday and Sunday only - 8:00am to 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Englands Road is closed on Christmas Day, 25 December 2026.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Your-Council/Holiday-opening-hours",
+   "quote": "Closed: 25 Dec",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Englands Road opens 8:00am to 4:00pm on 26, 27 and 28 December 2026 and on 1, 2 and 3 January 2027.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Your-Council/Holiday-opening-hours",
+   "quote": "26, 27, 28 Dec and 1, 2, 3 Jan",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Englands Road opens 7:30am to 5:00pm on 24, 29, 30 and 31 December 2026.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Your-Council/Holiday-opening-hours",
+   "quote": "23, 24, 29, 30 and 31 Dec",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Coramba, Lowanna and Woolgoolga transfer stations are closed on 24 and 25 December 2026 and from 28 December 2026 to 1 January 2027.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Your-Council/Holiday-opening-hours",
+   "quote": "Closed: 23, 24 and 25 Dec",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer stations open 8:00am to 4:00pm on 26 and 27 December 2026 and on 2 and 3 January 2027.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Your-Council/Holiday-opening-hours",
+   "quote": "26 and 27 Dec, 2 and 3 Jan",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Englands Road opens 8am to 4pm on Australia Day, Tuesday 26 January 2027.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Your-Council/Holiday-opening-hours",
+   "quote": "Englands Road Waste Management Facility will be open from 8am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "coramba",
+    "lowanna",
+    "woolgoolga"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer stations are closed on Australia Day, Tuesday 26 January 2027.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Your-Council/Holiday-opening-hours",
+   "quote": "Coramba, Lowanna and Woolgoolga transfer stations will be closed as usual",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Englands Road will not take asbestos until 17 February 2027.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Resident-services/Your-property/Bins-and-rubbish",
+   "quote": "facility will not take asbestos until 17 February 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Coffs Harbour has deferred taking asbestos from customers until Thursday 18 February 2027.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101379",
+   "quote": "Coffs has temporarily deferred receipt of asbestos from customers until Thursday 18th February 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Outside the deferral period, asbestos is taken only at Englands Road by prior arrangement, on Thursday and Friday from 1:00pm to 3:00pm, and not on public holidays.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101379",
+   "quote": "Thursday and Friday afternoons between 1:00pm and 3:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "building and construction waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Englands Road takes mattresses, building and construction waste, general waste, tyres and car parts for a fee.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101379",
+   "quote": "building and construction waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "coramba"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "household waste, recycling, green waste, scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Coramba takes general household waste, recycling, green waste and scrap metal.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101381",
+   "quote": "general household waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "lowanna"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "household waste, recycling, scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lowanna takes general household waste, recycling and scrap metal.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101382",
+   "quote": "general household waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "woolgoolga"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "household waste, recycling, polystyrene, scrap metal, green waste, oils",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Woolgoolga takes general household waste, recycling, polystyrene, scrap metal, green waste and oils.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101383",
+   "quote": "general household waste and recycling",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "coramba"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "bulky goods, hazardous items, e-waste, fridges, mattresses, commercial and building waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Coramba does not take bulky goods, hazardous items, e-waste, fridges, freezers, mattresses, or commercial, industrial, construction and demolition waste.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101381",
+   "quote": "commercial and industrial waste, and construction",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "lowanna"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "bulky goods, hazardous items, e-waste, fridges, mattresses, commercial and building waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lowanna does not take bulky goods, hazardous items, e-waste, fridges, freezers, mattresses, or commercial, industrial, construction and demolition waste.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101382",
+   "quote": "commercial and industrial waste, and construction",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "refused",
+   "facilityIds": [
+    "woolgoolga"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "bulky goods, hazardous items, e-waste, fridges, mattresses, commercial and building waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Woolgoolga does not take bulky goods, hazardous items, e-waste, fridges, freezers, mattresses, or commercial, industrial, construction and demolition waste.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101383",
+   "quote": "commercial and industrial waste, and construction",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "coramba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Coramba takes cash and green waste vouchers. It does not take bulky goods vouchers.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101381",
+   "quote": "This facility accepts CASH and greenwaste vouchers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m2",
+   "kind": "payment",
+   "facilityIds": [
+    "lowanna"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lowanna takes cash only. It does not take bulky goods vouchers.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101382",
+   "quote": "This facility accepts CASH ONLY.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m3",
+   "kind": "payment",
+   "facilityIds": [
+    "woolgoolga"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Woolgoolga takes cash, EFTPOS and green waste vouchers. It does not take bulky goods vouchers.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101383",
+   "quote": "This facility accepts cash, EFTPOS payments and greenwaste vouchers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "coramba"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Coramba has no weighbridge. Use Englands Road if you need a charge based on weight.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101381",
+   "quote": "Coramba Transfer Station does not have a weighbridge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "lowanna"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lowanna has no weighbridge. Use Englands Road if you need a charge based on weight.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101382",
+   "quote": "Lowanna Transfer Station does not have a weighbridge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n5",
+   "kind": "notice",
+   "facilityIds": [
+    "woolgoolga"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Woolgoolga has no weighbridge. Use Englands Road if you need a charge based on weight.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101383",
+   "quote": "Woolgoolga Transfer Station does not have a weighbridge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "weight",
+   "item": "bulky household waste",
+   "customer": "household",
+   "load": "up to 200 kilograms",
+   "amount": 0,
+   "unit": "per voucher",
+   "feeYear": "unknown",
+   "text": "Eligible households can ask for up to two free bulky waste tipping vouchers a year, between March and February. Each covers up to 200 kg and works only at Englands Road.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101396",
+   "quote": "Each voucher can only be redeemed at the Englands Road Waste Facility to self-haul up to 200 kilograms of compliant Bulky Household Waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "bulky waste voucher",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Request bulky waste vouchers from Coffs Coast Waste Services. They are posted to the service address, cannot be collected in person, and need at least two weeks to arrive.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Resident-services/Your-property/Bins-and-rubbish",
+   "quote": "Allow at least 2 weeks for delivery before you plan to visit the facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "bulky waste voucher vehicles",
+   "customer": "household",
+   "load": "sedans, station wagons, utility and standard box trailers without side extensions",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulky waste vouchers can be used with sedans, station wagons, utes and standard box trailers without side extensions. Light trucks are not allowed.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101396",
+   "quote": "sedans, station wagons, utility and standard box trailers without side extensions. No light trucks.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "englands-road",
+    "coramba",
+    "woolgoolga"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste voucher",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "per voucher",
+   "feeYear": "unknown",
+   "text": "Ratepayers who pay a domestic waste charge get two green waste vouchers a year for free drop-off, sent with the first rates instalment notice.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Resident-services/Your-property/Bins-and-rubbish",
+   "quote": "issues 2 green waste vouchers per year to ratepayers who pay a domestic waste charge on their property",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulky waste vouchers and kerbside bookings are only for homes that pay a Domestic Waste Occupied Land Charge. Businesses are not eligible.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101396",
+   "quote": "Businesses are not eligible for these services.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulky kerbside collection",
+   "customer": "household",
+   "load": "",
+   "amount": 65,
+   "unit": "per collection",
+   "feeYear": "2026-27",
+   "text": "A booked bulky kerbside collection costs $65.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/files/sharedassets/public/v/1/resident-services/15.1.-2025-2029-delivery-program-and-202627-operational-plan-post-exhibition-202627-fees-and-charges.pdf",
+   "quote": "Bulky Clean-Up Service Charge 1 EACH NO C 65.00 65.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulky kerbside collection",
+   "customer": "household",
+   "load": "up to three (3) cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Eligible households can book a paid bulky collection twice a year, up to 3 cubic metres each time.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101396",
+   "quote": "Eligible households may book a user-pays household collection of Bulky Household Waste twice per annum.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "bulky kerbside collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulky collections do not run on public holidays or over Christmas and New Year, or while the contractor is servicing Bellingen and Nambucca Valley. You can still book ahead during those times.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101396",
+   "quote": "The service is also unavailable in Coffs Harbour on public holidays and over the Christmas/New Year period",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "bulky kerbside payment",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pay for a bulky kerbside collection when you book, by credit or debit card over the phone or by direct deposit.",
+   "sourceUrl": "https://www.coffsharbour.nsw.gov.au/Resident-services/Your-property/Bins-and-rubbish",
+   "quote": "Pay at the time of booking (credit/debit over the phone or direct deposit)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "items refused in bulky collections and with bulky vouchers",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulky collections and bulky vouchers do not cover soil, sand, rocks, hazardous materials, building materials, general household garbage, green waste, glass, mirrors, car batteries, car parts or tyres.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101396",
+   "quote": "Car batteries, car parts, tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [
+    "englands-road"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "items allowed in bulky collections and with bulky vouchers",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulky collections and bulky vouchers cover furniture, mattresses, whitegoods, small electrical items, and carpet or lino up to 1.5 m long and 50 kg.",
+   "sourceUrl": "https://www.coffscoastwaste.com.au/info/101396",
+   "quote": "maximum 1.5m in length, 50kg weight",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Date Englands Road starts taking asbestos again",
+   "details": "The council page says the facility will not take asbestos until 17 February 2027. The Coffs Coast Waste Services page says receipt is deferred until Thursday 18 February 2027. The regular asbestos days are Thursday and Friday.",
+   "urls": [
+    "https://www.coffsharbour.nsw.gov.au/Resident-services/Your-property/Bins-and-rubbish",
+    "https://www.coffscoastwaste.com.au/info/101379"
+   ]
+  },
+  {
+   "what": "Green waste vouchers and Lowanna Transfer Station",
+   "details": "The council page says green waste vouchers can be used at its waste management facilities without excluding any. The Coffs Coast Waste Services page for Lowanna says cash only and does not list green waste as accepted, so the voucher and transfer station green waste prices were not applied to Lowanna.",
+   "urls": [
+    "https://www.coffsharbour.nsw.gov.au/Resident-services/Your-property/Bins-and-rubbish",
+    "https://www.coffscoastwaste.com.au/info/101382"
+   ]
+  }
+ ],
+ "gaps": [
+  "Dunmore Recycling And Waste Disposal Depot, Buckleys Road, Dunmore, is not listed among the four City of Coffs Harbour facilities. Search results place it with Shellharbour City Council, but the Shellharbour page tried returned a 404, so this was not confirmed on an opened page. It was left out.",
+  "Coffs Coast Resource Recovery Facility at 31a Englands Road is treated as the Englands Road Waste Management Facility, matched by street address. The official pages opened do not use the old name for the drop-off site.",
+  "No council tip shop or reuse shop was found for Coffs Harbour, and no tip shop hours.",
+  "Payment methods at Englands Road are not stated on the pages opened.",
+  "No separate non-resident prices or rules were found.",
+  "No holiday hours were published for Good Friday, Easter or Anzac Day 2027. The general rule for Englands Road is 8:00am to 4:00pm on public holidays, check with council. The transfer station pages refer to the council website.",
+  "The landfill price list has bands for 40 kg or less and 60 kg or more (or 100 kg and 120 kg). It does not state how loads between the bands are charged.",
+  "No prices by car, ute or trailer at Englands Road: charges are by weight.",
+  "No separate prices were found for timber or plasterboard.",
+  "The Community Recycling Centre pages give no numeric limits for domestic quantities.",
+  "The exact dates when bulky kerbside collection is unavailable are not on the operator page. The Have Your Say page has dates from 2018 only, so they were not used.",
+  "In a 2 June 2026 media release the council said it intends to provide one free bulky pick-up a year, pending a report back to Council. No page opened confirms it has started.",
+  "Search result summaries showed an undated council banner about Englands Road being closed by electrical faults after storms. It was not on the council pages opened, which list the site as open over the Christmas period.",
+  "The 2026-27 fees PDF is dated June 2026 and is linked from the council fees page. Its file name describes it as the post exhibition version. It states all fees are GST inclusive."
+ ]
+}

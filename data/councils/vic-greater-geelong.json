@@ -1,0 +1,1329 @@
+{
+ "key": "vic-greater-geelong",
+ "name": "City of Greater Geelong",
+ "state": "vic",
+ "slug": "greater-geelong",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "drysdale-rrc",
+   "existingSlug": "",
+   "name": "Drysdale Resource Recovery Centre",
+   "address": "",
+   "operator": "",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "sourceUrl": "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Hard-waste-collection",
+   "quote": "Residents can dispose of hard waste items year-round via the Drysdale Resource Recovery Centre.",
+   "checked": "2026-12-24",
+   "path": "/vic/greater-geelong/drysdale-rrc/"
+  },
+  {
+   "id": "drysdale-landfill",
+   "existingSlug": "",
+   "name": "Drysdale Landfill",
+   "address": "",
+   "operator": "",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-landfill",
+   "sourceUrl": "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Hard-waste-collection",
+   "quote": "No asbestos will be accepted without a prior booking.",
+   "checked": "2026-12-24",
+   "path": "/vic/greater-geelong/drysdale-landfill/"
+  },
+  {
+   "id": "recycle-north-geelong",
+   "existingSlug": "",
+   "name": "Recycle North Geelong",
+   "address": "116 Furner Avenue, North Geelong VIC 3215",
+   "operator": "",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://recyclegeelong.com.au/",
+   "sourceUrl": "https://recyclegeelong.com.au/",
+   "quote": "A public transfer station and recycling centre in North Geelong.",
+   "checked": "2026-12-24",
+   "path": "/vic/greater-geelong/recycle-north-geelong/"
+  },
+  {
+   "id": "fyansford-landfill",
+   "existingSlug": "",
+   "name": "Fyansford Landfill (Sycle)",
+   "address": "Hamilton Highway, Fyansford",
+   "operator": "Geelong Landfill Pty Ltd, trading as Sycle",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://www.sycle.com.au/",
+   "sourceUrl": "https://www.epa.vic.gov.au/geelong-landfill-pty-ltd-acn-169-212-828",
+   "quote": "The landfill on Hamilton Highway, Fyansford, is licensed to accept asbestos",
+   "checked": "2026-12-24",
+   "path": "/vic/greater-geelong/fyansford-landfill/"
+  },
+  {
+   "id": "gdp-industries-north-geelong",
+   "existingSlug": "",
+   "name": "GDP Industries recycling drop-off",
+   "address": "6-8 Baxter Rd, North Geelong, VIC 3215",
+   "operator": "GDP Industries",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.gdpindustries.com.au/recycling",
+   "sourceUrl": "https://www.gdpindustries.com.au/recycling",
+   "quote": "Drop-offs welcome during above hours.",
+   "checked": "2026-12-24",
+   "path": "/vic/greater-geelong/gdp-industries-north-geelong/"
+  },
+  {
+   "id": "cleanaway-south-geelong",
+   "existingSlug": "",
+   "name": "Cleanaway South Geelong Resource Recovery Transfer Station",
+   "address": "22 Wood St, South Geelong VIC 3220",
+   "operator": "Cleanaway",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/south-geelong",
+   "sourceUrl": "https://www.cleanaway.com.au/location/south-geelong",
+   "quote": "This site is not a customer-facing site. No access to the public and no public drop off",
+   "checked": "2026-12-24",
+   "path": "/vic/greater-geelong/cleanaway-south-geelong/"
+  },
+  {
+   "id": "cleanaway-moolap-depot",
+   "existingSlug": "",
+   "name": "Cleanaway Portarlington Road Moolap Depot",
+   "address": "317 Portarlington Road, Moolap, VIC, 3224",
+   "operator": "Cleanaway",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/moolap",
+   "sourceUrl": "https://www.cleanaway.com.au/location/moolap",
+   "quote": "Closed to public",
+   "checked": "2026-12-24",
+   "path": "/vic/greater-geelong/cleanaway-moolap-depot/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Car boot",
+   "amount": 49,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs $49 for a car boot load.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Car boot $49 $129 $39",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "SUV boot or station wagon, level",
+   "amount": 69,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs $69 for a level SUV boot or station wagon load.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "SUV boot or station wagon, level $69 $229 $59",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "SUV full or ute, level",
+   "amount": 99,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs $99 for a full SUV or level ute load.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "SUV full or ute, level $99 $299 $79",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute, heaped",
+   "amount": 149,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs $149 for a heaped ute load.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Ute, heaped $149 $299 $129",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Small trailer, level",
+   "amount": 99,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs $99 for a small trailer (6 by 4 ft) loaded level.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Level $99 $399 $79",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Small trailer, caged, heaped",
+   "amount": 149,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs $149 for a small caged trailer (6 by 4 ft), heaped.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Caged, heaped $149 $399 $129",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Small trailer, caged, full",
+   "amount": 199,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs $199 for a small caged trailer (6 by 4 ft), full.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Caged, full $199 $449 $169",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Medium trailer, level",
+   "amount": 129,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs $129 for a medium trailer (7 by 5 ft) loaded level.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Level $129 $399 $109",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Large trailer, level",
+   "amount": 169,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs $169 for a large trailer (10 by 6 ft) loaded level.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Level $169 $599 $139",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "30 litre bag",
+   "amount": 10,
+   "unit": "per bag",
+   "feeYear": "unknown",
+   "text": "General waste starts at $10 for a 30 litre bag.",
+   "sourceUrl": "https://recyclegeelong.com.au/faq/",
+   "quote": "General waste starts at $10 for a 30 litre bag, and a level ute or small trailer is $99.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "240 L",
+   "amount": 39,
+   "unit": "per bin",
+   "feeYear": "unknown",
+   "text": "General waste costs $39 for a 240 litre bin.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "240 L $39 $89 $29",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Car boot",
+   "amount": 39,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs $39 for a car boot load.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Car boot $49 $129 $39",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "SUV full or ute, level",
+   "amount": 79,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs $79 for a full SUV or level ute load.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "SUV full or ute, level $99 $299 $79",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Small trailer, level",
+   "amount": 79,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs $79 for a small trailer (6 by 4 ft) loaded level.",
+   "sourceUrl": "https://recyclegeelong.com.au/unsorted-loads/",
+   "quote": "From $5 for a 30 litre bag. A level ute or small trailer is $79.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Medium trailer, level",
+   "amount": 109,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs $109 for a medium trailer (7 by 5 ft) loaded level.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Level $129 $399 $109",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Large trailer, level",
+   "amount": 139,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs $139 for a large trailer (10 by 6 ft) loaded level.",
+   "sourceUrl": "https://recyclegeelong.com.au/price-list/",
+   "quote": "Level $169 $599 $139",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "other",
+   "loadKey": "ute-van",
+   "item": "sorted building waste",
+   "customer": "everyone",
+   "load": "SUV full or ute, level",
+   "amount": 299,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Sorted building waste costs $299 for a full SUV or level ute load.",
+   "sourceUrl": "https://recyclegeelong.com.au/unsorted-loads/",
+   "quote": "A level ute is $299 and a small trailer, level, is $399.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "other",
+   "loadKey": "trailer",
+   "item": "sorted building waste",
+   "customer": "everyone",
+   "load": "Small trailer, level",
+   "amount": 399,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Sorted building waste costs $399 for a small trailer (6 by 4 ft) loaded level.",
+   "sourceUrl": "https://recyclegeelong.com.au/unsorted-loads/",
+   "quote": "A level ute is $299 and a small trailer, level, is $399.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "bricks and concrete",
+   "customer": "everyone",
+   "load": "per m³",
+   "amount": 199,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "Bricks and concrete cost $199 per cubic metre, in sorted loads only.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Bricks and concrete $199 per m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "other",
+   "item": "plasterboard",
+   "customer": "everyone",
+   "load": "per m³",
+   "amount": 199,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "Plasterboard costs $199 per cubic metre, in sorted loads only.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Plasterboard $199 per m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "timber",
+   "loadKey": "other",
+   "item": "timber",
+   "customer": "everyone",
+   "load": "per m³",
+   "amount": 199,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "Timber costs $199 per cubic metre in sorted building loads.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Timber $199 per m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "single mattress",
+   "customer": "everyone",
+   "load": "Single",
+   "amount": 29,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A single mattress costs $29.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Cot $10, single $29, double or queen $39, king $49, latex $69.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "double or queen mattress",
+   "customer": "everyone",
+   "load": "Double or queen",
+   "amount": 39,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A double or queen mattress costs $39.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Cot $10, single $29, double or queen $39, king $49, latex $69.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "king mattress",
+   "customer": "everyone",
+   "load": "King",
+   "amount": 49,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A king mattress costs $49.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Cot $10, single $29, double or queen $39, king $49, latex $69.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "cot mattress",
+   "customer": "everyone",
+   "load": "Cot",
+   "amount": 10,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A cot mattress costs $10.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Cot $10, single $29, double or queen $39, king $49, latex $69.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "latex mattress",
+   "customer": "everyone",
+   "load": "Latex",
+   "amount": 69,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A latex mattress costs $69.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Cot $10, single $29, double or queen $39, king $49, latex $69.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off rim",
+   "customer": "everyone",
+   "load": "Car, off rim",
+   "amount": 19,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre off the rim costs $19.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Motorbike $12, car off rim $19, car on rim $25, light truck $44, heavy truck $59, tractor on application.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "everyone",
+   "load": "Car, on rim",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre on the rim costs $25.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Motorbike $12, car off rim $19, car on rim $25, light truck $44, heavy truck $59, tractor on application.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorbike tyre",
+   "customer": "everyone",
+   "load": "Motorbike",
+   "amount": 12,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A motorbike tyre costs $12.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Motorbike $12, car off rim $19, car on rim $25, light truck $44, heavy truck $59, tractor on application.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck tyre",
+   "customer": "everyone",
+   "load": "Light truck",
+   "amount": 44,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A light truck tyre costs $44.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Motorbike $12, car off rim $19, car on rim $25, light truck $44, heavy truck $59, tractor on application.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "heavy truck tyre",
+   "customer": "everyone",
+   "load": "Heavy truck",
+   "amount": 59,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A heavy truck tyre costs $59.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Motorbike $12, car off rim $19, car on rim $25, light truck $44, heavy truck $59, tractor on application.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle under 9 kg",
+   "customer": "everyone",
+   "load": "under 9 kg",
+   "amount": 15,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A gas bottle under 9 kg costs $15.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Under 9 kg $15, over 9 kg $25.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle over 9 kg",
+   "customer": "everyone",
+   "load": "over 9 kg",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A gas bottle over 9 kg costs $25.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Under 9 kg $15, over 9 kg $25.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "everyone",
+   "load": "per L",
+   "amount": 1,
+   "unit": "per litre",
+   "feeYear": "unknown",
+   "text": "Motor oil costs $1 per litre.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Motor oil $1 per L",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p35",
+   "kind": "price",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "everyone",
+   "load": "Each",
+   "amount": 39,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A solar panel costs $39.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Solar panels $39 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges are free to drop off.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Fridge Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whitegoods such as fridges, washing machines and ovens are free to drop off.",
+   "sourceUrl": "https://recyclegeelong.com.au/",
+   "quote": "Fridges, washing machines, ovens and more.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean scrap metal of all types is free to drop off.",
+   "sourceUrl": "https://recyclegeelong.com.au/",
+   "quote": "No charge for scrap metal.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "TVs and screens",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "TVs and LED screens are free to drop off.",
+   "sourceUrl": "https://recyclegeelong.com.au/",
+   "quote": "TVs and LED screens.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "selected e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Computers, laptops, iPads, TVs, LED screens, mobile phones and printer cartridges are free. Conditions apply to some items.",
+   "sourceUrl": "https://recyclegeelong.com.au/faq/",
+   "quote": "computers, laptops and iPads, TVs, LED screens and mobile phones, printer cartridges",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "decorative paint",
+   "customer": "everyone",
+   "load": "up to 100 litres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 100 litres of decorative paint is free. Paint over 100 litres costs $1 per litre, and industrial or automotive paint costs $2 per litre.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Over 100 L is $1 per litre. Industrial and automotive paint is $2 per litre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car batteries are free to drop off.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Car battery Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "up to 0.5 m³",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 0.5 cubic metres of clean, dry cardboard is free. Over that it costs $69 per cubic metre.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Clean, dry and free of polystyrene.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "everyone",
+   "load": "up to 0.5 m³",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 0.5 cubic metres of clean expanded polystyrene is free. Over that it costs $69 per cubic metre.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Clean expanded polystyrene only, no food.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Saturday, 7:30am to 4:00pm. Closed on Sundays.",
+   "sourceUrl": "https://recyclegeelong.com.au/our-location/",
+   "quote": "\"opens\":\"07:30\",\"closes\":\"16:00\"",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Trades can enter early from 7am, and can drop off late by appointment up to 5pm, Monday to Saturday.",
+   "sourceUrl": "https://recyclegeelong.com.au/our-location/",
+   "quote": "early access from 7am and late drop-offs by appointment up to 5pm, Monday to Saturday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Public holiday hours can change, so check the centre's Facebook page or call before you visit.",
+   "sourceUrl": "https://recyclegeelong.com.au/our-location/",
+   "quote": "Public holiday hours can change.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "gdp-industries-north-geelong"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Drop-offs are accepted Monday to Friday, 8am to 4pm.",
+   "sourceUrl": "https://www.gdpindustries.com.au/recycling",
+   "quote": "Drop-offs welcome during above hours.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents of Greater Geelong, Queenscliff, Surf Coast, Golden Plains, Wyndham and Colac Otway get 10% off after registering once online and showing the voucher at the gate.",
+   "sourceUrl": "https://recyclegeelong.com.au/faq/",
+   "quote": "Residents and locals in Greater Geelong, Queenscliff, Surf Coast, Golden Plains, Wyndham and Colac Otway can register once and get 10% off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Trades and businesses get 15% off every waste type after registering.",
+   "sourceUrl": "https://recyclegeelong.com.au/faq/",
+   "quote": "All trades and businesses can register for 15% off every waste type, including general and building waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos and suspected asbestos are never accepted.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Asbestos and suspected asbestos are never accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is not accepted.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Soil and contaminated or untested soil are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "other refused items",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household and garden chemicals, fuels, solvents, medical waste, explosives, ammunition, unlabelled liquids, fertilisers, unsorted mixed loads and mixed construction waste are not accepted.",
+   "sourceUrl": "https://recyclegeelong.com.au/faq/",
+   "quote": "household and garden chemicals, fuels and solvents, medical waste, explosives and ammunition, unlabelled liquids, soil, fertilisers, unsorted mixed loads",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "none",
+   "loadKey": "truck",
+   "item": "",
+   "customer": "everyone",
+   "load": "over 4,500 kg GVM",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tip trucks and box trucks over 4,500 kg GVM, skip bin trucks and garbage trucks cannot use the public gate.",
+   "sourceUrl": "https://recyclegeelong.com.au/our-location/",
+   "quote": "Tip trucks over 4,500 kg GVM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "y1",
+   "kind": "payment",
+   "facilityIds": [
+    "recycle-north-geelong"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Payment is by debit, EFTPOS or credit card only, in full at the gate before unloading. Cash is not accepted.",
+   "sourceUrl": "https://recyclegeelong.com.au/faq/",
+   "quote": "By card only: debit, EFTPOS or credit. We don't accept cash.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "fyansford-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "mixed construction waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycle North Geelong sends unsorted construction and demolition loads to Sycle at Fyansford.",
+   "sourceUrl": "https://recyclegeelong.com.au/what-we-take/",
+   "quote": "Unsorted construction and demolition loads go to Sycle at Fyansford.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "d1",
+   "kind": "accepted",
+   "facilityIds": [
+    "drysdale-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "household",
+   "load": "no larger than six by four trailer",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Small domestic quantities of asbestos, no larger than a six by four trailer load, are accepted at Drysdale Landfill only with a prior booking.",
+   "sourceUrl": "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Hard-waste-collection",
+   "quote": "No asbestos will be accepted without a prior booking.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "d2",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Borough of Queenscliffe residents can take e-waste to the Drysdale Resource Recovery Centre all year at no charge.",
+   "sourceUrl": "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Hard-waste-collection",
+   "quote": "Otherwise, you can take them to the Drysdale Resource Recovery Centre year round",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "d3",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "batteries, gas bottles, oil and paint",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Borough of Queenscliffe tells its residents that car batteries, e-waste, gas bottles, cooking oil, motor oil, household batteries and paint are free at the Drysdale Resource Recovery Centre.",
+   "sourceUrl": "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Hard-waste-collection",
+   "quote": "car batteries, e-waste, gas bottles, cooking oil, motor oil, household batteries, paint",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "d4",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Borough of Queenscliffe tells its residents that whitegoods, including fridges, freezers and air conditioners, are free at the Drysdale Resource Recovery Centre. Check this against the Greater Geelong fee list before relying on it.",
+   "sourceUrl": "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Hard-waste-collection",
+   "quote": "Whitegoods such as fridges, freezers, heat pumps and air conditioners etc. are accepted free of charge at the",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "d5",
+   "kind": "accepted",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses and tyres",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mattresses and tyres are accepted at the Drysdale Resource Recovery Centre for a small fee.",
+   "sourceUrl": "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Hard-waste-collection",
+   "quote": "You can also dispose of any mattresses and tyres there for a small fee.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i1",
+   "kind": "accepted",
+   "facilityIds": [
+    "gdp-industries-north-geelong"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "mattresses, polystyrene, pallets, documents",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "GDP Industries accepts mattresses, polystyrene, wooden pallets and documents for confidential shredding. A cost applies, so contact them for pricing.",
+   "sourceUrl": "https://www.gdpindustries.com.au/recycling",
+   "quote": "A cost is involved for recycling the products, please",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Is the Douro Street transfer station in North Geelong open?",
+   "details": "A Golden Plains Shire e-waste page still lists the Geelong Transfer Station at Douro Street as a drop-off location. The title of a City of Greater Geelong news page says the Douro Street site is closed until further notice, and Queenscliffe and Recycle North Geelong refer to an interim centre instead (21 Slevin Street). The council page refused automated access, so only its title and address were seen in search results. Status is set to unclear until a person opens it.",
+   "urls": [
+    "https://www.goldenplains.vic.gov.au/property-planning/waste-management-and-septic-systems/e-waste",
+    "https://www.geelongcity.vic.gov.au/whats-happening/news-and-updates/geelong-resource-recovery-centre-and-transfer-station-douro-street-closed-until-further-notice",
+    "https://recyclegeelong.com.au/our-location/"
+   ]
+  },
+  {
+   "what": "Are fridges, freezers and air conditioners free at Drysdale Resource Recovery Centre?",
+   "details": "The Borough of Queenscliffe page says these are accepted free of charge. A search summary of the City of Greater Geelong page (a lead only, page not opened) says a per-item processing fee applies in 2026-27. Do not publish fact d4 until a person checks the Greater Geelong page.",
+   "urls": [
+    "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Hard-waste-collection",
+    "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre"
+   ]
+  },
+  {
+   "what": "Recycle North Geelong weekend hours",
+   "details": "The operator's own site gives Monday to Saturday 7:30am to 4:00pm and closed Sundays. The Paintback location list gives 7:30 to 4:30 Monday to Friday and 7:30 to 4:00 Saturday and Sunday. The operator's hours are recorded as the fact.",
+   "urls": [
+    "https://recyclegeelong.com.au/our-location/",
+    "https://www.paintback.com.au/location-list"
+   ]
+  }
+ ],
+ "gaps": [
+  "The City of Greater Geelong website refused automated access (HTTP 403 bot challenge), so no council gate prices, opening hours, public holiday closures, resident rules, payment methods or 2026-27 fee schedule could be recorded for Drysdale Resource Recovery Centre, Drysdale Landfill or the interim Geelong centre. A person needs to open the pages in blocked.",
+  "Search results show that 2026-27 Drysdale fee documents and an adopted 2026-27 budget exist on the council site. They were not opened. Any figures seen in search summaries were left out.",
+  "Drysdale hours: the only page opened that gives them is the Paintback location list (8:00am to 4:15pm Monday to Sunday). Paintback is a paint stewardship scheme, not the council or tip operator, so this is a lead and not a fact.",
+  "Drysdale street address and operator are left blank because no opened source gave a full address. Becks Road, Drysdale appears in the open data lead and on the Paintback list.",
+  "Interim Geelong centre at 21 Slevin Street: hours, eligibility, operator, full accepted list and prices were not confirmed. Search summaries name GDP Industries as operator, but the GDP pages opened do not state that.",
+  "Greater Geelong kerbside bulky or hard waste collection rules were not found on an accessible official page.",
+  "No tip shop hours were found for any council site.",
+  "Point Henry Transfer Station, Moolap: no official source was found that it exists or operates. The only Moolap site confirmed is a Cleanaway depot at 317 Portarlington Road, which is closed to the public. No link between the two was established.",
+  "Fyansford Landfill: the operator is Geelong Landfill Pty Ltd, trading as Sycle. The Sycle website did not respond, so public access, hours, prices and present operating status are unconfirmed. Its status is set to unclear. The EPA page is about a 2022 licence breach and a court matter, and its licence wording may not be recent.",
+  "The asbestossafety.gov.au entries for Drysdale and Fyansford did not respond, so asbestos hours and fees are missing.",
+  "Recycle North Geelong is a private operator, not a council tip. Its price list includes GST but gives no fee year or date, so feeYear is unknown. Its public holiday hours, including Christmas Day, Boxing Day, New Year's Day, Good Friday and Anzac Day, are not listed on the pages opened.",
+  "Quotes for Recycle North Geelong table prices join neighbouring table cells with single spaces (order: general, building, green waste), and the opening hours quote comes from the page's structured data. A script should strip tags and collapse spaces for the first, and search the raw HTML for the second.",
+  "The Borough of Queenscliffe facts are that council's advice to its own residents. Whether the same terms apply to Greater Geelong residents was not confirmed."
+ ]
+}

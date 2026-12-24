@@ -16,7 +16,7 @@ const out = {}, none = []; let exact = 0;
 for (const file of fs.readdirSync('data/councils')) { const c = R('data/councils/' + file), st = c.state.toUpperCase();
   for (const f of c.facilities) { if (f.lat) continue;
     const a = f.address.replace(/\([^)]*\)/g, '').replace(/\b(NSW|VIC|QLD|SA|WA|TAS|NT|ACT|Victoria|Queensland|Tasmania|New South Wales|South Australia|Western Australia|Northern Territory)\b|\d{4}\s*$/gi, ' ').replace(/[\s,]+$/, ''), pc = (f.address.match(/\b(\d{4})\s*$/) || [])[1];
-    const tail = a.toLowerCase().replace(/[^a-z' ]/g, ' ').replace(/\s+/g, ' ').trim();
+    const tail = a.toLowerCase().replace(/\bmt\b/g, 'mount').replace(/\bst\.? (?=[a-z]+$)/g, 'st ').replace(/[^a-z' ]/g, ' ').replace(/\s+/g, ' ').trim();
     const pt = poa.find(p => p.name === pc), cands = sub.filter(s => s.st === st && (' ' + tail).endsWith(' ' + s.name.toLowerCase())).sort((x, y) => y.name.length - x.name.length || (pt ? km(x, pt) - km(y, pt) : 0));
     const top = cands.filter(s => s.name.length === cands[0]?.name.length), home = pt || top.length === 1 ? top[0] || pt : undefined;
     if (!home) { // no usable address: only an open-data site of the same name, owned by this council, will do

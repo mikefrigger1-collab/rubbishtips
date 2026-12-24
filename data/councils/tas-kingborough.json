@@ -1,0 +1,1459 @@
+{
+ "key": "tas-kingborough",
+ "name": "Kingborough Council",
+ "state": "tas",
+ "slug": "kingborough",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "barretta",
+   "existingSlug": "",
+   "name": "Barretta Waste and Recycling Centre",
+   "address": "1922 Channel Highway, Barretta TAS",
+   "operator": "Kingborough Waste Services (owned by Kingborough Council)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/environmental-waste-fees/",
+   "quote": "Kingborough Waste Services (KWS) operates the Barretta Waste and Recycling Centre at 1922 Channel Highway, Barretta, Tasmania.",
+   "checked": "2026-12-24",
+   "path": "/tas/kingborough/barretta/"
+  },
+  {
+   "id": "bruny-island",
+   "existingSlug": "",
+   "name": "Bruny Island Waste and Recycling Centre (Bruny Island Transfer Station)",
+   "address": "231 Bruny Island Main Road, Bruny Island TAS",
+   "operator": "Kingborough Waste Services (owned by Kingborough Council)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/bruny-island-waste-recycling-centre/",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/environmental-waste-fees/",
+   "quote": "KWS also manages the Bruny Island Waste and Recycling Centre located at P231 Bruny Island Main Road, Bruny Island.",
+   "checked": "2026-12-24",
+   "path": "/tas/kingborough/bruny-island/"
+  },
+  {
+   "id": "barretta-reuse-shop",
+   "existingSlug": "",
+   "name": "Barretta Re-Use Shop",
+   "address": "1922 Channel Highway, Barretta TAS (at Barretta Waste and Recycling Centre)",
+   "operator": "Kingborough Waste Services (owned by Kingborough Council)",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/re-use-shop/",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/kingborough-waste-services/",
+   "quote": "The Reuse Shop accepts and sells items that can be re-used and is located at Barretta Waste and Recycling Centre",
+   "checked": "2026-12-24",
+   "path": "/tas/kingborough/barretta-reuse-shop/"
+  },
+  {
+   "id": "mcrobies-gully",
+   "existingSlug": "",
+   "name": "McRobies Gully Waste Transfer Station",
+   "address": "South Hobart TAS",
+   "operator": "Outside Kingborough; operator not stated in the source",
+   "type": "transfer-station",
+   "status": "unclear",
+   "officialUrl": "",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "Demolition rubble and clean fill can be disposed of at the McRobies Gully Waste Transfer Station in South Hobart",
+   "checked": "2026-12-24",
+   "path": "/tas/kingborough/mcrobies-gully/"
+  },
+  {
+   "id": "jackson-street",
+   "existingSlug": "",
+   "name": "Jackson Street Waste Management Centre",
+   "address": "Jackson Street, Glenorchy TAS",
+   "operator": "Outside Kingborough; operator not stated in the source",
+   "type": "transfer-station",
+   "status": "unclear",
+   "officialUrl": "",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "the Jackson Street Waste Management Centre in Glenorchy",
+   "checked": "2026-12-24",
+   "path": "/tas/kingborough/jackson-street/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste minimum fee",
+   "customer": "everyone",
+   "load": "Minimum Fee - Waste to the Walking Floor",
+   "amount": 18,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum fee for general waste at Barretta is $18.00.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Minimum Fee - Waste to the Walking Floor",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "per tonne - in excess of 100kg",
+   "amount": 252,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General waste over 100 kg at Barretta costs $252.00 per tonne.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "General Waste (per tonne - in excess of 100kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "household collection waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 252,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Household collection waste at Barretta costs $252.00 per tonne.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Household Collection Waste (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre costs $11.00 at Barretta.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "- Car Tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 19,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre on a rim costs $19.00 at Barretta.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "- Car Tyres on rim",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 24,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck tyre costs $24.00 at Barretta.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "- Light Truck Tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck tyre on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 29,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck tyre on a rim costs $29.00 at Barretta.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "- Light Truck Tyres on rim",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 36,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre costs $36.00 at Barretta.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "- Truck Tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste minimum charge",
+   "customer": "everyone",
+   "load": "by weight - minimum charge",
+   "amount": 14,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for green waste at Barretta is $14.00.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Green Waste (by weight - minimum charge)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "per tonne in excess of 100kg",
+   "amount": 136,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste over 100 kg at Barretta costs $136.00 per tonne.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Green Waste (per tonne in excess of 100kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "weight",
+   "item": "steel",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 112,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Steel costs $112.00 per tonne at Barretta.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Steel (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "barretta",
+    "bruny-island"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "waste motor oil",
+   "customer": "everyone",
+   "load": "per litre",
+   "amount": 1.2,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Waste motor oil is listed at $1.20 per litre at Barretta and Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Waste Motor Oil (per litre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "barretta",
+    "bruny-island"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 25,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mattress disposal costs $25.00 at Barretta and Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Mattress Disposal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "recycling without general waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "There is no charge for recycling at Barretta when you do not also have general waste.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Recycling Fee (where the customer does not have general waste)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "one garbage bag",
+   "customer": "everyone",
+   "load": "Single Garbage Bags",
+   "amount": 9,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "One garbage bag costs $9.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Single Garbage Bags",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "two garbage bags",
+   "customer": "everyone",
+   "load": "Two Garbage Bags",
+   "amount": 13,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Two garbage bags cost $13.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Two Garbage Bags",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "three garbage bags",
+   "customer": "everyone",
+   "load": "Three Garbage Bags",
+   "amount": 17,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Three garbage bags cost $17.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Three Garbage Bags",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste, car boot load",
+   "customer": "everyone",
+   "load": "Light vehicles without trailer - boot load (3 garbage bags -55 litre)",
+   "amount": 17,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A boot load in a light vehicle without a trailer costs $17.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Light vehicles without trailer - boot load (3 garbage bags -55 litre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste under 1 cubic metre",
+   "customer": "everyone",
+   "load": "Light vehicles with or without trailer <1m3 load",
+   "amount": 22,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A light vehicle load under 1 cubic metre, with or without a trailer, costs $22.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Light vehicles with or without trailer <1m3 load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste 1 to 3 cubic metres",
+   "customer": "everyone",
+   "load": "Light vehicles with or without trailer 1m3 to 3m3 load",
+   "amount": 39,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A light vehicle load of 1 to 3 cubic metres, with or without a trailer, costs $39.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Light vehicles with or without trailer 1m3 to 3m3 load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste over 3 cubic metres",
+   "customer": "everyone",
+   "load": "Light vehicles with or without trailer >3m3 load (5m3 Limit)",
+   "amount": 48,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A light vehicle load over 3 cubic metres, up to the 5 cubic metre limit, costs $48.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Light vehicles with or without trailer >3m3 load (5m3 Limit)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste, car boot load",
+   "customer": "everyone",
+   "load": "Light vehicles without trailer - boot load (3 garbage bags -55 litre)",
+   "amount": 13,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A boot load of green waste in a light vehicle without a trailer costs $13.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Light vehicles without trailer - boot load (3 garbage bags -55 litre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "clean green waste under 1 cubic metre",
+   "customer": "everyone",
+   "load": "Clean Green Waste <1m3",
+   "amount": 14,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste under 1 cubic metre costs $14.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Clean Green Waste <1m3",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "clean green waste 1 to 3 cubic metres",
+   "customer": "everyone",
+   "load": "Clean Green Waste 1m3 to 3m3 load",
+   "amount": 27,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste of 1 to 3 cubic metres costs $27.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Clean Green Waste 1m3 to 3m3 load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "clean green waste trailer 3 to 5 cubic metres",
+   "customer": "everyone",
+   "load": "Clean Green Waste Trailer 3m3 to 5m3 load",
+   "amount": 32,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A trailer of clean green waste of 3 to 5 cubic metres costs $32.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Clean Green Waste Trailer 3m3 to 5m3 load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "truck",
+   "item": "clean green waste truck",
+   "customer": "everyone",
+   "load": "Clean Green Waste Truck <12t GVM",
+   "amount": 46,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A truck under 12 tonnes GVM with clean green waste costs $46.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Clean Green Waste Truck <12t GVM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 12,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car tyres are charged at $12.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Car Tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyre on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 19,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car tyres on rims are charged at $19.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Car tyres on rim",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "light truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 24,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Light truck tyres are charged at $24.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Light Truck Tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p35",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "light truck tyre on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 29,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Light truck tyres on rims are charged at $29.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Light Truck Tyres on rim",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p36",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 36,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Truck tyres are charged at $36.00 at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Truck Tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p37",
+   "kind": "price",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "other",
+   "item": "steel",
+   "customer": "everyone",
+   "load": "per cubic metre",
+   "amount": 6,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Steel costs $6.00 per cubic metre at Bruny Island.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Steel (per cubic metre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vehicles are weighed in and out at Barretta, and you pay the minimum charge or a cost based on the weight difference.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "Customers must pay either a minimum charge or the cost based on the weight difference of their vehicle (in versus out).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "recycling area drop-offs",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Drop-offs at the Barretta recycling area are free, covering oil, batteries, glass bottles and jars, cardboard, paper, plastic bottles and milk cartons.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "Drop-offs at the recycling area are free of charge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "waste paint",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Waste paint and its packaging can be dropped off free at Barretta through Paintback.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "for waste paint and packaging",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "computers, printers and phones",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Computers, laptops, tablets, monitors, printers, cables and accessories can be dropped off free at Barretta through TechCollect.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "KWS also offers the following free recycling schemes at Barretta:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "television",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All televisions can be dropped off free at Barretta through TechCollect.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "scanners and multi-functional devices, all televisions.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food organics",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents and businesses can drop off food scraps and certified compostable items free in the Barretta food organics trial. Stop at the weighbridge for directions. Garden waste is not included.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "Residents and businesses can now dispose of these compostable materials at no charge through the program.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "recycling only loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There is no charge at Bruny Island if you are only dropping off recycling, such as cardboard, glass, paper, plastics and aluminium cans.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/bruny-island-waste-recycling-centre/",
+   "quote": "There is no charge for depositing items for recycling only at the site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "accepted",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "car batteries, cooking oil and engine oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bruny Island takes car batteries, cooking oil, aluminium cans and engine oil for recycling. Engine oil must be in drums of 20 litres or less in good condition.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/bruny-island-waste-recycling-centre/",
+   "quote": "providing it is left in a maximum of 20 litre drums in good condition.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "barretta",
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "free green waste weekend",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The next free green waste weekend for Kingborough residents is 27 and 28 February 2027 at Barretta and Bruny Island.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/green-waste-disposal/",
+   "quote": "27 and 28 February 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "barretta",
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "free green waste weekend limit",
+   "customer": "household",
+   "load": "five cubic metres per household",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free green waste weekends have a limit of five cubic metres per household, and commercial operators pay standard rates.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/green-waste-disposal/",
+   "quote": "A limit of five cubic metres per household applies. Commercial operators will be requested to pay standard rates.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "barretta",
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "free green waste weekend",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The free green waste weekends are open to Kingborough residents according to their postcode.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/green-waste-disposal/",
+   "quote": "which are open for Kingborough residents according to their postcode",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "barretta",
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste size and contamination",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste must be no more than 300 mm in diameter and free of general waste, hazardous waste, plastic and declared weeds. Contaminated loads may cost more.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/green-waste-disposal/",
+   "quote": "Items must not be greater than 300mm in diameter.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste maximum load",
+   "customer": "everyone",
+   "load": "maximum of 5m3",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bruny Island takes green waste up to a maximum of 5 cubic metres.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/environmental-waste-fees/",
+   "quote": "can also receive green waste up to a maximum of 5m3",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "soft plastics",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off clean, dry soft plastics such as bread bags, bubble wrap and chip bags at Barretta in a trial collection.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "Residents can now drop off a wide range of soft plastics, including:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "expired marine flares",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barretta accepts expired orange hand flares, red hand flares and parachute flares, but not EPIRBs, personal locator beacons, smoke canisters or line throwers.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "Orange hand flares, Red hand flares and parachute flares",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "barretta",
+    "bruny-island"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "mobile phones",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mobile phones can be recycled at Barretta and Bruny Island.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/2026/09/kingborough-crowned-top-mobile-recycler/",
+   "quote": "Mobile phones can be recycled at the Barretta Waste and Recycling Centre, Bruny Island Waste and Recycling Centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "drumMUSTER drums",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barretta is a drumMUSTER receival site, and drop-offs must be arranged by phone first.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "We are a drumMUSTER receival site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barretta is open 7.30 am to 4 pm Monday to Friday.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "7.30 am to 4 pm, Monday to Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barretta is open 9 am to 4 pm on Saturdays, Sundays and public holidays.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "9 am to 4 pm, Saturday, Sunday & Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bruny Island is open 8 am to 3.30 pm on Mondays, Fridays, Saturdays and Sundays only.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/bruny-island-waste-recycling-centre/",
+   "quote": "8 am to 3.30 pm, Mondays, Fridays, Saturdays and Sundays only",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "barretta-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Re-Use Shop hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Re-Use Shop at Barretta is open 9 am to 4 pm daily.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/re-use-shop/",
+   "quote": "The Re-Use Shop is open 9 am to 4 pm, daily.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barretta is closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "The site is closed Good Friday and Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bruny Island is closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/bruny-island-waste-recycling-centre/",
+   "quote": "The site is closed Good Friday and Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "barretta-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Re-Use Shop is closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/re-use-shop/",
+   "quote": "The Shop is closed on Good Friday and Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "barretta",
+    "barretta-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Over the 2026 Christmas and New Year period, Barretta and its Re-Use Shop are closed on Christmas Day and open 9 am to 4 pm on all other public holidays.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/2026/12/2026-christmas-and-new-year-opening-hours/",
+   "quote": "The facility will be open from 9am to 4pm on all other public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Bruny Island is closed on Christmas Day, Friday 25 December 2026.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/2026/12/2026-christmas-and-new-year-opening-hours/",
+   "quote": "The Bruny Island Waste and Recycling Centre will be closed on Christmas Day, Friday, 25 December.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "barretta",
+    "barretta-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barretta may close for public safety during strong wind events.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "The Barretta site may also close for public safety during strong wind events.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barretta does not accept asbestos.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "We do not accept the following items at the Barretta Waste Transfer Facility:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "building and demolition rubble",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barretta does not accept building and demolition rubble or clean fill.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "Building and Construction Demolition Rubble or Clean fill.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "barretta"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals, fuel, liquid, medical and hazardous waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Barretta does not accept hazardous waste, household or farm chemicals, petrol, diesel, liquid waste or medical waste.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "Controlled (Hazardous) Waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "accepted",
+   "facilityIds": [
+    "mcrobies-gully",
+    "jackson-street"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "demolition rubble and clean fill",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kingborough Council directs people with demolition rubble and clean fill to McRobies Gully in South Hobart or Jackson Street in Glenorchy.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+   "quote": "Demolition rubble and clean fill can be disposed of at the McRobies Gully Waste Transfer Station in South Hobart or the Jackson Street Waste Management Centre in Glenorchy.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "refused",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bruny Island does not accept asbestos.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/bruny-island-waste-recycling-centre/",
+   "quote": "We do not accept the following items at the Bruny Island Waste and Recycling Centre:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r6",
+   "kind": "refused",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "construction and demolition waste, clean fill",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bruny Island does not accept construction and demolition waste or clean fill.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/bruny-island-waste-recycling-centre/",
+   "quote": "Construction and demolition waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r7",
+   "kind": "refused",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals, liquid, medical and hazardous waste, car bodies",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bruny Island does not accept hazardous waste, household or farm chemicals, liquid waste, medical waste or car bodies.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/bruny-island-waste-recycling-centre/",
+   "quote": "Household or farm chemicals",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r8",
+   "kind": "refused",
+   "facilityIds": [
+    "bruny-island"
+   ],
+   "itemKey": "other",
+   "loadKey": "truck",
+   "item": "large vehicles, compactors and skip bins",
+   "customer": "everyone",
+   "load": "Vehicles greater than 12t GVM and or 5 cubic metres in volume",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Bruny Island does not accept vehicles over 12 tonnes GVM or 5 cubic metres in volume, compactors or skip bins.",
+   "sourceUrl": "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+   "quote": "Vehicles greater than 12t GVM and or 5 cubic metres in volume, compacters and any skip bins.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "barretta-reuse-shop"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Re-Use Shop takes and sells reusable items such as kitchenware, furniture, working electrical items, clothing, rugs, sporting items, gardening tools and timber. Perishable or broken items are not accepted.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/re-use-shop/",
+   "quote": "Perishable or broken items are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "kerbside bins",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kerbside general waste is collected weekly, and recycling and FOGO are collected fortnightly on opposite weeks.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/household-collection/",
+   "quote": "General waste collections are weekly while recycling and green waste are fortnightly.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Christmas Day bin collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Kerbside bins due on Friday 25 December 2026 are collected on Saturday 26 December 2026. Collections on all other public holidays are unchanged.",
+   "sourceUrl": "https://www.kingborough.tas.gov.au/services/waste-recycling/household-collection/",
+   "quote": "The collections scheduled for Friday, 25 December 2026 will occur on Saturday, 26 December 2026",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Motor oil: free or $1.20 per litre",
+   "details": "The 2026/27 fee schedule lists waste motor oil at $1.20 per litre for both sites. The Barretta page lists oil among recycling area items and says drop-offs there are free. The Bruny Island page lists engine oil among recyclables and says there is no charge for recycling only.",
+   "urls": [
+    "https://assets.kingborough.tas.gov.au/uploads/2025/06/KC-Fees-Charges-2026-27-1.pdf",
+    "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/",
+    "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/bruny-island-waste-recycling-centre/"
+   ]
+  },
+  {
+   "what": "Free green waste weekend dates",
+   "details": "The Green Waste Disposal page gives 21 and 22 November 2026 and 27 and 28 February 2027. The Barretta page still gives the previous season: 29 and 30 November 2025 and 21 and 22 February 2026.",
+   "urls": [
+    "https://www.kingborough.tas.gov.au/services/waste-recycling/green-waste-disposal/",
+    "https://www.kingborough.tas.gov.au/services/waste-recycling/recycling/barretta-recycling-centre-2/"
+   ]
+  },
+  {
+   "what": "Number of free green waste weekends at Bruny Island",
+   "details": "The Green Waste Disposal page says two weekends a year at Barretta and one at Bruny Island, but the same page lists both 2026-27 dates for both sites.",
+   "urls": [
+    "https://www.kingborough.tas.gov.au/services/waste-recycling/green-waste-disposal/"
+   ]
+  }
+ ],
+ "gaps": [
+  "The lead spelling 'Baretta' is a variant: the council spells the site Barretta. Both leads are in the Kingborough area and match council sites.",
+  "Fridge and whitegoods prices and rules were not found for either site.",
+  "No price by car, ute or trailer exists for Barretta in the fee schedule: it charges by weight with a minimum fee.",
+  "Payment methods at the gate were not found.",
+  "No tip vouchers or general waste allowance were found. The only free allowance found is the free green waste weekends.",
+  "No different gate price for non-residents or commercial customers appears in the fee schedule.",
+  "No kerbside bulky or hard waste collection was found on the council pages opened.",
+  "No specific wording for Anzac Day, Boxing Day or New Year's Day by name. Barretta has general public holiday hours. Bruny Island pages state only the Good Friday and Christmas Day closures and do not state hours on other public holidays.",
+  "The fee schedule does not state whether the mattress price is per mattress, or whether the Bruny Island tyre prices are each.",
+  "The fee schedule does not say what weight the Barretta minimum fees cover beyond the per tonne rates applying in excess of 100 kg.",
+  "The last council notice found on the Barretta building repairs (29 July 2025) said the transfer station had partially reopened pending further works. No later notice of completed repairs was found, but December 2026 council news lists the site as open with normal public holiday hours.",
+  "McRobies Gully and Jackson Street are outside Kingborough. Only Kingborough's referral for demolition rubble and clean fill was checked, not their own hours, fees, operator or status.",
+  "The council also has small recycling units at the Civic Centre in Kingston and the Kingborough Sports Centre. They are not tips, so they are not listed as facilities.",
+  "The kerbside waste guide PDF covers October 2025 to September 2026 and is image only. It shows the same opening hours as the web pages. No guide for 2026-27 was found."
+ ]
+}

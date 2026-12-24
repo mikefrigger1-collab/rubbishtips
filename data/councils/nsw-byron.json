@@ -1,0 +1,472 @@
+{
+ "key": "nsw-byron",
+ "name": "Byron Shire Council",
+ "state": "nsw",
+ "slug": "byron",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "byron-resource-recovery-centre",
+   "existingSlug": "",
+   "name": "Byron Resource Recovery Centre",
+   "address": "115 The Manse Road, Myocum NSW",
+   "operator": "Byron Shire Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.byron.nsw.gov.au/Residential-Services/Waste-Recycling/Resource-Recovery-Centre",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "The Byron Resource Recovery Centre (BRRC) is located at 115 The Manse Road, Myocum",
+   "checked": "2026-12-24",
+   "path": "/nsw/byron/byron-resource-recovery-centre/"
+  },
+  {
+   "id": "re-market-tip-shop",
+   "existingSlug": "",
+   "name": "The Re-Market (tip shop)",
+   "address": "115 The Manse Road, Myocum NSW",
+   "operator": "Byron Shire Council",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.byron.nsw.gov.au/Residential-Services/Waste-Recycling/Resource-Recovery-Centre",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "The BRRC also houses the Re-Market Tip Shop, MAF Composting facility, Public drop off facility and Community Recycling Centre for problem wastes.",
+   "checked": "2026-12-24",
+   "path": "/nsw/byron/re-market-tip-shop/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 8am to 4pm.",
+   "sourceUrl": "https://www.newaste.org.au/crc-online.html",
+   "quote": "Monday to Friday: 8am – 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Saturday and Sunday 8.30am to 11.30am.",
+   "sourceUrl": "https://www.newaste.org.au/crc-online.html",
+   "quote": "Saturday and Sunday: 8.30am – 11.30am (closed public holidays)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.newaste.org.au/crc-online.html",
+   "quote": "closed public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off household quantities of paint for free at the Community Recycling Centre.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "household quantities of problem wastes including paint, batteries, smoke detectors, gas bottles, fire extinguishers, motor oils and other oils. It is free for residents to drop these items off",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off household quantities of batteries for free at the Community Recycling Centre.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "household quantities of problem wastes including paint, batteries, smoke detectors, gas bottles, fire extinguishers, motor oils and other oils. It is free for residents to drop these items off",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off household quantities of gas bottles for free at the Community Recycling Centre.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "household quantities of problem wastes including paint, batteries, smoke detectors, gas bottles, fire extinguishers, motor oils and other oils. It is free for residents to drop these items off",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil and other oils",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off household quantities of motor oils and other oils for free at the Community Recycling Centre.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "household quantities of problem wastes including paint, batteries, smoke detectors, gas bottles, fire extinguishers, motor oils and other oils. It is free for residents to drop these items off",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "smoke detectors and fire extinguishers",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off household quantities of smoke detectors and fire extinguishers for free at the Community Recycling Centre.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "household quantities of problem wastes including paint, batteries, smoke detectors, gas bottles, fire extinguishers, motor oils and other oils. It is free for residents to drop these items off",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "household problem waste",
+   "customer": "resident",
+   "load": "Maximum 20 litres or 20 kilos of each material",
+   "amount": null,
+   "unit": "per visit",
+   "feeYear": "unknown",
+   "text": "Free problem waste drop off at the Community Recycling Centre is limited to 20 litres or 20 kilos of each material per visit.",
+   "sourceUrl": "https://www.newaste.org.au/crc-online.html",
+   "quote": "Maximum 20 litres or 20 kilos of each material accepted per visit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "re-market-tip-shop"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "quality second hand items",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Second hand items that staff judge to be of sufficient quality can be dropped off for free at the Re-Market.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "Items discerned to be of sufficient quality can be dropped off for free.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "re-market-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Re-Market tip shop sells quality second hand items, including items staff recover from the public drop off area.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "The Re-Market sells quality second hand items that otherwise would have been destined for landfill.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre receives mattresses.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "mattresses",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "tyres",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre receives tyres.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre receives e-waste.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "e-waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre receives scrap metal.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "scrap metal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "concrete and construction and demolition waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre receives concrete and construction and demolition waste.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "construction and demolition waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre receives plasterboard.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "plasterboard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and mixed recyclables",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre receives cardboard and mixed recyclables.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "mixed recyclables",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a8",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre receives polystyrene.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "polystyrene",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a9",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre accepts garden waste. Mulch is not available to buy, because it is not being produced during major upgrade works at the site.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "processed and composted into a mulch product that is sold to residents, farmers and primary producers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a10",
+   "kind": "accepted",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre takes general waste brought in by residents and commercial customers.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "self-hauled by residents and commercial customers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "byron-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site works mainly as a transfer station and has no operational landfill.",
+   "sourceUrl": "https://byron.infocouncil.biz/Open/2025/02/CCRR_20022025_AGN_2036_AT.htm",
+   "quote": "There is no operational landfill at the site.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "No gate prices recorded. The council website refused automated access (403), and the adopted 2026-27 fees and charges PDF is hosted there. Its address is in blocked. Needed from it: general waste, green waste, mattress, tyres, fridge, asbestos, concrete, soil and minimum charge.",
+  "Lead only, not verified because the pages could not be opened: search summaries of council pages say certain Resource Recovery Centre charges for 2026-27 moved from per tonne to per 100kg.",
+  "Lead only, not verified: search summaries say each residential property gets two $50 waste disposal vouchers for 2026 to 2027, with the owner's rates notice scanned at the weighbridge and a separate form for tenants. Check the Resource Recovery Centre page and tenant voucher form.",
+  "Lead only, not verified: search summaries say the centre does not accept asbestos, although a disposal kit and testing kits are available through council. No refused items recorded. The North East Waste asbestos page was opened but was last modified in November 2024, so it was not used.",
+  "Lead only, not verified: search summaries say council offers a free trailer for hire for bulky waste. Nothing was found confirming a kerbside bulky collection.",
+  "Lead only, not verified: search summaries say the tip shop has the same hours as the centre. Tip shop hours were not recorded because no opened page states them.",
+  "Opening hours and the public holiday closure come from North East Waste, the regional council waste group, in a page file last modified 27 August 2026 with no date in its text. They were not checked against the council's own page. No source opened names Christmas Day, Boxing Day, New Year's Day, Good Friday or Anzac Day individually.",
+  "The free item list, accepted items and tip shop details come from a council committee agenda dated 20 February 2025, so they predate the 2026-27 fee year. Accepted does not mean free: charges for those streams were not found.",
+  "Payment methods, non-resident rules, commercial per-tonne rates and fridge or whitegoods rules were not found in any source that could be opened.",
+  "The council meeting papers portal index listed papers from February to June 2025 only, so no 2026 agenda or fee attachment was found there.",
+  "No other council-run tip was found. The opened sources mention only the Myocum site, but the council website could not be checked to confirm it is the only one.",
+  "North East Waste gives the address as 115 Manse Road and the council agenda gives 115 The Manse Road. The council wording was used. The area named in the lead, Byron Shire, is correct."
+ ]
+}

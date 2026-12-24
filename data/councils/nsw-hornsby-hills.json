@@ -1,0 +1,1351 @@
+{
+ "key": "nsw-hornsby-hills",
+ "name": "Hornsby Shire Council and The Hills Shire Council",
+ "state": "nsw",
+ "slug": "hornsby-hills",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "asquith-recycling-centre",
+   "existingSlug": "",
+   "name": "Asquith Recycling Centre (Renier Group)",
+   "address": "7-9 Brennan Close, Asquith NSW 2077",
+   "operator": "Renier Group",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://reniergroup.com.au/recycling-centre/asquith-recycling-centre-renier-group/",
+   "sourceUrl": "https://reniergroup.com.au/recycling-centre/asquith-recycling-centre-renier-group/",
+   "quote": "Located at 7-9 Brennan Close, Asquith, the site accepts concrete, brick, asphalt, soil, and general waste",
+   "checked": "2026-12-24",
+   "path": "/nsw/hornsby-hills/asquith-recycling-centre/"
+  },
+  {
+   "id": "kimbriki",
+   "existingSlug": "",
+   "name": "Kimbriki Resource Recovery Centre",
+   "address": "1 Kimbriki Road, off Mona Vale Road, Ingleside NSW 2101",
+   "operator": "Kimbriki Environmental Enterprises Pty Ltd",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://kimbriki.com.au/",
+   "sourceUrl": "https://kimbriki.com.au/about/getting-to-kimbriki/",
+   "quote": "is an innovative waste and recycling centre with a dry landfill located on",
+   "checked": "2026-12-24",
+   "path": "/nsw/hornsby-hills/kimbriki/"
+  },
+  {
+   "id": "kimbriki-buy-back-centre",
+   "existingSlug": "",
+   "name": "Kimbriki Buy Back Centre",
+   "address": "1 Kimbriki Road, off Mona Vale Road, Ingleside NSW 2101",
+   "operator": "Kimbriki Environmental Enterprises Pty Ltd",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://kimbriki.com.au/recycling-reuse/reuse/buy-back-centre/",
+   "sourceUrl": "https://kimbriki.com.au/recycling-reuse/reuse/buy-back-centre/",
+   "quote": "provides customers with an opportunity to buy items recovered from landfill by our staff for re-use at very reasonable prices.",
+   "checked": "2026-12-24",
+   "path": "/nsw/hornsby-hills/kimbriki-buy-back-centre/"
+  },
+  {
+   "id": "cleanaway-ryde",
+   "existingSlug": "",
+   "name": "Cleanaway Ryde Resource Recovery Centre",
+   "address": "145 Wicks Road, North Ryde NSW 2113",
+   "operator": "Cleanaway",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/cleanaway-ryde-resource-recovery-centre/",
+   "sourceUrl": "https://www.cleanaway.com.au/location/cleanaway-ryde-resource-recovery-centre/",
+   "quote": "accepts a range of solid waste from commercial, industrial, domestic and council customers.",
+   "checked": "2026-12-24",
+   "path": "/nsw/hornsby-hills/cleanaway-ryde/"
+  },
+  {
+   "id": "cleanaway-belrose",
+   "existingSlug": "",
+   "name": "Cleanaway Belrose Resource Recovery Centre",
+   "address": "End of Crozier Road, Belrose NSW 2085",
+   "operator": "Cleanaway",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/cleanaway-belrose-resource-recovery-centre/",
+   "sourceUrl": "https://www.cleanaway.com.au/location/cleanaway-belrose-resource-recovery-centre/",
+   "quote": "Cleanaway Belrose is a disposal site that accepts solid waste items from commercial, industrial, domestic and council customers.",
+   "checked": "2026-12-24",
+   "path": "/nsw/hornsby-hills/cleanaway-belrose/"
+  },
+  {
+   "id": "cleanaway-artarmon",
+   "existingSlug": "",
+   "name": "Cleanaway Artarmon Resource Recovery Centre",
+   "address": "12 Lanceley Place, Artarmon NSW 2064",
+   "operator": "Cleanaway",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre/",
+   "sourceUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre/",
+   "quote": "Cleanaway Artarmon is a drop off and disposal site that accepts a range of solid waste from council customers.",
+   "checked": "2026-12-24",
+   "path": "/nsw/hornsby-hills/cleanaway-artarmon/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "h7",
+   "kind": "hours",
+   "facilityIds": [
+    "asquith-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7am to 4.30pm and Saturday 8am to 12pm.",
+   "sourceUrl": "https://reniergroup.com.au/recycling-centre/asquith-recycling-centre-renier-group/",
+   "quote": "7:00 am – 4:30 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "asquith-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "concrete, brick, asphalt, soil and general waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "This private site accepts concrete, brick, asphalt, soil and general waste.",
+   "sourceUrl": "https://reniergroup.com.au/recycling-centre/asquith-recycling-centre-renier-group/",
+   "quote": "the site accepts concrete, brick, asphalt, soil, and general waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "asquith-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site serves both residents and trade customers across the North Shore, Northern Beaches and Hills District.",
+   "sourceUrl": "https://reniergroup.com.au/recycling-centre/asquith-recycling-centre-renier-group/",
+   "quote": "Serving residents and trade customers across",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h11",
+   "kind": "hours",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7 days, 7am to 5pm.",
+   "sourceUrl": "https://kimbriki.com.au/information/what-can-i-bring/",
+   "quote": "OPEN 7 DAYS from 7.00am till 5.00pm (closed Good Friday & Christmas Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h12",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "kimbriki",
+    "kimbriki-buy-back-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day and Good Friday.",
+   "sourceUrl": "https://kimbriki.com.au/about/getting-to-kimbriki/",
+   "quote": "Closed Christmas Day and Good Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste, minimum charge",
+   "customer": "non-resident",
+   "load": "up to 100kg",
+   "amount": 60,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Mixed waste up to 100 kg costs $60 for non-residents and trades.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Non-residents and Trades",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "everyone",
+   "load": "Tonne Rate",
+   "amount": 505,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed waste costs $505 per tonne for both residents and non-residents.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "$505",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste, minimum charge",
+   "customer": "resident",
+   "load": "up to 100kg",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Mixed waste up to 100 kg costs $45 for Northern Beaches and Mosman council residents with proof of residency.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Residents of Northern Beaches Council or Mosman Council",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r6",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Resident prices are only for Northern Beaches and Mosman residents with proof of residency, so Hornsby and Hills residents pay the non-resident price.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Resident pricing is applicable to residents of the Northern Beaches and Mosman Council with proof of residency.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "vegetation, minimum charge",
+   "customer": "non-resident",
+   "load": "up to 100kg",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Vegetation from non-residents and trades costs $30 for up to 100 kg.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "$30 - up to 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "vegetation",
+   "customer": "non-resident",
+   "load": "Tonne Rate",
+   "amount": 295,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Vegetation from non-residents and trades costs $295 per tonne.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "$295",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 60,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses and ensemble bases cost $60 each, with a maximum of 6 per customer.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "$60 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 31,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car and motorcycle tyres cost $31 each, with or without rims, with a maximum of 8 per customer.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "With or without rims (Max of 8 per customer)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "everyone",
+   "load": "per unit",
+   "amount": 32,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fridges, freezers and air conditioners cost $32 per unit, or nothing with proof of degassing.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "$32 per unit *(free with proof of degassing)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos, minimum charge",
+   "customer": "everyone",
+   "load": "up to 20kg",
+   "amount": 15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Wrapped asbestos costs $15 for up to 20 kg.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "$15 - up to 20kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "Tonne Rate",
+   "amount": 600,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $600 per tonne.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "$600",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bonded asbestos sheets are accepted if double-bagged or double-wrapped and sealed in heavy duty builders plastic, in packages of 20 kg at most. Friable asbestos is refused.",
+   "sourceUrl": "https://kimbriki.com.au/recycling-reuse/mixed-waste-type/asbestos/",
+   "quote": "Material must be double-bagged or double-wrapped and sealed in heavy duty builders plastic",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete and brick",
+   "customer": "everyone",
+   "load": "Tonne Rate",
+   "amount": 33,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Concrete and brick cost $33 per tonne, with a minimum charge of 1 tonne.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Concrete and Brick",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete smaller than 500mm",
+   "customer": "everyone",
+   "load": "Tonne Rate",
+   "amount": 26,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Concrete in pieces smaller than 500 mm costs $26 per tonne, with a minimum charge of 1 tonne.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Concrete (size less than 500mm)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill (VENM) with NSW EPA certificate",
+   "customer": "everyone",
+   "load": "Tonne Rate",
+   "amount": 250,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Certified clean fill costs $250 per tonne, or $30 for up to 100 kg.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "VENM (clean fill)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "engineered timber",
+   "customer": "everyone",
+   "load": "Tonne Rate",
+   "amount": 270,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Engineered timber such as plywood and particle board costs $270 per tonne, or $6 for up to 20 kg.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Plywood, bluepine, particle board, glulam & LVL etc",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Plasterboard and cladding are accepted and charged as mixed waste.",
+   "sourceUrl": "https://kimbriki.com.au/information/what-can-i-bring/",
+   "quote": "Plasterboard & Cladding",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f13",
+   "kind": "free-item",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Paint is free, up to 100 litres per visit in containers of 20 litres or less.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Maximum of 100 litres per transaction, maximum container size of 20 litres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f14",
+   "kind": "free-item",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Motor oil is free, up to 50 litres per visit in containers of 10 litres or less.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Maximum 50 litres per transaction, maximum container size of 10 litres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f15",
+   "kind": "free-item",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions and computers",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Televisions, computers, printers and computer parts are free.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Including printers, computer parts and peripherals",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f16",
+   "kind": "free-item",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "metal, lead acid batteries and flattened cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Metal, lead acid batteries, and flattened cardboard and paper are free.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "Cardboard must be flattened",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f17",
+   "kind": "free-item",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles and fire extinguishers",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Gas bottles with a valve and fire extinguishers up to 9 kg are free, with a limit of 2 per customer per day.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "*Up to 9kg maximum, limit of 2 per customer per day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food, liquids, hazardous waste, chemicals, animal waste, nappies and car bodies",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kimbriki does not accept food, liquids, hazardous waste, chemicals, animal waste, nappies or car bodies.",
+   "sourceUrl": "https://kimbriki.com.au/information/what-can-i-bring/",
+   "quote": "Kimbriki is not licensed to receive food, liquids, hazardous waste, chemicals, animal waste, nappies and car bodies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "y2",
+   "kind": "payment",
+   "facilityIds": [
+    "kimbriki"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Pay by Visa, Mastercard or American Express. Cash is not accepted.",
+   "sourceUrl": "https://kimbriki.com.au/price-list/",
+   "quote": "No Cash Payments. Kimbriki accepts Visa, Mastercard and American Express.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "kimbriki-buy-back-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Buy Back Centre tip shop is open 7 days, 8am to 4.30pm.",
+   "sourceUrl": "https://kimbriki.com.au/",
+   "quote": "OPEN 7 DAYS 8.00am - 4.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "kimbriki-buy-back-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip shop does not take free donations or drop-offs, does not sell electrical appliances and does not take cash.",
+   "sourceUrl": "https://kimbriki.com.au/recycling-reuse/reuse/buy-back-centre/",
+   "quote": "Items are NOT accepted for donation or drop-off at the Buy Back Centre at no charge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h13",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 6am to 4pm and Saturday 7am to 3pm. Closed Sunday.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/cleanaway-ryde-resource-recovery-centre/",
+   "quote": "6:00 am - 4:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h14",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-belrose"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 6am to 6pm, and Saturday and Sunday 8am to 5pm.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/cleanaway-belrose-resource-recovery-centre/",
+   "quote": "6:00 am - 6:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h15",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Saturday midnight to 5pm and Sunday 7am to 3pm, and again from 8pm to midnight every night except Saturday.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre/",
+   "quote": "12:00 am - 5:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h16",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed from Friday 25 to Monday 28 December 2026 and on Friday 1 January 2027. Customers are sent to Belrose on those days. Normal hours apply on 24 December, 29 to 31 December and 2 January.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Divert to Belrose",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h17",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-belrose"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Normal hours apply from 24 to 31 December 2026, including Christmas Day and Boxing Day. On Friday 1 January 2027 it opens 6am to 4pm.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Belrose Normal Normal Normal Normal Normal Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h18",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "On Christmas Day 2026 it closes at 2pm and reopens at 8pm. Normal hours apply on Boxing Day and New Year's Day.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "close 2pm 25th;",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h19",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Australia Day, Tuesday 26 January 2027, with customers sent to Belrose. Belrose and Artarmon run as normal that day.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf",
+   "quote": "Closed - Divert to Belrose",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "dry general waste",
+   "customer": "everyone",
+   "load": "same rate under and over 500kg",
+   "amount": 604.02,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Dry general waste costs $604.02 per tonne at Ryde and Artarmon.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $604.02 $562.22 $598.27 $604.02 $604.02 $604.02",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-belrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "dry general waste",
+   "customer": "everyone",
+   "load": "same rate under and over 500kg",
+   "amount": 598.27,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Dry general waste costs $598.27 per tonne at Belrose.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $604.02 $562.22 $598.27 $604.02 $604.02 $604.02",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "dry general waste, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 129.86,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for dry general waste is $129.86 at Ryde and Artarmon.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $129.86 $120.87 $128.62 $129.86 $129.86 $129.86",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-belrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "dry general waste, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 128.62,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for dry general waste is $128.62 at Belrose.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $129.86 $120.87 $128.62 $129.86 $129.86 $129.86",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose",
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste containing food",
+   "customer": "everyone",
+   "load": "same rate under and over 500kg",
+   "amount": 630.77,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "General waste that contains food costs $630.77 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose",
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste containing food, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 129.93,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for general waste that contains food is $129.93.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $129.93 $129.93 $129.93 $129.93 $129.93 $129.93",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p35",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "same rate under and over 500kg",
+   "amount": 370.21,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Pre-sorted garden organics cost $370.21 per tonne at Ryde, with a minimum charge of $96.25.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$437.72 $376.46 $370.21 $376.46",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p36",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "garden organics, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 96.25,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for garden organics is $96.25 at Ryde.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$113.80 $97.87 $96.25 $97.87",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p37",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-belrose"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "same rate under and over 500kg",
+   "amount": 437.72,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Pre-sorted garden organics cost $437.72 per tonne at Belrose.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$437.72 $376.46 $370.21 $376.46",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p38",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-belrose"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "garden organics, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 113.8,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for garden organics is $113.80 at Belrose.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$113.80 $97.87 $96.25 $97.87",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Artarmon has no separate garden organics rate, so general waste charges apply to green waste there.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible / dry material charges apply",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p39",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose",
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 120.27,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Mattresses cost $120.27 each and an ensemble counts as two. The limit is one ensemble or two mattresses per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Mattresses are charged at $120.27 each.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p40",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose",
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre without rim",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 73.63,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Whole car tyres without rims cost $73.63 each, with up to 5 accepted per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$73.63 each.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p41",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose",
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "everyone",
+   "load": "unit",
+   "amount": 62.04,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Fridges, freezers and air conditioners cost $62.04 each.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$62.04/unit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p42",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "televisions, computers and computer peripherals",
+   "customer": "resident",
+   "load": "/t",
+   "amount": 486.36,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Televisions, computers and computer peripherals from residents and small businesses cost $486.36 per tonne at Ryde and Belrose, and a minimum charge applies.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "at $486.36/t, minimum charge applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p43",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint",
+   "customer": "household",
+   "load": "household quantities",
+   "amount": 8.38,
+   "unit": "per litre of container capacity",
+   "feeYear": "from 1 July 2026",
+   "text": "Paint costs $8.38 per litre of container capacity, with a minimum charge of $10. Acceptance conditions can differ between centres.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "is charged at $8.38 per litre of container",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p44",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "weight",
+   "item": "gas cylinder or fire extinguisher",
+   "customer": "everyone",
+   "load": "up to 9kg each",
+   "amount": 4.69,
+   "unit": "per kg of container capacity",
+   "feeYear": "from 1 July 2026",
+   "text": "LPG cylinders and fire extinguishers up to 9 kg cost $4.69 per kg of container capacity, with a limit of 2 per day.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "accepted, at a charge of $4.69 per 1kg of total",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f18",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "cans, scrap metal, vehicle batteries and limited sump oil",
+   "customer": "everyone",
+   "load": "pre-sorted loads",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pre-sorted steel and aluminium cans, scrap metal, vehicle batteries and limited quantities of sump oil are free at Ryde.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/cleanaway-ryde-resource-recovery-centre/",
+   "quote": "We also offer free recycling for pre-sorted loads of selected material such as steel and aluminium cans, scrap metals, vehicle batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f19",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-belrose"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper, cardboard, cans, scrap metal, sump oil and vehicle batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paper, cardboard, steel and aluminium cans, scrap metal, sump oil and vehicle batteries are free at Belrose.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/cleanaway-belrose-resource-recovery-centre/",
+   "quote": "We provide free recycling for paper, cardboard, steel and aluminium cans, scrap metals, sump oil and vehicle batteries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x6",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint, gas bottles, household car batteries, oils and e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Artarmon does not accept paint, gas bottles, household car batteries, motor or other oils, or e-waste.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre/",
+   "quote": "the Artarmon site will no longer accept the following problem waste items:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x7",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and paper",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Artarmon does not recycle cardboard or paper for free and charges them as dry waste.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre/",
+   "quote": "NO LONGER ACCEPTING ANY CARDBOARD OR PAPER. These will be charged as Dry Waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x8",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose",
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Cleanaway accepts asbestos at Elizabeth Drive and Lucas Heights, with minimum charges. Dry waste loads must not contain asbestos.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Asbestos is accepted at Elizabeth Drive and",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x9",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-belrose"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "car bodies, liquid and hazardous waste, pesticides",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Belrose does not accept car bodies, liquid or hazardous waste, pesticides, radioactive waste, or loads that are more than half expanded plastic by volume.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/cleanaway-belrose-resource-recovery-centre/",
+   "quote": "We do not accept car bodies, liquid and hazardous wastes, pesticides, excluded chemicals, radioactive waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "y3",
+   "kind": "payment",
+   "facilityIds": [
+    "cleanaway-ryde",
+    "cleanaway-belrose",
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Pay by EFTPOS, Visa or Mastercard. Cheques are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "EFTPOS and credit cards (Visa and Mastercard only) are accepted. Cheques are not accepted.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "REMONDIS Seven Hills weekend hours",
+   "details": "The operator lists Saturday midnight to 4pm and Sunday 9am to 4pm and 10pm onwards, from 1 July 2026. The Hills Shire Council lists Saturday and Sunday 9am to 4pm. The operator page is the more specific and dated source.",
+   "urls": [
+    "https://www.remondis.com.au/locations/nsw/remondis-seven-hills-rrf/",
+    "https://www.thehills.nsw.gov.au/Residents/Waste-Recycling/Waste-Planning-Disposal/Find-Your-Nearest-Tip"
+   ]
+  },
+  {
+   "what": "Hornsby booked bulky waste collection price",
+   "details": "The web page says $71.50 including GST for houses and $165 including GST for apartments of 6 storeys and above. The 2026/27 fees schedule PDF lists $65.00 and $150.00 and says the charge is GST inclusive. The web prices are exactly 10 percent higher, so the schedule may show amounts before GST.",
+   "urls": [
+    "https://www.hornsby.nsw.gov.au/Property/Waste-and-recycling/Bulky-waste-collection/What-bulky-waste-services-do-I-receive",
+    "https://www.hornsby.nsw.gov.au/files/assets/public/v/6/council/forms-and-publications/publications/fees-and-charges/documents/waste-management.pdf"
+   ]
+  },
+  {
+   "what": "Thornleigh Community Recycling Centre reopening date",
+   "details": "The centre page says it reopens Saturday 2 January 2027. The Christmas hours page prints Saturday 2 January 2026, which looks like a typing error because the closure starts on 23 December 2026.",
+   "urls": [
+    "https://www.hornsby.nsw.gov.au/Property/Waste-and-recycling/Recycling/Community-Recycling-Centre-CRC",
+    "https://www.hornsby.nsw.gov.au/Council/Christmas-Opening-Hours"
+   ]
+  },
+  {
+   "what": "Cleanaway Artarmon vehicle batteries, sump oil, paint and gas bottles",
+   "details": "The Artarmon page says household car batteries, oils, paint, gas bottles and e-waste are not accepted from 2 March 2026. The Cleanaway price brochure effective 1 July 2026 says vehicle batteries are accepted at all centres and lists sump oil, paint and gas cylinders without excluding Artarmon.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre/",
+    "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf"
+   ]
+  },
+  {
+   "what": "REMONDIS Seven Hills payment methods",
+   "details": "The same operator page says EFTPOS and Visa or Mastercard are accepted in its terms, and says EFTPOS only in its fees section. Both parts say no cash.",
+   "urls": [
+    "https://www.remondis.com.au/locations/nsw/remondis-seven-hills-rrf/"
+   ]
+  }
+ ],
+ "gaps": [
+  "Hornsby Transfer Station lead, 29 Sefton Road, Thornleigh: this address is the council's Waste Depot and Thornleigh Community Recycling Centre. No official page opened shows a public tip or transfer station there, and the council says it does not own or operate any.",
+  "KLF Transfer Station Asquith lead, 7-9 Brennan Close: the operator's site shows this address as the Asquith Recycling Centre run by Renier Group. The link to KLF is that klfholdings.com.au redirects to reniergroup.com.au. No page opened states a name change or sale in words.",
+  "Asquith Recycling Centre: no gate prices, payment methods, public holiday hours or full accepted waste list were found on the operator's pages. The Tip Your Waste and FAQ pages returned no readable text.",
+  "Neither council offers tip vouchers or free tip allowances on any page opened.",
+  "No gate prices by vehicle type (car, ute, trailer) exist on the price pages opened. REMONDIS, Cleanaway and Kimbriki charge by weight with a minimum charge.",
+  "REMONDIS Seven Hills: no fridge, concrete or soil price is listed. Exact hours for Christmas Day, Boxing Day, New Year's Day, Good Friday and Anzac Day are not given beyond open unless advised otherwise. A search preview showed a $225 general waste minimum, but on the page that amount belongs to expanded plastics.",
+  "REMONDIS Seven Hills: an older price PDF with a 2024 copyright date and lower prices is still online. It was not used.",
+  "Cleanaway Ryde, Belrose and Artarmon: Good Friday and Anzac Day hours were not found. The brochure gives brick and concrete rules only for Lucas Heights, with no soil price for any of the three sites.",
+  "Kimbriki: Anzac Day, Boxing Day and New Year's Day hours are not listed separately. The site lists only Christmas Day and Good Friday as closed days.",
+  "Thornleigh Community Recycling Centre: no payment method is stated for the compost bins and recycled plastic products it sells. Asbestos, fridges, mattresses and tyres are not on its accepted list, but the page does not name them as refused.",
+  "The Hills Shire Council 2026-27 fees and charges PDF was not found. The $165 extra clean-up price comes from the council web page, which states FY 26/27.",
+  "The Hills Shire: no council page opened names a tip for asbestos. The council policy refers residents to the NSW Government asbestos site.",
+  "No council tip shop was found in either area. The only tip shop recorded is the Kimbriki Buy Back Centre, outside both council areas.",
+  "REMONDIS Seven Hills, Kimbriki and the three Cleanaway sites are outside both council areas. They are listed because Hornsby Shire Council, and for REMONDIS also The Hills Shire Council, sends residents there.",
+  "REMONDIS and Cleanaway prices are stated as from 1 July 2026, not as 2026-27, so feeYear uses the source wording."
+ ]
+}
