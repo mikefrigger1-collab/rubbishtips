@@ -1,7 +1,7 @@
 export const SITE_URL = 'https://www.rubbishtips.com.au';
 export const SITE_NAME = 'RubbishTips';
-// Empty until mail forwarding works: the domain had no MX record on 24 Dec 2026. Then set it to hello@rubbishtips.com.au and the contact page is indexed again.
-export const EMAIL: string = '';
+// Shown on the contact and privacy pages. If emptied, the contact page is noindexed and leaves the sitemap.
+export const EMAIL: string = 'hello@rubbishtips.com.au';
 export const GA_ID = 'G-JRBWSZ0NGY';
 export const ADSENSE_CLIENT = 'ca-pub-6736999079825175';
 export const FEE_YEAR = '2026-27';
