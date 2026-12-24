@@ -1,0 +1,1717 @@
+{
+ "key": "wa-south-perth",
+ "name": "City of South Perth",
+ "state": "wa",
+ "slug": "south-perth",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "south-perth-recycling-centre",
+   "existingSlug": "city-of-south-perth-recycling-centre-como-transfer-station",
+   "name": "City of South Perth Recycling Centre",
+   "address": "199 Thelma Street (corner Hayman Road), Como WA",
+   "operator": "City of South Perth",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://southperth.wa.gov.au/community/facilities/recycling-centre",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "199 Thelma Street, Como (cnr Hayman Road)",
+   "checked": "2026-12-24",
+   "path": "/perth/city-of-south-perth-recycling-centre-como-transfer-station/",
+   "lat": -31.997512,
+   "lng": 115.88224
+  },
+  {
+   "id": "south-perth-reuse-shop",
+   "existingSlug": "",
+   "name": "Reuse Shop at the City of South Perth Recycling Centre",
+   "address": "199 Thelma Street (corner Hayman Road), Como WA",
+   "operator": "Workpower",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Reuse_Shop",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Reuse_Shop",
+   "quote": "Operated by Workpower, the Reuse Shop prepares donated items for sale",
+   "checked": "2026-12-24",
+   "path": "/wa/south-perth/south-perth-reuse-shop/"
+  },
+  {
+   "id": "ranford-road-transfer-station",
+   "existingSlug": "",
+   "name": "Ranford Road Resource Recovery and Waste Transfer Station",
+   "address": "81 Ranford Road, Canning Vale WA",
+   "operator": "City of Canning",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "The Transfer Station is located at 81 Ranford Rd, Canning Vale.",
+   "checked": "2026-12-24",
+   "path": "/wa/south-perth/ranford-road-transfer-station/"
+  },
+  {
+   "id": "fremantle-recycling-centre",
+   "existingSlug": "",
+   "name": "Fremantle Recycling Centre",
+   "address": "19A Montreal Street, Fremantle WA",
+   "operator": "City of Fremantle",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Household_Hazardous_Waste_HHW",
+   "quote": "19A Montreal Street, Fremantle",
+   "checked": "2026-12-24",
+   "path": "/wa/south-perth/fremantle-recycling-centre/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Sedan - To 1 cubic metre or 125Kg",
+   "amount": 60,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Residents with proof pay $60 for a sedan load of general waste, up to 1 cubic metre or 125 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Sedan - To 1 cubic metre or 125Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Trailer, Utility or Van - To 2 cubic metre or 250Kg",
+   "amount": 119,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Residents with proof pay $119 for a trailer, ute or van load of general waste, up to 2 cubic metres or 250 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 2 cubic metre or 250Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Trailer, Utility or Van - To 4 cubic metre or 500Kg",
+   "amount": 241,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Residents with proof pay $241 for a trailer, ute or van load of general waste, up to 4 cubic metres or 500 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 4 cubic metre or 500Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Trailer, Utility or Van - To 8 cubic metre or 1,000Kg",
+   "amount": 481,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Residents with proof pay $481 for a trailer, ute or van load of general waste, up to 8 cubic metres or 1,000 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 8 cubic metre or 1,000Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Sedan - To 1 cubic metre or 125Kg",
+   "amount": 67,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $67 for a sedan load of general waste, up to 1 cubic metre or 125 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Sedan - To 1 cubic metre or 125Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Trailer, Utility or Van - To 2 cubic metre or 250Kg",
+   "amount": 133,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $133 for a trailer, ute or van load of general waste, up to 2 cubic metres or 250 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 2 cubic metre or 250Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Trailer, Utility or Van - To 4 cubic metre or 500Kg",
+   "amount": 266,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $266 for a trailer, ute or van load of general waste, up to 4 cubic metres or 500 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 4 cubic metre or 500Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Trailer, Utility or Van - To 8 cubic metre or 1,000Kg",
+   "amount": 532,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $532 for a trailer, ute or van load of general waste, up to 8 cubic metres or 1,000 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 8 cubic metre or 1,000Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Sedan - To 1 cubic metre or 125Kg",
+   "amount": 29,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Residents with proof pay $29 for a sedan load of green waste, up to 1 cubic metre or 125 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Sedan - To 1 cubic metre or 125Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Trailer, Utility or Van - To 2 cubic metre or 250Kg",
+   "amount": 58,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Residents with proof pay $58 for a trailer, ute or van load of green waste, up to 2 cubic metres or 250 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 2 cubic metre or 250Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Trailer, Utility or Van - To 4 cubic metre or 500Kg",
+   "amount": 116,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Residents with proof pay $116 for a trailer, ute or van load of green waste, up to 4 cubic metres or 500 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 4 cubic metre or 500Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Trailer, Utility or Van - To 8 cubic metre or 1,000Kg",
+   "amount": 232,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Residents with proof pay $232 for a trailer, ute or van load of green waste, up to 8 cubic metres or 1,000 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 8 cubic metre or 1,000Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Sedan - To 1 cubic metre or 125Kg",
+   "amount": 35,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $35 for a sedan load of green waste, up to 1 cubic metre or 125 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Sedan - To 1 cubic metre or 125Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Trailer, Utility or Van - To 2 cubic metre or 250Kg",
+   "amount": 71,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $71 for a trailer, ute or van load of green waste, up to 2 cubic metres or 250 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 2 cubic metre or 250Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Trailer, Utility or Van - To 4 cubic metre or 500Kg",
+   "amount": 142,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $142 for a trailer, ute or van load of green waste, up to 4 cubic metres or 500 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 4 cubic metre or 500Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Trailer, Utility or Van - To 8 cubic metre or 1,000Kg",
+   "amount": 284,
+   "unit": "per vehicle entry",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $284 for a trailer, ute or van load of green waste, up to 8 cubic metres or 1,000 kg.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/home-and-neighbourhood/rates/2026_2027_fees-and-charges5625d2027d5760148ad2ff0300ae72ab.pdf?sfvrsn=d472b2bd_2",
+   "quote": "Trailer, Utility or Van - To 8 cubic metre or 1,000Kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or mattress base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 53.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress or mattress base costs $53.50 each.",
+   "sourceUrl": "https://southperth.wa.gov.au/residents/rates-and-payments/fees-and-charges",
+   "quote": "Mattress or Mattress base",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 20,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "Car tyres cost $20 each, with a maximum of 4.",
+   "sourceUrl": "https://southperth.wa.gov.au/residents/rates-and-payments/fees-and-charges",
+   "quote": "Car Tyres - Max 4",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 28,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "Car tyres with the rim attached cost $28 each.",
+   "sourceUrl": "https://southperth.wa.gov.au/residents/rates-and-payments/fees-and-charges",
+   "quote": "Car Tyres with Rim Attached",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 31,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "Light truck tyres cost $31 each, with a maximum of 4. Large truck, tractor, earthmoving and off-the-road tyres are not accepted.",
+   "sourceUrl": "https://southperth.wa.gov.au/residents/rates-and-payments/fees-and-charges",
+   "quote": "Light Truck Tyres - Max 4 (no large truck, tractor, earthmowing or OTR tyres accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner degassing",
+   "customer": "everyone",
+   "load": "",
+   "amount": 29,
+   "unit": "per item",
+   "feeYear": "2026-27",
+   "text": "A degassing fee of $29 per item applies to fridges, freezers and air conditioners.",
+   "sourceUrl": "https://southperth.wa.gov.au/residents/rates-and-payments/fees-and-charges",
+   "quote": "Fridge, Air Con, Freezer (De-Gassing Fee)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "small item",
+   "customer": "everyone",
+   "load": "",
+   "amount": 6,
+   "unit": "per item",
+   "feeYear": "2026-27",
+   "text": "The small item charge is $6 per item.",
+   "sourceUrl": "https://southperth.wa.gov.au/residents/rates-and-payments/fees-and-charges",
+   "quote": "Small Item Charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "bag-or-bin",
+   "item": "reusable green waste bag",
+   "customer": "resident",
+   "load": "120L reusable bags",
+   "amount": 6,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Residents can buy a 120 litre reusable green waste bag for $6 with proof of residency.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "with proof of residency required at the time of purchase",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "bag-or-bin",
+   "item": "green waste in reusable bags",
+   "customer": "resident",
+   "load": "two bags",
+   "amount": 0,
+   "unit": "per day",
+   "feeYear": "unknown",
+   "text": "Residents can drop off up to two of the City's reusable bags of green waste per day for free.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "two bags of green waste per day free of charge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "domestic quantities",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of e-waste, including TVs, computer equipment, printers and mobile phones, are free for residents. Non-resident fees apply.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Electronic waste, including televisions, computer equipment, domestic printers and mobile phones (non-residents fees will apply)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "tv",
+   "loadKey": "each",
+   "item": "TV or computer monitor",
+   "customer": "resident",
+   "load": "max 4",
+   "amount": 0,
+   "unit": "per resident per day",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off up to 4 TVs or computer monitors per day for free.",
+   "sourceUrl": "https://southperth.wa.gov.au/residents/rates-and-payments/fees-and-charges",
+   "quote": "TV or Computer Monitors (max 4)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated cardboard is free.",
+   "sourceUrl": "https://southperth.wa.gov.au/residents/rates-and-payments/fees-and-charges",
+   "quote": "Uncontaminated Cardboard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "used motor oil",
+   "customer": "household",
+   "load": "up to a maximum of 20 litres per visit",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Uncontaminated used motor oil is free, up to 20 litres per visit.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "up to a maximum of 20 litres per visit",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal, washing machines and microwaves",
+   "customer": "household",
+   "load": "domestic quantities",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of scrap metal, including washing machines and microwaves, are free.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Scrap metal, including washing machines and microwaves",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and vehicle batteries",
+   "customer": "household",
+   "load": "domestic quantities",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household and vehicle batteries are free in domestic quantities.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Household and vehicle batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "other free recyclables",
+   "customer": "household",
+   "load": "domestic quantities",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Aerosol cans, polystyrene, fluorescent tubes and globes, plastic bottle lids, coffee pods, X-rays, bicycles and general household recyclables are free in domestic quantities.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "We accept domestic quantities of the following items free of charge:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "South Perth residents and property owners pay discounted resident rates.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "can dispose of waste and recycling at the Recycling Centre at discounted resident rates.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free recycling does not apply to commercial businesses.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Free recycling does not apply to commercial businesses.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "entry voucher",
+   "customer": "resident",
+   "load": "up to 2m³ of waste",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Ratepayers get six free visits in 2026/27, four for green waste and two for general waste, each up to 2 cubic metres.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Each visit allows up to 2m³ of waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "entry voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Vouchers come with the 2026/27 rate notices sent in August and are valid until 31 July 2027.",
+   "sourceUrl": "https://southperth.wa.gov.au/about-us/news-and-publications/news-and-public-notices/news-detail/2026/09/02/spring-clean-for-free-with-six-recycling-centre-visits",
+   "quote": "until 31 July 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "One general waste voucher visit covers up to two mattresses or mattress bases.",
+   "sourceUrl": "https://southperth.wa.gov.au/about-us/news-and-publications/news-and-public-notices/news-detail/2026/09/02/spring-clean-for-free-with-six-recycling-centre-visits",
+   "quote": "Each voucher covers up to two mattresses or mattress bases per visit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "entry voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Renters need to get the voucher from the property owner or pay to use the centre.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "will need to get the voucher from the property owner or pay to use the Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "entry voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The voucher barcode can be shown on a mobile phone at the gate.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "You can show your barcode on your mobile phone",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "entry voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Property owners can request a replacement for a lost voucher online, and the City checks that the original has not been used.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Only property owners can request a replacement if their voucher is lost.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v7",
+   "kind": "voucher",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "entry voucher",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial properties are not eligible for entry vouchers.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Commercial properties are not eligible for entry vouchers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Wednesday to Sunday, 8am to 2pm. Closed Mondays, Tuesdays and public holidays.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Wednesday to Sunday 8am - 2pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "south-perth-recycling-centre",
+    "south-perth-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "On Saturdays and Sundays, arrive no later than 1.45pm.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Reuse_Shop",
+   "quote": "Please arrive no later than 1.45pm on Saturdays and Sundays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 8am to 12pm on Thursday 24 December 2026.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Thursday 24 December 2026 : OPEN 8am-12pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed from Friday 25 December 2026 to Friday 1 January 2027. Normal hours resume Saturday 2 January 2027.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Friday 25 December 2026 - Friday 1 January 2027 : CLOSED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "south-perth-recycling-centre",
+    "south-perth-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Reuse_Shop",
+   "quote": "Mondays, Tuesdays and public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos cement products are not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Asbestos cement products including Hardiflex or Hardifence sheeting.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "concrete and building rubble",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Building rubble, including concrete and rock, is not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Building rubble including sand, rock, soil and concrete.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil and sand",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil and sand are not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Building rubble including sand, rock, soil and concrete.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "wet paint and household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wet paint, solvents, household chemicals and other household hazardous waste are not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "The Recycling Centre does not accept wet paint even in small amounts.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles and cylinders",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "CO2 bottles, butane and cylinders are not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Co2 bottles, butane, cylinders, solvents and household chemicals (garden pesticides).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x6",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "treated timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Treated timber is not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Treated timber.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x7",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "gypsum board",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gypsum board is listed as not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Gypsum board.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x7b",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "unbagged gypsum board and insulation",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City's September 2026 news page says unbagged insulation and gypsum board are not accepted.",
+   "sourceUrl": "https://southperth.wa.gov.au/about-us/news-and-publications/news-and-public-notices/news-detail/2026/09/02/spring-clean-for-free-with-six-recycling-centre-visits",
+   "quote": "Unbagged insulation and gypsum board",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x8",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food waste, blow-in insulation and liquids",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Food waste, blow-in insulation and liquids other than engine oil are not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Putrescible/food waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x9",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vehicles with a tare weight over three tonnes are not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Any vehicle exceeding a tare weight of three tonnes.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x10",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Material longer than 1.8 metres is not accepted.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Any material exceeding a length of 1.8m.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre's detailed page, updated 7 December 2026, lists entry vouchers, cash, EFTPOS, Visa and Mastercard.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "Recycling Centre entry vouchers, cash, EFTPOS, Visa or Mastercard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay2",
+   "kind": "payment",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The main Recycling Centre page lists entry vouchers, EFTPOS, Visa and Mastercard, and does not list cash.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/categories/Recycling_Centre",
+   "quote": "Recycling Centre entry vouchers, EFTPOS, Visa or Mastercard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste should be contained in a covered trailer, truck or skip bin because of the shot-hole borer quarantine.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+   "quote": "All green waste should be securely contained in a covered trailer, truck or skip bin.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "south-perth-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "10c drink containers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A Containers for Change Drop and Go station run by Good Sammy is at the Recycling Centre.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Containers_for_Change_Drop_and_Go_Station",
+   "quote": "Drop off your eligible drink containers at our Containers for Change Drop & Go Station at the Recycling Centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ts1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "south-perth-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop is open Wednesday to Sunday, 8am to 2pm.",
+   "sourceUrl": "https://southperth.wa.gov.au/docs/default-source/1-residents/waste-and-recycling/2025-waste-and-recycling-services.pdf",
+   "quote": "Donate or shop for pre-used items at our new Reuse Shop at the Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ts2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "south-perth-reuse-shop"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "furniture and homewares",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop takes donations of furniture, homewares, sporting equipment and collectables.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Reuse_Shop",
+   "quote": "Pre-loved items can be donated to the Reuse Shop, including furniture, homewares, sporting equipment and collectables.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ts3",
+   "kind": "refused",
+   "facilityIds": [
+    "south-perth-reuse-shop"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items the Reuse Shop cannot take",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop does not take textiles, mattresses, cots, bunk beds, prams, child car seats, helmets or vehicle parts.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Reuse_Shop",
+   "quote": "The following items are not able to be donated to the Reuse Shop.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Verge Valet collection",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each household can book one bulk waste and two green waste verge collections free each financial year through Verge Valet.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/categories/Verge_Valet",
+   "quote": "The City provides one hard waste and two green waste verge side collections per year for free for residents.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Verge Valet collection",
+   "customer": "household",
+   "load": "3m x 1m x 1m",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each verge collection is limited to 3 cubic metres, a pile 3 metres by 1 metre by 1 metre.",
+   "sourceUrl": "https://www.vergevalet.com.au/faqs/",
+   "quote": "Each collection must be no more than 3m3 (3m x 1m x 1m).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Verge Valet collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put items out no more than three days before the collection and by 7am on the day.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/categories/Verge_Valet",
+   "quote": "Items need to be on the verge by 7am on your collection day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Verge Valet collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Verge Valet collections run on Tuesdays and Thursdays, with up to 8 weeks of dates to book.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/categories/Verge_Valet",
+   "quote": "Collections occur on Tuesdays and Thursdays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Verge Valet refused items",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulk verge collections do not take asbestos, batteries, building materials, paint, soil, tyres, glass panels, food or car parts.",
+   "sourceUrl": "https://www.vergevalet.com.au/faqs/",
+   "quote": "NO building materials (brick, rubble, concrete, tiles, pavers, sand etc.)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Verge Valet holiday pause",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Verge Valet bookings pause from Monday 21 December 2026 to Friday 1 January 2027, and collections resume on Monday 4 January 2027.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/categories/Verge_Valet",
+   "quote": "Monday 21 December 2026 and Friday 1 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Verge Valet changes",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City says bookings can be changed or cancelled before 3.30pm on the business day before collection.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/categories/Verge_Valet",
+   "quote": "Bookings can be cancelled or changed before 3.30pm on the business day before your collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Verge Valet changes",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Verge Valet says changes must be made by 3pm on the business day before collection.",
+   "sourceUrl": "https://www.vergevalet.com.au/faqs/",
+   "quote": "Please let us know by 3:00pm on the business day before your collection, or you will lose your collection allocation.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "accepted",
+   "facilityIds": [
+    "ranford-road-transfer-station",
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "household",
+   "load": "up to 20 kg or 20 L per material type",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "South Perth sends residents to Ranford Road or Fremantle to drop off household hazardous waste free, up to 20 kg or 20 litres per material type.",
+   "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Household_Hazardous_Waste_HHW",
+   "quote": "You can drop off domestic quantities of HHW (up to 20 kg or 20 L per material type) free of charge at:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "hours",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7.30am to 4.30pm, 7 days a week. Light vehicle entry closes at 4.15pm.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Open 7.30am – 4.30pm, 7 days a week.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Closed Christmas Day, New Year's Day, and Good Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7.30am to 3pm on 24 December 2026 and 7.30am to 4.30pm from 26 to 31 December 2026.",
+   "sourceUrl": "https://www.canning.wa.gov.au/news/20262027-festive-opening-hours/",
+   "quote": "Saturday 26 December 2026 – Thursday 31 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c5",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "each",
+   "item": "asbestos sheet",
+   "customer": "everyone",
+   "load": "maximum 8 sheets per day",
+   "amount": 17,
+   "unit": "per sheet",
+   "feeYear": "unknown",
+   "text": "Wrapped asbestos costs $17 per sheet for everyone, with a maximum of 8 sheets per day.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "$17.00 per sheet of asbestos (maximum 8 sheets per day) for residents, commercial and no-residents.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c6",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "sand, bricks, concrete and rubble",
+   "customer": "non-resident",
+   "load": "Loads less than 200kg",
+   "amount": 34,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "People from outside Canning pay $34 for a load of clean sand, bricks, concrete or rubble under 200 kg.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Includes sand, bricks, concrete, and rubble only. No gyprock or timber.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c7",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "sand, bricks, concrete and rubble",
+   "customer": "non-resident",
+   "load": "Loads between 201kg and 400kg",
+   "amount": 63,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "People from outside Canning pay $63 for a load of clean construction waste between 201 kg and 400 kg.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Loads between 201kg and 400kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c8",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "sand, bricks, concrete and rubble",
+   "customer": "non-resident",
+   "load": "Loads exceeding 400kg",
+   "amount": 135,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "People from outside Canning, and businesses, pay $135 per tonne for clean construction waste loads over 400 kg.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "$135.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c9",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Loads less than 200kg",
+   "amount": 79,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "People from outside Canning pay $79 for a mixed waste load under 200 kg.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Loads less than 200kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c10",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Loads between 201kg and 400kg",
+   "amount": 136,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "People from outside Canning pay $136 for a mixed waste load between 201 kg and 400 kg.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Loads between 201kg and 400kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c11",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Loads exceeding 400kg",
+   "amount": 315,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "People from outside Canning, and businesses, pay $315 per tonne for mixed waste loads over 400 kg.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "$315.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "People from outside Fremantle and East Fremantle can only enter to drop off household hazardous waste.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "residents is not permitted, unless for dropping off items at the Household Hazardous Waste Facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fr2",
+   "kind": "hours",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Fridays 12pm to 4pm, and Saturday and Sunday 8am to 4pm. Closed on public holidays.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Closed on Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "fr3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on 25, 26 and 28 December 2026 and 1 January 2027.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Fremantle Recycling Centre will be closed for the public holidays on",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Whether the South Perth Recycling Centre takes cash",
+   "details": "The main Recycling Centre page lists vouchers, EFTPOS, Visa or Mastercard with no cash. The detailed article (updated 7 December 2026), the Reuse Shop and battery articles (updated 14 April 2026) and the 2025 flyer all list cash as well.",
+   "urls": [
+    "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/categories/Recycling_Centre",
+    "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries"
+   ]
+  },
+  {
+   "what": "Cut-off for changing a Verge Valet booking",
+   "details": "The City says 3.30pm on the business day before collection. The Verge Valet FAQ says 3.00pm.",
+   "urls": [
+    "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/categories/Verge_Valet",
+    "https://www.vergevalet.com.au/faqs/"
+   ]
+  },
+  {
+   "what": "Gypsum board and insulation",
+   "details": "The detailed article refuses gypsum board and blow-in insulation outright. The September 2026 news page refuses only unbagged insulation and gypsum board.",
+   "urls": [
+    "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
+    "https://southperth.wa.gov.au/about-us/news-and-publications/news-and-public-notices/news-detail/2026/09/02/spring-clean-for-free-with-six-recycling-centre-visits"
+   ]
+  },
+  {
+   "what": "Who can use the South Perth Recycling Centre",
+   "details": "The City's 2026-27 fee schedule sets non-resident entry prices, but the Verge Valet FAQ says the centre is for City of South Perth residents only.",
+   "urls": [
+    "https://southperth.wa.gov.au/residents/rates-and-payments/fees-and-charges",
+    "https://www.vergevalet.com.au/faqs/"
+   ]
+  }
+ ],
+ "gaps": [
+  "The area is correct: the Como site is run by the City of South Perth. The City calls it a Recycling Centre, not a transfer station, and gives the address as 199 Thelma Street (corner Hayman Road).",
+  "No per-tonne or commercial gate rate, and no charge labelled as a minimum charge, was found for the South Perth Recycling Centre. Prices are by vehicle and volume or weight band.",
+  "The non-resident e-waste price at South Perth is not stated. The City only says non-resident fees will apply.",
+  "Good Friday and Anzac Day are not named for South Perth. The City only says closed on public holidays.",
+  "Christmas closure dates are published for the Recycling Centre. The Reuse Shop article does not give its own Christmas dates.",
+  "The price of an extra Verge Valet collection was not found.",
+  "The voucher reprint fee is $21.00 on the fees web page and marked GST Exc. The PDF's column text extracted out of order for that table, so it was not checked there and is not recorded as a fact.",
+  "The specified items table (mattress, tyres, fridge, small item) is cited to the fees web page. That page links the 2026/27 schedule as its download, and the same dollar amounts appear in that PDF, but the table itself carries no year.",
+  "The Canning page does not state a fee year for its prices, so those are marked unknown. Only the lines most useful to South Perth residents were recorded, not the full Canning price list.",
+  "The City also mentions hazardous waste sites in Balcatta, Armadale, Cockburn, Rockingham, Red Hill, Tamala Park and West Metro. These were not researched."
+ ]
+}

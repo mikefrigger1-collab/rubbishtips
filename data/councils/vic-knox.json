@@ -1,0 +1,1749 @@
+{
+ "key": "vic-knox",
+ "name": "Knox City Council",
+ "state": "vic",
+ "slug": "knox",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "knox-ts",
+   "existingSlug": "knox-transfer-station-wantirna-south",
+   "name": "Knox Transfer Station and Recycling Facility",
+   "address": "251 George Street, Wantirna South VIC",
+   "operator": "KTS Recycling (working in conjunction with Knox City Council)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.knoxtransferstation.com.au/",
+   "sourceUrl": "https://www.knox.vic.gov.au/our-services/bins-rubbish-and-recycling/knox-transfer-station-and-recycling-facility",
+   "quote": "The Knox Transfer Station and Recycling Facility is our local recycling and disposal site.",
+   "checked": "2026-12-24",
+   "path": "/melbourne/knox-transfer-station-wantirna-south/",
+   "lat": -37.882837,
+   "lng": 145.213378
+  },
+  {
+   "id": "knox-treasure-chest",
+   "existingSlug": "",
+   "name": "Knox Treasure Chest recycled goods shop",
+   "address": "251 George Street, Wantirna South VIC",
+   "operator": "KTS Recycling",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.knoxtransferstation.com.au/our-services/treasure-chest/",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/our-services/treasure-chest/",
+   "quote": "We have treasure chests across all four of our transfer stations (Coldstream, Frankston, Knox & Wesburn)",
+   "checked": "2026-12-24",
+   "path": "/vic/knox/knox-treasure-chest/"
+  },
+  {
+   "id": "cleanaway-lysterfield",
+   "existingSlug": "",
+   "name": "Cleanaway Lysterfield Resource Recovery Centre",
+   "address": "840 Wellington Road, Lysterfield VIC 3156",
+   "operator": "Cleanaway",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/lysterfield/",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lysterfield/",
+   "quote": "Open to public 840 Wellington Road, Lysterfield, VIC 3156",
+   "checked": "2026-12-24",
+   "path": "/vic/knox/cleanaway-lysterfield/"
+  },
+  {
+   "id": "whitehorse-rwc",
+   "existingSlug": "",
+   "name": "Whitehorse Recycling and Waste Centre",
+   "address": "Corner of Burwood Highway and Morack Road, Vermont South VIC",
+   "operator": "Whitehorse City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre",
+   "quote": "Address: Corner of Burwood Highway and Morack Road, Vermont South",
+   "checked": "2026-12-24",
+   "path": "/vic/knox/whitehorse-rwc/"
+  },
+  {
+   "id": "monash-rwc",
+   "existingSlug": "",
+   "name": "Monash Recycling and Waste Centre",
+   "address": "380 Ferntree Gully Road, Notting Hill VIC",
+   "operator": "",
+   "type": "transfer-station",
+   "status": "unclear",
+   "officialUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "sourceUrl": "https://www.knox.vic.gov.au/our-services/bins-rubbish-and-recycling/knox-transfer-station-and-recycling-facility",
+   "quote": "380 Ferntree Gully Road, Notting Hill",
+   "checked": "2026-12-24",
+   "path": "/vic/knox/monash-rwc/"
+  },
+  {
+   "id": "hampton-park-ts",
+   "existingSlug": "",
+   "name": "Hampton Park Outlook Transfer Station",
+   "address": "274 Hallam Road, Hampton Park VIC",
+   "operator": "Veolia",
+   "type": "transfer-station",
+   "status": "unclear",
+   "officialUrl": "https://www.veolia.com/anz/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "sourceUrl": "https://www.knox.vic.gov.au/our-services/bins-rubbish-and-recycling/knox-transfer-station-and-recycling-facility",
+   "quote": "Hampton Park Outlook Transfer Station 274 Hallam Road, Hampton Park",
+   "checked": "2026-12-24",
+   "path": "/vic/knox/hampton-park-ts/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Minimum Charge (up to 0.25m x 0.25m)",
+   "amount": 38.5,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for general or timber waste is $38.50.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Minimum Charge(up to 0.25m x 0.25m) $38.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Sedan Car Boot",
+   "amount": 74,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A sedan car boot of general or timber waste costs $74.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Sedan Car Boot $74.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Small Trailer/Van/Ute - Level (up to 6 x 4)",
+   "amount": 154,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A level small trailer, van or ute of general or timber waste costs $154.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Small Trailer/Van/Ute - Level(up to 6 x 4) $154.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Small Trailer/Van/Ute - Heaped (up to 6 x 4)",
+   "amount": 230.5,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A heaped small trailer, van or ute of general or timber waste costs $230.50.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Small Trailer/Van/Ute - Heaped(up to 6 x 4) $230.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Large Trailer/Van - Level (above 6 x 4)",
+   "amount": 214,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A level large trailer or van of general or timber waste costs $214.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Large Trailer/Van - Level(above 6 x 4) $214.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Large Trailer/Van - Heaped (above 6 x 4)",
+   "amount": 318.5,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A heaped large trailer or van of general or timber waste costs $318.50.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Large Trailer/Van - Heaped(above 6 x 4) $318.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Truck, Tipping Trailer, Large Van or Trailer - per tonne",
+   "amount": 406.5,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Weighed general or timber waste costs $406.50 per tonne. Tandem trailers are charged by weight.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Truck, Tipping Trailer, Large Van or Trailer - per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Minimum Charge (up to 0.25m x 0.25m)",
+   "amount": 27.5,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for green waste is $27.50.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Minimum Charge(up to 0.25m x 0.25m) $38.50 $27.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Sedan Car Boot",
+   "amount": 35,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A sedan car boot of green waste costs $35.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Sedan Car Boot $74.00 $35.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Small Trailer/Van/Ute - Level (up to 6 x 4)",
+   "amount": 68.5,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A level small trailer, van or ute of green waste costs $68.50.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Small Trailer/Van/Ute - Level(up to 6 x 4) $154.00 $68.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Small Trailer/Van/Ute - Heaped (up to 6 x 4)",
+   "amount": 99,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A heaped small trailer, van or ute of green waste costs $99.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Small Trailer/Van/Ute - Heaped(up to 6 x 4) $230.50 $99",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Large Trailer/Van - Level (above 6 x 4)",
+   "amount": 77,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A level large trailer or van of green waste costs $77.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Large Trailer/Van - Level(above 6 x 4) $214.00 $77.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Large Trailer/Van - Heaped (above 6 x 4)",
+   "amount": 126.5,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A heaped large trailer or van of green waste costs $126.50.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Large Trailer/Van - Heaped(above 6 x 4) $318.50 $126.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Tandem Trailer - Level",
+   "amount": 82.5,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A level tandem trailer of green waste costs $82.50.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Tandem Trailer - Level $by weight $82.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Tandem Trailer - High Sided or Heaped",
+   "amount": 143,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A high sided or heaped tandem trailer of green waste costs $143.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Tandem Trailer - High Sided or Heaped $by weight $143.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Truck, Tipping Trailer, Large Van or Trailer - per tonne",
+   "amount": 181.5,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Weighed green waste costs $181.50 per tonne.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "we reserve the right to weigh any load $406.50 $181.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean fill concrete, tiles, bricks and heavy inert",
+   "customer": "household",
+   "load": "Up to tandem trailer",
+   "amount": 406.5,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean concrete, tiles, bricks and heavy inert material costs $406.50 per tonne, up to a tandem trailer and not commercial.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Clean fill concrete, tiles, bricks & heavy inert (not commercial) Up to tandem trailer $406.50 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "other",
+   "loadKey": "ute-van",
+   "item": "low density waste (insulation, plastic wrap, polystyrene)",
+   "customer": "everyone",
+   "load": "Ute/small trailer",
+   "amount": 406.5,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "Low density waste such as insulation or polystyrene is listed at $406.50 for a ute or small trailer.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Low density waste - insulation, plastic wrap, polystyrene etc. Ute/small trailer $406.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": 24,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Fridges and air conditioners cost $24 each.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Fridges & Airconditioners $24.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "other electrical waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 8.5,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Electrical waste other than televisions and computer monitors costs $8.50 per item.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Other Electrical Waste $8.50 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "everyone",
+   "load": "less than 50 litres",
+   "amount": 3,
+   "unit": "per container litre",
+   "feeYear": "from 1 July 2026",
+   "text": "Motor oil costs $3 per container litre, for less than 50 litres.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Motor oil (less than 50 litres) $3.00 per container litre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "less than 50 litres",
+   "amount": 8,
+   "unit": "per container litre",
+   "feeYear": "from 1 July 2026",
+   "text": "Paint costs $8 per container litre, for less than 50 litres.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Paint (less than 50 litres) $8.00 per container litre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": 5,
+   "unit": "per litre",
+   "feeYear": "unknown",
+   "text": "The operator FAQ says the Knox site takes waste paint at $5 per litre.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/faqs/",
+   "quote": "Our Knox and Wesburn sites take waste paint at a rate of $5 per litre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "BBQ gas bottle",
+   "customer": "everyone",
+   "load": "",
+   "amount": 22,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "BBQ gas bottles cost $22 each. Only BBQ gas bottles are listed.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "BBQ (only) Gas Bottles $22 per bottle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or bed base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 38.5,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Mattresses and bed bases cost $38.50 per unit.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Mattresses & bed bases $38.50 per unit",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 19,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A car tyre costs $19.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Car Tyre $19.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or four wheel drive tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 27,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A light truck or four wheel drive tyre costs $27.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Light truck four wheel drive $27.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre without rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 60,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A truck tyre with no rim costs $60.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Truck (no rim) $60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "",
+   "customer": "everyone",
+   "load": "minimum 0.34 tonnes per load",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Weighed loads are charged for a minimum of 0.34 tonnes, and the site may weigh any load.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Weighed loads minimum 0.34 tonnes per load.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Pensioners get a 10% discount when they show a pension card.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "10% discount for pensioners (on presentation of pension card).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Timber waste must not contain manufactured, painted or treated wood.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Timber waste must not contain manufactured, painted or treated wood.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions and computer monitors",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Televisions and computer monitors are free.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Televisions, Computer Monitors, Metal, Car Batteries, Cardboard & X-Rays Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Metal is free.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Televisions, Computer Monitors, Metal, Car Batteries, Cardboard & X-Rays Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Car batteries are free.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Televisions, Computer Monitors, Metal, Car Batteries, Cardboard & X-Rays Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and commingled recyclables",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Cardboard is free, and so are commingled recyclables in non-commercial quantities.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Commingled Recyclables Free (not commercial quantities)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "X-rays",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "X-rays are free.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "Televisions, Computer Monitors, Metal, Car Batteries, Cardboard & X-Rays Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "hot water services",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hot water services are accepted free.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/faqs/",
+   "quote": "Yes, all KTS Recycling sites accept hot water services for free and we recycle them",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Saturday 7:30am to 4:30pm, and Sunday and public holidays 9:00am to 4:30pm. All vehicles must be off site by 4:45pm.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "*All vehicles must be offsite by 4:45pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/faqs/",
+   "quote": "NOTE- all KTS Recycling sites are closed Good Friday & Christmas Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/27 holiday period",
+   "text": "Closed Friday 25 December 2026. Open 9:00am to 4:30pm on Saturday 26, Sunday 27 and Monday 28 December.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/ktsr-holiday-trading-hours-2026-27/",
+   "quote": "Sat 26th December- 9:00am – 4:30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/27 holiday period",
+   "text": "Open 7:30am to 4:30pm on 24, 29, 30 and 31 December 2026, and 9:00am to 4:30pm on Friday 1 January 2027. Normal trading resumes from 2 January 2027.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/ktsr-holiday-trading-hours-2026-27/",
+   "quote": "Fri 1st January- 9:00am – 4:30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Asbestos, hazardous waste, food waste and liquid waste other than motor oil are not accepted.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+   "quote": "We do not accept hazardous, food waste, asbestos or liquid waste (other than motor oil).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household batteries are not accepted on site.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/faqs/",
+   "quote": "We do not accept household batteries on site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals are not accepted. The operator points people to the Detox Your Home program.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/faqs/",
+   "quote": "We do not accept chemicals at any of our sites.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "tree stumps and gas tanks",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site's accepted goods graphic lists gas tanks and tree stumps as not accepted.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/wp-content/uploads/2018/06/We-Dont-Accept.jpg",
+   "quote": "WE DON'T ACCEPT Asbestos Chemicals (any liquid waste) Any Food Gas Tanks Tree Stumps",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is accepted. No separate soil price is listed.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/wp-content/uploads/2018/06/We-Accept.jpg",
+   "quote": "WE ACCEPT Wood Plaster Tin Paint Motor Oil Tyres Bricks Concrete Soil General Waste Garden Waste Tiles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council's A to Z guide says plasterboard can be taken to the transfer station.",
+   "sourceUrl": "https://www.knox.vic.gov.au/WasteGuide",
+   "quote": "Plasterboard Take to the Transfer Station",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Local businesses can dispose of waste and recycling at the transfer station.",
+   "sourceUrl": "https://www.knox.vic.gov.au/our-services/bins-rubbish-and-recycling/knox-transfer-station-and-recycling-facility",
+   "quote": "Local businesses can dispose of waste and recycling at the transfer station.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "knox-ts",
+    "knox-treasure-chest"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Enclosed footwear is mandatory on site, including at the Treasure Chest shop.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/visitor-information-site-rules/",
+   "quote": "Closed-toe or enclosed footwear must be worn at all times when entering a KTS Recycling site",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n5",
+   "kind": "notice",
+   "facilityIds": [
+    "knox-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Customers must unload their own vehicle, and children must stay in the vehicle except when visiting the shop.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/about-us/visitor-information-site-rules/",
+   "quote": "Children must remain in vehicles, except when visiting the Treasure Chest shop.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "knox-treasure-chest",
+    "knox-ts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Knox Treasure Chest shop opens 10am to 3pm, Monday to Sunday.",
+   "sourceUrl": "https://www.knoxtransferstation.com.au/our-services/treasure-chest/",
+   "quote": "Knox Treasure Chest | 10am – 3pm Mon-Sun",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Eligible Knox households can book 2 hard rubbish collections each financial year. Non-rateable charity properties and properties with private collections are not eligible.",
+   "sourceUrl": "https://www.knox.vic.gov.au/our-services/bins-rubbish-and-recycling/hard-rubbish-collection",
+   "quote": "Eligible households in Knox can book 2 hard rubbish collections each financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "additional hard waste service",
+   "customer": "household",
+   "load": "",
+   "amount": 136,
+   "unit": "per booked service",
+   "feeYear": "2026-27",
+   "text": "An additional hard waste service costs $136 per booked service in 2026-27.",
+   "sourceUrl": "https://www.knox.vic.gov.au/sites/default/files/2026-06/Adopted%20Budget%202026-27.pdf",
+   "quote": "Additional Hard Waste Service Per Booked Service $130.00 $136.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard rubbish collections take up to 2 mattresses and bed bases in total.",
+   "sourceUrl": "https://www.knox.vic.gov.au/our-services/bins-rubbish-and-recycling/hard-rubbish-collection",
+   "quote": "Mattresses and bed bases (limit of 2 total)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put hard rubbish out on the weekend before the scheduled collection, and only after booking.",
+   "sourceUrl": "https://www.knox.vic.gov.au/our-services/bins-rubbish-and-recycling/hard-rubbish-collection",
+   "quote": "put your hard rubbish out on the weekend before your scheduled collection",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard rubbish collections do not take tyres, gas bottles, asbestos, paint, oil, batteries, chemicals, soil, bricks, concrete, plaster, building materials or green waste other than tree stumps.",
+   "sourceUrl": "https://www.knox.vic.gov.au/our-services/bins-rubbish-and-recycling/hard-rubbish-collection",
+   "quote": "Asbestos, oil, paint, batteries, liquids, chemical or hazardous waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "bundled branches",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bundled branches are collected fortnightly on the same day as the rubbish bin. Bundles can be up to 30cm in diameter, 1.5m long and 30kg.",
+   "sourceUrl": "https://www.knox.vic.gov.au/our-services/bins-rubbish-and-recycling/bundled-branch-collection",
+   "quote": "We collect them on the same day each fortnight as your household rubbish bin.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l1",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7:00am to 4:00pm, and Saturday and Sunday 8:00am to 12:00pm.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lysterfield/",
+   "quote": "Sunday 8:00 am - 12:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l2",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Car boot",
+   "amount": 79,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car boot of general or timber waste costs $79.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Car boot $79 $53",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l3",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Station wagon",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A station wagon of general or timber waste costs $115.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Station wagon $115 $53",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l4",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "Ute, van, small trailer, large trailer, truck: up to 300kg",
+   "amount": 155,
+   "unit": "per load up to 300kg",
+   "feeYear": "unknown",
+   "text": "Utes, vans, trailers and trucks pay $155 for up to 300kg of general or timber waste.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "$155 for up to 300kg or $455 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l5",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general or timber waste",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 455,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "The vehicle table lists general or timber waste at $455 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "$155 for up to 300kg or $455 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l6",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "General waste (weighed)",
+   "amount": 449,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "A separate panel on the same flyer lists weighed general waste at $449 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "General waste (weighed) $449 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l7",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Car boot or station wagon",
+   "amount": 53,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car boot or station wagon of green waste costs $53.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Car boot $79 $53",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l8",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute, van, small trailer, large trailer, truck: up to 300kg",
+   "amount": 99,
+   "unit": "per load up to 300kg",
+   "feeYear": "unknown",
+   "text": "Utes, vans, trailers and trucks pay $99 for up to 300kg of green waste, or $282 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "$99 for up to 300kg or $282 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l9",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Mattresses and bases cost $63 each.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Mattresses/Base $63 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l10",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 48,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre off the rim costs $48.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Car tyre off rim: $48 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l11",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 53,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre on the rim costs $53.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Car tyre on rim: $53 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l12",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper, cardboard and metal",
+   "customer": "everyone",
+   "load": "cars and small trailers",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paper, cardboard and metal are free for cars and small trailers.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "PAPER, CARDBOARD AND METAL FOR CARS & SMALL TRAILERS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l13",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-lysterfield"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Liquid waste, hazardous waste and asbestos are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "NO LIQUID, HAZARDOUS WASTE OR ASBESTOS ACCEPTED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w1",
+   "kind": "hours",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open seven days a week from 6:30am to 4:00pm, with no weighed vehicles after 3:45pm. No booking is required.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre",
+   "quote": "Seven days a week from 6.30am-4.00pm (No weighed vehicles after 3.45pm)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Good Friday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre",
+   "quote": "Closed: Good Friday, Christmas Day and New Years Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w3",
+   "kind": "price",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Car boot load",
+   "amount": 62,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car boot load of rubbish costs $62.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-charge",
+   "quote": "Car boot load | $62.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w4",
+   "kind": "price",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Station wagon/car load",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A station wagon or car load of rubbish costs $80.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-charge",
+   "quote": "Station wagon/car load | $80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w5",
+   "kind": "price",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute, van, trailer, truck",
+   "amount": 407,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Utes, vans, trailers and trucks pay $407 per tonne for rubbish.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-charge",
+   "quote": "$407.00 per tonne with a minimum charge of $125.00 (up to 300kg of rubbish)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w6",
+   "kind": "price",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute, van, trailer, truck: up to 300kg",
+   "amount": 125,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum rubbish charge for utes, vans, trailers and trucks is $125, covering up to 300kg.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-charge",
+   "quote": "$407.00 per tonne with a minimum charge of $125.00 (up to 300kg of rubbish)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w7",
+   "kind": "price",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "clean green and timber waste",
+   "customer": "everyone",
+   "load": "Ute, van, trailer, truck",
+   "amount": 152,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean green and untreated timber waste costs $152 per tonne, with a $70 minimum for up to 460kg.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-charge",
+   "quote": "$152.00 per tonne with a minimum charge of $70.00 (Up to 460kg of Green Waste)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w8",
+   "kind": "price",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "bricks, concrete and ceramics",
+   "customer": "everyone",
+   "load": "Ute, van, trailer, truck",
+   "amount": 122,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Bricks, concrete and ceramics cost $122 per tonne, with a $60 minimum for up to 500kg.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-charge",
+   "quote": "$122.00 per tonne with a minimum of $60.00 (Up to 500kg of concrete)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w9",
+   "kind": "price",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or mattress base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses and mattress bases cost $40 each.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-charge",
+   "quote": "Mattresses and Mattress Bases | $40.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w10",
+   "kind": "price",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger vehicle or motorcycle tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 21,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger vehicle or motorcycle tyre costs $21, or $31 on the rim.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-charge",
+   "quote": "Tyre (passenger vehicle/motorcycle) | $21.00 per tyre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w11",
+   "kind": "free-item",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "degassed fridges, freezers and air conditioners",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whitegoods are free, but fridges, freezers and air conditioners must be degassed first and a certificate shown at the weighbridge.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-free-charge",
+   "quote": "All fridges, freezers and air conditioners must be degassed before disposal.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w12",
+   "kind": "free-item",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "electronic waste",
+   "customer": "household",
+   "load": "domestic quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of electronic waste are free. Smoke detectors are not accepted.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-free-charge",
+   "quote": "Electronic waste including anything with a cord or battery and medical devices (domestic quantities only, smoke detectors are not accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w13",
+   "kind": "free-item",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "up to 100 litres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 100 litres of paint is accepted free.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-free-charge",
+   "quote": "Paint (up to 100 litres)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w14",
+   "kind": "refused",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos, soil and household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos, soil and household chemicals are not accepted.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-not-accepted",
+   "quote": "The following items are not accepted at the Recycling and Waste Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w15",
+   "kind": "payment",
+   "facilityIds": [
+    "whitehorse-rwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Payment is by cash, eftpos, credit card or account. American Express and cheques are not accepted.",
+   "sourceUrl": "https://www.whitehorse.vic.gov.au/waste-environment/rubbish-recycling/recycling-and-waste-centre/items-accepted-charge",
+   "quote": "The Centre does not accept American Express or cheques.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Knox paint price",
+   "details": "The gate prices page (from 1 July 2026) lists paint at $8.00 per container litre. The same operator's FAQ says $5 per litre. The gate prices page is dated, so it looks the more current.",
+   "urls": [
+    "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+    "https://www.knoxtransferstation.com.au/faqs/"
+   ]
+  },
+  {
+   "what": "Knox e-waste charge",
+   "details": "The FAQ answers yes to free e-waste and says it is free in most cases. The gate prices page charges $8.50 per item for electrical waste other than televisions and computer monitors.",
+   "urls": [
+    "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+    "https://www.knoxtransferstation.com.au/faqs/"
+   ]
+  },
+  {
+   "what": "Knox gas bottles",
+   "details": "The gate prices page accepts BBQ gas bottles only, at $22. An undated graphic on the About page (2018 upload path) lists gas tanks as not accepted. These may refer to different items.",
+   "urls": [
+    "https://www.knoxtransferstation.com.au/about-us/gate-prices/",
+    "https://www.knoxtransferstation.com.au/about-us/"
+   ]
+  },
+  {
+   "what": "Lysterfield general waste per tonne",
+   "details": "The same Cleanaway flyer gives $455 per tonne in the vehicle table and $449 per tonne in the weighed general waste panel.",
+   "urls": [
+    "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "The existing page address (George Street, Melbourne 3152) lacks the street number and suburb. Official address is 251 George Street, Wantirna South. The Knox council area is correct.",
+  "Knox Transfer Station gate prices are set by the operator. A keyword search of the council's Adopted Budget 2026-27 PDF found no transfer station gate prices, so the operator's web page is the only price source.",
+  "Knox Transfer Station payment methods: not found on the operator pages opened.",
+  "No resident versus non-resident price difference, residency check, tip voucher or free tipping allowance was found on the Knox council or operator pages opened. Knox gate prices are recorded as customer 'everyone' because the page shows one price list.",
+  "Knox soil: accepted in a graphic, but no separate price is listed.",
+  "Knox plasterboard and whitegoods other than fridges and air conditioners: no specific price line.",
+  "Anzac Day hours are not named. The operator only says public holidays are 9:00am to 4:30pm and that it closes Good Friday and Christmas Day.",
+  "Treasure Chest shop hours over Christmas and on public holidays: not stated.",
+  "A search summary said hard rubbish bookings were closed until 24 December 2026 and that works at Monash may increase waits at Knox. Neither notice was in the council page HTML opened, so neither is recorded. Worth checking in a browser.",
+  "Cleanaway Lysterfield: the price flyer has no year (file name says 11Nov), so its fee year is unknown. Public holiday hours and payment methods were not found. Its council area was not confirmed; Knox lists it as another disposal option.",
+  "Monash and Hampton Park: no hours, prices or current status could be confirmed. Only the names and addresses on the Knox page are recorded.",
+  "KTS Recycling also runs Coldstream, Frankston and Wesburn transfer stations, which are outside this area and were not researched here."
+ ]
+}

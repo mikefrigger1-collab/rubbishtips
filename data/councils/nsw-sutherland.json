@@ -1,0 +1,921 @@
+{
+ "key": "nsw-sutherland",
+ "name": "Sutherland Shire Council",
+ "state": "nsw",
+ "slug": "sutherland",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "lucas-heights-rrp",
+   "existingSlug": "cleanaway-lucas-heights-resource-recovery-park-transfer-station",
+   "name": "Cleanaway Lucas Heights Resource Recovery Park",
+   "address": "Little Forest Road, Lucas Heights NSW 2234",
+   "operator": "Cleanaway",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/lucas-heights-rrp",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lucas-heights-rrp",
+   "quote": "Cleanaway Lucas Heights Resource Recovery Park is a drop-off and disposal site.",
+   "checked": "2026-12-24",
+   "path": "/sydney/cleanaway-lucas-heights-resource-recovery-park-transfer-station/",
+   "lat": -34.044734,
+   "lng": 150.97355
+  },
+  {
+   "id": "lucas-heights-organics",
+   "existingSlug": "",
+   "name": "Cleanaway Lucas Heights Organic Resource Recovery Facility",
+   "address": "Little Forest Road, Lucas Heights NSW 2234",
+   "operator": "Cleanaway",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/lucas-heights-orrf",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lucas-heights-orrf",
+   "quote": "Customers can use the dedicated garden organics drop-off area or arrange for a bulk pick-up of organic waste for their business.",
+   "checked": "2026-12-24",
+   "path": "/nsw/sutherland/lucas-heights-organics/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "dry general waste, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 129.86,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for dry general waste at Lucas Heights is $129.86.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $129.86 $120.87 $128.62 $129.86 $129.86 $129.86",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste containing food, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 129.93,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for general waste that contains food (putrescible material) at Lucas Heights is $129.93.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $129.93 $129.93 $129.93 $129.93 $129.93 $129.93",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "garden organics, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 97.87,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for garden organics at Lucas Heights is $97.87.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$113.80 $97.87 $96.25 $97.87",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "dry general waste",
+   "customer": "everyone",
+   "load": "loads under 500kg",
+   "amount": 604.02,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Dry general waste costs $604.02 per tonne for loads under 500 kg, subject to the minimum charge.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $604.02 $562.22 $598.27 $604.02 $604.02 $604.02",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "dry general waste",
+   "customer": "everyone",
+   "load": "loads over or equal to 500kg",
+   "amount": 604.02,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Dry general waste costs $604.02 per tonne for loads of 500 kg or more.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $604.02 $562.22 $598.27 $604.02 $604.02 $604.02",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste containing food",
+   "customer": "everyone",
+   "load": "loads under 500kg",
+   "amount": 630.77,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General waste that contains food costs $630.77 per tonne for loads under 500 kg, subject to the minimum charge.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $630.77 $630.77 $630.77 $630.77 $630.77 $630.77",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste containing food",
+   "customer": "everyone",
+   "load": "loads over or equal to 500kg",
+   "amount": 630.77,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General waste that contains food costs $630.77 per tonne for loads of 500 kg or more.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $630.77 $630.77 $630.77 $630.77 $630.77 $630.77",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "loads under 500kg",
+   "amount": 376.46,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Garden organics cost $376.46 per tonne at Lucas Heights for loads under 500 kg, subject to the minimum charge.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$437.72 $376.46 $370.21 $376.46",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "loads over or equal to 500kg",
+   "amount": 376.46,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Garden organics cost $376.46 per tonne at Lucas Heights for loads of 500 kg or more.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$437.72 $376.46 $370.21 $376.46",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 120.27,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses cost $120.27 each, an ensemble counts as two, and the limit is one ensemble or two mattresses per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Mattresses are charged at $120.27 each. An ensemble is charged as two mattresses. Limit of one ensemble or two individual mattresses per visit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre without rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 73.63,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whole car tyres without metal rims cost $73.63 each, with up to 5 accepted per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Up to 5 whole car tyres without the metal rims are accepted per visit, and charged at $73.63 each.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": 62.04,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fridges, freezers and air conditioners cost $62.04 per unit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Refrigerators, freezers and air conditioners are charged at $62.04/unit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "e-waste (televisions, computers and peripherals)",
+   "customer": "resident",
+   "load": "",
+   "amount": 486.36,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Televisions, computers and computer peripherals cost $486.36 per tonne for residents and small businesses, and a minimum charge applies.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "E-waste is charged at $486.36/t, minimum charge applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint, household quantities",
+   "customer": "everyone",
+   "load": "per litre of container capacity",
+   "amount": 8.38,
+   "unit": "per litre of container capacity",
+   "feeYear": "2026-27",
+   "text": "Household paint costs $8.38 per litre of container size, not per litre of paint left in it.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Paint is charged at $8.38 per litre of container capacity.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "minimum",
+   "item": "paint, minimum charge",
+   "customer": "everyone",
+   "load": "minimum charge",
+   "amount": 10,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for paint is $10.00.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "A minimum charge of $10.00 applies. Water or oil based paint only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "other",
+   "item": "LPG cylinder or fire extinguisher up to 9 kg",
+   "customer": "everyone",
+   "load": "per 1kg of total container capacity",
+   "amount": 4.69,
+   "unit": "per kg of container capacity",
+   "feeYear": "2026-27",
+   "text": "LPG cylinders and fire extinguishers up to 9 kg cost $4.69 per kg of container capacity, with a limit of 2 cylinders per day.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "accepted, at a charge of $4.69 per 1kg of total container capacity. A limit of 2 cylinders per day applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "expanded plastics such as polystyrene",
+   "customer": "everyone",
+   "load": "loads of 500 kg or more, when load has >25% by volume",
+   "amount": 3532.18,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Loads of 500 kg or more that are over 25% expanded plastics such as polystyrene by volume cost $3,532.18 per tonne at Lucas Heights.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$3,766.35 $3,766.35 $3,766.35 $3,766.35 $3,766.35 $3,532.18",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "sump oil",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Sump oil is free to drop off in household quantities.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Sump oil Accepted in household quantities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "vehicle battery",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Vehicle batteries are listed as a free material at all Cleanaway centres.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Vehicle batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "aluminium and steel cans, and non-commercial metal",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Aluminium and steel cans are free, metal is taken only in non-commercial quantities, and Lucas Heights accepts hand unloads only.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Metal is only accepted in non-commercial quantities. Lucas Heights Resource Recovery Centre accepts hand unloads only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Resource Recovery Park is open Monday to Saturday 6:00 am to 4:00 pm and Sunday 8:00 am to 4:00 pm.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lucas-heights-rrp",
+   "quote": "Saturday 6:00 am - 4:00 pm Sunday 8:00 am - 4:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "lucas-heights-organics"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The organics facility is open Monday to Friday 6:00 am to 3:30 pm and Saturday 8:00 am to 12:00 pm, and is closed on Sunday.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lucas-heights-orrf",
+   "quote": "Friday 6:00 am - 3:30 pm Saturday 8:00 am - 12:00 pm Sunday Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The hand unload area is open 6am to 4pm on 24 December 2026, 6am to 12pm on Christmas Day and 6am to 4pm on 26 December, with normal hours from 27 to 31 December.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Lucas Heights Hand unload 6am–4pm 6am–12pm 6am–4pm Normal Normal Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The landfill is open 5am to 4pm on 24 December 2026, 5am to 12pm on Christmas Day and 6am to 4pm on 26 December, with normal hours from 27 to 31 December.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Lucas Heights Landfill 5am–4pm 5am–12pm 6am–4pm Normal Normal Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The hand unload area is open 6am to 4pm on New Year's Day and on 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Lucas Heights Hand unload 6am–4pm 6am-4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The landfill has normal hours on New Year's Day and is open 6am to 4pm on 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Lucas Heights Landfill Normal 6am-4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lucas-heights-organics"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The organics facility has normal hours on 24 and 26 December 2026, is open 6am to 12pm on Christmas Day, closed on 27 December, open 6am to 12pm on 28 December and back to normal from 29 December.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Lucas Heights Organics Normal 6am–12pm Normal Closed 6am-12pm Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lucas-heights-organics"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The organics facility is open 6am to 2pm on New Year's Day and closed on 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Lucas Heights Organics 6am–2pm Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The landfill and hand unload area operate as normal on Australia Day, 26 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf",
+   "quote": "Lucas Heights Hand Unload Normal Operations Normal Operations Normal Operations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh8",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lucas-heights-organics"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The organics facility is open 6:00am to 2:00pm on Australia Day, 26 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf",
+   "quote": "Lucas Heights Normal Operations 6:00am - 2:00pm Normal Operations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Asbestos is accepted at Lucas Heights, minimum charges apply, and you need to contact Cleanaway first for the acceptance rules.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Asbestos is accepted at Elizabeth Drive and Lucas Heights. Minimum charges apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "bricks, concrete and tiles",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Bricks, tiles and concrete without steel reinforcement are accepted if kept separate from each other; mixed loads are classed as general mixed waste and reinforced concrete as general waste.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Lucas Heights accepts bricks, concrete without reo, and tiles that have been separated from each other, i.e. not mixed together",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "insulation and synthetic mineral fibres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Insulation and synthetic mineral fibres are accepted but must be bagged and wrapped.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Lucas Heights accepts insulation & synthetic mineral fibres BUT it must be bagged and wrapped.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Garden organics must be sorted from other waste, with branches under 1 metre long and 15 centimetres in diameter.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Tree branches must be less than 1 metre in length and 15 centimetres in diameter.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper and cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pre-sorted loads of paper and cardboard, steel and scrap metals can be dropped off.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lucas-heights-rrp",
+   "quote": "We provide drop off for pre-sorted loads of paper and cardboard, steel and scrap metals, limited quantities of sump oil, vehicle batteries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "stumps and large branches",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Stumps and branches under 15 centimetres in diameter and 3 metres in length are accepted, and larger pieces are taken as dry waste.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Stumps and branches under 15 centimetres in diameter and 3 metres in length are accepted at Lucas Heights.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "radioactive, clinical, biosecurity and dangerous goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Radioactive, clinical and biosecurity wastes and goods labelled as dangerous are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "This includes radioactive, clinical and biosecurity wastes and goods labelled as dangerous.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "LPG car cylinders",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "LPG car cylinders are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "LPG car cylinders are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "thinners, solvents and paint related products",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Thinners, solvents and paint related products are not accepted with paint.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "No thinners, solvents or paint related products.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tip-over axle trailers and ute tipping trailers are not allowed on site.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/2e40a574-6191-4e8d-8974-ff846adea914/Driver-Safety-and-Conduct-Rules_Lucas-Heights.pdf",
+   "quote": "Tip-over axles and ute tipping trailers are not permitted on site",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "EFTPOS, Visa and Mastercard are accepted, and cheques are not.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "EFTPOS and credit cards (Visa and Mastercard only) are accepted. Cheques are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Vehicles are weighed in and out, and the net weight is rounded to the nearest 20 kg.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "All vehicles are weighed in and out to calculate the net weight disposed. Weight is rounded to the nearest 20kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "lucas-heights-rrp"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Light vehicles and 3 tonne tipper trucks are not allowed on the landfill tip face.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/2e40a574-6191-4e8d-8974-ff846adea914/Driver-Safety-and-Conduct-Rules_Lucas-Heights.pdf",
+   "quote": "3 tonne tipper trucks and light vehicles are not permitted on the tip face",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The free Household Chemical CleanOut listed for Sutherland Shire in July to December 2026 was held on 26 and 27 September at Bellingara Netball Centre Car Park, Miranda, so that date has passed.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/sites/default/files/2026-06/26j1516-hcc-jul-dec-2026-sydney.pdf",
+   "quote": "HCC events are a free drive-through service for all NSW residents.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council has consulted on possible Community Recycling Centres at Kurnell and Kareela; the page describes them as proposed sites, not open ones.",
+   "sourceUrl": "https://jointheconversation.sutherlandshire.nsw.gov.au/community-recycling-centre",
+   "quote": "Council is investigating options to establish local Community Recycling Centres (CRCs) in Sutherland Shire.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Street address of the Lucas Heights site",
+   "details": "The Cleanaway location page gives Little Forest Road, Lucas Heights NSW 2234. The Cleanaway charges brochure effective 1 July 2026 gives New Illawarra Road, Lucas Heights.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/lucas-heights-rrp",
+    "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf"
+   ]
+  },
+  {
+   "what": "Two-tier tonnage rate",
+   "details": "The brochure's pricing policy says a two-tiered tonnage rate applies and rates vary by load weight, but its Lucas Heights table shows the same rates for loads under 500 kg and loads of 500 kg or more.",
+   "urls": [
+    "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "Kerbside bulky clean-up rules, council vouchers or free tip allowances, council fees 2026-27 and any council-run e-waste drop-off details were not collected, because the main council website refused automated access. This does not mean they do not exist.",
+  "Not confirmed from a council page whether the council runs any tip of its own or which sites it sends residents to. The Cleanaway sites are listed because they are in Lucas Heights and open to the public.",
+  "The Cleanaway pages and brochure read do not state any resident or non-resident price difference or proof of address rule.",
+  "No flat price by car, ute or trailer is published; charges are by weight with a minimum charge.",
+  "No published price for asbestos (contact Cleanaway), separated bricks and concrete, soil, or tyres other than car tyres.",
+  "The brochure does not say whether the Lucas Heights garden organics price is charged at the separate organics facility, so it is recorded for the Resource Recovery Park only.",
+  "Good Friday and Anzac Day hours were not found. Normal hours for the landfill, as distinct from the hand unload area, are not stated separately.",
+  "No tip shop was found in the sources read.",
+  "The next Household Chemical CleanOut date for 2027 was not found.",
+  "Cleanaway says prices are subject to change at any time."
+ ]
+}

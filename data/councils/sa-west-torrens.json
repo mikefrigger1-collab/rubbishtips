@@ -1,0 +1,1605 @@
+{
+ "key": "sa-west-torrens",
+ "name": "City of West Torrens",
+ "state": "sa",
+ "slug": "west-torrens",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "awrc-north-plympton",
+   "existingSlug": "adelaide-waste-and-recycling-centre-north-plympton-rubbish-tip",
+   "name": "Adelaide Waste and Recycling Centre",
+   "address": "181 Morphett Road, North Plympton SA 5037",
+   "operator": "Solo Resource Recovery",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://adelaidewasteandrecyclingcentre.com.au/",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "181 Morphett Rd, North Plympton SA 5037",
+   "checked": "2026-12-24",
+   "path": "/adelaide/adelaide-waste-and-recycling-centre-north-plympton-rubbish-tip/",
+   "lat": -34.956793,
+   "lng": 138.536915
+  },
+  {
+   "id": "metro-waste-thebarton",
+   "existingSlug": "metrowaste-thebarton-transfer-station",
+   "name": "Metro Waste Adelaide",
+   "address": "19-25 Murray Street, Thebarton SA 5031",
+   "operator": "Metro Waste (private company)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.metrowaste.com.au/",
+   "sourceUrl": "https://www.metrowaste.com.au/waste-transfer-station-adelaide/",
+   "quote": "we have the capacity to take all commercial and residential waste as well as asbestos containing materials",
+   "checked": "2026-12-24",
+   "path": "/adelaide/metrowaste-thebarton-transfer-station/",
+   "lat": -34.912932,
+   "lng": 138.568856
+  }
+ ],
+ "facts": [
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day, Boxing Day, New Year's Day and Good Friday, according to the undated state flyer for paint and chemical drop-off.",
+   "sourceUrl": "https://www.greenindustries.sa.gov.au/Free%20Household%20Chemical%20Waste%20Drop-off%20Flyer.pdf",
+   "quote": "Closed Christmas Day, Boxing Day, New Year's Day and Good Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and household chemicals",
+   "customer": "household",
+   "load": "up to 100 litres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint and household chemicals can be dropped off free, with up to 100 litres of paint accepted from householders and trade painters.",
+   "sourceUrl": "https://www.greenindustries.sa.gov.au/Free%20Household%20Chemical%20Waste%20Drop-off%20Flyer.pdf",
+   "quote": "Up to 100 litres of paint will be accepted from householders and trade painters.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil and other oil",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Engine oil and other oil are on the accepted list for the free drop-off.",
+   "sourceUrl": "https://www.greenindustries.sa.gov.au/hazwaste",
+   "quote": "Engine oil and other oil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "LPG bottles and gas cylinders",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "LPG bottles and gas cylinders are on the accepted list for the free drop-off.",
+   "sourceUrl": "https://www.greenindustries.sa.gov.au/hazwaste",
+   "quote": "LPG bottles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries (NiCad, lithium, mercury)",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "NiCad, lithium and mercury batteries, and products with embedded batteries, are on the accepted list for the free drop-off.",
+   "sourceUrl": "https://www.greenindustries.sa.gov.au/hazwaste",
+   "quote": "Batteries (NiCad, lithium, mercury) and embedded battery products",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos and tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos and tyres are not accepted in the free household chemical drop-off. This rule covers that program only, not the centre's paid services.",
+   "sourceUrl": "https://www.greenindustries.sa.gov.au/hazwaste",
+   "quote": "Asbestos and tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "business chemicals",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Industrial and commercial chemicals from businesses are not accepted in the free drop-off.",
+   "sourceUrl": "https://www.greenindustries.sa.gov.au/Free%20Household%20Chemical%20Waste%20Drop-off%20Flyer.pdf",
+   "quote": "Industrial and commercial chemicals from businesses will not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 8am to 4pm and Saturday 8am to 3pm, and closed on Sunday.",
+   "sourceUrl": "https://www.metrowaste.com.au/contact/",
+   "quote": "Monday to Friday: 8am - 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.metrowaste.com.au/contact/",
+   "quote": "Public Holidays: Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tyre disposal page says the site is open 7 days a week, which conflicts with the contact page.",
+   "sourceUrl": "https://www.metrowaste.com.au/tyre-disposal-adelaide/",
+   "quote": "We are open 7 days a week to handle all auto waste including car and 4x4 tyres, car batteries and waste oil products.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts all general waste from residential and commercial customers.",
+   "sourceUrl": "https://www.metrowaste.com.au/waste-transfer-station-adelaide/",
+   "quote": "All general waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Licensed to accept asbestos, including from the public. It must be wrapped in 200 micron plastic and taped airtight in manageable parcels.",
+   "sourceUrl": "https://www.metrowaste.com.au/asbestos-disposal-adelaide/",
+   "quote": "wrapped securely in 200 micron plastic (fortocon) and taped airtight with duct tape in manageable sized parcels",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts all types of green and garden waste.",
+   "sourceUrl": "https://www.metrowaste.com.au/green-waste-disposal-adelaide/",
+   "quote": "Metrowaste Adelaide accept all types of green waste and garden waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts old mattresses at the site but does not collect them.",
+   "sourceUrl": "https://www.metrowaste.com.au/mattress-removal-disposal-and-recycling/",
+   "quote": "Metrowaste Adelaide accept and process all old and unwanted mattresses in Adelaide.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car and 4x4 tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts unwanted tyres, including car and 4x4 tyres.",
+   "sourceUrl": "https://www.metrowaste.com.au/tyre-disposal-adelaide/",
+   "quote": "Metro waste Adelaide accept all unwanted tyres at our recycling & waste transfer station",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "bricks and concrete",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts bricks and concrete.",
+   "sourceUrl": "https://www.metrowaste.com.au/waste-transfer-station-adelaide/",
+   "quote": "Bricks & Concrete",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts soil.",
+   "sourceUrl": "https://www.metrowaste.com.au/waste-transfer-station-adelaide/",
+   "quote": "Soil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a8",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and waste oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts unwanted paint and waste oil products.",
+   "sourceUrl": "https://www.metrowaste.com.au/oil-and-paint-disposal-adelaide/",
+   "quote": "Metro Waste accepts all unwanted paint products and waste oil products at our processing facility in Thebarton",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a9",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts old gas bottles, including BBQ and vehicle LPG cylinders, and fire extinguishers.",
+   "sourceUrl": "https://www.metrowaste.com.au/gas-bottle-disposal-and-recycling-adelaide/",
+   "quote": "We recycle all old gas bottles including standard BBQ cylinders, old vehicle LPG cylinders, old fire extinguishers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a10",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts batteries for recycling, including vehicle, phone, laptop and power tool batteries.",
+   "sourceUrl": "https://www.metrowaste.com.au/battery-recycling-and-disposal-adelaide/",
+   "quote": "Metrowaste accept batteries for recycling and disposal in Adelaide.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a11",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lists e-waste among the items accepted at the Thebarton transfer station.",
+   "sourceUrl": "https://www.metrowaste.com.au/waste-facility-welland/",
+   "quote": "E-waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a12",
+   "kind": "accepted",
+   "facilityIds": [
+    "metro-waste-thebarton"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "metals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts metals.",
+   "sourceUrl": "https://www.metrowaste.com.au/waste-transfer-station-adelaide/",
+   "quote": "Metals",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7am to 4pm, Saturday 8am to 3pm and Sunday 10am to 3pm.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Monday-Friday: 7:00AM-4:00PM",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Listed prices are a general guide that can change. The weighbridge sets the final price after inspecting the load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "THE WEIGHBRIDGE WILL ADVISE THE CORRECT PRICE ONCEYOUR LOAD HAS BEEN INSPECTED.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "accepted",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "household and business waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Takes both business waste and household rubbish from Adelaide and surrounding areas.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "handles both business waste and domestic household rubbish, for Adelaide and surrounding locations.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Car",
+   "amount": 47,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $47 for a car load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 73,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $73 for a station wagon load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute",
+   "amount": 83,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $83 for a ute load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Car",
+   "amount": 32,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $32 for a car load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 47,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $47 for a station wagon load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute",
+   "amount": 52,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $52 for a ute load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Car",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $30 for a car load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $50 for a station wagon load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Ute",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $55 for a ute load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp10",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "car",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Car",
+   "amount": 26,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $26 for a car load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp11",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "car",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 34,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $34 for a station wagon load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp12",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "ute-van",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Ute",
+   "amount": 42,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $42 for a ute load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp13",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Level - 30cm)",
+   "amount": 94,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $94 for a level load (30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Level - 30cm) | $94 | $58 | $80 | $72",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp14",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Level - 30cm)",
+   "amount": 58,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $58 for a level load (30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Level - 30cm) | $94 | $58 | $80 | $72",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp15",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Level - 30cm)",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $80 for a level load (30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Level - 30cm) | $94 | $58 | $80 | $72",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp16",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Level - 30cm)",
+   "amount": 72,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $72 for a level load (30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Level - 30cm) | $94 | $58 | $80 | $72",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp17",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Heaped over 30cm)",
+   "amount": 119,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $119 for a heaped load (over 30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Heaped over 30cm) | $119 | $68 | $105 | $92",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp18",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Heaped over 30cm)",
+   "amount": 68,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $68 for a heaped load (over 30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Heaped over 30cm) | $119 | $68 | $105 | $92",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp19",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Heaped over 30cm)",
+   "amount": 105,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $105 for a heaped load (over 30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Heaped over 30cm) | $119 | $68 | $105 | $92",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp20",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Heaped over 30cm)",
+   "amount": 92,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $92 for a heaped load (over 30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Heaped over 30cm) | $119 | $68 | $105 | $92",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp21",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 140,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $140 for an enclosed or caged trailer (to 1.5m) up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer Enclosed/Cage (to 1.5m) | $140 | $89 | $135 | $112",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp22",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 89,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $89 for an enclosed or caged trailer (to 1.5m) up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer Enclosed/Cage (to 1.5m) | $140 | $89 | $135 | $112",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp23",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 135,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $135 for an enclosed or caged trailer (to 1.5m) up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer Enclosed/Cage (to 1.5m) | $140 | $89 | $135 | $112",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp24",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 112,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $112 for an enclosed or caged trailer (to 1.5m) up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer Enclosed/Cage (to 1.5m) | $140 | $89 | $135 | $112",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp25",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Level - 30cm)",
+   "amount": 155,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $155 for a level load (30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Level - 30cm) | $155 | $73 | $145 | $119",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp26",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Level - 30cm)",
+   "amount": 73,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $73 for a level load (30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Level - 30cm) | $155 | $73 | $145 | $119",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp27",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Level - 30cm)",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $145 for a level load (30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Level - 30cm) | $155 | $73 | $145 | $119",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp28",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Level - 30cm)",
+   "amount": 119,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $119 for a level load (30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Level - 30cm) | $155 | $73 | $145 | $119",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp29",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Heaped over 30cm)",
+   "amount": 200,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $200 for a heaped load (over 30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Heaped over 30cm) | $200 | $89 | $190 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp30",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Heaped over 30cm)",
+   "amount": 89,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $89 for a heaped load (over 30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Heaped over 30cm) | $200 | $89 | $190 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp31",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Heaped over 30cm)",
+   "amount": 190,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $190 for a heaped load (over 30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Heaped over 30cm) | $200 | $89 | $190 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp32",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Heaped over 30cm)",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $145 for a heaped load (over 30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Heaped over 30cm) | $200 | $89 | $190 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp33",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 310,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $310 for an enclosed or caged trailer (to 1.5m) larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m) | $310 | $115 | $295 | $165",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp34",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $115 for an enclosed or caged trailer (to 1.5m) larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m) | $310 | $115 | $295 | $165",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp35",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 295,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $295 for an enclosed or caged trailer (to 1.5m) larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m) | $310 | $115 | $295 | $165",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp36",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $165 for an enclosed or caged trailer (to 1.5m) larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m) | $310 | $115 | $295 | $165",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp37",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre, no rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 22,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre without a rim costs from $22.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Car | $22 (Tyre Only) | $27 (On Rim)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp38",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre, on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 27,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre on the rim costs from $27.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Car | $22 (Tyre Only) | $27 (On Rim)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp39",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre, no rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 32,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A truck tyre without a rim costs from $32.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Truck | $32 (Tyre Only) | $83 (On Rim)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp40",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre, on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 83,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A truck tyre on the rim costs from $83.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Truck | $32 (Tyre Only) | $83 (On Rim)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp41",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 300,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A tractor tyre costs from $300.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Tractor | $300 each",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp42",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 70,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A mattress costs $70.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Mattress | $70 Each",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp43",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "bed base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 65,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A bed base costs $65.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Bed Base | $65 Each",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp44",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A fridge costs $30.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Fridge | $30 Each",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp45",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent tubes over 5",
+   "customer": "everyone",
+   "load": "over 5 tubes",
+   "amount": 1,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Fluorescent tubes cost $1 each over 5 tubes.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Fluorescent Tubes | $1 Each over 5 tubes",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp46",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "electronic waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 885.5,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Electronic waste costs from $885.50 per tonne.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Electronic Waste | $885.50 Per Tonne",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp47",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 389.18,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "General waste charged over the weighbridge costs from $389.18 per tonne.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "General Waste | $389.18 per tonne GST inc",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp48",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste, weighbridge minimum",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 120,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The weighbridge minimum charge for general waste is $120 per load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "General Waste Minimum Charge | $120 Per Load",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp49",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 116.68,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste charged over the weighbridge costs from $116.68 per tonne.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Green Waste | $116.68 per tonne GST inc",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp50",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste, weighbridge minimum",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 75,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The weighbridge minimum charge for green waste is $75 per load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Green Waste Minimum Charge | $75 Per Load",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp51",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "rubble or timber",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 142.39,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Rubble or timber charged over the weighbridge costs from $142.39 per tonne, with a $120 minimum.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Rubble/Timber | $142.39 per tonne GST Inc. (Min $120)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp52",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 121.39,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Clean fill charged over the weighbridge costs from $121.39 per tonne, with a $110 minimum.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Clean Fill Per Tonne | $121.39 per tonne GST Inc. (Min $110)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp53",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "bitumen",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 187.68,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Bitumen charged over the weighbridge costs from $187.68 per tonne.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Bitumen | $187.68 per tonne GST Inc.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Metro Waste Thebarton Sunday opening",
+   "details": "The contact page and site footer say Sunday is closed. The tyre and building waste pages say the site is open 7 days.",
+   "urls": [
+    "https://www.metrowaste.com.au/contact/",
+    "https://www.metrowaste.com.au/tyre-disposal-adelaide/",
+    "https://www.metrowaste.com.au/building-waste-disposal-adelaide/"
+   ]
+  }
+ ],
+ "gaps": [
+  "No gate prices recorded for either site. The Adelaide Waste and Recycling Centre has a fees page at https://adelaidewasteandrecyclingcentre.com.au/fees/ but every connection timed out. A search summary of it gave figures that I did not verify and did not record as facts. The page needs to be opened from another network.",
+  "Metro Waste shows no prices on the pages opened. It offers quotes and has a weighbridge.",
+  "Council voucher and hard waste rules could not be verified because the council site refused access. Unverified leads from search summaries only: one free voucher per financial year for a 6 x 4 trailer load (2 cubic metres) at the Adelaide Waste and Recycling Centre, and up to 2 booked hard waste collections per household per financial year. Check https://www.westtorrens.sa.gov.au/Waste-and-recycling/Hard-waste by hand.",
+  "No 2026-27 West Torrens fees and charges schedule was found in search. Only 2025-26 and earlier appeared, and none could be opened.",
+  "No council-run tip was found, but this could not be confirmed on the council site. Search leads point to residents being sent to the Adelaide Waste and Recycling Centre.",
+  "Resident and non-resident rules, payment methods, tip shop details and the centre's general accepted and refused items were not found on any page opened.",
+  "Anzac Day hours for the Adelaide Waste and Recycling Centre were not found. The state flyer lists only four closure days.",
+  "The Adelaide Waste and Recycling Centre hours and closures come from Green Industries SA pages on paint and chemical drop-off, not from the operator. Christmas 2026 changes were not found.",
+  "The operator of the Adelaide Waste and Recycling Centre is taken from the state flyer, which says hosted by City of West Torrens and Solo Resource Recovery. The operator's own site could not be opened. Its transfer station type is my classification.",
+  "Existing page addresses need correcting: the sources give 181 Morphett Road, North Plympton, and 19-25 Murray Street, Thebarton SA 5031, not Adelaide as the suburb.",
+  "Metro Waste does not mention fridges or whitegoods on the pages opened."
+ ]
+}

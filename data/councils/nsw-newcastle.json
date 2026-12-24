@@ -1,0 +1,847 @@
+{
+ "key": "nsw-newcastle",
+ "name": "City of Newcastle",
+ "state": "nsw",
+ "slug": "newcastle",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "summerhill-wmc",
+   "existingSlug": "",
+   "name": "Summerhill Waste Management Centre",
+   "address": "",
+   "operator": "City of Newcastle",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "any licensed landfill site, including Summerhill Waste Management Centre",
+   "checked": "2026-12-24",
+   "path": "/nsw/newcastle/summerhill-wmc/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste without food",
+   "customer": "everyone",
+   "load": "",
+   "amount": 451,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed non-hazardous waste without food, such as wood, plastics, plasterboard, bricks and concrete, costs $451 per tonne.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "plasterboard, non-food organics, bricks, tiles and concrete. | $451 | $63",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste without food",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 63,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for mixed non-hazardous waste without food is $63.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "plasterboard, non-food organics, bricks, tiles and concrete. | $451 | $63",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste with food, manure or nappies",
+   "customer": "everyone",
+   "load": "",
+   "amount": 476,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed waste that includes food, manure, disposable nappies or sanitary items costs $476 per tonne.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "manure, disposable nappies, incontinence pads and sanitary napkins. | $476 | $67",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste with food, manure or nappies",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 67,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for mixed waste that includes food, manure, disposable nappies or sanitary items is $67.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "manure, disposable nappies, incontinence pads and sanitary napkins. | $476 | $67",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "",
+   "amount": 187,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Loads of 100% garden organics, such as lawn clippings, prunings, branches and stumps, cost $187 per tonne. No food is allowed.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "prunings, branches, stumps). No food. | $187 | $26",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 26,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for garden organics is $26.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "prunings, branches, stumps). No food. | $187 | $26",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": 584,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos, including soil that contains it, costs $584 per tonne.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "| $584 | $82",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 82,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for asbestos is $82.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "| $584 | $82",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos booking",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "You must book before bringing any asbestos, including soil that contains it, and disposal rules apply.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Any asbestos-containing material (including soil). Disposal rules apply. Bookings required prior to delivery on",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "special or difficult waste, including animals and clinical waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 584,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Special or difficult waste, such as contaminated, offensive or clinical waste and animals, costs $584 per tonne with an $82 minimum. You must book first.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "| $584 | $82",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp10",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "classified soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": 556,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Classified soil costs $556 per tonne. You must book first and disposal rules apply.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "| $556 | $78",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp11",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "minimum",
+   "item": "classified soil",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 78,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for classified soil is $78.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "| $556 | $78",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp12",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean soil (VENM)",
+   "customer": "everyone",
+   "load": "",
+   "amount": 258,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean, uncontaminated soil (virgin excavated natural material) costs $258 per tonne. Phone before delivery, as disposal rules apply.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "prior to delivery. | $258 | $37",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp13",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "minimum",
+   "item": "clean soil (VENM)",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 37,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for clean, uncontaminated soil is $37.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "prior to delivery. | $258 | $37",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp14",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "clean cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": 75,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean, dry, flattened cardboard costs $75 per tonne unless you are a Newcastle resident using the Sort & Save service. Waxed cardboard is not allowed.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "No waxed cardboard, packaging or excessive tape | $75^ | $11",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp15",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "minimum",
+   "item": "clean cardboard",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 11,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for clean cardboard is $11, unless it is free through the Sort & Save service for Newcastle residents.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "No waxed cardboard, packaging or excessive tape | $75^ | $11",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp16",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "mixed household recyclables",
+   "customer": "everyone",
+   "load": "",
+   "amount": 188,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed yellow-lid bin recyclables (paper, cardboard, bottles, cans and containers together) cost $188 per tonne.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "bottles, cans and containers. | $188 | $27",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp17",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "minimum",
+   "item": "mixed household recyclables",
+   "customer": "everyone",
+   "load": "Minimum charge",
+   "amount": 27,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for mixed yellow-lid bin recyclables is $27.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "bottles, cans and containers. | $188 | $27",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp18",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "recyclable bottles and containers",
+   "customer": "everyone",
+   "load": "",
+   "amount": 75,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Sorted recyclable bottles, cans and containers cost $75 per tonne with an $11 minimum, unless you are a Newcastle resident using the Sort & Save service.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "aluminium and steel cans, plastic bottles and containers. | $75^ | $11",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp19",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "soft plastic",
+   "customer": "everyone",
+   "load": "",
+   "amount": 71,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean soft plastic, such as bags, satchels and bubble wrap, costs $71 per tonne with an $11 minimum, unless you are a Newcastle resident using the Sort & Save service.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "packaging, bubble wrap. No food remnants. | $71^ | $11",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "clean cardboard, recyclable bottles and containers, and soft plastic",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Newcastle residents can drop off sorted clean cardboard, recyclable bottles and containers, and clean soft plastic free through the Sort & Save service. Conditions apply.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "^Free for Newcastle residents through the Sort & Save service. Conditions apply.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "household e-waste, first 10 items",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Households can drop off their first 10 electrical waste items free on each visit.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Domestic (household) customers: First 10 items free per visit. | FREE",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp20",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "commercial e-waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": 304,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial electrical waste, such as TVs, computers and kitchen appliances, costs $304 per tonne.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "power tools, kitchen appliances, vacuums and heaters. | $304 | n/a",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Sorted scrap metal is free, including car parts, bikes, hot water heaters, steel, aluminium and whitegoods other than fridges, freezers and air conditioners.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Whitegoods (excluding fridges, freezers and air-conditioners), car parts, bikes, hot water heaters, steel, aluminium. | FREE",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp21",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress, any size",
+   "customer": "everyone",
+   "load": "",
+   "amount": 52,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses of any size cost $52 each.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Mattresses (all sizes) | $52",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp22",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or refrigerant air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": 55,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fridges, freezers and refrigerant air conditioners cost $55 each.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Fridges/Freezers/Refrigerant Air-Conditioners | $55",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp23",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 48,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Tyres cost $48 each.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "truck tyres and commercial quantities of car tyres are not accepted. | $48",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx1",
+   "kind": "refused",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "truck tyres and commercial quantities of car tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Truck tyres and commercial quantities of car tyres are not accepted.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "truck tyres and commercial quantities of car tyres are not accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "NSW households can recycle domestic quantities of car batteries free at the Summerhill Community Recycling Centre.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "NSW households can recycle car batteries and gas bottles, free of charge, at the Summerhill Community Recycling Centre. Domestic quantities apply.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "NSW households can recycle domestic quantities of gas bottles free at the Summerhill Community Recycling Centre.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "NSW households can recycle car batteries and gas bottles, free of charge, at the Summerhill Community Recycling Centre. Domestic quantities apply.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp24",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "each",
+   "item": "car battery",
+   "customer": "commercial",
+   "load": "",
+   "amount": 16,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Commercial customers pay $16 for each lead acid or car battery.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Commercial - $16",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp25",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle",
+   "customer": "commercial",
+   "load": "",
+   "amount": 38,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Commercial customers pay $38 for each gas bottle.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Commercial - $38",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp26",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "everyone",
+   "load": "",
+   "amount": 17,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Solar panels cost $17 each. Phone before delivery, as disposal rules apply.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Panels - $17",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "solar inverters",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Solar inverters are free. Phone before delivery, as disposal rules apply.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Inverters - FREE",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "items charged separately",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Items with their own price, such as mattresses, fridges and tyres, are charged on top of the tonnage fee if they come in a mixed load.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "are per item and will be in addition to tonnage charge if included in a mixed load",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn3",
+   "kind": "notice",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "sorted loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Sorted loads of recoverable materials, such as garden organics or scrap metal, cost less than mixed loads.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "you'll pay less than for mixed loads",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp27",
+   "kind": "price",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "secure burial and certificate",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 584,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Secure burial with a certificate costs $584 per tonne, plus an optional $40 per load for photographic evidence.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "$584 per tonne PLUS optional $40 photographic evidence per load",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn4",
+   "kind": "notice",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "NSW waste levy",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The listed fees already include the NSW Government waste levy of $180.20 per tonne.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "rated at $180.20 per tonne in 2026/27",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cash and cheques are not accepted. Pay with most major credit or debit cards, including Visa, Mastercard and American Express, or a mobile wallet.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "is a cashless facility. We do not accept payment by banknote, coin or cheque.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay2",
+   "kind": "payment",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Card payments over the phone are not accepted.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Payment by card over the phone is NOT accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay3",
+   "kind": "payment",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "account",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Customers who regularly pay at least $1,000 per month may be able to open an account, subject to credit checks.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+   "quote": "Customers with a regular minimum payment of $1,000 per month may be eligible to open an account",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [],
+ "gaps": []
+}

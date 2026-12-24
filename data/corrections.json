@@ -1,0 +1,623 @@
+{
+ "qld-moreton-bay": {
+  "f7": {
+   "customer": "resident",
+   "text": "Residents can drop off clean, dry, uncontaminated polystyrene free at Dakabin, Bunya and Caboolture."
+  },
+  "facility:ningi": {
+   "address": "1532 Bribie Island Road, Ningi 4511"
+  }
+ },
+ "qld-redland": {
+  "b6": "drop",
+  "b7": "drop",
+  "a1": {
+   "facilityIds": [
+    "birkdale",
+    "coochiemudlo",
+    "macleay",
+    "north-stradbroke",
+    "russell",
+    "redland-bay"
+   ],
+   "text": "Asbestos must be no more than 10m2 or 175kg per load, double wrapped in 0.2mm plastic, sealed with duct tape, hand unloaded and declared at the gatehouse. Redland Bay takes it from residents only."
+  }
+ },
+ "qld-ipswich": {
+  "h2": {
+   "text": "Rosewood is open 7am to 5pm, 7 days a week, and closes on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.ipswich.qld.gov.au/Live/Waste-and-Recycling/Resource-Recovery-Centres",
+   "quote": "7.00 am - 5.00 pm 7 days a week"
+  },
+  "x1": {
+   "text": "Large trucks and/or trailers are not accepted at Rosewood."
+  },
+  "f6": "drop",
+  "h1": {
+   "text": "Riverview is open 7am to 5pm, 7 days a week, and closes on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.ipswich.qld.gov.au/Live/Waste-and-Recycling/Resource-Recovery-Centres",
+   "quote": "7.00 am - 5.00 pm 7 days a week"
+  },
+  "hh2": {
+   "text": "Riverview and Rosewood close on Good Friday and Christmas Day.",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "sourceUrl": "https://www.ipswich.qld.gov.au/Live/Waste-and-Recycling/Resource-Recovery-Centres",
+   "quote": "Closed Christmas Day and Good Friday"
+  }
+ },
+ "nsw-sutherland": {
+  "p13": {
+   "customer": "resident"
+  },
+  "p17": {
+   "load": "loads of 500 kg or more, when load has >25% by volume",
+   "text": "Loads of 500 kg or more that are over 25% expanded plastics such as polystyrene by volume cost $3,532.18 per tonne at Lucas Heights."
+  }
+ },
+ "nsw-wollongong": {
+  "facility:wollongong-waste-park": {
+   "name": "Wollongong Waste and Resource Recovery Park"
+  }
+ },
+ "nsw-canterbury-bankstown": {
+  "b8": {
+   "text": "Clean-ups do not take glass and mirrors, gas bottles, batteries, chemicals, paint, bricks, concrete, tree stumps, tyres and other car parts, or business and building waste."
+  },
+  "facility:kelso-waste-facility": {
+   "name": "Kelso Waste Facility (Kelso Sustainable Resource Recovery Facility)",
+   "address": "Panania NSW",
+   "status": "not-public",
+   "operator": "City of Canterbury Bankstown"
+  }
+ },
+ "nsw-georges-river-bayside": {
+  "p10": {
+   "customer": "not-stated",
+   "text": "E-waste limited to televisions, computers and computer peripherals is accepted from residents and small businesses at $486.36 per tonne, and a minimum charge applies."
+  },
+  "g9": {
+   "customer": "household",
+   "text": "The free Household Chemical CleanOut at Mortdale Depot is open to all NSW households. It takes household quantities, up to 20kg or 20L of each item and up to 100L of paint. The next date is to be advised."
+  }
+ },
+ "nsw-northern-beaches": {
+  "r3": {
+   "text": "The free vegetation drop-off is for cars, station wagons, utes, family vans or trailers only. Trade vehicles are excluded unless registered for a resident's occasional use."
+  },
+  "c10": {
+   "text": "E-waste from residents and small businesses, limited to TVs, computers and peripherals, costs $486.36 per tonne and a minimum charge applies.",
+   "customer": "not-stated"
+  }
+ },
+ "nsw-parramatta-cumberland": {
+  "hh3": {
+   "text": "Auburn runs normal hours over the Australia Day holiday period, 25 to 27 January 2027."
+  }
+ },
+ "nsw-willoughby": {
+  "facility:northern-sydney-crc": {
+   "name": "Northern Sydney Community Recycling Centre",
+   "address": "8 Waltham Street, Artarmon NSW",
+   "operator": "North Sydney Council, on behalf of the City of Ryde and the Councils of Hunter's Hill, Lane Cove, Mosman and Willoughby"
+  }
+ },
+ "nt-darwin": {
+  "p2": {
+   "text": "An annual access tag costs $365 for residential customers who have not paid a waste levy.",
+   "customer": "household"
+  },
+  "p11": {
+   "text": "Commercial uncontaminated green waste costs $95 per tonne.",
+   "facilityIds": [
+    "shoal-bay"
+   ]
+  },
+  "p12": {
+   "text": "The minimum fee for commercial uncontaminated green waste is $45.",
+   "facilityIds": [
+    "shoal-bay"
+   ]
+  },
+  "facility:shoal-bay": {
+   "operator": "",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/using-shoal-bay"
+  }
+ },
+ "qld-gold-coast": {
+  "r1": {
+   "text": "Pimpama takes recycling and residential green organics only. It refuses general waste, building rubble, soil, metal, polystyrene and commercial waste.",
+   "sourceUrl": "https://www.goldcoast.qld.gov.au/Services/Waste-recycling/Waste-and-recycling-centres/Waste-recycling-centres-map/Pimpama-Recycling-Centre",
+   "quote": "Check that you are only bringing recycling and green organics."
+  }
+ },
+ "qld-logan": {
+  "p45": {
+   "text": "Disposing of a mattress incurs a general waste disposal charge."
+  },
+  "x1": {
+   "text": "Beenleigh has not taken general waste since 1 July 2026, and does not take commercial waste.",
+   "sourceUrl": "https://www.logan.qld.gov.au/residents/waste-and-recycling/facilities/locations-and-opening-hours/beenleigh-recycling-facility"
+  }
+ },
+ "qld-sunshine-coast": {
+  "p5": {
+   "text": "Domestic waste taken direct to landfill costs $234 per tonne, pro rata. Vehicles must be able to tip off the body and have a 2-way radio.",
+   "facilityIds": [
+    "caloundra"
+   ]
+  },
+  "p6": {
+   "text": "The minimum charge for domestic waste taken direct to landfill is $22.",
+   "facilityIds": [
+    "caloundra"
+   ]
+  },
+  "p21": {
+   "text": "Clean concrete or bricks, not mixed with other waste, cost $37 per tonne or cubic metre."
+  },
+  "r1": {
+   "text": "Rate payments do not include the cost of excess waste disposal at landfills. Disposal is charged at the facility on a user pays basis."
+  },
+  "x2": {
+   "text": "Vehicles over 4.5 tonne GVM are not accepted at Beerwah, Kenilworth, Mapleton, Witta, Yandina or the Nambour Resource Recovery Centre, except tip-trucks taking clean earth to landfill."
+  }
+ },
+ "sa-campbelltown": {
+  "f2": {
+   "text": "Anything with a battery or a cord can be dropped off free at the Campbelltown Council depot.",
+   "customer": "not-stated"
+  }
+ },
+ "sa-mount-barker-adelaide-hills": {
+  "h14": {
+   "text": "Heathfield does not accept controlled waste (including medical waste), liquid waste, ammunition flares, EPIRBs or tyres over 1 metre in diameter."
+  }
+ },
+ "sa-onkaparinga": {
+  "p21": {
+   "text": "Mixed general waste costs $296.00 per tonne (listed for OBT, semis and mini skips)."
+  },
+  "a1": {
+   "text": "The depot offers resource recovery, recycling and waste management services to residents, industry and councils. Services include general waste collection, builder's demolition waste, recycling and disposal."
+  },
+  "f1": {
+   "text": "The Adelaide Waste and Recycling Centre, 181 Morphett Road, North Plympton, is a free drop-off for household chemicals, paint up to 100 L, batteries (NiCad, lithium, mercury) and embedded battery products. Open Monday to Friday 7am to 4pm, Saturday 8am to 3pm and Sunday 10am to 3pm."
+  }
+ },
+ "sa-port-adelaide-enfield": {
+  "p23": {
+   "text": "A mattress costs $80, in addition to the trailer load price.",
+   "unit": "in addition to the trailer load pricing"
+  },
+  "p24": {
+   "text": "A fridge is charged as a household item at $70, in addition to the trailer load price.",
+   "unit": "household item, in addition to the trailer load pricing"
+  },
+  "p25": {
+   "text": "A TV or computer monitor is charged as a household item at $70, in addition to the trailer load price.",
+   "unit": "household item, in addition to the trailer load pricing"
+  },
+  "p26": {
+   "text": "A couch is charged as a household item at $70, in addition to the trailer load price.",
+   "unit": "household item, in addition to the trailer load pricing"
+  },
+  "p27": {
+   "text": "A gas bottle costs $70, in addition to the trailer load price.",
+   "unit": "in addition to the trailer load pricing"
+  },
+  "p28": {
+   "text": "A car or motorbike tyre costs $40, in addition to the trailer load price.",
+   "unit": "in addition to the trailer load pricing"
+  },
+  "p29": {
+   "text": "A 4WD tyre costs $60, in addition to the trailer load price.",
+   "unit": "in addition to the trailer load pricing"
+  },
+  "p30": {
+   "text": "A truck tyre costs $80, in addition to the trailer load price.",
+   "unit": "in addition to the trailer load pricing"
+  },
+  "a5": {
+   "text": "Household quantities of non-friable asbestos are accepted.",
+   "facilityIds": [
+    "iws-wingfield"
+   ]
+  }
+ },
+ "tas-hobart": {
+  "f8": {
+   "text": "The South Hobart Tip Shop is one of Resource Work Cooperative's four free e-waste donation points.",
+   "moreSources": [
+    "https://resourcetipshop.com/e-waste/"
+   ]
+  },
+  "r1": {
+   "text": "Hazardous waste cannot be disposed of at The Tip or in household bins. Residents can use TasWaste South's free collection days."
+  }
+ },
+ "tas-launceston": {
+  "facility:nunamara-transfer-station": {
+   "name": "Nunamara Transfer Station",
+   "address": "Binghams Road, Nunamara",
+   "status": "closed"
+  }
+ },
+ "tas-meander-valley": {
+  "f10": {
+   "text": "drumMUSTER chemical containers that meet the collection criteria and are triple washed are free at Deloraine. Book 24 hours ahead. They are processed 11am to 4pm each Wednesday."
+  }
+ },
+ "tas-northern-midlands": {
+  "n1": {
+   "text": "The rubbish disposal price sheet covers 1 July 2026 to 1 January 2027. The full 2026-27 schedule has the note 'Increases from 1 January' beside its general waste per tonne line only."
+  },
+  "j1": {
+   "text": "On the full 2026-27 schedule, a sedan or station wagon load of general waste costs residents $11.00. The lower $10.00 price covers 1 July 2026 to 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j2": {
+   "text": "On the full 2026-27 schedule, a small single axle trailer or ute load of general waste costs residents $20.00. A separate price list applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j3": {
+   "text": "On the full 2026-27 schedule, a large single axle trailer or ute load of general waste costs residents $28.00. A separate price list applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j4": {
+   "text": "On the full 2026-27 schedule, a small double axle trailer of general waste costs residents $37.00. A separate price list applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j5": {
+   "text": "On the full 2026-27 schedule, a large double axle trailer of general waste costs residents $56.50. A separate price list applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j6": {
+   "text": "On the full 2026-27 schedule, a 240 litre bin of general waste costs residents $7.00. A lower price applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j7": {
+   "text": "On the full 2026-27 schedule, a 50 litre bag of general waste costs residents $3.00. A lower price applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j8": {
+   "text": "On the full 2026-27 schedule, a fridge or air conditioner costs residents $15.00. A lower price applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j9": {
+   "text": "On the full 2026-27 schedule, a car or motorbike tyre costs residents $10.00. A lower price applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j10": {
+   "text": "On the full 2026-27 schedule, a light truck or 4x4 tyre costs residents $20.00. A lower price applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  },
+  "j11": {
+   "text": "On the full 2026-27 schedule, a sedan or station wagon load of green waste costs residents $8.00. A separate price list applies until 1 January 2027.",
+   "feeYear": "2026-27"
+  }
+ },
+ "vic-casey": {
+  "f1": {
+   "text": "Paper, cardboard and metal are free for cars and small trailers when unloaded at designated areas. Commercial cardboard is charged $100 per load, cardboard rolls and cylinders are not accepted, and commercial metal is free.",
+   "customer": "household"
+  },
+  "mhh1": {
+   "text": "Open 9am to 4pm on public holidays."
+  }
+ },
+ "vic-greater-dandenong": {
+  "f3": {
+   "text": "Waste paint is free at Frankston through the Paintback program, with a maximum of 50 litres per load.",
+   "moreSources": [
+    "https://www.knoxtransferstation.com.au/our-services/paint-back-scheme/"
+   ]
+  },
+  "m1": {
+   "text": "Open 7 days a week, 7.30am to 3pm.",
+   "moreSources": [
+    "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre"
+   ]
+  },
+  "m2": {
+   "text": "Closed Christmas Day, Boxing Day, New Year's Day, Good Friday, Easter Sunday and before 1pm on Anzac Day.",
+   "moreSources": [
+    "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre"
+   ]
+  },
+  "facility:monash": {
+   "name": "Monash Recycling and Waste Centre",
+   "address": "380 Ferntree Gully Rd, Notting Hill VIC 3168"
+  }
+ },
+ "vic-hume": {
+  "v8": {
+   "text": "On each quarterly Hume Clean Day, each household can drop off up to 15 items in total of couches, tyres and mattresses, plus up to 4 cubic metres of garden clippings, for free."
+  },
+  "facility:bingo-campbellfield": {
+   "address": "Northbourne Road, Campbellfield VIC 3061",
+   "status": "unclear"
+  }
+ },
+ "vic-kingston": {
+  "f2": {
+   "text": "Metal is free to drop off for cars and small trailers. Commercial loads are not accepted."
+  }
+ },
+ "vic-monash": {
+  "p50": {
+   "text": "Cardboard and paper under 1 cubic metre costs non-residents a flat $5.",
+   "unit": "flat fee"
+  }
+ },
+ "vic-yarra-ranges": {
+  "n1": {
+   "text": "The transfer stations in Yarra Ranges are privately managed and are not run by the council. Contact each one for its opening hours, charges and accepted items."
+  },
+  "p20": {
+   "text": "E-waste costs $5 per item at Montrose, in domestic quantities only.",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ]
+  },
+  "p21": {
+   "text": "A mattress or bed base costs $60 each at Montrose, in domestic quantities only.",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ]
+  },
+  "p22": {
+   "text": "Motor oil costs $4 per litre container at Montrose, up to 20 litres, in domestic quantities only.",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ]
+  },
+  "p23": {
+   "text": "A car tyre costs $50 at Montrose, in domestic quantities only.",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ]
+  },
+  "p24": {
+   "text": "A truck tyre costs $90 at Montrose, in domestic quantities only.",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ]
+  },
+  "k4": {
+   "text": "Metals, whitegoods and equipment can be up to 1.5 metres long and 50 kg per item, and fridge doors must be removed."
+  }
+ },
+ "wa-armadale": {
+  "f2": {
+   "text": "Whitegoods such as fridges, freezers and washing machines are free for City of Armadale residents if they contain no waste. The car, ute or trailer must carry only free recyclables, up to 1.3 cubic metres.",
+   "customer": "resident"
+  }
+ },
+ "wa-cockburn": {
+  "n3": {
+   "text": "Green waste must be securely transported in a fully sealed and covered skip bin, trailer or truck because of shot-hole borer rules. Check the current quarantine rules before you go."
+  },
+  "facility:veolia-bibra-lake": {
+   "name": "Veolia Bibra Lake",
+   "status": "not-public"
+  }
+ },
+ "wa-fremantle": {
+  "p1": {
+   "text": "Dropping off household bulk waste without an entry pass costs $61.00 per car or trailer load, including GST. Bagged or boxed general rubbish is not accepted."
+  },
+  "v4": {
+   "text": "Town of East Fremantle residents get one tip pass for Henderson Waste Recovery Park, attached to the annual rates notice. Additional charges apply for asbestos, mattresses, tyres, and Class II and III waste.",
+   "unit": "one pass"
+  },
+  "h1": {
+   "text": "Open Friday, 12pm to 4pm, and Saturday and Sunday, 8am to 4pm. Closes promptly at 4pm. Closed on public holidays."
+  },
+  "h3": {
+   "text": "Open Monday, Tuesday, Thursday and Friday, 8am to 4.30pm, Saturday, 10am to 4pm, and Sunday, 12pm to 4pm. Closed on Wednesday and public holidays."
+  }
+ },
+ "wa-mindarie": {
+  "f1": {
+   "customer": "not-stated",
+   "text": "Most electrical items, including televisions and computers, are free to drop off at the Recycling and Reuse area."
+  },
+  "f6": {
+   "text": "Gas bottles and small gas cylinders are free to drop off, up to 4 per drop off. BOC gas cylinders are not accepted.",
+   "load": "Maximum of 4 per drop off"
+  },
+  "f9": {
+   "text": "Household goods in good condition can be dropped off free for the Reuse Shop, at the attendant's discretion.",
+   "moreSources": [
+    "https://www.mrc.wa.gov.au/tamala-park/disposal/plan-your-visit.aspx"
+   ]
+  },
+  "facility:tamala-park": {
+   "name": "Tamala Park Waste Management Facility",
+   "address": "1700K Marmion Avenue, Tamala Park WA 6030"
+  },
+  "facility:tamala-park-reuse-shop": {
+   "name": "Tamala Park Reuse Shop",
+   "address": "1700K Marmion Avenue, Tamala Park WA 6030"
+  }
+ },
+ "wa-nedlands-wmrc": {
+  "p11": {
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $315.00 per tonne for bulk waste, with an $80.00 minimum per load.",
+   "customer": "not-stated"
+  },
+  "p25": {
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $145.00 per tonne for greenwaste, with a $50.00 minimum per load.",
+   "customer": "not-stated"
+  },
+  "p27": {
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $40.00 for a bootload (0.5m3) of construction and demolition waste.",
+   "customer": "not-stated"
+  },
+  "p29": {
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $80.00 for a small ute tray (1m3) of construction and demolition waste.",
+   "customer": "not-stated"
+  },
+  "p34": {
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $135.00 per tonne for construction and demolition waste, with an $80.00 minimum per load.",
+   "customer": "not-stated"
+  },
+  "p36": {
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $65.00 for each mattress or mattress base.",
+   "customer": "not-stated"
+  },
+  "p38": {
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay a $30.00 degassing fee for each refrigerated appliance.",
+   "customer": "not-stated"
+  },
+  "p40": {
+   "text": "Asbestos costs $40.00 per sheet at the participating council (including Nedlands) and commercial rates.",
+   "customer": "not-stated"
+  },
+  "p42": {
+   "text": "Asbestos costs $370.00 per tonne at the participating council (including Nedlands) and commercial rates.",
+   "customer": "not-stated"
+  },
+  "p44": {
+   "text": "A passenger, light truck or 4x4 tyre costs $20.00 each at the participating council (including Nedlands) and commercial rates.",
+   "customer": "not-stated"
+  },
+  "p46": {
+   "text": "A passenger, light truck or 4x4 tyre on a rim costs $25.00 each at the participating council (including Nedlands) and commercial rates.",
+   "customer": "not-stated"
+  },
+  "p48": {
+   "text": "A truck tyre costs $50.00 each at the participating council (including Nedlands) and commercial rates.",
+   "customer": "not-stated"
+  },
+  "p50": {
+   "text": "A truck tyre on a rim costs $60.00 each at the participating council (including Nedlands) and commercial rates.",
+   "customer": "not-stated"
+  },
+  "a5": {
+   "text": "Asbestos must be prepared to the centre's guidelines and declared to the site attendant. Hardifence is treated as asbestos and must meet the same guidelines.",
+   "moreSources": [
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/"
+   ]
+  },
+  "k8": {
+   "text": "Verge Valet collections pause from Monday 21 December 2026 and return on Monday 4 January 2027."
+  }
+ },
+ "wa-perth-vincent": {
+  "t13": {
+   "text": "Fluorescent tubes in commercial loads cost $0.75 each.",
+   "customer": "commercial"
+  },
+  "k1": {
+   "text": "City of Vincent residents can book two Verge Valet collections each financial year: two bulk, two green, or one of each. Extra collections cost a fee.",
+   "amount": null
+  },
+  "facility:tamala-park": {
+   "name": "Tamala Park Waste Management Facility",
+   "address": "1700K Marmion Avenue, Tamala Park WA 6030"
+  }
+ },
+ "wa-south-perth": {
+  "p23": {
+   "text": "Residents can buy a 120 litre reusable green waste bag for $6 with proof of residency."
+  }
+ },
+ "wa-stirling": {
+  "facility:tamala-park": {
+   "name": "Tamala Park Waste Management Facility",
+   "address": "1700K Marmion Avenue, Tamala Park WA 6030",
+   "operator": "Mindarie Regional Council",
+   "status": "open"
+  }
+ },
+ "wa-swan": {
+  "f2": {
+   "text": "Up to 20 kg or 20 litres per material type of household hazardous waste is free to drop off at Red Hill."
+  },
+  "facility:brajkovich-bullsbrook": {
+   "name": "Brajkovich Landfill North",
+   "status": "not-public",
+   "operator": ""
+  }
+ },
+ "wa-canning": {
+  "facility:veolia-welshpool": {
+   "name": "Veolia Welshpool",
+   "operator": "Veolia",
+   "status": "unclear"
+  }
+ },
+ "nsw-port-stephens": {
+  "mx2": {
+   "item": "chemicals",
+   "customer": "not-stated",
+   "text": "Take chemicals to a Chemical CleanOut event, because the transfer station does not accept them."
+  },
+  "mv1": {
+   "facilityIds": []
+  }
+ },
+ "nsw-newcastle": {
+  "mpay3": {
+   "customer": "not-stated"
+  }
+ },
+ "nsw-hawkesbury": {
+  "ma1": {
+   "customer": "not-stated",
+   "text": "General household waste, building and demolition waste without asbestos, bricks and concrete, garden organics, mattresses and tyres are accepted for a fee. Customers from outside the Hawkesbury council area cannot bring general waste, building waste or mixed loads."
+  }
+ },
+ "act-canberra": {
+  "ma1": {
+   "text": "For asbestos loads under 250kg, packages must be fully wrapped and sealed in plastic, no bigger than 600mm x 600mm x 200mm and no heavier than 20kg each."
+  }
+ },
+ "vic-darebin": {
+  "ma5": {
+   "text": "The centre takes domestic quantities of a range of items, with some restrictions."
+  }
+ },
+ "vic-banyule": {
+  "mn2": {
+   "text": "Used motor oil drop-off is temporarily closed."
+  }
+ },
+ "tas-tasman": {
+  "mp9": {
+   "text": "The fee for a single or double mattress is $24. The same fee covers couches listed as \"Arm\"."
+  }
+ },
+ "vic-bayside": {
+  "mr3": {
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/recycling-guide/",
+   "quote": "Dead animals, sheep skins, offal or seafood waste and bulk vegetable waste"
+  }
+ },
+ "nsw-fairfield": {
+  "n1": "drop"
+ },
+ "vic-melbourne": {
+  "mp1": {
+   "kind": "notice",
+   "amount": null,
+   "text": "The council's own price list, correct as of 5 May 2026, is lower than the operator's: $91 for a car boot, $280 for a level 6x4 trailer and $88 for a mattress. Confirm the price before you go."
+  },
+  "mp2": "drop",
+  "mp3": "drop",
+  "mp4": "drop",
+  "mp5": "drop",
+  "mp6": "drop",
+  "mp7": "drop",
+  "mp8": "drop",
+  "mp9": "drop",
+  "mp10": "drop",
+  "mp11": "drop",
+  "mp12": "drop",
+  "mp13": "drop"
+ }
+}

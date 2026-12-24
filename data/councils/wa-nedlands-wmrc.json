@@ -1,0 +1,2226 @@
+{
+ "key": "wa-nedlands-wmrc",
+ "name": "Western Metropolitan Regional Council (Shenton Park) and City of Nedlands",
+ "state": "wa",
+ "slug": "nedlands-wmrc",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "west-metro-recycling-centre",
+   "existingSlug": "west-metro-recycling-shenton-park-recycling-centre",
+   "name": "West Metro Recycling Centre",
+   "address": "60 Lemnos Street, Shenton Park WA 6008 (corner of Brockway Road and Lemnos Street, entry off Brockway Road)",
+   "operator": "Western Metropolitan Regional Council (WMRC)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "The West Metro Recycling Centre is located on the corner of Brockway Road and Lemnos Street in Shenton Park. Entry is off Brockway Road.",
+   "checked": "2026-12-24",
+   "path": "/perth/west-metro-recycling-shenton-park-recycling-centre/",
+   "lat": -31.95761,
+   "lng": 115.792198
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 35,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $35.00 for a bootload (0.5m3) of bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $35.00 | $40.00 | $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge) pay $40.00 for a bootload (0.5m3) of bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $35.00 | $40.00 | $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "bulk waste",
+   "customer": "non-resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-member council residents and commercial customers pay $40.00 for a bootload (0.5m3) of bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $35.00 | $40.00 | $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $70.00 for a small ute tray (1m3) of bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $70.00 | $80.00 | $85.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge) pay $80.00 for a small ute tray (1m3) of bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $70.00 | $80.00 | $85.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "bulk waste",
+   "customer": "non-resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 85,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-member council residents and commercial customers pay $85.00 for a small ute tray (1m3) of bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $70.00 | $80.00 | $85.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 130,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $130.00 for a large ute tray (2m3) of bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $130.00 | $150.00 | $160.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 150,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge) pay $150.00 for a large ute tray (2m3) of bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $130.00 | $150.00 | $160.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "bulk waste",
+   "customer": "non-resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 160,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-member council residents and commercial customers pay $160.00 for a large ute tray (2m3) of bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $130.00 | $150.00 | $160.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "Per tonne",
+   "amount": 293.25,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $293.25 per tonne for bulk waste, with a $70.00 minimum per load.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "$293.25 (min. $70.00 per load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "bulk waste",
+   "customer": "not-stated",
+   "load": "Per tonne",
+   "amount": 315,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $315.00 per tonne for bulk waste, with an $80.00 minimum per load.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "$315.00 (min. $80.00 per load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "bulk waste minimum charge",
+   "customer": "resident",
+   "load": "Minimum charge (bulk waste)",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for weighed bulk waste is $70.00 per load for member councils.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Minimum charge (bulk waste)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "residual waste",
+   "customer": "commercial",
+   "load": "Per tonne",
+   "amount": 310,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Participating councils and commercial customers pay $310.00 per tonne for residual waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Residual Waste $ 245.44 $ 269.99 $ 281.82 $ 310.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "greenwaste",
+   "customer": "resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $20.00 for a bootload (0.5m3) of greenwaste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $20.00 | $25.00 | $30.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "greenwaste",
+   "customer": "resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 25,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge) pay $25.00 for a bootload (0.5m3) of greenwaste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $20.00 | $25.00 | $30.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "greenwaste",
+   "customer": "non-resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-member council residents and commercial customers pay $30.00 for a bootload (0.5m3) of greenwaste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $20.00 | $25.00 | $30.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "greenwaste",
+   "customer": "resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $45.00 for a small ute tray (1m3) of greenwaste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $45.00 | $50.00 | $60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "greenwaste",
+   "customer": "resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge) pay $50.00 for a small ute tray (1m3) of greenwaste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $45.00 | $50.00 | $60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "greenwaste",
+   "customer": "non-resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 60,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-member council residents and commercial customers pay $60.00 for a small ute tray (1m3) of greenwaste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $45.00 | $50.00 | $60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "greenwaste",
+   "customer": "resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 65,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $65.00 for a large ute tray (2m3) of greenwaste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $65.00 | $75.00 | $90.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "greenwaste",
+   "customer": "resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 75,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge) pay $75.00 for a large ute tray (2m3) of greenwaste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $65.00 | $75.00 | $90.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "greenwaste",
+   "customer": "non-resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-member council residents and commercial customers pay $90.00 for a large ute tray (2m3) of greenwaste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $65.00 | $75.00 | $90.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "greenwaste",
+   "customer": "resident",
+   "load": "Per tonne",
+   "amount": 123.66,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $123.66 per tonne for greenwaste, with a $45.00 minimum per load.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "$123.66 (min. $45.00 per load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "greenwaste",
+   "customer": "not-stated",
+   "load": "Per tonne",
+   "amount": 145,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $145.00 per tonne for greenwaste, with a $50.00 minimum per load.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "$145.00 (min. $50.00 per load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "construction and demolition waste",
+   "customer": "resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 35,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $35.00 for a bootload (0.5m3) of construction and demolition waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $35.00 | $40.00 | $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "construction and demolition waste",
+   "customer": "not-stated",
+   "load": "0.5m3 (~bootload)",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $40.00 for a bootload (0.5m3) of construction and demolition waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $35.00 | $40.00 | $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "construction and demolition waste",
+   "customer": "resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $70.00 for a small ute tray (1m3) of construction and demolition waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $70.00 | $80.00 | $80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "construction and demolition waste",
+   "customer": "not-stated",
+   "load": "1m3 (~small ute tray)",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $80.00 for a small ute tray (1m3) of construction and demolition waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $70.00 | $80.00 | $80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "construction and demolition waste",
+   "customer": "resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $110.00 for a large ute tray (2m3) of construction and demolition waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $110.00 | $120.00 | $130.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "construction and demolition waste",
+   "customer": "resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 120,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge) pay $120.00 for a large ute tray (2m3) of construction and demolition waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $110.00 | $120.00 | $130.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "construction and demolition waste",
+   "customer": "non-resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 130,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-member council residents and commercial customers pay $130.00 for a large ute tray (2m3) of construction and demolition waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $110.00 | $120.00 | $130.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "construction and demolition waste",
+   "customer": "resident",
+   "load": "Per tonne",
+   "amount": 92.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $92.50 per tonne for construction and demolition waste, with a $70.00 minimum per load.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "$92.50 (min. $70.00 per load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "construction and demolition waste",
+   "customer": "not-stated",
+   "load": "Per tonne",
+   "amount": 135,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $135.00 per tonne for construction and demolition waste, with an $80.00 minimum per load.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "$135.00 (min. $80.00 per load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p35",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or mattress base",
+   "customer": "resident",
+   "load": "each",
+   "amount": 55,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay $55.00 for each mattress or mattress base.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "Mattresses & mattress bases | $55.00 each | $65.00 each | $65.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p36",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or mattress base",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 65,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay $65.00 for each mattress or mattress base.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "Mattresses & mattress bases | $55.00 each | $65.00 each | $65.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p37",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner degassing",
+   "customer": "resident",
+   "load": "each",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Member council residents pay a $25.00 degassing fee for each refrigerated appliance.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "Degassing refrigerated appliances | $25.00 each | $30.00 each | $30.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p38",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner degassing",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Participating council residents (City of Nedlands and Town of Cambridge), non-member residents and commercial customers pay a $30.00 degassing fee for each refrigerated appliance.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "Degassing refrigerated appliances | $25.00 each | $30.00 each | $30.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p39",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "each",
+   "item": "asbestos sheet",
+   "customer": "resident",
+   "load": "per sheet",
+   "amount": 30,
+   "unit": "per sheet",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $30.00 per sheet at the member council rate.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Asbestos (per sheet) $ 27.27 $ 30.00 $ 36.36 $ 40.00 $ 36.36 $ 40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p40",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "each",
+   "item": "asbestos sheet",
+   "customer": "not-stated",
+   "load": "per sheet",
+   "amount": 40,
+   "unit": "per sheet",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $40.00 per sheet at the participating council (including Nedlands) and commercial rates.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Asbestos (per sheet) $ 27.27 $ 30.00 $ 36.36 $ 40.00 $ 36.36 $ 40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p41",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "per tonne",
+   "amount": 325,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $325.00 per tonne at the member council rate.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Asbestos per tonne $ 295.45 $ 325.00 $ 336.36 $ 370.00 $ 336.36 $ 370.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p42",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 370,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $370.00 per tonne at the participating council (including Nedlands) and commercial rates.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Asbestos per tonne $ 295.45 $ 325.00 $ 336.36 $ 370.00 $ 336.36 $ 370.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p43",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger, light truck or 4x4 tyre",
+   "customer": "resident",
+   "load": "each",
+   "amount": 15,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger, light truck or 4x4 tyre costs $15.00 each at the member council rate.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Tyre Passenger, L.T. & 4 x 4 (each) $ 13.64 $ 15.00 $ 18.18 $ 20.00 $ 18.18 $ 20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p44",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger, light truck or 4x4 tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger, light truck or 4x4 tyre costs $20.00 each at the participating council (including Nedlands) and commercial rates.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Tyre Passenger, L.T. & 4 x 4 (each) $ 13.64 $ 15.00 $ 18.18 $ 20.00 $ 18.18 $ 20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p45",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger, light truck or 4x4 tyre on rim",
+   "customer": "resident",
+   "load": "on rim (each)",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger, light truck or 4x4 tyre on a rim costs $20.00 each at the member council rate.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Tyre Passenger, L.T. & 4 x 4 on rim (each) $ 18.18 $ 20.00 $ 22.73 $ 25.00 $ 22.73 $ 25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p46",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger, light truck or 4x4 tyre on rim",
+   "customer": "not-stated",
+   "load": "on rim (each)",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger, light truck or 4x4 tyre on a rim costs $25.00 each at the participating council (including Nedlands) and commercial rates.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Tyre Passenger, L.T. & 4 x 4 on rim (each) $ 18.18 $ 20.00 $ 22.73 $ 25.00 $ 22.73 $ 25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p47",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "resident",
+   "load": "each",
+   "amount": 45,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre costs $45.00 each at the member council rate.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Tyre Truck (each) $ 40.91 $ 45.00 $ 45.45 $ 50.00 $ 45.45 $ 50.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p48",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre costs $50.00 each at the participating council (including Nedlands) and commercial rates.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Tyre Truck (each) $ 40.91 $ 45.00 $ 45.45 $ 50.00 $ 45.45 $ 50.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p49",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre on rim",
+   "customer": "resident",
+   "load": "on rim (each)",
+   "amount": 55,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre on a rim costs $55.00 each at the member council rate.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Tyre Truck on rim (each) $ 50.00 $ 55.00 $ 54.55 $ 60.00 $ 54.55 $ 60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p50",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre on rim",
+   "customer": "not-stated",
+   "load": "on rim (each)",
+   "amount": 60,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre on a rim costs $60.00 each at the participating council (including Nedlands) and commercial rates.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Tyre Truck on rim (each) $ 50.00 $ 55.00 $ 54.55 $ 60.00 $ 54.55 $ 60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p51",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "non-member resident entry fee",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 30,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The full fee schedule lists a discretionary $30.00 entry fee for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Non-Member Council Resident Entry Fee (discretionary)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p52",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "high volume low weight surcharge",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 160,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "A $160.00 surcharge for high volume, low weight loads can apply at the discretion of the weighbridge operator.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "High volume low weight surcharge (at discretion of weighbridge operator)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The 2026-27 fees took effect on 6 July 2026, and fees with a haulage component can be adjusted with diesel prices.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "The fees and charges* below apply to the 2026/27 financial year, starting 6 July 2026.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "large-trailer",
+   "item": "",
+   "customer": "everyone",
+   "load": "All larger trailers",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Trailers larger than 6x4 ft are charged by the tonne, and all trailer loads of sand or aggregate must be weighed.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "All larger trailers will be charged at the per tonne rate. All trailer loads of sand or aggregate must be weighed and charged at the per tonne rate.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "truck",
+   "item": "",
+   "customer": "everyone",
+   "load": "All trucks, removalist vans and large loads",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Trucks, removalist vans and large loads must use the weighbridge.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "All trucks, removalist vans and large loads must utilise the weighbridge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Enclosed footwear is required, children and animals must stay in vehicles, and scavenging is prohibited.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "Appropriate clothing and enclosed footwear must be worn at all times.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "E-waste is free for all residents, but commercial quantities are not accepted at the non-member rate.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "E-Waste | FREE | FREE | FREE (no commercial quantities accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "TVs",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "TVs, computers and mobile phones can be dropped off free as e-waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "TVs, computers, mobile phones, electronics and accessories",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and household chemicals",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household hazardous waste, including paint, is free in household quantities.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "Household Hazardous Waste (includes paint)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "up to 100L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The accepted items page allows up to 100L of paint for free.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "household chemicals, paint (up to 100L), smoke detectors, poisons and more",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste limit",
+   "customer": "household",
+   "load": "20kg or 20L",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household hazardous waste is limited to 20kg or 20L per material type per person per visit, and is not open to commercial customers.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/household-hazardous-waste/",
+   "quote": "there is a 20kg or 20L per material type per person limit, per visit. No commercials please.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "not-stated",
+   "load": "up to 20L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 20L of motor oil can be dropped off for free.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "Motor oil (up to 20L)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "LPG and BBQ gas bottles",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "LPG canisters such as BBQ gas bottles are accepted free as household hazardous waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/household-hazardous-waste/",
+   "quote": "LPG canisters (e.g. BBQ gas bottles)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lead-acid and dry-cell batteries are accepted free as household hazardous waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/household-hazardous-waste/",
+   "quote": "Batteries (lead-acid and dry-cell)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal, including old metal BBQs, can be dropped off for free.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "old metal BBQs; broken washing machines, tumble-dryers, ovens and dishwashers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods without refrigerant",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Dishwashers, ovens, washing machines and dryers are free as scrap metal, but refrigerated appliances incur a fee.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "Dishwashers, ovens, washing machines and clothes dryers are considered scrap metal. Refrigerated appliances incur a fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Flattened cardboard with the tape removed can be dropped off for free.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "Flattened, with tape removed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulk polystyrene is free to drop off, but food containers and pellets are not accepted.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "Bulk, no food containers or pellets",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f13",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "mulch",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents of member and participating councils, including Nedlands, can collect free mulch, with conditions.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "Member and participating council residents are entitled to free mulch from the West Metro Recycling Centre. Conditions apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f14",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "site entry",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The fees web page lists entry as free for member, participating and non-member customers.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "Entry fee | FREE | FREE | FREE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f15",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "clothing and textiles",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Nedlands lists clothing, textiles and shoes as free to drop off at the centre.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/news/changes-to-the-citys-bulk-waste-collection/465",
+   "quote": "Clothing, textiles/fabrics, and shoes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Anyone can use the centre, but the fee depends on your council.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "Anyone can drop off waste at the West Metro Recycling Centre, but fees vary based on council of residence.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Member councils are Claremont, Cottesloe, Mosman Park, Peppermint Grove and Subiaco, while Cambridge and Nedlands are participating councils.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "Towns of Claremont, Cottesloe and Mosman Park, Shire of Peppermint Grove, and City of Subiaco",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bring proof of residence to get member council rates for bulk and green waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+   "quote": "you are entitled to member council rates for bulk and green waste disposal – just bring proof of residence.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands tip passes",
+   "customer": "resident",
+   "load": "up to 1m³",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Eligible City of Nedlands households can collect one bulk waste pass and one green waste pass, each for up to 1m3.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/news/complimentary-residential-tip-passes-available-to-support-transition-to-new-pre-booked-bulk-waste-service/469",
+   "quote": "One Hard Bulk Waste Tip Pass (up to 1m³)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands tip passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Nedlands residents collect tip passes from the Administration Centre at 71 Stirling Highway.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/news/complimentary-residential-tip-passes-available-to-support-transition-to-new-pre-booked-bulk-waste-service/469",
+   "quote": "Eligible residents can collect their complimentary tip passes from the City of Nedlands Administration Centre at 71 Stirling Highway, Nedlands.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands tip passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Nedlands residents must show a driver's licence or rates notice to collect tip passes.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/news/complimentary-residential-tip-passes-available-to-support-transition-to-new-pre-booked-bulk-waste-service/469",
+   "quote": "eligible residents will be required to present either a driver's licence or rates notice for verification.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands tip passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Current City of Nedlands waste passes expire on 31 January 2027.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/waste-passes-in-the-city-of-nedlands/",
+   "quote": "Current City of Nedlands waste passes expire on 31 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands tip passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each Nedlands pass works once and the physical pass must be shown, as photos and screenshots are refused.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/waste-passes-in-the-city-of-nedlands/",
+   "quote": "Each pass can only be used once, and you must bring the physical pass with you – we cannot accept photos or screenshots.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands bulk waste pass exclusions",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Nedlands bulk waste pass does not cover asbestos, general waste, mattresses, refrigerated appliances, paint, chemicals, tyres, vehicle parts, bricks, tiles or sand.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/waste-passes-in-the-city-of-nedlands/",
+   "quote": "hazardous materials, mattresses, refrigerated appliances, paint, chemicals, tyres, vehicle parts, bricks, tiles or sand.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v7",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Claremont waste passes",
+   "customer": "resident",
+   "load": "1m³",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Town of Claremont residents get one bulk and one green waste pass, attached to the 2026/27 waste calendar.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+   "quote": "1 bulk; 1 green – attached to the front of your 2026/27 waste calendar",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v8",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Mosman Park waste passes",
+   "customer": "resident",
+   "load": "1m³",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Town of Mosman Park residents get one bulk and one green waste pass, attached to the 2026/27 waste calendar.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+   "quote": "1 bulk; 1 green – attached to the front of your 2026/27 waste calendar",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v9",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Peppermint Grove waste passes",
+   "customer": "resident",
+   "load": "1m³",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Shire of Peppermint Grove residents get two bulk and two green waste passes, attached to the 2026/27 waste calendar.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+   "quote": "2 bulk; 2 green – attached to the front of your 2026/27 waste calendar",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v10",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Subiaco waste passes",
+   "customer": "resident",
+   "load": "1m³",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "City of Subiaco residents get one bulk and one green waste pass, attached to the waste flyer.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+   "quote": "1 bulk; 1 green – attached to your waste flyer",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v11",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Cambridge waste passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Town of Cambridge passes are only for certain residences without verge collection, and Town of Cottesloe does not issue passes.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+   "quote": "Only available to certain residences without access to verge waste collection. Contact the Town directly.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v12",
+   "kind": "notice",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Nedlands Administration Centre, where tip passes are collected, closes at 12pm on 24 December 2026 and reopens on 4 January 2027.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/news/christmas-and-new-year-closure-dates/471",
+   "quote": "Administration Centre | Thursday 24 December 2026, 12pm | Monday 4 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7.30am to 4.00pm, with last entry at 3.50pm.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "Monday – Friday: 7.30AM – 4.00PM (3.50PM last entry)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Saturday and Sunday 8.00am to 4.00pm, with last entry at 3.50pm.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "Saturday and Sunday: 8.00AM – 4.00PM (3.50PM last entry)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open on public holidays 7.30am to 2.00pm, with last entry at 1.50pm.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "7.30AM – 2.00PM (1.50PM last entry)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre only closes on Good Friday, Easter Sunday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "*Only closed on Good Friday, Easter Sunday, Christmas Day and New Year’s Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Nedlands lists closures on Christmas Day, Good Friday and New Year's Day only.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/city-services/waste-recycling/bulk-rubbish-collections.aspx",
+   "quote": "(Closed Christmas Day, Good Friday & New Year’s Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Closed on Christmas Day 2026 and New Year's Day 2027.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/news/holiday-trading-hours-2026-27/",
+   "quote": "You can drop off waste every day except Christmas Day and New Year’s Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open on Boxing Day, 26 December 2026, from 8.00am to 4.00pm, with last entry at 3.50pm.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/news/holiday-trading-hours-2026-27/",
+   "quote": "Boxing Day 26 Dec | 8.00am – 4.00pm | 3.50pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h8",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open on the observed Boxing Day holiday, 28 December 2026, from 7.30am to 2.00pm, with last entry at 1.50pm.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/news/holiday-trading-hours-2026-27/",
+   "quote": "Boxing Day (observed) 28 Dec | 7.30am – 2.00pm | 1.50pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h9",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open on Christmas Eve and New Year's Eve 2026 from 7.30am to 4.00pm, with last entry at 3.50pm.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/news/holiday-trading-hours-2026-27/",
+   "quote": "Christmas Eve 24 Dec | 7.30am – 4.00pm | 3.50pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "sand, rubble, concrete, bricks, pavers, tiles and asphalt",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Sand, rubble, concrete, bricks, pavers, tiles and asphalt are accepted as construction and demolition waste, but soil is not.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/construction-and-demolition-waste/",
+   "quote": "Sand and rubble (not soil)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The waste passes page treats soil, timber fencing and treated timber as bulk waste, not green waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+   "quote": "It does not include timber fencing, treated timber products, soil, or sand, as these are considered bulk waste items and cost more than green waste to process.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "broken furniture and treated timber",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Broken furniture and treated timber are accepted for a fee as bulk waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "Includes broken furniture, treated timbers, etc. Waste passes can be used.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "lawn clippings",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The waste passes page includes lawn clippings in green waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+   "quote": "This includes tree prunings, leaf litter, tree stumps, flowers, palm fronds, twigs and lawn clippings.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "lawn clippings",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The greenwaste page says lawn clippings are not accepted.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/greenwaste/",
+   "quote": "Lawn clippings are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "clothing and donated goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clothing and other goods for donation are not currently accepted because charity collections are paused.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "We are not currently accepting clothing and other goods for donation.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "CO2, nitrous oxide and oxygen cylinders",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Carbon dioxide, nitrous oxide and oxygen cylinders of any size are not accepted.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/household-hazardous-waste/",
+   "quote": "we do not accept carbon dioxide (CO2), nitrous oxide (N2O), or oxygen (O2) cylinders or canisters of any size",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "medicines, sharps, ammunition and explosives",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Medicines, sharps, halon (yellow) fire extinguishers, ammunition, firearms, nickel cadmium solar batteries and explosives other than flares are not accepted.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/household-hazardous-waste/",
+   "quote": "Materials NOT accepted at WMRC include:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "commercial quantities of asbestos and tyres",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Commercial quantities of asbestos and tyres are not accepted.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "From $40.00 (no commercial quantities accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be prepared to the centre's guidelines and declared to the site attendant. Hardifence is treated as asbestos and must meet the same guidelines.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "For the safety of our staff, hardifence will be treated as asbestos and must meet the same guidelines.",
+   "moreSources": [
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The centre takes cash and EFTPOS, but not Amex.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "The West Metro Recycling Centre accepts cash and EFTPOS. Amex is not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands verge collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "From 1 December 2026, each City of Nedlands household can book two green waste, two bulk waste, two mattress and two e-waste verge collections per financial year.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/city-services/waste-recycling/verge-collection.aspx",
+   "quote": "Each household is eligible to book the following per financial year:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands verge collection",
+   "customer": "household",
+   "load": "3 cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Nedlands bulk and green waste verge collections are limited to 3 cubic metres for each stream.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/city-services/waste-recycling/verge-collection.aspx",
+   "quote": "Bulk and green waste collections must be no more than 3 cubic metres (3 x 1 x 1m) for each stream.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands verge collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Nedlands residents must put waste out before 7am on the booked day and no more than three days before.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/city-services/waste-recycling/verge-collection.aspx",
+   "quote": "Place your waste out before 7am on your booked collection day (no more than three days prior).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands verge collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Nedlands verge service refuses batteries, paint, oil, tyres, dirt, sand, mulch and building materials.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/city-services/waste-recycling/verge-collection.aspx",
+   "quote": "No hazardous items (batteries, paint, oil or tyres), dirt, sand, mulch or building materials.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridges and freezers",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Nedlands verge service will not take fridges and freezers that have not been degassed.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/city-services/waste-recycling/verge-collection.aspx",
+   "quote": "Please note that fridges and freezers that have not been degassed will not be collected.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands verge collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Nedlands verge service is only for residential properties that pay a waste charge.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/city-services/waste-recycling/verge-collection.aspx",
+   "quote": "Note: This service is for residential properties paying a waste charge only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "City of Nedlands verge collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Nedlands verge collections can be booked online, while phone bookings are closed until 4 January 2027.",
+   "sourceUrl": "https://www.nedlands.wa.gov.au/city-services/waste-recycling/verge-collection.aspx",
+   "quote": "Phone bookings are temporarily closed and will resume on Monday, 4 January 2027. Online bookings remain available during this period.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Verge Valet holiday break",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Verge Valet collections pause from Monday 21 December 2026 and return on Monday 4 January 2027.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/news/holiday-trading-hours-2026-27/",
+   "quote": "The Verge Valet™ team will be taking a break from Monday 21st December, returning on Monday 4th January.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Entry fee for non-member residents",
+   "details": "The WMRC fees web page lists entry as FREE for non-member residents and commercials. The full 2026-27 schedule PDF lists a discretionary non-member council resident entry fee of $30.00 including GST.",
+   "urls": [
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+    "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf"
+   ]
+  },
+  {
+   "what": "Easter Sunday closure",
+   "details": "WMRC, on its centre page and in the fee schedule PDF, says the centre is closed on Easter Sunday. The City of Nedlands page lists only Christmas Day, Good Friday and New Year's Day.",
+   "urls": [
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+    "https://www.nedlands.wa.gov.au/city-services/waste-recycling/bulk-rubbish-collections.aspx"
+   ]
+  },
+  {
+   "what": "Lawn clippings",
+   "details": "The WMRC greenwaste and accepted items pages exclude lawn clippings. Both WMRC waste pass pages include lawn clippings as green waste.",
+   "urls": [
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/greenwaste/",
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/waste-passes-in-the-city-of-nedlands/"
+   ]
+  },
+  {
+   "what": "Clothing and textiles",
+   "details": "The operator, WMRC, says clothing is not currently accepted. A City of Nedlands news story dated 18 November 2026 lists clothing, textiles and shoes as free to drop off. WMRC still lists towels and blankets as free.",
+   "urls": [
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+    "https://www.nedlands.wa.gov.au/news/changes-to-the-citys-bulk-waste-collection/465"
+   ]
+  },
+  {
+   "what": "Paint limit",
+   "details": "The accepted items page allows paint up to 100L. The household hazardous waste page states a limit of 20kg or 20L per material type per person per visit and names no exception for paint.",
+   "urls": [
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+    "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/household-hazardous-waste/"
+   ]
+  },
+  {
+   "what": "City of Nedlands bulk collection for 2026-27",
+   "details": "An older Nedlands page still says 2026/27 bulk waste collection dates are not yet available. The current verge collection page says a pre-booked service started on 1 December 2026.",
+   "urls": [
+    "https://www.nedlands.wa.gov.au/city-services/waste-recycling/bulk-rubbish-collections.aspx",
+    "https://www.nedlands.wa.gov.au/city-services/waste-recycling/verge-collection.aspx"
+   ]
+  }
+ ],
+ "gaps": [
+  "Name match: our page uses 'Jfr Mcgeough Resource Recovery Facility'. The metadata of the WMRC centre page includes 'Brockway Transfer Station, Jim McGeough Resource Recovery Facility', and the City of Nedlands gives the centre's address as 60 Lemnos Street, so this is the same site. The current official name is West Metro Recycling Centre.",
+  "No other tip run by WMRC or the City of Nedlands was found on the pages opened. Nedlands sends residents to the West Metro Recycling Centre.",
+  "No tip shop or tip shop hours were found on the pages opened. Scavenging on site is prohibited.",
+  "Anzac Day is not named on any page opened. Only the general public holiday hours and the list of closures are stated.",
+  "No separate fee was found for plasterboard, soil or timber. Prices for tyres other than car and truck sizes are on application.",
+  "The customer field has no value for participating councils. Facts marked resident come in two rates: member councils, and participating councils (Nedlands and Cambridge). The text of each fact says which. Facts marked everyone at the higher rate exclude member council residents.",
+  "The PDF calls its third column 'Commercial customers', while the web page calls it 'Non-Member Council Residents + Commercials'. PDF-only prices (truck tyres, tyres on rims, asbestos per sheet and per tonne) are therefore not explicitly stated for non-member residents.",
+  "Price table quotes join the cells of one table row, with a bar or space between cells.",
+  "Asbestos wrapping and preparation rules, and the free mulch conditions, were not read (see blocked).",
+  "WMRC's resident fees brochure for 2026/27 is still marked TBA. Only the 2025/26 brochure is linked, and it was not used.",
+  "The City of Nedlands 2026-27 fee schedule PDF was searched by keyword for waste terms only. It showed bin service charges, and no tip gate fees were seen.",
+  "Verge collection rules for the other councils in the region (Claremont, Cottesloe, Mosman Park, Peppermint Grove, Subiaco, Cambridge) were not researched."
+ ]
+}

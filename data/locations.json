@@ -1,0 +1,934 @@
+{
+ "cities": [
+  {
+   "name": "Sydney",
+   "slug": "sydney",
+   "state": "NSW",
+   "coordinates": {
+    "lat": -33.8688,
+    "lng": 151.2093
+   },
+   "locations": [
+    {
+     "name": "Cleanaway Erskine Park Transfer Station",
+     "slug": "cleanaway-erskine-park-transfer-station",
+     "address": "Quarry Road, Sydney, New South Wales, 2759",
+     "latitude": -33.818321,
+     "longitude": 150.783714,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/cleanaway-erskine-park-transfer-station-erskine-park-transfer-station/"
+    },
+    {
+     "name": "Alexandria Recycling Centre",
+     "slug": "alexandria-recycling-centre",
+     "address": "Burrows Road, Sydney, New South Wales, 2015",
+     "latitude": -33.911582,
+     "longitude": 151.189774,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/sydney/alexandria-recycling-centre-alexandria-recycling-centre/"
+    },
+    {
+     "name": "Artarmon Recycling Centre",
+     "slug": "artarmon-recycling-centre",
+     "address": "McLachlan Avenue, Sydney, New South Wales, 2064",
+     "latitude": -33.813523,
+     "longitude": 151.18078,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/sydney/artarmon-recycling-centre-artarmon-recycling-centre/"
+    },
+    {
+     "name": "Auburn Recycling Centre",
+     "slug": "auburn-recycling-centre",
+     "address": "Duck St, Sydney, New South Wales, 2144",
+     "latitude": -33.835834,
+     "longitude": 151.02777,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/sydney/auburn-recycling-centre-auburn-recycling-centre/"
+    },
+    {
+     "name": "Eastern Creek Recycling Centre & Rubbish Tip",
+     "slug": "eastern-creek-recycling-centre-rubbish-tip",
+     "address": "Honeycomb Drive, Sydney, New South Wales, 2766",
+     "latitude": -33.802122,
+     "longitude": 150.834432,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/sydney/eastern-creek-recycling-centre-eastern-creek-recycling-centre/"
+    },
+    {
+     "name": "Greenacre Recycling Centre",
+     "slug": "greenacre-recycling-centre",
+     "address": "Wentworth Street, Sydney, New South Wales, 2191",
+     "latitude": -33.90146,
+     "longitude": 151.069607,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/sydney/greenacre-recycling-centre-greenacre-recycling-centre/"
+    },
+    {
+     "name": "Kembla Grange Recycling Center",
+     "slug": "kembla-grange-recycling-center",
+     "address": "Wyllie Road, Wollongong City Council, New South Wales, 2526",
+     "latitude": -34.467489,
+     "longitude": 150.819755,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/sydney/kembla-grange-recycling-center-kembla-grange-recycling-centre/"
+    },
+    {
+     "name": "Mortdale Recycling Centre",
+     "slug": "mortdale-recycling-centre",
+     "address": "Hearne Street, Sydney, New South Wales, 2223",
+     "latitude": -33.965621,
+     "longitude": 151.065763,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/sydney/mortdale-recycling-centre-mortdale-recycling-centre/"
+    },
+    {
+     "name": "Revesby Recycling Centre",
+     "slug": "revesby-recycling-centre",
+     "address": "37/51 Violet St, Condell Park NSW 2200, Australia",
+     "latitude": -33.937998,
+     "longitude": 151.006432,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/sydney/revesby-recycling-centre-revesby-recycling-centre/"
+    },
+    {
+     "name": "Tomago Recycling Centre",
+     "slug": "tomago-recycling-centre",
+     "address": "Laverick Avenue, Newcastle-Maitland, New South Wales, 2322",
+     "latitude": -32.825211,
+     "longitude": 151.706457,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/sydney/tomago-recycling-centre-tomago-recycling-centre/"
+    },
+    {
+     "name": "Cleanaway Rockdale Resource Recovery Centre - Transfer Station",
+     "slug": "cleanaway-rockdale-resource-recovery-centre-transfer-station",
+     "address": "Lindsay Street, Sydney, New South Wales, 2216",
+     "latitude": -33.958338,
+     "longitude": 151.143779,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/suez-rockdale-resource-recovery-centre-rockdale-transfer-station/"
+    },
+    {
+     "name": "Cleanaway Lucas Heights Resource Recovery Park - Transfer Station",
+     "slug": "cleanaway-lucas-heights-resource-recovery-park-transfer-station",
+     "address": "Little Forest Road, Sydney, New South Wales, 2234",
+     "latitude": -34.044734,
+     "longitude": 150.97355,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/suez-lucas-heights-resource-recovery-park-lucas-heights-transfer-station/"
+    },
+    {
+     "name": "Cleanaway Auburn Resource Recovery Centre - Sydney Olympic Park - Transfer Station",
+     "slug": "cleanaway-auburn-resource-recovery-centre-sydney-olympic-park-transfer-station",
+     "address": "Old Hill Link, Sydney, New South Wales, 2127",
+     "latitude": -33.843226,
+     "longitude": 151.058884,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/suez-auburn-resource-recovery-centre-sydney-olympic-park-transfer-station/"
+    },
+    {
+     "name": "Cleanaway Artarmon Resource Recovery Centre - Transfer Station",
+     "slug": "cleanaway-artarmon-resource-recovery-centre-transfer-station",
+     "address": "12 Lanceley Place, Sydney, New South Wales, 2064",
+     "latitude": -33.819505,
+     "longitude": 151.186842,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/suez-artarmon-resource-recovery-centre-artarmon-transfer-station/"
+    },
+    {
+     "name": "Cleanaway Ryde Resource Recovery Centre - North Ryde - Transfer Station",
+     "slug": "cleanaway-ryde-resource-recovery-centre-north-ryde-transfer-station",
+     "address": "Wicks Road, Sydney, New South Wales, 2113",
+     "latitude": -33.785849,
+     "longitude": 151.138499,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/suez-ryde-resource-recovery-centre-north-ryde-transfer-station/"
+    },
+    {
+     "name": "Cleanaway Belrose Resource Recovery Centre - Transfer Station",
+     "slug": "cleanaway-belrose-resource-recovery-centre-transfer-station",
+     "address": "Crozier Road, Sydney, New South Wales, 2085",
+     "latitude": -33.71618,
+     "longitude": 151.215469,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/suez-belrose-resource-recovery-centre-belrose-transfer-station/"
+    },
+    {
+     "name": "SUEZ Seven Hills Resource Recovery Centre - Transfer Station",
+     "slug": "suez-seven-hills-resource-recovery-centre-transfer-station",
+     "address": "Powers Road, Sydney, New South Wales, 2147",
+     "latitude": -33.775729,
+     "longitude": 150.952007,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/suez-seven-hills-resource-recovery-centre-seven-hills-transfer-station/"
+    },
+    {
+     "name": "Veolia Wetherill Resource Recovery Facility - Transfer Station",
+     "slug": "veolia-wetherill-resource-recovery-facility-transfer-station",
+     "address": "Davis Road, Sydney, New South Wales, 2164",
+     "latitude": -33.836345,
+     "longitude": 150.896853,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/suez-wetherill-resource-recovery-facility-wetherill-park-transfer-station/"
+    },
+    {
+     "name": "Veolia Eastern Creek Resource Recovery Park - Transfer Station",
+     "slug": "veolia-eastern-creek-resource-recovery-park-transfer-station",
+     "address": "Wallgrove Road, Sydney, New South Wales, 2766",
+     "latitude": -33.806457,
+     "longitude": 150.851654,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/sydney/suez-eastern-creek-resource-recovery-park-eastern-creek-transfer-station/"
+    },
+    {
+     "name": "Greenwood Landfill & Waste Recovery Facility - St Ives - Rubbish Tip",
+     "slug": "greenwood-landfill-waste-recovery-facility-st-ives-rubbish-tip",
+     "address": "Mona Vale Road, Sydney, New South Wales, 2075",
+     "latitude": -33.712793,
+     "longitude": 151.192828,
+     "type": "Resource Recovery",
+     "permalink": "https://www.rubbishtips.com.au/sydney/greenwood-landfill-waste-recovery-facility-st-ives-rubbish-tip/"
+    }
+   ]
+  },
+  {
+   "name": "Melbourne",
+   "slug": "melbourne",
+   "state": "VIC",
+   "coordinates": {
+    "lat": -37.8136,
+    "lng": 144.9631
+   },
+   "locations": [
+    {
+     "name": "Cleanaway Dandenong SEMTS – South East Melbourne Transfer Station - Dandenong South",
+     "slug": "cleanaway-dandenong-semts-south-east-melbourne-transfer-station-dandenong-south",
+     "address": "72 Thomas Murrell Crescent, Melbourne, Victoria, 3175",
+     "latitude": -38.021852,
+     "longitude": 145.197529,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/cleanaway-dandenong-semts-south-east-melbourne-transfer-station-dandenong-south-transfer-station/"
+    },
+    {
+     "name": "Cleanaway Hallam Transfer Station",
+     "slug": "cleanaway-hallam-transfer-station",
+     "address": "Wedgewood Road, Melbourne, Victoria, 3803",
+     "latitude": -38.008701,
+     "longitude": 145.255583,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/cleanaway-hallam-transfer-station-hallam-transfer-station/"
+    },
+    {
+     "name": "Kartaway East Brunswick Public Transfer Station",
+     "slug": "kartaway-east-brunswick-public-transfer-station",
+     "address": "Kirkdale Street, Melbourne, Victoria, 3057",
+     "latitude": -37.770248,
+     "longitude": 144.982574,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/kartaway-east-brunswick-public-transfer-station-east-brunswick-transfer-station/"
+    },
+    {
+     "name": "West Melbourne Recycling Centre",
+     "slug": "west-melbourne-recycling-centre",
+     "address": "Dynon Road, Melbourne, Victoria, 3003",
+     "latitude": -37.801623,
+     "longitude": 144.918798,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/west-melbourne-recycling-centre-west-melbourne-recycling-centre/"
+    },
+    {
+     "name": "Clayton South Recycling Centre",
+     "slug": "clayton-south-recycling-centre",
+     "address": "Fairbank Road, Melbourne, Victoria, 3169",
+     "latitude": -37.943191,
+     "longitude": 145.128348,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/clayton-south-recycling-centre-clayton-south-recycling-centre/"
+    },
+    {
+     "name": "Dandenong Recycling Centre",
+     "slug": "dandenong-recycling-centre",
+     "address": "Address not available",
+     "latitude": -37.991399,
+     "longitude": 145.193477,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/dandenong-recycling-centre-dandenong-recycling-centre/"
+    },
+    {
+     "name": "Campbellfield Recycling Centre",
+     "slug": "campbellfield-recycling-centre",
+     "address": "Northbourne Road, Melbourne, Victoria, 3061",
+     "latitude": -37.648662,
+     "longitude": 144.957957,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/campbellfield-recycling-centre-campbellfield-recycling-centre/"
+    },
+    {
+     "name": "Braeside Recycling Centre",
+     "slug": "braeside-recycling-centre",
+     "address": "Malcolm Road, Melbourne, Victoria, 3195",
+     "latitude": -38.000986,
+     "longitude": 145.112637,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/braeside-recycling-centre-braeside-recycling-centre/"
+    },
+    {
+     "name": "Moonee Valley Transfer Station - Aberfieldia",
+     "slug": "moonee-valley-transfer-station-aberfieldia",
+     "address": "188 Holmes Road, Melbourne, Victoria, 3040",
+     "latitude": -37.764235,
+     "longitude": 144.902136,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/moonee-valley-transfer-station-avberfieldia-transfer-station/"
+    },
+    {
+     "name": "Bayside Waste And Recycling Centre - Cheltenham",
+     "slug": "bayside-waste-and-recycling-centre-cheltenham",
+     "address": "144 Talinga Road, Melbourne, Victoria, 3190",
+     "latitude": -37.961806,
+     "longitude": 145.037119,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/bayside-waste-and-recycling-centre-cheltenham-recycling-centre/"
+    },
+    {
+     "name": "Monash Waste Transfer And Recycling Station - Notting Hill",
+     "slug": "monash-waste-transfer-and-recycling-station-notting-hill",
+     "address": "380 Ferntree Gully Road, Melbourne, Victoria, 3168",
+     "latitude": -37.901486,
+     "longitude": 145.140537,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/monash-waste-transfer-and-recycling-station-notting-hill-transfer-station/"
+    },
+    {
+     "name": "Knox Transfer Station - Wantirna South",
+     "slug": "knox-transfer-station-wantirna-south",
+     "address": "George Street, Melbourne, Victoria, 3152",
+     "latitude": -37.882837,
+     "longitude": 145.213378,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/knox-transfer-station-wantirna-south-transfer-station/"
+    },
+    {
+     "name": "Coldstream Transfer Station",
+     "slug": "coldstream-transfer-station",
+     "address": "Leonard Road, Melbourne, Victoria, 3140",
+     "latitude": -37.738976,
+     "longitude": 145.394859,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/coldstream-transfer-station-coldstream-transfer-station/"
+    },
+    {
+     "name": "Frankston Transfer Station - Skye",
+     "slug": "frankston-transfer-station-skye",
+     "address": "20 Harold Road, Melbourne, Victoria, 3977",
+     "latitude": -38.122577,
+     "longitude": 145.218024,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/frankston-transfer-station-skye-transfer-station/"
+    },
+    {
+     "name": "Wesburn Transfer Station",
+     "slug": "wesburn-transfer-station",
+     "address": "Old Warburton Road, Melbourne, Victoria, 3799",
+     "latitude": -37.77489,
+     "longitude": 145.64936,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/wesburn-transfer-station-wesburn-transfer-station/"
+    },
+    {
+     "name": "Hampton Park Resource Recovery Park - Transfer Station",
+     "slug": "hampton-park-resource-recovery-park-transfer-station",
+     "address": "274 Hallam Road, Melbourne, Victoria, 3976",
+     "latitude": -38.05407,
+     "longitude": 145.267328,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/melbourne/hampton-park-resource-recovery-park-hampton-transfer-station/"
+    }
+   ]
+  },
+  {
+   "name": "Brisbane",
+   "slug": "brisbane",
+   "state": "QLD",
+   "coordinates": {
+    "lat": -27.4698,
+    "lng": 153.0251
+   },
+   "locations": [
+    {
+     "name": "Nudgee Beach Transfer Station",
+     "slug": "nudgee-beach-transfer-station",
+     "address": "Nudgee Road, Queensland, 4014",
+     "latitude": -27.368256,
+     "longitude": 153.100963,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/nudgee-beach-transfer-station-nudgee-beach-transfer-station/"
+    },
+    {
+     "name": "Willawong Transfer Station",
+     "slug": "willawong-transfer-station",
+     "address": "Sherbrooke Road, Queensland, 4110",
+     "latitude": -27.60208,
+     "longitude": 153.005652,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/willawong-transfer-station-willawong-transfer-station/"
+    },
+    {
+     "name": "Ferny Grove Trasnfer Station",
+     "slug": "ferny-grove-trasnfer-station",
+     "address": "Upper Kedron Road, Brisbane City, Queensland, 4055",
+     "latitude": -27.409417,
+     "longitude": 152.93859,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/ferny-grove-trasnfer-station-ferny-grove-transfer-station/"
+    },
+    {
+     "name": "Chandler Transfer Station",
+     "slug": "chandler-transfer-station",
+     "address": "Tilley Road, Queensland, 4155",
+     "latitude": -27.514153,
+     "longitude": 153.151575,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/chandler-transfer-station-chandler-transfer-station/"
+    },
+    {
+     "name": "Bunya Waste Management Facility - Rubbish Tip",
+     "slug": "bunya-waste-management-facility-rubbish-tip",
+     "address": "James Drysdale Reserve Pine Waste Faci, 384 Bunya Rd, Bunya QLD 4055, Australia",
+     "latitude": -27.380947,
+     "longitude": 152.942309,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/bunya-waste-management-facility-bunya-rubbish-tip/"
+    },
+    {
+     "name": "Caboolture Waste Management Facility - Rubbish Tip",
+     "slug": "caboolture-waste-management-facility-rubbish-tip",
+     "address": "Dumping Ground, 51 McNaught Rd, Caboolture QLD 4510, Australia",
+     "latitude": -27.073155,
+     "longitude": 152.98943,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/caboolture-waste-management-facility-caboolture-rubbish-tip/"
+    },
+    {
+     "name": "Dakabin Waste Management Facility - Rubbish Tip",
+     "slug": "dakabin-waste-management-facility-rubbish-tip",
+     "address": "Old Gympie Road, Queensland, 4503",
+     "latitude": -27.224907,
+     "longitude": 152.991431,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/dakabin-waste-management-facility-dakabin-rubbish-tip/"
+    },
+    {
+     "name": "Redcliffe Transfer Station - Clontarf",
+     "slug": "redcliffe-transfer-station-clontarf",
+     "address": "Duffield Road, Queensland, 4019",
+     "latitude": -27.241572,
+     "longitude": 153.079981,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/redcliffe-transfer-station-clontarf-transfer-station/"
+    },
+    {
+     "name": "Dayboro Transfer Station",
+     "slug": "dayboro-transfer-station",
+     "address": "Dayboro Transfer Station, 1721 Dayboro Rd, Dayboro QLD 4521, Australia",
+     "latitude": -27.195372,
+     "longitude": 152.839628,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/dayboro-transfer-station-dayboro-transfer-station/"
+    },
+    {
+     "name": "Mt Nebo Transfer Station",
+     "slug": "mt-nebo-transfer-station",
+     "address": "Mount Nebo Road, Queensland, 4520",
+     "latitude": -27.378988,
+     "longitude": 152.773209,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/mt-nebo-transfer-station-mount-nebo-transfer-station/"
+    },
+    {
+     "name": "Ningi Transfer Station",
+     "slug": "ningi-transfer-station",
+     "address": "Bribie Island Road, Queensland, 4511",
+     "latitude": -27.065256,
+     "longitude": 153.118261,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/ningi-transfer-station-ningi-transfer-station/"
+    },
+    {
+     "name": "Samford Transfer Station",
+     "slug": "samford-transfer-station",
+     "address": "O'Reilly Park Transfer Station, 46 Gibbons Rd, Samford Valley QLD 4520, Australia",
+     "latitude": -27.357593,
+     "longitude": 152.878866,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/samford-transfer-station-samford-valley-transfer-station/"
+    },
+    {
+     "name": "Toorbul Transfer Station",
+     "slug": "toorbul-transfer-station",
+     "address": "Dumping Ground, 1105 Pumicestone Rd, Toorbul QLD 4510, Australia",
+     "latitude": -27.031786,
+     "longitude": 153.037363,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/toorbul-transfer-station-toorbul-transfer-station/"
+    },
+    {
+     "name": "Upper Caboolture Transfer Station",
+     "slug": "upper-caboolture-transfer-station",
+     "address": "Reserve for Local Govt Purposes, 789 Caboolture River Rd, Upper Caboolture QLD 4510, Australia",
+     "latitude": -27.124334,
+     "longitude": 152.886137,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/upper-caboolture-transfer-station-upper-caboolture-transfer-station/"
+    },
+    {
+     "name": "Wamuran Transfer Station",
+     "slug": "wamuran-transfer-station",
+     "address": "D'Aguilar Highway, Queensland, 4512",
+     "latitude": -27.036505,
+     "longitude": 152.856601,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/wamuran-transfer-station-wamuran-transfer-station/"
+    },
+    {
+     "name": "Woodford Transfer Station",
+     "slug": "woodford-transfer-station",
+     "address": "Golf Course Road, Queensland, 4514",
+     "latitude": -26.944158,
+     "longitude": 152.789047,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/woodford-transfer-station-woodford-transfer-station/"
+    },
+    {
+     "name": "Birkdale Recycling and Waste Centre - Rubbish Tip",
+     "slug": "birkdale-recycling-and-waste-centre-rubbish-tip",
+     "address": "Old Cleveland Road East, Queensland, 4159",
+     "latitude": -27.510116,
+     "longitude": 153.227147,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/birkdale-recycling-and-waste-centre-birkdale-rubbish-tip/"
+    },
+    {
+     "name": "Redland Bay Recycling and Waste Centre - Rubbish Tip",
+     "slug": "redland-bay-recycling-and-waste-centre-rubbish-tip",
+     "address": "761-789 German Church Rd, Redland Bay QLD 4165, Australia",
+     "latitude": -27.626917,
+     "longitude": 153.285831,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/redland-bay-recycling-and-waste-centre-redland-bay-rubbish-tip/"
+    },
+    {
+     "name": "Lantrak Waste and Recycling Facility - Swanbank - Rubbish Tip",
+     "slug": "lantrak-waste-and-recycling-facility-swanbank-rubbish-tip",
+     "address": "Memorial Drive, Queensland",
+     "latitude": -27.669509,
+     "longitude": 152.817838,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/lantrak-waste-and-recycling-facility-swanbank-rubbish-tip/"
+    },
+    {
+     "name": "Riverview Recycling and Refuse Centre - Ipswich - Rubbish Tip",
+     "slug": "riverview-recycling-and-refuse-centre-ipswich-rubbish-tip",
+     "address": "Rubbish Tip, 81 Riverview Rd, Riverview QLD 4303, Australia",
+     "latitude": -27.590323,
+     "longitude": 152.840713,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/riverview-recycling-and-refuse-centre-ipswich-rubbish-tip/"
+    },
+    {
+     "name": "Rosewood Recycling & Refuse Centre - Rubbish Tip",
+     "slug": "rosewood-recycling-refuse-centre-rubbish-tip",
+     "address": "Oakleigh Colliery Road, Queensland",
+     "latitude": -27.6155,
+     "longitude": 152.581932,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/rosewood-recycling-refuse-centre-rosewood-rubbish-tip/"
+    },
+    {
+     "name": "Resource Recoveries and Recycling - Sheldon - Rubbish Tip",
+     "slug": "resource-recoveries-and-recycling-sheldon-rubbish-tip",
+     "address": "706 Mount Cotton Road, Queensland, 4157",
+     "latitude": -27.576635,
+     "longitude": 153.21936,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/brisbane/resource-recoveries-and-recycling-sheldon-rubbish-tip/"
+    }
+   ]
+  },
+  {
+   "name": "Perth",
+   "slug": "perth",
+   "state": "WA",
+   "coordinates": {
+    "lat": -31.9505,
+    "lng": 115.8605
+   },
+   "locations": [
+    {
+     "name": "Tamala Park Waste Management Centre - Rubbish Tip",
+     "slug": "tamala-park-waste-management-centre-rubbish-tip",
+     "address": "Wanneroo City Tamala Park Rubbish Disposal Site, 1700 Marmion Ave, Tamala Park WA 6030, Australia",
+     "latitude": -31.706847,
+     "longitude": 115.724199,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/perth/tamala-park-waste-management-centre-tamala-park-rubbish-tip/"
+    },
+    {
+     "name": "Armadale Landfill - Hilbert - Rubbish Tip",
+     "slug": "armadale-landfill-hilbert-rubbish-tip",
+     "address": "Hopkinson Road, Western Australia, 6112",
+     "latitude": -32.193755,
+     "longitude": 115.971628,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/perth/armadale-landfill-hilbert-rubbish-tip/"
+    },
+    {
+     "name": "Brajkovich Demolition and Salvage - Upper Swan - Rubbish Tip",
+     "slug": "brajkovich-demolition-and-salvage-upper-swan-rubbish-tip",
+     "address": "Great Northern Highway, Western Australia, 6069",
+     "latitude": -31.745868,
+     "longitude": 116.039872,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/perth/brajkovich-demolition-and-salvage-upper-swan-rubbish-tip/"
+    },
+    {
+     "name": "Brajkovich Demolition and Salvage - Neerabup - Rubbish Tip",
+     "slug": "brajkovich-demolition-and-salvage-neerabup-rubbish-tip",
+     "address": "Hester Avenue, Western Australia, 6030",
+     "latitude": -31.671235,
+     "longitude": 115.735173,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/perth/brajkovich-demolition-and-salvage-neerabup-rubbish-tip/"
+    },
+    {
+     "name": "Henderson Waste Recovery Park - Rubbish Tip",
+     "slug": "henderson-waste-recovery-park-rubbish-tip",
+     "address": "Rockingham Road, Western Australia, 6166",
+     "latitude": -32.16505,
+     "longitude": 115.800755,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/perth/henderson-waste-recovery-park-henderson-rubbish-tip/"
+    },
+    {
+     "name": "Red Hill Waste Management Facility - Rubbish Tip",
+     "slug": "red-hill-waste-management-facility-rubbish-tip",
+     "address": "Toodyay Road, Western Australia, 6056",
+     "latitude": -31.836756,
+     "longitude": 116.106682,
+     "type": "Waste Management",
+     "permalink": "https://www.rubbishtips.com.au/perth/red-hill-waste-management-facility-red-hill-rubbish-tip/"
+    },
+    {
+     "name": "City of Canning - Waste Transfrer - Canning Vale - Recycling Centre",
+     "slug": "city-of-canning-waste-transfrer-canning-vale-recycling-centre",
+     "address": "Ranford Road, Western Australia, 6155",
+     "latitude": -32.077447,
+     "longitude": 115.900066,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/perth/city-of-canning-waste-transfrer-canning-vale-recycling-centre/"
+    },
+    {
+     "name": "Wolfram Metal Recyclers - Port Kennedy - Recycling Centre",
+     "slug": "wolfram-metal-recyclers-port-kennedy-recycling-centre",
+     "address": "Bessemer Road, Western Australia, 6172",
+     "latitude": -32.368109,
+     "longitude": 115.761981,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/perth/wolfram-metal-recyclers-port-kennedy-recycling-centre/"
+    },
+    {
+     "name": "West Metro Recycling - Shenton Park - Recycling Centre",
+     "slug": "west-metro-recycling-shenton-park-recycling-centre",
+     "address": "Jfr Mcgeough Resource Recovery Facility, 60 Lemnos St, Shenton Park WA 6008, Australia",
+     "latitude": -31.95761,
+     "longitude": 115.792198,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/perth/residential-west-metro-recycling-shenton-park-recycling-centre/"
+    },
+    {
+     "name": "Fremantle Recycling Centre",
+     "slug": "fremantle-recycling-centre",
+     "address": "Montreal Street, Western Australia, 6183",
+     "latitude": -32.054145,
+     "longitude": 115.765708,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/perth/fremantle-recycling-centre-fremantle-recycling-centre/"
+    },
+    {
+     "name": "Balcatta Recycling Centre",
+     "slug": "balcatta-recycling-centre",
+     "address": "Balcatta Road, Western Australia, 6021",
+     "latitude": -31.864536,
+     "longitude": 115.820982,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/perth/balcatta-recycling-centre-balcatta-recycling-centre/"
+    },
+    {
+     "name": "Veolia Welshpool Resource Recovery Centre - Recycling Centre",
+     "slug": "veolia-welshpool-resource-recovery-centre-recycling-centre",
+     "address": "Kurnall Road, Western Australia, 6106",
+     "latitude": -31.988507,
+     "longitude": 115.961951,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/perth/veolia-welshpool-resource-recovery-centre-welshpool-recycling-centre/"
+    },
+    {
+     "name": "SUEZ Bibra Lake Resource Recovery Park - Transfer Station",
+     "slug": "suez-bibra-lake-resource-recovery-park-transfer-station",
+     "address": "Howson Way, Western Australia, 6163",
+     "latitude": -32.110156,
+     "longitude": 115.806054,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/perth/suez-bibra-lake-resource-recovery-park-bibra-lake-transfer-station/"
+    },
+    {
+     "name": "REminda WA - Reuse Centre - West Perth - Recycling Centre",
+     "slug": "reminda-wa-reuse-centre-west-perth-recycling-centre",
+     "address": "Prospect Place, Western Australia, 6003",
+     "latitude": -31.941347,
+     "longitude": 115.851507,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/perth/remida-wa-reuse-centre-west-perth-recycling-centre/"
+    },
+    {
+     "name": "City of South Perth Recycling Centre - Como - Transfer Station",
+     "slug": "city-of-south-perth-recycling-centre-como-transfer-station",
+     "address": "Corner Thelma St and, Hayman Rd, Como WA 6152, Australia",
+     "latitude": -31.997512,
+     "longitude": 115.88224,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/perth/city-of-south-perth-recycling-centre-como-transfer-station/"
+    },
+    {
+     "name": "Mandurah Tip: Transfer Station - Parklands",
+     "slug": "mandurah-tip-transfer-station-parklands",
+     "address": "100 Gordon Rd, Parklands WA 6180, Australia",
+     "latitude": -32.511046,
+     "longitude": 115.75631,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/perth/mandurah-tip-transfer-station-parklands-transfer-station/"
+    },
+    {
+     "name": "Brajkovich Demolition and Salvage - Bullsbrook - Rubbish Tip",
+     "slug": "brajkovich-demolition-and-salvage-bullsbrook-rubbish-tip",
+     "address": "Walyunga Road, Western Australia",
+     "latitude": -31.73553,
+     "longitude": 116.044551,
+     "type": "Waste Facility",
+     "permalink": "https://www.rubbishtips.com.au/perth/brajkovich-demolition-and-salvage-bullsbrook-rubbish-tip/"
+    }
+   ]
+  },
+  {
+   "name": "Adelaide",
+   "slug": "adelaide",
+   "state": "SA",
+   "coordinates": {
+    "lat": -34.9285,
+    "lng": 138.6007
+   },
+   "locations": [
+    {
+     "name": "Cleanaway Wingfield Resource Recovery Centre - Dry Creek - Transfer Station",
+     "slug": "cleanaway-wingfield-resource-recovery-centre-dry-creek-transfer-station",
+     "address": "Hanson Road, Adelaide, South Australia, 5013",
+     "latitude": -34.829509,
+     "longitude": 138.547059,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/cleanaway-wingfield-resource-recovery-centre-dry-creek-transfer-station/"
+    },
+    {
+     "name": "Kartaway Transfer Station - Newton - Rubbish Tip",
+     "slug": "kartaway-transfer-station-newton-rubbish-tip",
+     "address": "Virginia Rd & Papagni Ave, Newton SA 5074, Australia",
+     "latitude": -34.879008,
+     "longitude": 138.684352,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/kartaway-transfer-station-newton-rubbish-tip/"
+    },
+    {
+     "name": "Adelaide Waste and Recycling Centre - North Plympton - Rubbish Tip",
+     "slug": "adelaide-waste-and-recycling-centre-north-plympton-rubbish-tip",
+     "address": "Morphett Road, Adelaide, South Australia, 5037",
+     "latitude": -34.956793,
+     "longitude": 138.536915,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/adelaide-waste-and-recycling-centre-north-plympton-rubbish-tip/"
+    },
+    {
+     "name": "Newton Recycling Centre",
+     "slug": "newton-recycling-centre",
+     "address": "Antonio Court, Adelaide, South Australia, 5074",
+     "latitude": -34.880034,
+     "longitude": 138.687054,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/newton-recycling-centre-newton-recycling-centre/"
+    },
+    {
+     "name": "Metrowaste - Thebarton - Transfer Station",
+     "slug": "metrowaste-thebarton-transfer-station",
+     "address": "19-25 Murray Street, Adelaide, South Australia, 5031",
+     "latitude": -34.912932,
+     "longitude": 138.568856,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/metrowaste-thebarton-transfer-station/"
+    },
+    {
+     "name": "Edinburgh North Resource Recovery Centre - Transfer Station",
+     "slug": "edinburgh-north-resource-recovery-centre-transfer-station",
+     "address": "Gate, 3 Bellchambers Rd, Edinburgh North SA 5113, Australia",
+     "latitude": -34.710074,
+     "longitude": 138.65919,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/edinburgh-north-resource-recovery-centre-edinburgh-north-transfer-station/"
+    },
+    {
+     "name": "Pooraka Resource Recovery Centre - Transfer Station",
+     "slug": "pooraka-resource-recovery-centre-transfer-station",
+     "address": "Research Road, Adelaide, South Australia, 5095",
+     "latitude": -34.816099,
+     "longitude": 138.634368,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/pooraka-resource-recovery-centre-pooraka-transfer-station/"
+    },
+    {
+     "name": "Uleybury Landfill - Rubbish Tip",
+     "slug": "uleybury-landfill-rubbish-tip",
+     "address": "Adelaide, South Australia, 5114",
+     "latitude": -34.680604,
+     "longitude": 138.748943,
+     "type": "Waste Management",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/uleybury-landfill-uleybury-rubbish-tip/"
+    },
+    {
+     "name": "Cleanaway Lonsdale - Waste and Recycling Depot",
+     "slug": "cleanaway-lonsdale-waste-and-recycling-depot",
+     "address": "Donegal Road, Adelaide, South Australia, 5160",
+     "latitude": -35.118757,
+     "longitude": 138.493057,
+     "type": "Resource Recovery",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/cleanaway-lonsdale-waste-and-recycling-depot-lonsdale-rubbish-tip/"
+    },
+    {
+     "name": "Beverley Recycling and Waste Centre",
+     "slug": "beverley-recycling-and-waste-centre",
+     "address": "Toogood Avenue, Adelaide, South Australia, 5009",
+     "latitude": -34.898411,
+     "longitude": 138.545584,
+     "type": "Recycling Centre",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/beverley-recycling-and-waste-centre-beverley-recycling-centre/"
+    },
+    {
+     "name": "Windmill Hill - Totness - Transfer Station",
+     "slug": "windmill-hill-totness-transfer-station",
+     "address": "1 Windmill Ln, Totness SA 5250, Australia",
+     "latitude": -35.049527,
+     "longitude": 138.835585,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/adelaide/windmill-hill-totness-transfer-station/"
+    }
+   ]
+  },
+  {
+   "name": "Hobart",
+   "slug": "hobart",
+   "state": "TAS",
+   "coordinates": {
+    "lat": -42.8821,
+    "lng": 147.3272
+   },
+   "locations": [
+    {
+     "name": "Launceston Waste Centre and Transfer Station",
+     "slug": "launceston-waste-centre-and-transfer-station",
+     "address": "Launceston Waste Centre and Transfer Station, Launceston, Tasmania, 7248",
+     "latitude": -41.392958,
+     "longitude": 147.152402,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/launceston-waste-centre-and-transfer-station/"
+    },
+    {
+     "name": "Lilydale Transfer Station",
+     "slug": "lilydale-transfer-station",
+     "address": "Second River Road, Lilydale, Tasmania, 7268",
+     "latitude": -41.236905,
+     "longitude": 147.184782,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/lilydale-transfer-station/"
+    },
+    {
+     "name": "Campbell Town Transfer Station",
+     "slug": "campbell-town-transfer-station",
+     "address": "Tasmania, 7210",
+     "latitude": -41.955162,
+     "longitude": 147.513256,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/campbell-town-transfer-station/"
+    },
+    {
+     "name": "Evandale Waste Transfer Station",
+     "slug": "evandale-waste-transfer-station",
+     "address": "Tasmania, 7212",
+     "latitude": -41.57777,
+     "longitude": 147.273016,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/evandale-waste-transfer-station/"
+    },
+    {
+     "name": "Longford Waste Transfer Station",
+     "slug": "longford-waste-transfer-station",
+     "address": "Marlborough Street, Tasmania",
+     "latitude": -41.621862,
+     "longitude": 147.113843,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/longford-waste-transfer-station/"
+    },
+    {
+     "name": "McRobies Gully Waste Management Centre",
+     "slug": "mcrobies-gully-waste-management-centre",
+     "address": "McRobies Road, Hobart, Tasmania, 7008",
+     "latitude": -42.887382,
+     "longitude": 147.287049,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/mcrobies-gully-waste-management-centre/"
+    },
+    {
+     "name": "Deloraine Waste Depot",
+     "slug": "deloraine-waste-depot",
+     "address": "Tasmania, 7304",
+     "latitude": -41.553653,
+     "longitude": 146.673489,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/deloraine-waste-depot/"
+    },
+    {
+     "name": "Westbury Waste Depot",
+     "slug": "westbury-waste-depot",
+     "address": "Cluan Road, Bracknell, Tasmania, 7303",
+     "latitude": -41.57951,
+     "longitude": 146.829872,
+     "type": "Rubbish Tip",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/westbury-waste-depot/"
+    },
+    {
+     "name": "Mole Creek Waste Transfer Station",
+     "slug": "mole-creek-waste-transfer-station",
+     "address": "Mersey Hill Road, Tasmania",
+     "latitude": -41.541426,
+     "longitude": 146.451101,
+     "type": "Waste Facility",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/mole-creek-waste-transfer-station/"
+    },
+    {
+     "name": "Nubeena Waste Transfer Station",
+     "slug": "nubeena-waste-transfer-station",
+     "address": "Tip Road, Tasmania, 7184",
+     "latitude": -43.10017,
+     "longitude": 147.757981,
+     "type": "Transfer Station",
+     "permalink": "https://www.rubbishtips.com.au/tasmania/nubeena-waste-transfer-station/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1583 @@
+{
+ "key": "wa-mindarie",
+ "name": "Mindarie Regional Council (Tamala Park) and City of Wanneroo",
+ "state": "wa",
+ "slug": "mindarie",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "tamala-park",
+   "existingSlug": "tamala-park-waste-management-centre-rubbish-tip",
+   "name": "Tamala Park Waste Management Facility",
+   "address": "1700K Marmion Avenue, Tamala Park WA 6030",
+   "operator": "Mindarie Regional Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.mrc.wa.gov.au/tamala-park",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "Tamala Park is open daily from 8AM to 4:45PM, seven days a week, with the exception of Christmas Day, New Year's Day and Good Friday.",
+   "checked": "2026-12-24",
+   "path": "/perth/tamala-park-waste-management-centre-rubbish-tip/",
+   "lat": -31.706847,
+   "lng": 115.724199
+  },
+  {
+   "id": "tamala-park-reuse-shop",
+   "existingSlug": "",
+   "name": "Tamala Park Reuse Shop",
+   "address": "1700K Marmion Avenue, Tamala Park WA 6030",
+   "operator": "Workpower for Mindarie Regional Council",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/the-reuse-shop.aspx",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/the-reuse-shop.aspx",
+   "quote": "The Tamala Park Reuse Shop is operated by Workpower",
+   "checked": "2026-12-24",
+   "path": "/wa/mindarie/tamala-park-reuse-shop/"
+  },
+  {
+   "id": "wangara-recycling-facility",
+   "existingSlug": "",
+   "name": "Wangara Recycling Facility",
+   "address": "70 Motivation Drive, Wangara WA",
+   "operator": "City of Wanneroo",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "Wangara Recycling Facility accepts clean green waste and processes it into shredded greens.",
+   "checked": "2026-12-24",
+   "path": "/wa/mindarie/wangara-recycling-facility/"
+  },
+  {
+   "id": "recycling-centre-balcatta",
+   "existingSlug": "",
+   "name": "Recycling Centre Balcatta",
+   "address": "238 Balcatta Road, Balcatta WA 6021",
+   "operator": "City of Stirling",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "Operated by the City of Stirling, the Recycling Centre Balcatta includes:",
+   "checked": "2026-12-24",
+   "path": "/wa/mindarie/recycling-centre-balcatta/"
+  },
+  {
+   "id": "brajkovich-neerabup",
+   "existingSlug": "brajkovich-demolition-and-salvage-neerabup-rubbish-tip",
+   "name": "Brajkovich Landfill & Recycling, Quinns Quarry",
+   "address": "220 Hester Avenue, Neerabup WA 6031",
+   "operator": "Brajkovich Landfill & Recycling Pty Ltd",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "",
+   "sourceUrl": "https://www.wa.gov.au/system/files/2023-01/L7038-Brajkovich-Landfill-Recycling-Prevention-Notice.pdf",
+   "quote": "Quinns Quarry 220 Hester Avenue Neerabup WA 6031",
+   "checked": "2026-12-24",
+   "path": "/perth/brajkovich-demolition-and-salvage-neerabup-rubbish-tip/",
+   "lat": -31.671235,
+   "lng": 115.735173
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum entry fee",
+   "customer": "not-stated",
+   "load": "up to 100 kilos of waste",
+   "amount": 29.15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum entry fee is $29.15, which covers up to 100 kg of waste.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Minimum entry fee (up to 100 kilos of waste)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 291.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General waste costs $291.50 per tonne, charged pro rata by weight.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "General waste (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Up to 100 kgs",
+   "amount": 29.15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste up to 100 kg costs $29.15.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/documents/131/schedule-of-fees-and-charges-202627",
+   "quote": "(Up to 100 kgs) $29.15",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 291.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $291.50 per tonne.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Green waste (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "per item",
+   "amount": 43.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses cost $43.50 each.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Mattresses (per item)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, 4WD or motorbike tyre",
+   "customer": "not-stated",
+   "load": "per item",
+   "amount": 30.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car, 4WD and motorbike tyres cost $30.50 each.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Tyres (per item - car/4WD/motorbike tyres only - no truck tyres)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "not-stated",
+   "load": "per-item",
+   "amount": 28,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Fridges, freezers, air conditioners and other appliances with refrigerants cost $28 each, charged by Workpower.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/plan-your-visit.aspx",
+   "quote": "A $28 per-item processing fee is charged by Workpower.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "Up to 100 kgs",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Asbestos up to 100 kg costs $45.00.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/documents/131/schedule-of-fees-and-charges-202627",
+   "quote": "(Up to 100 kgs) $45.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 450,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $450.00 per tonne.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Asbestos (per tonne)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "timber",
+   "loadKey": "each",
+   "item": "wooden pallet",
+   "customer": "not-stated",
+   "load": "per item",
+   "amount": 6,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Wooden pallets cost $6.00 each.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Wooden pallets (per item)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "bulk clean fill, mixed sand and soil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Bulk clean fill of mixed sand and soil is price on application.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/documents/131/schedule-of-fees-and-charges-202627",
+   "quote": "Bulk Cleanfill Disposal Charge (Mixed Sand/Soil blends (Rocks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "car gas cylinder",
+   "customer": "not-stated",
+   "load": "per item",
+   "amount": 77.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car gas cylinders cost $77.50 each.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Car gas cylinders (per item)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent tube",
+   "customer": "commercial",
+   "load": "per item",
+   "amount": 0.75,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Commercial loads of fluorescent tubes cost $0.75 per tube.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/documents/131/schedule-of-fees-and-charges-202627",
+   "quote": "commercial loads",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent tube, more than 4",
+   "customer": "not-stated",
+   "load": "more than 4 tubes",
+   "amount": 0.63,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "The free drop off page says more than 4 fluorescent tubes cost $0.63 per tube.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "more than 4 tubes fees apply, over the weighbridge $0.63 per tube.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "clean green waste without a voucher",
+   "customer": "not-stated",
+   "load": "a car",
+   "amount": 24,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Without a valid voucher, a car load of clean green waste costs $24.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "$24 for a car.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "clean green waste without a voucher",
+   "customer": "not-stated",
+   "load": "a ute",
+   "amount": 40.5,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Without a valid voucher, a ute load of clean green waste costs $40.50.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "$40.50 for a ute",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car-trailer",
+   "item": "clean green waste without a voucher",
+   "customer": "not-stated",
+   "load": "a car and trailer up to half a tonne",
+   "amount": 40.5,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Without a valid voucher, a car and trailer with up to half a tonne of clean green waste costs $40.50.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "$40.50 for a car and trailer up to half a tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "truck",
+   "item": "clean green waste without a voucher",
+   "customer": "not-stated",
+   "load": "Trucks",
+   "amount": 103,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Trucks pay $103 per tonne for clean green waste.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "Trucks: $103 per tonne.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed general waste",
+   "customer": "not-stated",
+   "load": "up to 300kg",
+   "amount": 51,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Mixed general waste up to 300 kg costs $51.00.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Mixed general waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed general waste",
+   "customer": "not-stated",
+   "load": "over 300kg",
+   "amount": 315,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed general waste over 300 kg is charged pro rata at $315.00 per tonne.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "$315.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "construction waste (sand, bricks, roof tiles and concrete only)",
+   "customer": "not-stated",
+   "load": "up to 300kg",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Sand, bricks, roof tiles and concrete up to 300 kg cost $40.00.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Construction waste (sand, bricks, roof tiles and concrete only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "construction waste (sand, bricks, roof tiles and concrete only)",
+   "customer": "not-stated",
+   "load": "over 300kg",
+   "amount": 133,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Sand, bricks, roof tiles and concrete over 300 kg are charged pro rata at $133.00 per tonne.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "$133.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green garden waste (tree prunings only)",
+   "customer": "not-stated",
+   "load": "up to 300kg",
+   "amount": 28.3,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Tree prunings up to 300 kg cost $28.30.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Green garden waste (tree prunings only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green garden waste (tree prunings only)",
+   "customer": "not-stated",
+   "load": "over 300kg",
+   "amount": 90,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Tree prunings over 300 kg are charged pro rata at $90.00 per tonne.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "$90.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "not-stated",
+   "load": "per item",
+   "amount": 35,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Air conditioners, fridges and freezers cost $35.00 each.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Air conditioners, fridges and freezers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "not-stated",
+   "load": "per item",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses and bases cost $50.00 each.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "$50.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "max four",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car tyres cost $23.00 each, with a maximum of four.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Car tyres (max four)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Most electrical items, including televisions and computers, are free to drop off at the Recycling and Reuse area.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/disposal-guides/electronic-waste-e-waste.aspx",
+   "quote": "Most items are completely free to drop off at our Recycling and Reuse area.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is on the free drop off list if the item is mostly metal.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Items must be majority metal to be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Flattened, clean, dry cardboard is on the free drop off list.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Flattened, clean, dry cardboard is received.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "not-stated",
+   "load": "Maximum of 10 batteries per drop off",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car and large batteries are on the free drop off list, up to 10 per visit.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Maximum of 10 batteries per drop off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil",
+   "customer": "not-stated",
+   "load": "Maximum of 20 litres, per drop off",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Engine oil is on the free drop off list, up to 20 litres per visit in a sealed and labelled container.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Maximum of 20 litres, per drop off received in Recycling in a sealed and labelled container.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "small household gas bottle",
+   "customer": "not-stated",
+   "load": "Maximum of 4 per drop off",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles and small gas cylinders are free to drop off, up to 4 per drop off. BOC gas cylinders are not accepted.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Maximum of 4 per drop off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "Maximum of 100 litres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household paint covered by Paintback is on the free drop off list, up to 100 litres per visit.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Maximum of 100 litres received of household paint, per drop off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "washing machine",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Washing machines are on the free drop off list.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Received at Recycling",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable household goods",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household goods in good condition can be dropped off free for the Reuse Shop, at the attendant's discretion.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/the-reuse-shop.aspx",
+   "quote": "We accept household goods in good condition, for free, at our Recycling and Reuse area.",
+   "moreSources": [
+    "https://www.mrc.wa.gov.au/tamala-park/disposal/plan-your-visit.aspx"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "recycling and small e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Wanneroo residents with a valid waste voucher get unlimited free recycling and small e-waste drop offs.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "Unlimited access to the facility is free with a valid waste voucher.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, scrap metal, dry cardboard, polystyrene and white goods except fridges and freezers",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste, scrap metal, dry cardboard, polystyrene and white goods other than fridges and freezers are free to drop off.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "The following items can be dropped off at the recycling centre free of charge:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tamala Park is open 8am to 4:45pm, seven days a week.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "Tamala Park is open daily from 8AM to 4:45PM, seven days a week",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Wanneroo website lists Tamala Park as open 9am to 4pm, which differs from the operator's own hours.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "Opening hours: 9am to 4pm including public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "tamala-park-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop is open 9am to 4pm, seven days a week, including public holidays.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "Open 7 days a week from 9.00am - 4.00pm including public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wangara Recycling Facility is open 8am to 4.45pm on weekends and public holidays and closed on weekdays.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "Opening hours: 8am to 4.45pm weekends and public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Balcatta centre page lists 7.30am to 4pm Monday to Saturday and 8am to 4pm Sunday.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Monday - Saturday 7.30am to 4.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Balcatta redevelopment page says the centre now opens at 7am on weekdays, while the Recycling Shop and most of the free recyclables area open at 7.30am.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "To help manage demand, the centre now opens earlier at 7.00am on weekdays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "tamala-park",
+    "tamala-park-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tamala Park and the Reuse Shop open on public holidays except Good Friday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "Closed Good Friday, Christmas Day and New Year's Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tamala Park is closed on Friday 25 December 2026 and Friday 1 January 2027.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/news/public-opening-hours-christmas-and-new-year-2026-2027/66",
+   "quote": "with the exception of Christmas Day and New Year's Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tamala Park is open 8am to 4:45pm on Christmas Eve, Thursday 24 December 2026, and Boxing Day, Saturday 26 December 2026.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/news/public-opening-hours-christmas-and-new-year-2026-2027/66",
+   "quote": "Saturday 26 December 2026 (Boxing Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wangara Recycling Facility is closed on Good Friday, Christmas Day and New Year's Day, and open 8am to 4.45pm on other public holidays.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "Closed: Weekdays, Good Friday, Christmas Day and New Year's Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycling Centre Balcatta is closed on Christmas Day, New Year's Day and Good Friday, and opens 7.30am to 12 noon on Christmas Eve.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Christmas Day, New Year's Day, Good Friday Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "clean green waste",
+   "customer": "resident",
+   "load": "one standard 6x4 trailer-load",
+   "amount": 0,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Eligible Wanneroo households get four free clean green waste drop offs a year, each up to one standard 6x4 trailer load.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "Four disposals of clean green waste per year (one standard 6x4 trailer-load) are free with a valid Wangara Recycling Facility voucher.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "compost or shredded greens",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Eligible households can collect compost or shredded greens up to twice a year, either six bags of compost or one 6x4 trailer load of shredded greens.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "Compost or shredded greens - up to two visits per year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Get vouchers by registering at wanneroo.residentservices.com.au. Owner occupiers need the assessment number from their rates notice.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "Visit wanneroo.residentservices.com.au and create an account*.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tenants can register online for vouchers once their landlord or property manager confirms the tenancy.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "Your landlord or property manager will be asked to confirm your tenancy.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers are valid for the financial year, 1 July to 30 June, and cannot be transferred.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "Vouchers are valid for the financial year (1 July to 30 June).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bring the voucher QR code, on a phone or printed, and valid ID showing your current address.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "Valid ID showing current address.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers are only for City of Wanneroo homes that pay a waste service fee and cannot be used for business waste.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/getContentAsset/a4160fa1-8b5d-432a-90fb-79cddefd5e6d/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Digital-Waste-Vouchers-Terms-and-Conditions-of-Use.pdf?language=en",
+   "quote": "Digital Waste Vouchers are for residential use only and must not be used for commercial",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Visitors from outside the City of Stirling can use Recycling Centre Balcatta at standard fees, but tip passes from other councils are not accepted.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "tip passes issued by other local governments are not accepted at Recycling Centre Balcatta and standard fees will apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be double wrapped in 200 micron builder's plastic, taped and labelled before arrival, and you must unload it by hand yourself.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/disposal-guides/asbestos.aspx",
+   "quote": "Asbestos must be unloaded by hand",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents dropping off asbestos must complete a Residential Asbestos Drop-off Declaration, available online or at the weighbridge.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "You will be required to complete the Residential Asbestos Drop-off Declaration",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "used motor oil",
+   "customer": "resident",
+   "load": "20L maximum per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wangara accepts up to 20 litres of used motor oil per day.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "Used motor oil: limit of 20L maximum per day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "used cooking oil",
+   "customer": "resident",
+   "load": "10L maximum per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wangara accepts up to 10 litres of used cooking oil per day in sealed containers of up to 5 litres.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "Used cooking oil and animal fats: limit of 10L maximum per day, in a sealed container up to 5L per unit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station does not accept liquid waste, swill or semi-liquid waste.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/plan-your-visit.aspx",
+   "quote": "Liquid waste, swill or semi-liquid waste is not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "truck tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Truck tyres are not accepted.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "car/4WD/motorbike tyres only - no truck tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "foam mattress without springs",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The mattress bay does not take foam or memory foam mattresses unless they also have springs.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/plan-your-visit.aspx",
+   "quote": "no foam or memory foam mattresses unless they also have springs.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fridges, gas bottles and fire extinguishers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wangara does not accept fridges, gas bottles or fire extinguishers.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities",
+   "quote": "Not accepted: Fridges, gas bottles or fire extinguishers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "sand, soil, rocks, bricks and turf",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste loads cannot contain sand, soil, rocks, building materials, bricks or turf.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "No sand, soil, rocks, building materials, bricks, or turf.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x6",
+   "kind": "refused",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "long branches",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Branches must be no longer than 1.5 metres.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "Branches must be no longer than 1.5 metres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x7",
+   "kind": "refused",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycling Centre Balcatta does not accept asbestos.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Asbestos is not accepted at the Recycling Centre Balcatta",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tamala Park accepts cash or EFTPOS only.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Payment is accepted by cash or EFTPOS only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay2",
+   "kind": "payment",
+   "facilityIds": [
+    "wangara-recycling-facility"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wangara accepts cash and EFTPOS.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-vouchers",
+   "quote": "Cash and EFTPOS payments are accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each financial year, homes paying the Wanneroo waste service fee can book one junk collection up to 3 cubic metres and one green waste collection up to 3 cubic metres.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/bulk-verge-collections",
+   "quote": "One bulk junk waste collection, up to 3m³ (3m length x 1m width x 1m height).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wanneroo homes can also book one mattress collection of up to three items, one white goods collection of up to four items and one e-waste collection of up to six items each financial year.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/bulk-verge-collections",
+   "quote": "One mattress collection, up to three items.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Items can go on the verge up to three days before the booked date and must be out by 6am on collection day.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/bulk-verge-collections",
+   "quote": "Place all items out by 6am on your collection day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Junk collections do not take tyres, batteries, asbestos, building materials, bricks, rubble, concrete, glass panels, gas bottles or green waste, and items must be no longer than 1.5 metres.",
+   "sourceUrl": "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/bulk-verge-collections",
+   "quote": "Note: Items must be no longer than 1.5m.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The certified vehicle and trailer weighing service at Tamala Park is currently unavailable.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "We are currently unable to offer a vehicle / trailer weighing service at Tamala Park.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, fridges, freezers and air conditioners",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste, fridges, freezers and air conditioners should go to a temporary area opposite bay 3.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "should use the temporary area opposite bay 3.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycling Centre Balcatta stays open during a redevelopment due to finish by the end of 2027, with delays and some periodic closures.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "These works are expected to result in reduced access, disruptions, delays and longer wait times at various stages of the project.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Tamala Park opening hours",
+   "details": "The operator, Mindarie Regional Council, says 8am to 4:45pm daily and its December 2026 holiday notice repeats this. The City of Wanneroo page says 9am to 4pm, which matches only the Reuse Shop hours. The operator's hours look authoritative.",
+   "urls": [
+    "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+    "https://www.wanneroo.wa.gov.au/residential-services/waste-and-recycling/waste-drop-off-and-recycling-facilities"
+   ]
+  },
+  {
+   "what": "Fluorescent tube fee at Tamala Park",
+   "details": "The 2026/27 fees page and PDF say $0.75 per tube. The free drop off page, with no fee year, says $0.63 per tube for more than 4 tubes.",
+   "urls": [
+    "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+    "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx"
+   ]
+  },
+  {
+   "what": "Recycling Centre Balcatta weekday opening time",
+   "details": "The centre page says 7.30am Monday to Saturday. The redevelopment page, last updated 19 November 2026, says 7am on weekdays.",
+   "urls": [
+    "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+    "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment"
+   ]
+  }
+ ],
+ "gaps": [
+  "Brajkovich Neerabup: no operator website was found, so public access, hours, prices, accepted waste and current operation are unconfirmed. The state notice names the occupier as Brajkovich Landfill & Recycling Pty Ltd, not Brajkovich Demolition and Salvage, and gives postcode 6031, while our page has 6030.",
+  "Brajkovich licence: search result summaries (leads only, pages not opened) mention a renewed licence L7038/1997/14 running to June 2036 and an inert landfill category. This needs checking on the state regulator's site.",
+  "The City of Wanneroo 2026-27 fees and charges schedule was not found. The Wangara green waste prices come from the current vouchers page, which states no fee year. The 2026/27 statutory budget PDF had no Wangara prices in a text search.",
+  "Tamala Park has no car, ute or trailer prices: it charges by weight with a minimum fee.",
+  "No specific price was found at Tamala Park for concrete, bricks or rubble, plasterboard or treated timber. Bulk clean fill is price on application.",
+  "The 2026/27 Mindarie PDF puts the general entry prices under the heading 'Non-member fees and charges', and lists a separate member greens price of $29.15 per tonne. The document does not define member, and no separate resident gate price was found.",
+  "The $28 fridge fee at Tamala Park is on the visit page only, with no fee year, and is not in the 2026/27 schedule.",
+  "Anzac Day is not named on any page. The Tamala Park and Wangara pages say they open on public holidays other than Good Friday, Christmas Day and New Year's Day.",
+  "Boxing Day and Anzac Day hours for Recycling Centre Balcatta are not stated on the pages opened.",
+  "Payment methods for non-pass visitors at Balcatta were not recorded: the page only mentions cash or EFTPOS alongside tip passes.",
+  "Our Tamala Park page address matches the City of Wanneroo listing (1700 Marmion Avenue). The Mindarie site footer gives 1700K Marmion Avenue."
+ ]
+}

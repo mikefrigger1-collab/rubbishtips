@@ -1,0 +1,1143 @@
+{
+ "key": "sa-west-torrens",
+ "council": "City of West Torrens",
+ "facilities": [
+  {
+   "id": "awrc-north-plympton",
+   "existingSlug": "adelaide-waste-and-recycling-centre-north-plympton-rubbish-tip",
+   "name": "Adelaide Waste and Recycling Centre",
+   "address": "181 Morphett Road, North Plympton SA 5037",
+   "operator": "Solo Resource Recovery",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://adelaidewasteandrecyclingcentre.com.au/",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "181 Morphett Rd, North Plympton SA 5037"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7am to 4pm, Saturday 8am to 3pm and Sunday 10am to 3pm.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Monday-Friday: 7:00AM-4:00PM",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Listed prices are a general guide that can change. The weighbridge sets the final price after inspecting the load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "THE WEIGHBRIDGE WILL ADVISE THE CORRECT PRICE ONCEYOUR LOAD HAS BEEN INSPECTED.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "accepted",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "household and business waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Takes both business waste and household rubbish from Adelaide and surrounding areas.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "handles both business waste and domestic household rubbish, for Adelaide and surrounding locations.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Car",
+   "amount": 47,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $47 for a car load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 73,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $73 for a station wagon load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute",
+   "amount": 83,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $83 for a ute load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Car",
+   "amount": 32,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $32 for a car load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 47,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $47 for a station wagon load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute",
+   "amount": 52,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $52 for a ute load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Car",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $30 for a car load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $50 for a station wagon load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Ute",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $55 for a ute load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp10",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "car",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Car",
+   "amount": 26,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $26 for a car load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp11",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "car",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 34,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $34 for a station wagon load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp12",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "ute-van",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Ute",
+   "amount": 42,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $42 for a ute load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Car, Station Wagon, & Ute | $47/$73/$83 | $32/$47/$52 | $30/$50/$55 | $26/$34/$42",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp13",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Level - 30cm)",
+   "amount": 94,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $94 for a level load (30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Level - 30cm) | $94 | $58 | $80 | $72",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp14",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Level - 30cm)",
+   "amount": 58,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $58 for a level load (30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Level - 30cm) | $94 | $58 | $80 | $72",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp15",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Level - 30cm)",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $80 for a level load (30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Level - 30cm) | $94 | $58 | $80 | $72",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp16",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Level - 30cm)",
+   "amount": 72,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $72 for a level load (30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Level - 30cm) | $94 | $58 | $80 | $72",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp17",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Heaped over 30cm)",
+   "amount": 119,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $119 for a heaped load (over 30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Heaped over 30cm) | $119 | $68 | $105 | $92",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp18",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Heaped over 30cm)",
+   "amount": 68,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $68 for a heaped load (over 30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Heaped over 30cm) | $119 | $68 | $105 | $92",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp19",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Heaped over 30cm)",
+   "amount": 105,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $105 for a heaped load (over 30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Heaped over 30cm) | $119 | $68 | $105 | $92",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp20",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer (Heaped over 30cm)",
+   "amount": 92,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $92 for a heaped load (over 30cm) in a trailer up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer (Heaped over 30cm) | $119 | $68 | $105 | $92",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp21",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 140,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $140 for an enclosed or caged trailer (to 1.5m) up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer Enclosed/Cage (to 1.5m) | $140 | $89 | $135 | $112",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp22",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 89,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $89 for an enclosed or caged trailer (to 1.5m) up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer Enclosed/Cage (to 1.5m) | $140 | $89 | $135 | $112",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp23",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 135,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $135 for an enclosed or caged trailer (to 1.5m) up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer Enclosed/Cage (to 1.5m) | $140 | $89 | $135 | $112",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp24",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "up to 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 112,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $112 for an enclosed or caged trailer (to 1.5m) up to 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "up to 6x4 Trailer Enclosed/Cage (to 1.5m) | $140 | $89 | $135 | $112",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp25",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Level - 30cm)",
+   "amount": 155,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $155 for a level load (30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Level - 30cm) | $155 | $73 | $145 | $119",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp26",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Level - 30cm)",
+   "amount": 73,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $73 for a level load (30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Level - 30cm) | $155 | $73 | $145 | $119",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp27",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Level - 30cm)",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $145 for a level load (30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Level - 30cm) | $155 | $73 | $145 | $119",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp28",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Level - 30cm)",
+   "amount": 119,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $119 for a level load (30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Level - 30cm) | $155 | $73 | $145 | $119",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp29",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Heaped over 30cm)",
+   "amount": 200,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $200 for a heaped load (over 30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Heaped over 30cm) | $200 | $89 | $190 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp30",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Heaped over 30cm)",
+   "amount": 89,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $89 for a heaped load (over 30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Heaped over 30cm) | $200 | $89 | $190 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp31",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Heaped over 30cm)",
+   "amount": 190,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $190 for a heaped load (over 30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Heaped over 30cm) | $200 | $89 | $190 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp32",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer (Heaped over 30cm)",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $145 for a heaped load (over 30cm) in a trailer larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer (Heaped over 30cm) | $200 | $89 | $190 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp33",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 310,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste costs from $310 for an enclosed or caged trailer (to 1.5m) larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m) | $310 | $115 | $295 | $165",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp34",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste costs from $115 for an enclosed or caged trailer (to 1.5m) larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m) | $310 | $115 | $295 | $165",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp35",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 295,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Rubble costs from $295 for an enclosed or caged trailer (to 1.5m) larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m) | $310 | $115 | $295 | $165",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp36",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m)",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean fill costs from $165 for an enclosed or caged trailer (to 1.5m) larger than 6x4.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Greater than 6x4 Trailer Enclosed/Cage (to 1.5m) | $310 | $115 | $295 | $165",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp37",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre, no rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 22,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre without a rim costs from $22.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Car | $22 (Tyre Only) | $27 (On Rim)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp38",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre, on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 27,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre on the rim costs from $27.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Car | $22 (Tyre Only) | $27 (On Rim)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp39",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre, no rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 32,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A truck tyre without a rim costs from $32.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Truck | $32 (Tyre Only) | $83 (On Rim)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp40",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre, on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 83,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A truck tyre on the rim costs from $83.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Truck | $32 (Tyre Only) | $83 (On Rim)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp41",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 300,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A tractor tyre costs from $300.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Tyres - Tractor | $300 each",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp42",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 70,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A mattress costs $70.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Mattress | $70 Each",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp43",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "bed base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 65,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A bed base costs $65.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Bed Base | $65 Each",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp44",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A fridge costs $30.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Fridge | $30 Each",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp45",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent tubes over 5",
+   "customer": "everyone",
+   "load": "over 5 tubes",
+   "amount": 1,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Fluorescent tubes cost $1 each over 5 tubes.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Fluorescent Tubes | $1 Each over 5 tubes",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp46",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "electronic waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 885.5,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Electronic waste costs from $885.50 per tonne.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Electronic Waste | $885.50 Per Tonne",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp47",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 389.18,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "General waste charged over the weighbridge costs from $389.18 per tonne.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "General Waste | $389.18 per tonne GST inc",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp48",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste, weighbridge minimum",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 120,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The weighbridge minimum charge for general waste is $120 per load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "General Waste Minimum Charge | $120 Per Load",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp49",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 116.68,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste charged over the weighbridge costs from $116.68 per tonne.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Green Waste | $116.68 per tonne GST inc",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp50",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste, weighbridge minimum",
+   "customer": "everyone",
+   "load": "Minimum Charge",
+   "amount": 75,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The weighbridge minimum charge for green waste is $75 per load.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Green Waste Minimum Charge | $75 Per Load",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp51",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "rubble or timber",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 142.39,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Rubble or timber charged over the weighbridge costs from $142.39 per tonne, with a $120 minimum.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Rubble/Timber | $142.39 per tonne GST Inc. (Min $120)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp52",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 121.39,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Clean fill charged over the weighbridge costs from $121.39 per tonne, with a $110 minimum.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Clean Fill Per Tonne | $121.39 per tonne GST Inc. (Min $110)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp53",
+   "kind": "price",
+   "facilityIds": [
+    "awrc-north-plympton"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "bitumen",
+   "customer": "everyone",
+   "load": "Weigh Bridge",
+   "amount": 187.68,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Bitumen charged over the weighbridge costs from $187.68 per tonne.",
+   "sourceUrl": "https://adelaidewasteandrecyclingcentre.com.au/fees/",
+   "quote": "Bitumen | $187.68 per tonne GST Inc.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": [
+  "h1"
+ ]
+}

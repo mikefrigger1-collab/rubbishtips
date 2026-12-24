@@ -1,0 +1,1701 @@
+{
+ "key": "sa-mount-barker-adelaide-hills",
+ "name": "Mount Barker District Council and Adelaide Hills Council",
+ "state": "sa",
+ "slug": "mount-barker-adelaide-hills",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "windmill-hill",
+   "existingSlug": "windmill-hill-totness-transfer-station",
+   "name": "Windmill Hill Transfer Station",
+   "address": "1 Windmill Lane, Totness SA 5250",
+   "operator": "Mount Barker District Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.mountbarker.sa.gov.au/community/waste-and-recycling/transferstations",
+   "sourceUrl": "https://www.ahrwma.com/sites/other_recycling_centres",
+   "quote": "The Windmill Hill Transfer Station is operated by Mount Barker District Council",
+   "checked": "2026-12-24",
+   "path": "/adelaide/windmill-hill-totness-transfer-station/",
+   "lat": -35.049527,
+   "lng": 138.835585
+  },
+  {
+   "id": "salvage-save-windmill-hill",
+   "existingSlug": "",
+   "name": "Salvage & Save - Windmill Hill",
+   "address": "1 Windmill Lane, Totness 5250",
+   "operator": "mobo (Mobo Group)",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://mobo.org.au/salvage-and-save/",
+   "sourceUrl": "https://mobo.org.au/salvage-and-save/",
+   "quote": "Salvage & Save – Windmill Hill 1 Windmill Lane, Totness 5250",
+   "checked": "2026-12-24",
+   "path": "/sa/mount-barker-adelaide-hills/salvage-save-windmill-hill/"
+  },
+  {
+   "id": "heathfield",
+   "existingSlug": "",
+   "name": "Heathfield Resource Recovery Centre",
+   "address": "32 Scott Creek Road, Scott Creek, SA 5153",
+   "operator": "Adelaide Hills Region Waste Management Authority on behalf of Adelaide Hills Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.ahrwma.com/sites/heathfield_resource_recovery_centre",
+   "sourceUrl": "https://www.ahrwma.com/sites/heathfield_resource_recovery_centre",
+   "quote": "The Heathfield Resource Recovery Centre is open to the general public and is a facility operated by the AHRWMA on behalf of the Adelaide Hills Council.",
+   "checked": "2026-12-24",
+   "path": "/sa/mount-barker-adelaide-hills/heathfield/"
+  },
+  {
+   "id": "woodside-depot",
+   "existingSlug": "",
+   "name": "Woodside Council Depot (free green organics days)",
+   "address": "10 Tiers Road, Woodside",
+   "operator": "Adelaide Hills Council",
+   "type": "recycling-centre",
+   "status": "unclear",
+   "officialUrl": "https://www.eastwaste.com.au/your-council/adelaide-hills-council/",
+   "sourceUrl": "https://www.eastwaste.com.au/your-council/adelaide-hills-council/",
+   "quote": "Woodside Council Depot– 10 Tiers Road, Woodside",
+   "checked": "2026-12-24",
+   "path": "/sa/mount-barker-adelaide-hills/woodside-depot/"
+  },
+  {
+   "id": "gumeracha-depot",
+   "existingSlug": "",
+   "name": "Gumeracha Council Depot (free green organics days)",
+   "address": "5 John Fisher Avenue, Gumeracha",
+   "operator": "Adelaide Hills Council",
+   "type": "recycling-centre",
+   "status": "unclear",
+   "officialUrl": "https://www.eastwaste.com.au/your-council/adelaide-hills-council/",
+   "sourceUrl": "https://www.eastwaste.com.au/your-council/adelaide-hills-council/",
+   "quote": "Gumeracha Council Depot– 5 John Fisher Avenue, Gumeracha",
+   "checked": "2026-12-24",
+   "path": "/sa/mount-barker-adelaide-hills/gumeracha-depot/"
+  },
+  {
+   "id": "brinkley-rrc",
+   "existingSlug": "",
+   "name": "Brinkley Waste & Recycling Facility",
+   "address": "527 Brinkley Road, Brinkley, Murray Bridge SA 5253",
+   "operator": "Adelaide Hills Region Waste Management Authority on behalf of the Rural City of Murray Bridge",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.ahrwma.com/sites/brinkley_waste_and_recycling_facility",
+   "sourceUrl": "https://www.ahrwma.com/sites/brinkley_waste_and_recycling_facility",
+   "quote": "The Brinkley Waste & Recycling Facility is open to the general public and is a facility operated by the AHRWMA on behalf of the Rural City of Murray Bridge.",
+   "checked": "2026-12-24",
+   "path": "/sa/mount-barker-adelaide-hills/brinkley-rrc/"
+  },
+  {
+   "id": "brinkley-landfill",
+   "existingSlug": "",
+   "name": "Brinkley Landfill",
+   "address": "527 Brinkley Road, Brinkley, Murray Bridge SA 5253",
+   "operator": "Adelaide Hills Region Waste Management Authority",
+   "type": "landfill",
+   "status": "not-public",
+   "officialUrl": "https://www.ahrwma.com/sites/brinkley_landfill",
+   "sourceUrl": "https://www.ahrwma.com/sites/brinkley_landfill",
+   "quote": "This landfill site is for commercial customers - no manually unloaded vehicles.",
+   "checked": "2026-12-24",
+   "path": "/sa/mount-barker-adelaide-hills/brinkley-landfill/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "w1",
+   "kind": "hours",
+   "facilityIds": [
+    "windmill-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Windmill Hill Transfer Station opens Tuesday to Saturday 8.30am to 4.30pm and Sunday 1.30pm to 4.30pm, and is closed Mondays.",
+   "sourceUrl": "https://www.ahrwma.com/sites/other_recycling_centres",
+   "quote": "Tuesday to Saturday – 8.30am to 4.30pm Sunday – 1.30pm to 4.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "windmill-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Windmill Hill Transfer Station is closed on public holidays and at Easter.",
+   "sourceUrl": "https://www.ahrwma.com/sites/other_recycling_centres",
+   "quote": "Closed - Public Holidays, Easter & Mondays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w3",
+   "kind": "price",
+   "facilityIds": [
+    "windmill-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "hard waste",
+   "customer": "not-stated",
+   "load": "Flat loaded 6×4 trailer",
+   "amount": 58,
+   "unit": "per load",
+   "feeYear": "2025 (last year's fees)",
+   "text": "East Waste lists the 2025 fee for a flat loaded 6x4 trailer at Windmill Hill as $58.",
+   "sourceUrl": "https://www.eastwaste.com.au/our-services/hard-rubbish/hard-rubbish-adelaide-hills-council/",
+   "quote": "Flat loaded 6×4 trailer, fee = $58",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w4",
+   "kind": "price",
+   "facilityIds": [
+    "windmill-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "hard waste",
+   "customer": "not-stated",
+   "load": "Raised 6×4 trailer",
+   "amount": 82,
+   "unit": "per load",
+   "feeYear": "2025 (last year's fees)",
+   "text": "East Waste lists the 2025 fee for a raised 6x4 trailer at Windmill Hill as $82.",
+   "sourceUrl": "https://www.eastwaste.com.au/our-services/hard-rubbish/hard-rubbish-adelaide-hills-council/",
+   "quote": "Raised 6×4 trailer, fee = $82",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w5",
+   "kind": "price",
+   "facilityIds": [
+    "windmill-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "hard waste",
+   "customer": "not-stated",
+   "load": "Caged 6×4 trailer",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "2025 (last year's fees)",
+   "text": "East Waste lists the 2025 fee for a caged 6x4 trailer at Windmill Hill as $115.",
+   "sourceUrl": "https://www.eastwaste.com.au/our-services/hard-rubbish/hard-rubbish-adelaide-hills-council/",
+   "quote": "Caged 6×4 trailer, fee = $115",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w6",
+   "kind": "price",
+   "facilityIds": [
+    "windmill-hill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 32,
+   "unit": "each",
+   "feeYear": "2025 (last year's fees)",
+   "text": "East Waste lists the 2025 mattress fee at Windmill Hill as $32.",
+   "sourceUrl": "https://www.eastwaste.com.au/our-services/hard-rubbish/hard-rubbish-adelaide-hills-council/",
+   "quote": "Mattress fee = $32",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w7",
+   "kind": "price",
+   "facilityIds": [
+    "windmill-hill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress ensemble",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 56,
+   "unit": "each",
+   "feeYear": "2025 (last year's fees)",
+   "text": "East Waste lists the 2025 mattress ensemble fee at Windmill Hill as $56.",
+   "sourceUrl": "https://www.eastwaste.com.au/our-services/hard-rubbish/hard-rubbish-adelaide-hills-council/",
+   "quote": "Mattress ensemble = $56",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w8",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "salvage-save-windmill-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Salvage & Save at Windmill Hill opens Monday to Saturday 9am to 4pm and is closed Sundays and public holidays.",
+   "sourceUrl": "https://mobo.org.au/salvage-and-save/",
+   "quote": "9am – 4pm Monday to Saturday, (Closed Sunday & Public Holidays)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w9",
+   "kind": "accepted",
+   "facilityIds": [
+    "salvage-save-windmill-hill"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Salvage & Save takes donations of good quality furniture, tech, white goods, tools, homewares, toys, clothes, tiles, pavers and timber.",
+   "sourceUrl": "https://mobo.org.au/salvage-and-save/donate-goods/",
+   "quote": "Furniture, tech and white goods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w10",
+   "kind": "refused",
+   "facilityIds": [
+    "salvage-save-windmill-hill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "used mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Salvage & Save does not take used mattresses, soiled or badly damaged items, or broken or unsafe electrical items.",
+   "sourceUrl": "https://mobo.org.au/salvage-and-save/donate-goods/",
+   "quote": "Used mattresses",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w11",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "salvage-save-windmill-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Donations cannot be left at Salvage & Save outside opening hours, as staff need to check them in person.",
+   "sourceUrl": "https://mobo.org.au/salvage-and-save/donate-goods/",
+   "quote": "No, we want to see your donations in person and decide whether we can accept them.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w12",
+   "kind": "free-item",
+   "facilityIds": [
+    "windmill-hill",
+    "heathfield",
+    "brinkley-rrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "A maximum of 15 items",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The authority says the Mount Barker, Adelaide Hills and Murray Bridge facilities take e-waste free from member council residents, up to 15 items.",
+   "sourceUrl": "https://www.ahrwma.com/recycling_at_our_facilities",
+   "quote": "The Murray Bridge, Mount Barker and Adelaide Hills facilities are now providing all residents with a free drop off service for all electronic waste (e-waste) items.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Heathfield opens Monday to Friday 7.30am to 4pm and Saturday and Sunday 9am to 4pm.",
+   "sourceUrl": "https://www.ahrwma.com/sites/heathfield_resource_recovery_centre",
+   "quote": "Monday to Friday – 7.30am to 4pm Saturday & Sunday – 9am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Heathfield is closed on Christmas Day, Boxing Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.ahrwma.com/sites/heathfield_resource_recovery_centre",
+   "quote": "Closed – Christmas Day, Boxing Day, New Year’s Day and Good Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "notice",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Heathfield closes on fire danger days rated Extreme 75 or above for the Mount Lofty Ranges district.",
+   "sourceUrl": "https://www.ahrwma.com/sites/heathfield_resource_recovery_centre",
+   "quote": "this site will be closed if the fire danger rating is ‘Extreme 75’ or above for the ‘Mount Lofty Ranges’ district.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "refused",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "truck",
+   "item": "truck loads",
+   "customer": "everyone",
+   "load": "trucks",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Heathfield does not accept trucks, only trailer loads or smaller.",
+   "sourceUrl": "https://www.ahrwma.com/sites/heathfield_resource_recovery_centre",
+   "quote": "This facility will not accept any trucks, only trailer loads or smaller are accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "domestic waste",
+   "customer": "household",
+   "load": "240L Wheelie Bin",
+   "amount": 22,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Domestic waste in a 240L wheelie bin costs $22.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "240L Wheelie Bin $7.80 $11.40 $22.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "domestic waste",
+   "customer": "household",
+   "load": "Car Boot Load",
+   "amount": 42,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A car boot load of domestic waste costs $42.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Car Boot Load $14.00 $19.20 $42.00 $16.50 - $32.00 $110.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "domestic waste",
+   "customer": "household",
+   "load": "Small Wagon",
+   "amount": 71.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A small wagon load of domestic waste costs $71.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Small Wagon $18.50 $33.50 $71.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "domestic waste",
+   "customer": "household",
+   "load": "Up to 6x4 flat",
+   "amount": 105.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 6x4 of domestic waste costs $105.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 6x4 flat $29.00 $37.80 $105.50 $50.50 $225.00 $66.00 $270.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "domestic waste",
+   "customer": "household",
+   "load": "Up to 6x4 raised",
+   "amount": 155.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A raised load up to 6x4 of domestic waste costs $155.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 6x4 raised $44.50 $59.00 $155.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "domestic waste",
+   "customer": "household",
+   "load": "Up to 6x4 caged",
+   "amount": 201.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A caged load up to 6x4 of domestic waste costs $201.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 6x4 caged $67.00 $90.50 $201.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "domestic waste",
+   "customer": "household",
+   "load": "Up to 8x5 flat",
+   "amount": 162.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 8x5 of domestic waste costs $162.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 8x5 flat $44.50 $59.00 $162.50 $120.00 $370.00 $190.00 $424.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "domestic waste",
+   "customer": "household",
+   "load": "Up to 8x5 caged",
+   "amount": 333.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A caged load up to 8x5 of domestic waste costs $333.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 8x5 caged $108.50 $145.50 $333.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Car Boot Load",
+   "amount": 14,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A car boot load of green waste costs $14.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Car Boot Load $14.00 $19.20 $42.00 $16.50 - $32.00 $110.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Up to 6x4 flat",
+   "amount": 29,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 6x4 of green waste costs $29.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 6x4 flat $29.00 $37.80 $105.50 $50.50 $225.00 $66.00 $270.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Up to 6x4 caged",
+   "amount": 67,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A caged load up to 6x4 of green waste costs $67.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 6x4 caged $67.00 $90.50 $201.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Up to 8x5 flat",
+   "amount": 44.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 8x5 of green waste costs $44.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 8x5 flat $44.50 $59.00 $162.50 $120.00 $370.00 $190.00 $424.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": 38.5,
+   "unit": "each",
+   "feeYear": "1 July 2026",
+   "text": "A mattress costs $38.50 at Heathfield (non commercial loads).",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Mattresses (non commercial loads) $38.50 ea.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 17,
+   "unit": "each",
+   "feeYear": "1 July 2026",
+   "text": "A car tyre costs $17.00 at Heathfield, or $30.00 on a rim or contaminated.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Car Tyre $17.00 ea. On Rim/Contaminated: $30.00 ea.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or light truck tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 32,
+   "unit": "each",
+   "feeYear": "1 July 2026",
+   "text": "A 4WD or light truck tyre costs $32.00 at Heathfield, or $61.50 on a rim or contaminated.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "4WD / Light Truck Tyre $32.00 ea. On Rim/Contaminated: $61.50 ea.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 73.5,
+   "unit": "each",
+   "feeYear": "1 July 2026",
+   "text": "A truck tyre costs $73.50 at Heathfield, or $146.00 on a rim or contaminated.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Truck Tyre $73.50 ea. On Rim/Contaminated: $146.00 ea.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorbike tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 11.8,
+   "unit": "each",
+   "feeYear": "1 July 2026",
+   "text": "A motorbike tyre costs $11.80 at Heathfield, or $22.50 on a rim or contaminated.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Motorbike Tyre $11.80 ea. On Rim/Contaminated: $22.50 ea.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "sofa chair",
+   "customer": "household",
+   "load": "",
+   "amount": 20.2,
+   "unit": "per seat",
+   "feeYear": "1 July 2026",
+   "text": "A sofa chair costs $20.20 per seat at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Sofa Chair $20.20 per seat",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "each",
+   "item": "small waste item",
+   "customer": "household",
+   "load": "",
+   "amount": 14,
+   "unit": "each",
+   "feeYear": "1 July 2026",
+   "text": "A small waste item costs $14.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Small Waste Items $14.00 ea.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "each",
+   "item": "small asbestos item",
+   "customer": "household",
+   "load": "",
+   "amount": 51,
+   "unit": "each",
+   "feeYear": "1 July 2026",
+   "text": "A small asbestos item costs $51.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Small Asbestos Item $51.00 ea.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "car",
+   "item": "asbestos",
+   "customer": "household",
+   "load": "Car Boot Load",
+   "amount": 110.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A car boot load of asbestos costs $110.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Car Boot Load $14.00 $19.20 $42.00 $16.50 - $32.00 $110.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "trailer",
+   "item": "asbestos",
+   "customer": "household",
+   "load": "Up to 6x4 flat",
+   "amount": 270,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 6x4 of asbestos costs $270.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 6x4 flat $29.00 $37.80 $105.50 $50.50 $225.00 $66.00 $270.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "accepted",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "Asbestos at Heathfield must be wrapped in 200 micron plastic, and commercial loads are not taken.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "To be wrapped in 200 micron plastic. No commercial loads.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "accepted",
+   "facilityIds": [
+    "heathfield",
+    "brinkley-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "non-friable asbestos",
+   "customer": "everyone",
+   "load": "Maximum size allowed are 20kg bundles",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Non-friable asbestos can go to Heathfield or Brinkley in wrapped bundles of up to 20kg that you can manage yourself.",
+   "sourceUrl": "https://www.ahrwma.com/hazardous_waste",
+   "quote": "Maximum size allowed are 20kg bundles wrapped and manageable by yourself.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "clean concrete",
+   "customer": "household",
+   "load": "Car Boot Load",
+   "amount": 32,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A car boot load of clean concrete costs $32.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Car Boot Load $14.00 $19.20 $42.00 $16.50 - $32.00 $110.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "clean concrete",
+   "customer": "household",
+   "load": "Up to 6x4 flat",
+   "amount": 66,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 6x4 of clean concrete costs $66.00 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 6x4 flat $29.00 $37.80 $105.50 $50.50 $225.00 $66.00 $270.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "car",
+   "item": "clean soil",
+   "customer": "household",
+   "load": "Car Boot Load",
+   "amount": 16.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A car boot load of clean soil costs $16.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Car Boot Load $14.00 $19.20 $42.00 $16.50 - $32.00 $110.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean soil",
+   "customer": "household",
+   "load": "Up to 6x4 flat",
+   "amount": 50.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 6x4 of clean soil costs $50.50 at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 6x4 flat $29.00 $37.80 $105.50 $50.50 $225.00 $66.00 $270.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "other",
+   "loadKey": "trailer",
+   "item": "heavy mixed or builders waste",
+   "customer": "household",
+   "load": "Up to 6x4 flat",
+   "amount": 225,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 6x4 of heavy mixed waste costs $225.00 at Heathfield, and builders waste is charged at this rate.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Up to 6x4 flat $29.00 $37.80 $105.50 $50.50 $225.00 $66.00 $270.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "notice",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "All Heathfield charges are assessed at the operator's discretion and include GST.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "All charges are assessed at the operator’s discretion ALL PRICES INCLUDE GST",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h8",
+   "kind": "free-item",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "13 Items max",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "Heathfield takes TVs, computers, printers and mobile phones free, up to 13 items, at the operator's discretion.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "E-Waste: TVs, Computers, Printers, Mobile Phones etc. (Please Note: 13 Items max)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h9",
+   "kind": "free-item",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "steel, cardboard and sorted recyclables",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "Heathfield takes steel, copper, newspaper, cardboard, bottles, cans, X-rays, polystyrene and printer cartridges free, at the operator's discretion.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Recycling Products: Steel, Copper, Newspaper, Cardboard, Bottles/Cans, X-Rays, drumMUSTER, Polystyrene, Printer cartridges",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h10",
+   "kind": "free-item",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and household chemicals",
+   "customer": "household",
+   "load": "100L max",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "Heathfield has a free community chemical and paint drop off, with liquid paint limited to 100L.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "COMMUNITY CHEMICAL & PAINT DROP OFF CENTRE (FREE)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h11",
+   "kind": "free-item",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "LPG gas bottle",
+   "customer": "household",
+   "load": "9kg max",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "LPG gas bottles up to 9kg are free to drop off at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "LPG Gas Bottles (9kg max)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h12",
+   "kind": "free-item",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "Motor oils and other oils are free to drop off at Heathfield.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "Motor Oils & Other Oils",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h13",
+   "kind": "free-item",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Automotive batteries are listed as a free service at Heathfield.",
+   "sourceUrl": "https://www.ahrwma.com/sites/heathfield_resource_recovery_centre",
+   "quote": "Automotive batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h14",
+   "kind": "refused",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "controlled, medical and liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Heathfield does not accept controlled waste (including medical waste), liquid waste, ammunition flares, EPIRBs or tyres over 1 metre in diameter.",
+   "sourceUrl": "https://www.ahrwma.com/sites/heathfield_resource_recovery_centre",
+   "quote": "Any tyres over 1 metre in diameter",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h15",
+   "kind": "refused",
+   "facilityIds": [
+    "heathfield"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "explosives and pharmaceuticals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "Heathfield does not accept ammunition, explosives or pharmaceuticals.",
+   "sourceUrl": "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+   "quote": "NOT accepted at this facility Ammunition, Explosives, Pharmaceuticals",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h16",
+   "kind": "accepted",
+   "facilityIds": [
+    "windmill-hill",
+    "heathfield",
+    "brinkley-rrc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The authority lists fridges, ovens and scrap steel among the metal items that can be taken to its member council facilities for recycling.",
+   "sourceUrl": "https://www.ahrwma.com/recycling_at_our_facilities",
+   "quote": "Items made of steel, aluminium, copper, etc (wire, fridges, ovens, steel cabinets, scrap steel, etc).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "heathfield",
+    "woodside-depot",
+    "gumeracha-depot"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "free green organics days",
+   "customer": "resident",
+   "load": "Loads are limited to a 8x5 trailer",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2027",
+   "text": "Adelaide Hills Council residents can drop off green organics free on 9, 10 and 30 January, 20 February and 10 April 2027; a March date is also listed but its year is printed as 2026.",
+   "sourceUrl": "https://ahrwma.com/storage/287/Free-Greens-Adelaide-Hills-Jan---May-2027.pdf?v=1794533775",
+   "quote": "Saturday 9 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "heathfield",
+    "woodside-depot",
+    "gumeracha-depot"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "free green organics days",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2027",
+   "text": "Bring proof that you live in the Adelaide Hills Council area to use the free green drop off days.",
+   "sourceUrl": "https://ahrwma.com/storage/287/Free-Greens-Adelaide-Hills-Jan---May-2027.pdf?v=1794533775",
+   "quote": "Proof of residency in the Adelaide Hills Council",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "accepted",
+   "facilityIds": [
+    "heathfield",
+    "woodside-depot",
+    "gumeracha-depot"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "free green organics days",
+   "customer": "resident",
+   "load": "8x5 trailer",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2027",
+   "text": "The free green days take prunings, leaves and small branches up to 100mm in diameter, with loads limited to an 8x5 trailer.",
+   "sourceUrl": "https://ahrwma.com/storage/287/Free-Greens-Adelaide-Hills-Jan---May-2027.pdf?v=1794533775",
+   "quote": "Loads are limited to a 8x5 trailer",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "hours",
+   "facilityIds": [
+    "heathfield",
+    "woodside-depot",
+    "gumeracha-depot"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "free green organics days",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free green drop off days run from 9am to 4pm and are cancelled on catastrophic fire danger days.",
+   "sourceUrl": "https://www.eastwaste.com.au/your-council/adelaide-hills-council/",
+   "quote": "Organic material for free on the following dates from 9am to 4pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "accepted",
+   "facilityIds": [
+    "heathfield",
+    "woodside-depot",
+    "gumeracha-depot"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "free green organics days",
+   "customer": "resident",
+   "load": "6×4 trailer",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "East Waste says loads on the free green days are limited to a 6x4 trailer.",
+   "sourceUrl": "https://www.eastwaste.com.au/your-council/adelaide-hills-council/",
+   "quote": "Load size is limited to a 6×4 trailer.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "hard waste collection",
+   "customer": "resident",
+   "load": "up to two cubic metres",
+   "amount": 57,
+   "unit": "per collection",
+   "feeYear": "unknown",
+   "text": "Adelaide Hills Council households can book one hard waste collection each financial year, up to two cubic metres, for a $57 contribution.",
+   "sourceUrl": "https://www.eastwaste.com.au/your-council/adelaide-hills-council/",
+   "quote": "A user contribution fee of $57 applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or ensemble base collection",
+   "customer": "resident",
+   "load": "",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Mattress and ensemble base collections in the Adelaide Hills Council area are booked separately and cost $30 per item.",
+   "sourceUrl": "https://www.eastwaste.com.au/mattress-collection-booking-form-ahc/",
+   "quote": "Mattress and ensemble base collections are $30 per item.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste in the Adelaide Hills Council area must go out no earlier than 24 hours before the collection date and by 6am on the day.",
+   "sourceUrl": "https://www.eastwaste.com.au/our-services/hard-rubbish/hard-rubbish-adelaide-hills-council/",
+   "quote": "Placed on the verge no earlier than 24 hours before your collection date and no later than 6:00am on the collection day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items not collected",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Adelaide Hills hard waste collection does not take e-waste, tyres, building materials, concrete, gas bottles, glass, prunings or hazardous materials.",
+   "sourceUrl": "https://www.eastwaste.com.au/our-services/hard-rubbish/hard-rubbish-adelaide-hills-council/",
+   "quote": "Bricks, rocks, dirt, pavers, PVC pipe, concrete and building materials",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge or freezer",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges and freezers put out for the Adelaide Hills hard waste collection must be degassed and tagged by a licensed professional, with doors removed.",
+   "sourceUrl": "https://www.eastwaste.com.au/our-services/hard-rubbish/hard-rubbish-adelaide-hills-council/",
+   "quote": "they must be degassed and tagged by a licensed professional for safety, with doors removed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b1",
+   "kind": "hours",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Brinkley Waste & Recycling Facility opens Monday to Friday 8am to 4pm and Saturday 10am to 3pm.",
+   "sourceUrl": "https://www.ahrwma.com/sites/brinkley_waste_and_recycling_facility",
+   "quote": "Monday to Friday – 8am to 4pm Saturday – 10am to 3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Brinkley Waste & Recycling Facility is closed on public holidays and Sundays.",
+   "sourceUrl": "https://www.ahrwma.com/sites/brinkley_waste_and_recycling_facility",
+   "quote": "Closed - Public Holidays & Sundays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b3",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Car Boot",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A car boot of general waste costs $30.00 at Brinkley.",
+   "sourceUrl": "https://ahrwma.com/storage/282/AHRWMA-Brinkley-RRC-Fee-Schedule-2026-20260625-(1).pdf?v=1790645359",
+   "quote": "Car Boot $8.80 $12.40 $30.00 $10.40 $12.40",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b4",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Up to 6x4 flat",
+   "amount": 66.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 6x4 of general waste costs $66.50 at Brinkley.",
+   "sourceUrl": "https://ahrwma.com/storage/282/AHRWMA-Brinkley-RRC-Fee-Schedule-2026-20260625-(1).pdf?v=1790645359",
+   "quote": "Up to 6x4 flat $15.00 $22.30 $66.50 $20.80 $33.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b5",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Up to 6x4 caged",
+   "amount": 125.5,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A caged load up to 6x4 of general waste costs $125.50 at Brinkley.",
+   "sourceUrl": "https://ahrwma.com/storage/282/AHRWMA-Brinkley-RRC-Fee-Schedule-2026-20260625-(1).pdf?v=1790645359",
+   "quote": "Up to 6x4 caged $37.20 $57.50 $125.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b6",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "clean greens",
+   "customer": "household",
+   "load": "Up to 6x4 flat",
+   "amount": 15,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "A flat load up to 6x4 of clean greens costs $15.00 at Brinkley.",
+   "sourceUrl": "https://ahrwma.com/storage/282/AHRWMA-Brinkley-RRC-Fee-Schedule-2026-20260625-(1).pdf?v=1790645359",
+   "quote": "Up to 6x4 flat $15.00 $22.30 $66.50 $20.80 $33.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b7",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": 38.5,
+   "unit": "each",
+   "feeYear": "1 July 2026",
+   "text": "A mattress costs $38.50 at Brinkley (non commercial loads).",
+   "sourceUrl": "https://ahrwma.com/storage/282/AHRWMA-Brinkley-RRC-Fee-Schedule-2026-20260625-(1).pdf?v=1790645359",
+   "quote": "Mattresses (non commercial loads) $38.50 ea.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b8",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 16.5,
+   "unit": "each",
+   "feeYear": "1 July 2026",
+   "text": "A car tyre costs $16.50 at Brinkley, or $29.00 on a rim or contaminated.",
+   "sourceUrl": "https://ahrwma.com/storage/282/AHRWMA-Brinkley-RRC-Fee-Schedule-2026-20260625-(1).pdf?v=1790645359",
+   "quote": "Car Tyre $16.50 ea. On Rim/Contaminated: $29.00 ea.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b9",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "household",
+   "load": "Per kilogram",
+   "amount": 1.65,
+   "unit": "per kg",
+   "feeYear": "1 July 2026",
+   "text": "Asbestos costs $1.65 per kilogram at Brinkley. The schedule gives the minimum charge as both $26.50 and $27.50.",
+   "sourceUrl": "https://ahrwma.com/storage/282/AHRWMA-Brinkley-RRC-Fee-Schedule-2026-20260625-(1).pdf?v=1790645359",
+   "quote": "Per kilogram $1.65",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b10",
+   "kind": "refused",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Brinkley does not accept household or commercial chemicals, which can be dropped off free at Heathfield.",
+   "sourceUrl": "https://www.ahrwma.com/sites/brinkley_waste_and_recycling_facility",
+   "quote": "Household or commercial chemicals - Free drop at Heathfield Resource Recovery Centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b11",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "brinkley-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "The Brinkley Reuse Centre opens Tuesday to Friday 10am to 4pm and Saturday 10am to 3pm.",
+   "sourceUrl": "https://ahrwma.com/storage/282/AHRWMA-Brinkley-RRC-Fee-Schedule-2026-20260625-(1).pdf?v=1790645359",
+   "quote": "Open: Tuesday to Friday 10am-4pm Saturday 10am-3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l1",
+   "kind": "hours",
+   "facilityIds": [
+    "brinkley-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Brinkley Landfill opens Monday to Friday 7am to 4pm for commercial customers and is closed weekends, Christmas Day, Boxing Day and Good Friday.",
+   "sourceUrl": "https://www.ahrwma.com/sites/brinkley_landfill",
+   "quote": "Closed - Weekends, Christmas Day, Boxing Day and Good Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l2",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "domestic or industrial waste (rural)",
+   "customer": "commercial",
+   "load": "",
+   "amount": 222.84,
+   "unit": "per tonne",
+   "feeYear": "FY27, from 1 July 2026",
+   "text": "Brinkley Landfill charges $222.84 per tonne for rural domestic or industrial waste.",
+   "sourceUrl": "https://ahrwma.com/storage/267/AHRWMA-Brinkley-Landfill-Fee-Schedule-FY27-20260604.pdf?v=1782863703",
+   "quote": "Domestic Waste - (B) $222.84 (Rural)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l3",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "domestic or industrial waste (metro)",
+   "customer": "commercial",
+   "load": "",
+   "amount": 316.89,
+   "unit": "per tonne",
+   "feeYear": "FY27, from 1 July 2026",
+   "text": "Brinkley Landfill charges $316.89 per tonne for metro domestic or industrial waste.",
+   "sourceUrl": "https://ahrwma.com/storage/267/AHRWMA-Brinkley-Landfill-Fee-Schedule-FY27-20260604.pdf?v=1782863703",
+   "quote": "$316.89 (Metro)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l4",
+   "kind": "price",
+   "facilityIds": [
+    "brinkley-landfill"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete, small",
+   "customer": "commercial",
+   "load": "",
+   "amount": 42.9,
+   "unit": "per tonne",
+   "feeYear": "FY27, from 1 July 2026",
+   "text": "Brinkley Landfill charges $42.90 per tonne for small clean concrete or bricks without steel.",
+   "sourceUrl": "https://ahrwma.com/storage/267/AHRWMA-Brinkley-Landfill-Fee-Schedule-FY27-20260604.pdf?v=1782863703",
+   "quote": "Clean Concrete Small - (CCS) $42.90",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Heathfield fee schedule date",
+   "details": "The current PDF cover says fees from 1 July 2026, but the heading over its price table says JULY 2025. The separate July 2025 PDF has lower prices (for example a car boot of domestic waste at $40.50 against $42.00), so the table heading looks like a leftover and the prices recorded are from the 2026 file.",
+   "urls": [
+    "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+    "https://ahrwma.com/storage/216/AHRWMA-Heathfield-RRC-Fee-Schedule-2025.pdf?v=1751236005"
+   ]
+  },
+  {
+   "what": "Heathfield e-waste item limit",
+   "details": "The 2026 fee schedule says 13 items maximum. The authority's recycling page says a maximum of 15 items.",
+   "urls": [
+    "https://ahrwma.com/storage/283/AHRWMA-Heathfield-RRC-Fee-Schedule-2026-20260625.pdf?v=1790645526",
+    "https://www.ahrwma.com/recycling_at_our_facilities"
+   ]
+  },
+  {
+   "what": "Free green day load limit",
+   "details": "The authority's 2027 flyer limits loads to an 8x5 trailer. The East Waste page says a 6x4 trailer.",
+   "urls": [
+    "https://ahrwma.com/storage/287/Free-Greens-Adelaide-Hills-Jan---May-2027.pdf?v=1794533775",
+    "https://www.eastwaste.com.au/your-council/adelaide-hills-council/"
+   ]
+  },
+  {
+   "what": "Free green day date in March",
+   "details": "The flyer covering January to May 2027 lists Sunday 14 March 2026 between dates in 2027. The year is probably a misprint for 2027, but this is not confirmed.",
+   "urls": [
+    "https://ahrwma.com/storage/287/Free-Greens-Adelaide-Hills-Jan---May-2027.pdf?v=1794533775"
+   ]
+  },
+  {
+   "what": "Brinkley asbestos minimum charge",
+   "details": "The same schedule gives $27.50 minimum for a small asbestos item under 20kg and a footnote minimum charge of $26.50.",
+   "urls": [
+    "https://ahrwma.com/storage/282/AHRWMA-Brinkley-RRC-Fee-Schedule-2026-20260625-(1).pdf?v=1790645359"
+   ]
+  },
+  {
+   "what": "Brinkley Landfill public holidays",
+   "details": "The web page says closed Christmas Day, Boxing Day and Good Friday. The FY27 fee schedule says public holidays excluding Christmas and Good Friday are 8am to 4pm, and does not mention Boxing Day.",
+   "urls": [
+    "https://www.ahrwma.com/sites/brinkley_landfill",
+    "https://ahrwma.com/storage/267/AHRWMA-Brinkley-Landfill-Fee-Schedule-FY27-20260604.pdf?v=1782863703"
+   ]
+  }
+ ],
+ "gaps": [
+  "Windmill Hill 2026-27 gate prices were not found. The only prices recorded are 2025 figures quoted by East Waste, which links to the council's 2025-26 register. They should be shown as last year's fees or left off.",
+  "Windmill Hill prices for car, ute, green waste, tyres, fridge, asbestos, concrete, soil and minimum charge were not found.",
+  "Windmill Hill accepted and refused items, payment methods and any resident or non-resident pricing were not confirmed, because the council page could not be opened.",
+  "Unverified lead only: a search summary of the Mount Barker council transfer stations page says Windmill Hill closes from 12:30pm on 24 December 2026, is closed 25 to 28 December 2026 and 1 January 2027, and returns to normal hours on 2 January 2027. The page itself was not opened, so check it by hand before use.",
+  "Windmill Hill hours come from the regional authority's site, not the council's own page.",
+  "No Mount Barker District Council kerbside bulky collection rules, vouchers or free tip allowances were found.",
+  "The Adelaide Hills Council 2026-27 fees register was not opened, so the $57 hard waste fee and $30 mattress collection fee are from undated East Waste pages.",
+  "Payment methods were not stated for any site on the pages opened.",
+  "No separate non-resident gate prices were stated for Heathfield or Brinkley.",
+  "No fridge price or explicit statement that fridges are free was found. The authority only lists fridges among metal items accepted for recycling.",
+  "Anzac Day is not mentioned for Heathfield. Its listed closures are Christmas Day, Boxing Day, New Year's Day and Good Friday only.",
+  "Brinkley is in the Rural City of Murray Bridge, a neighbouring council area. It is included because it is run by the same authority, and only its main prices were recorded.",
+  "The authority also lists Goolwa and Strathalbyn depots, which are in the Alexandrina Council area and were not researched here.",
+  "Woodside and Gumeracha depots were only found as sites for the free green organics days. No regular public opening was found.",
+  "Heathfield's suburb is given as Scott Creek by the operator and as Heathfield by Green Industries SA and East Waste, for the same street address."
+ ]
+}

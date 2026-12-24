@@ -1,0 +1,1809 @@
+{
+ "key": "vic-moonee-valley",
+ "name": "Moonee Valley City Council",
+ "state": "vic",
+ "slug": "moonee-valley",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "moonee-valley-transfer-station",
+   "existingSlug": "moonee-valley-transfer-station-aberfieldia",
+   "name": "Moonee Valley Transfer Station",
+   "address": "188 Holmes Road, Aberfeldie VIC 3040",
+   "operator": "Moonee Valley City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "The Transfer Station is open to all residents and trade customers.",
+   "checked": "2026-12-24",
+   "path": "/melbourne/moonee-valley-transfer-station-aberfieldia/",
+   "lat": -37.764235,
+   "lng": 144.902136
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Car boot load (sedan)",
+   "amount": 31.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $31.50 for a car boot load of hard or general waste, up to 0.25 cubic metres. The pension rate is $22.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car boot load (sedan) $31.50 $22.00 $87.00 $84.00 0.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Car boot load (sedan)",
+   "amount": 87,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $87.00 for a car boot load of hard or general waste, up to 0.25 cubic metres. The pension rate is $84.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car boot load (sedan) $31.50 $22.00 $87.00 $84.00 0.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Station wagon",
+   "amount": 61.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $61.50 for a station wagon load of hard or general waste, up to 0.5 cubic metres. The pension rate is $49.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Station wagon $61.50 $49.00 $115.00 $115.00 0.5 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Station wagon",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $115.00 for a station wagon load of hard or general waste, up to 0.5 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Station wagon $61.50 $49.00 $115.00 $115.00 0.5 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Single trailer / single & dual cab ute",
+   "amount": 123,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $123.00 for a single trailer or ute load of hard or general waste, up to 0.7 cubic metres. The pension rate is $103.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer / single & dual cab ute $123.00 $103.00 $192.00 $192.00 0.7 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Single trailer / single & dual cab ute",
+   "amount": 192,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $192.00 for a single trailer or ute load of hard or general waste, up to 0.7 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer / single & dual cab ute $123.00 $103.00 $192.00 $192.00 0.7 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Single trailer heaped / ute heaped",
+   "amount": 190,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $190.00 for a heaped single trailer or heaped ute of hard or general waste, up to 1.1 cubic metres. The pension rate is $150.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer heaped / ute heaped $190.00 $150.00 $255.00 $255.00 1.1 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Single trailer heaped / ute heaped",
+   "amount": 255,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $255.00 for a heaped single trailer or heaped ute of hard or general waste, up to 1.1 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer heaped / ute heaped $190.00 $150.00 $255.00 $255.00 1.1 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Single trailer high sides / small van / ute with canopy",
+   "amount": 254,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $254.00 for a high sided single trailer, small van or ute with canopy of hard or general waste, up to 2 cubic metres. The pension rate is $165.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "$254.00 $165.00 $287.00 $287.00 2.00 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Single trailer high sides / small van / ute with canopy",
+   "amount": 287,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $287.00 for a high sided single trailer, small van or ute with canopy of hard or general waste, up to 2 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "$254.00 $165.00 $287.00 $287.00 2.00 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Tandem trailer",
+   "amount": 184,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $184.00 for a tandem trailer of hard or general waste, up to 1.25 cubic metres. The pension rate is $135.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer $184.00 $135.00 $221.00 $221.00 1.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Tandem trailer",
+   "amount": 221,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $221.00 for a tandem trailer of hard or general waste, up to 1.25 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer $184.00 $135.00 $221.00 $221.00 1.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Tandem trailer heaped",
+   "amount": 250,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $250.00 for a heaped tandem trailer of hard or general waste, up to 2 cubic metres. The pension rate is $220.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer heaped $250.00 $220.00 $380.00 $380.00 2.00 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Tandem trailer heaped",
+   "amount": 380,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $380.00 for a heaped tandem trailer of hard or general waste, up to 2 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer heaped $250.00 $220.00 $380.00 $380.00 2.00 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Tandem trailer high sides / large van",
+   "amount": 400,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $400.00 for a high sided tandem trailer or large van of hard or general waste, up to 3.65 cubic metres. The pension rate is $385.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer high sides / large van $400.00 $385.00 $450.00 $450.00 3.65 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Tandem trailer high sides / large van",
+   "amount": 450,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $450.00 for a high sided tandem trailer or large van of hard or general waste, up to 3.65 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer high sides / large van $400.00 $385.00 $450.00 $450.00 3.65 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g1",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Car boot load (sedan)",
+   "amount": 0,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste is free for residents in a car boot load up to 0.25 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car boot load (sedan) FREE FREE $28.00 $28.00 0.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g2",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Station wagon",
+   "amount": 0,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste is free for residents in a station wagon load up to 0.5 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Station wagon FREE FREE $42.00 $42.00 0.5 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g3",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Car boot load (sedan)",
+   "amount": 28,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $28.00 for a car boot load of green waste.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car boot load (sedan) FREE FREE $28.00 $28.00 0.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g4",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Station wagon",
+   "amount": 42,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $42.00 for a station wagon load of green waste.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Station wagon FREE FREE $42.00 $42.00 0.5 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g5",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Single trailer / single & dual cab ute",
+   "amount": 60,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $60.00 for a single trailer or ute load of green waste, up to 0.7 cubic metres. The pension rate is $47.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer / single & dual cab ute $60.00 $47.00 $115.00 $115.00 0.7 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g6",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Single trailer / single & dual cab ute",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $115.00 for a single trailer or ute load of green waste, up to 0.7 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer / single & dual cab ute $60.00 $47.00 $115.00 $115.00 0.7 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g7",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Single trailer heaped / ute heaped",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $90.00 for a heaped single trailer or heaped ute of green waste, up to 1.1 cubic metres. The pension rate is $76.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer heaped / ute heaped $90.00 $76.00 $145.00 $145.00 1.1 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g8",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Single trailer heaped / ute heaped",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $145.00 for a heaped single trailer or heaped ute of green waste, up to 1.1 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer heaped / ute heaped $90.00 $76.00 $145.00 $145.00 1.1 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g9",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Single trailer high sides / small van / ute with canopy",
+   "amount": 149,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $149.00 for a high sided single trailer, small van or ute with canopy of green waste, up to 2 cubic metres. The pension rate is $137.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "$149.00 $137.00 $205.00 $205.00 2.00 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g10",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Single trailer high sides / small van / ute with canopy",
+   "amount": 205,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $205.00 for a high sided single trailer, small van or ute with canopy of green waste, up to 2 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "$149.00 $137.00 $205.00 $205.00 2.00 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g11",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Tandem trailer",
+   "amount": 140,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $140.00 for a tandem trailer of green waste, up to 1.25 cubic metres. The pension rate is $130.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer $140.00 $130.00 $215.00 $215.00 1.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g12",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Tandem trailer",
+   "amount": 215,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $215.00 for a tandem trailer of green waste, up to 1.25 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer $140.00 $130.00 $215.00 $215.00 1.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g13",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Tandem trailer heaped",
+   "amount": 168,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $168.00 for a heaped tandem trailer of green waste, up to 2 cubic metres. The pension rate is $150.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer heaped $168.00 $150.00 $245.00 $245.00 2.00 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g14",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Tandem trailer heaped",
+   "amount": 245,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $245.00 for a heaped tandem trailer of green waste, up to 2 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer heaped $168.00 $150.00 $245.00 $245.00 2.00 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g15",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Tandem trailer high sides / large van",
+   "amount": 205,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $205.00 for a high sided tandem trailer or large van of green waste, up to 3.65 cubic metres. The pension rate is $185.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer high sides / large van $205.00 $185.00 $320.00 $320.00 3.65 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g16",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Tandem trailer high sides / large van",
+   "amount": 320,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $320.00 for a high sided tandem trailer or large van of green waste, up to 3.65 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer high sides / large van $205.00 $185.00 $320.00 $320.00 3.65 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i1",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "any size",
+   "amount": 47,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Residents pay $47.00 for a mattress of any size.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Mattresses (any size) $47.00 $63.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i2",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "non-resident",
+   "load": "any size",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $63.00 for a mattress of any size.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Mattresses (any size) $47.00 $63.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i3",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer (de-gas fee)",
+   "customer": "everyone",
+   "load": "",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The de-gas fee for a domestic fridge or freezer is $25.00 for residents and non-residents.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Domestic fridges and freezers (de-gas fee) $25.00 $25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i4",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "Car",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre costs $20.00, the same for residents and non-residents.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i5",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "everyone",
+   "load": "Car — tyre on rim",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre on a rim costs $25.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car — tyre on rim $25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i6",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle tyre",
+   "customer": "everyone",
+   "load": "Motorcycle",
+   "amount": 13,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A motorcycle tyre costs $13.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Motorcycle $13.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i7",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "small truck, 4X4 or SUV tyre",
+   "customer": "everyone",
+   "load": "Small truck / 4X4 / SUV",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small truck, 4X4 or SUV tyre costs $40.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Small truck / 4X4 / SUV $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i8",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "small truck, 4X4 or SUV tyre on rim",
+   "customer": "everyone",
+   "load": "Small truck / 4X4 / SUV — tyre on rim",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small truck, 4X4 or SUV tyre on a rim costs $50.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Small truck / 4X4 / SUV — tyre on rim $50.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i9",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "large truck or tractor tyre",
+   "customer": "everyone",
+   "load": "Large truck / tractor",
+   "amount": 84,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A large truck or tractor tyre costs $84.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Large truck / tractor $84.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i10",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "LPG gas bottle or fire extinguisher",
+   "customer": "resident",
+   "load": "0.5kg to 9kg max",
+   "amount": 47,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Residents pay $47.00 for an LPG gas bottle of 0.5kg to 9kg, or a fire extinguisher.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "LPG gas bottles (0.5kg to 9kg max) and fire extinguishers $47.00 $63.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i11",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "LPG gas bottle or fire extinguisher",
+   "customer": "non-resident",
+   "load": "0.5kg to 9kg max",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $63.00 for an LPG gas bottle of 0.5kg to 9kg, or a fire extinguisher.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "LPG gas bottles (0.5kg to 9kg max) and fire extinguishers $47.00 $63.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i12",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "small butane gas canister",
+   "customer": "resident",
+   "load": "small",
+   "amount": 3,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Residents pay $3.00 for a small butane gas canister. Non-residents pay $5.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Butane gas canisters (small) $3.00 $5.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i13",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "resident",
+   "load": "1 to 10 litres",
+   "amount": 0,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off 1 to 10 litres of motor oil free. Non-residents pay $1.20 per litre.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Motor oil (per litre) — 1 to 10 litres FREE $1.20",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i14",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "resident",
+   "load": "10 to 20 litres max",
+   "amount": 1.2,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Residents pay $1.20 per litre for 10 to 20 litres of motor oil. The list shows $1.15 per litre for non-residents.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Motor oil (per litre) — 10 to 20 litres max $1.20 $1.15",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i15",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cooking oil",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Cooking oil is free for residents. Non-residents pay $1.20 per litre.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Cooking oil (per litre) FREE $1.20",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i16",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "unseparated waste surcharge",
+   "customer": "resident",
+   "load": "",
+   "amount": 62,
+   "unit": "surcharge on top of load fee",
+   "feeYear": "2026-27",
+   "text": "Residents pay a $62.00 surcharge on top of the load fee when recyclables, green waste and general waste are mixed in one load.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Unseparated waste surcharge $62.00 $95.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i17",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "unseparated waste surcharge",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 95,
+   "unit": "surcharge on top of load fee",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay a $95.00 surcharge on top of the load fee for an unseparated load.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Unseparated waste surcharge $62.00 $95.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i18",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "pallet",
+   "customer": "resident",
+   "load": "any size, small surcharge",
+   "amount": 13.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Residents pay $13.50 for a pallet of any size. Non-residents pay $18.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Pallet (any size, small surcharge) $13.50 $18.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i19",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "car",
+   "item": "polystyrene, clean white only",
+   "customer": "resident",
+   "load": "Car boot load (sedan)",
+   "amount": 12,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Residents pay $12.00 for a car boot load of clean white polystyrene. Non-residents pay $52.00.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car boot load (sedan) $12.00 $52.00 0.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i20",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "car",
+   "item": "cardboard and paper",
+   "customer": "non-resident",
+   "load": "Car boot load (sedan)",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $20.00 for a car boot load of cardboard and paper.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car boot load (sedan) FREE $20.00 0.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i21",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "other",
+   "item": "cardboard and paper",
+   "customer": "non-resident",
+   "load": "Single trailer / ute / other van",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $50.00 for a single trailer, ute or other van load of cardboard and paper, up to 0.7 cubic metres.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "FREE $50.00 0.7 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and paper",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Cardboard and paper are free for residents only.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Cardboard and paper (residents only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "metals and aluminium cans",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "All metals and aluminium cans are free to drop off.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "All metals and aluminium cans",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods except fridges and freezers",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "White goods are free to drop off, except fridges and freezers.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "White goods (except fridges and freezers)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "computers, electrical items and TVs",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Computers, electrical items and TVs are free to drop off.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Computers, electrical items and TVs",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "E-waste is free to drop off.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "E-waste, household batteries and car batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and car batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household batteries and car batteries are free to drop off.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "E-waste, household batteries and car batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint tins and tubes",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tins and tubes of paint are free to drop off. Spray paints are not accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tins and tubes of paint",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "soft plastics",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Clean soft plastics are free to drop off, with no tape or paper labels.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Clean soft plastics, resin codes 1, 2, 4 and 5 — no tape or paper labels",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "free mulch",
+   "customer": "resident",
+   "load": "boot/ute load",
+   "amount": 0,
+   "unit": "per person",
+   "feeYear": "unknown",
+   "text": "Residents can collect a boot or ute load of free mulch per person, subject to availability. Show ID or a rates notice and load it yourself.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "If you are a resident of Moonee Valley, you can collect a boot/ute load of mulch per person, subject to availability.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "To get resident rates you must be present with photo ID showing a Moonee Valley address, or a current rates notice.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "You must be present with photo ID showing a Moonee Valley address, or a current rates notice.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site is open to all residents and trade customers.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "The Transfer Station is open to all residents and trade customers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open Monday to Saturday 8am to 4pm and Sunday 8am to 1pm.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Monday to Saturday: 8am–4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on all public holidays.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Closed on all public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "On Thursday 24 December the site is open 8am to 12pm.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Thursday, 24 December 8am – 12pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed from Friday 25 December (Christmas Day) to Monday 28 December, including Saturday 26 and Sunday 27 December.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Friday, 25 December (Christmas Day) Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 8am to 4pm on 29, 30 and 31 December.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Tuesday, 29 December 8am – 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Friday 1 January (New Year's Day). Open again Saturday 2 January, 8am to 4pm.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Friday, 1 January (New Years Day) Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "mulch collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mulch can be collected Monday to Saturday 8am to 3.30pm and Sunday 8am to 12.30pm.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "You can collect mulch from the Transfer Station Monday-Saturday, 8am-3.30pm and Sundays 8am-12.30pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site closes to the public when the temperature goes above 36°C.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "The Transfer Station will close to the public when temperatures reach above 36°C",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "vehicle limit",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "No vehicles over 2.5 tonne GVM. Loads are charged by vehicle type and volume.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "No vehicles over 2.5 tonne GVM. Loads are charged by vehicle type and volume.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "vehicle limit",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council web page says the site only accepts vehicles up to 3.5 tonnes.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "only accepting vehicles up to 3.5 tonnes (dual cab utility or some light trucks)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "walk-up drop off",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "People can walk, wheel or cycle in to drop off recyclable items without a vehicle, during the same opening times.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "The walk up is only for recyclable items.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n5",
+   "kind": "notice",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "mixed loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Keep green waste separate. Mixed loads are charged at the hard waste rate and may attract an unseparated waste surcharge.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Mixed loads are charged at the hard waste rate and may attract an unseparated waste surcharge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Asbestos and suspected asbestos-containing materials are not accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Asbestos or suspected asbestos-containing materials",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "concrete, bricks, tiles and rubble",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Concrete, bricks, rocks, tiles and rubble are not accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Soil, rubble, concrete, bricks, tiles and sand",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil and sand",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Soil and sand are not accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Soil, rubble, concrete, bricks, tiles and sand",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals, spray paint and aerosols",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Chemicals, spray paints and aerosol cans are not accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Chemicals, spray paints and aerosol cans",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food, putrescible and hazardous waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Food waste, putrescible waste and hazardous materials are not accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Putrescible waste and hazardous materials",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x6",
+   "kind": "refused",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Liquid waste is not accepted, except motor oil, paint and cooking oil.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Any liquid waste — except motor oil, tins and tubs of paint, and cooking oil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "timber and fencing",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Timber and fencing are accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Timber and fencing",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "furniture",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Furniture items are accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Furniture items (including fridge and freezer)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site is cashless. Pay by eftpos.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "We are a cashless facility, please ensure you are able to pay by eftpos.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Properties that pay the annual Waste Service charge get 2 free booked hard waste collections per year, from 1 July to 30 June.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/hard-waste-2/",
+   "quote": "Properties that pay the annual Waste Service charge are eligible for 2 free collections per year that run from 1 July to 30 June.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste size limit",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each hard waste collection is limited to 2 cubic metres, a pile no bigger than 2m long, 1m high and 1m wide.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/hard-waste-2/",
+   "quote": "The maximum amount of hard waste to be collected is 2 cubic metres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 2 spring mattresses per property can go out for collection, in a separate pile.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/hard-waste-2/",
+   "quote": "Maximum of 2 spring mattresses per property",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste placement",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Place hard waste inside your property, no more than 5m back from the front boundary, and not on the nature strip.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/hard-waste-2/",
+   "quote": "must be placed no more than 5m back from the front of your property boundary (not on the nature strip)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste cancellation",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "To cancel, contact Council before 5pm on the Thursday before the booked week, or you lose that collection.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/hard-waste-2/",
+   "quote": "You need to contact Council before 5pm on the Thursday before the week of the booked collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "private bin properties",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Properties with a private bin collection do not get the free service but can buy an at-call collection.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/hard-waste-2/",
+   "quote": "Properties with a private bin collection are not eligible for the free service but can purchase an at-call collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items not collected",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste collections do not take building materials, soil, liquids, chemicals, asbestos, tyres, car batteries, gas bottles or wooden pallets.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/hard-waste-2/",
+   "quote": "Car bodies (either whole or dismantled), car batteries, engine blocks, tyres or tyres on rims.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "bundled green waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Large prunings can be booked as a bundled green waste collection, with a hard waste collection or on its own.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/hard-waste-2/",
+   "quote": "This can be ordered with a hard waste collection or on its own.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Vehicle weight limit",
+   "details": "The transfer station web page says vehicles up to 3.5 tonnes are accepted, but further down the same page says no trucks over 2.5 GVM. The 2026-27 price list says no vehicles over 2.5 tonne GVM.",
+   "urls": [
+    "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+    "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf"
+   ]
+  },
+  {
+   "what": "Free green waste allowance for residents",
+   "details": "The web page says a car boot load is free for residents. The 2026-27 price list shows both a car boot load (0.25 cubic metres) and a station wagon load (0.5 cubic metres) as free.",
+   "urls": [
+    "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+    "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "The existing page misspells the suburb: the official address is 188 Holmes Road, Aberfeldie 3040, not Aberfieldia or Melbourne.",
+  "The transfer station page and price list show no other tip run by the council. The web page also lists nearby sites run by others (Bolinda Road Campbellfield, Brimbank Keilor, Citywide Dynon Road, Cleanaway Brooklyn, Darebin Reservoir, East Brunswick, Sunbury, Wyndham Werribee). They are not recorded as facilities because the council runs its own site and their operators' pages were not verified in this session.",
+  "No tip shop is mentioned on the pages opened.",
+  "No tip vouchers are mentioned on the pages opened. The free resident items and green waste loads are the only allowances found.",
+  "No per-tonne, commercial or minimum charge is published in the price list. Loads are charged by vehicle type and volume.",
+  "Good Friday and Anzac Day are not named individually. The page only says closed on all public holidays.",
+  "The holiday hours table does not print a year. Its weekdays match December 2026 and January 2027.",
+  "Plasterboard is not mentioned on the transfer station page or price list.",
+  "The price list shows motor oil of 10 to 20 litres at $1.20 per litre for residents and $1.15 for non-residents. This looks odd but is recorded as printed.",
+  "The price list does not say whether the $25 fridge de-gas fee or the mattress fee is on top of a load fee.",
+  "The adopted Budget 2026/27 fees schedule could not be opened, so prices were not cross-checked against it."
+ ]
+}

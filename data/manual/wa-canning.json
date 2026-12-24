@@ -1,0 +1,141 @@
+{
+ "key": "wa-canning",
+ "council": "City of Canning",
+ "facilities": [
+  {
+   "id": "veolia-welshpool",
+   "existingSlug": "veolia-welshpool-resource-recovery-centre-recycling-centre",
+   "name": "Veolia Welshpool",
+   "address": "116 Kurnall Road, Welshpool WA 6106",
+   "operator": "Veolia",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Site not open to public - commercial account customers only"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Veolia Welshpool is not open to the public. It takes commercial account customers only.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Site not open to public - commercial account customers only",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 6am to 5pm, for commercial account customers. Closed Saturday and Sunday.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Monday: 6:00am - 5:00pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hours may be shorter on some public holidays.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Restricted hours may apply on some public holidays.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Payment is by customer account, and customers must meet criteria to get one.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Customer accounts (criteria of eligibility)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, bulk waste, mattresses and white goods",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial account customers can bring general waste, bulk waste, packaged food and drink waste, clear LDPE film, mattresses and white goods.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "General waste (mixed putrescible and non-putrescible)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "protective clothing",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "From 1 January 2026, visitors must wear safety glasses, long sleeves and pants, a high-vis jacket or vest, and protective footwear.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Please ensure you are wearing safety glasses, long sleeves and pants, a high-vis jacket or vest, and protective footwear",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": []
+}

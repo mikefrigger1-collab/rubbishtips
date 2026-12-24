@@ -1,0 +1,2061 @@
+{
+ "key": "sa-charles-sturt",
+ "council": "City of Charles Sturt",
+ "facilities": [
+  {
+   "id": "beverley-recycling-and-waste-centre",
+   "existingSlug": "beverley-recycling-and-waste-centre",
+   "name": "Beverley Recycling and Waste Centre",
+   "address": "2-4 Toogood Avenue, Beverley SA 5009",
+   "operator": "City of Charles Sturt",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "2-4 Toogood Avenue, Beverley SA 5009"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Saturday 8am to 4pm and Sunday 8am to 1pm.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Monday - Saturday 8am to 4pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Closed on public holidays",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "December 2026",
+   "text": "Closes at 2pm on Thursday 24 December 2026 and stays closed until Monday 28 December.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "will close from 2pm, Thursday 24 December 2026 and remain closed until Monday 28 December.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "December 2026",
+   "text": "Normal hours on 29 and 30 December 2026, closes at 3pm on 31 December, closed 1 to 3 January, and normal hours resume on Monday 4 January.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "close at 3pm Thursday 31 December and remain closed Friday 1 January to Sunday 3 January. Normal hours resume Monday 4 January.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "EFTPOS and cash are accepted, but accounts are not offered.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "EFTPOS and cash payments are accepted. We do not offer accounts.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mrr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents, businesses and customers from outside the City of Charles Sturt can all use the centre.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Customers from outside the City of Charles Sturt are also welcome.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "minimum",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Minimum charges apply, and prices include GST and the EPA Solid Waste Levy.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Minimum charges will apply. These prices include GST and the current per tonne EPA Solid Waste Levy.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mk1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "kerbside bins",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There are no kerbside collections on Christmas Day or New Year's Day. Collections due on those dates happen a day later, including Saturday.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "There will be no kerbside waste or recycling collections on Christmas Day or New Year's Day.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Car Boot",
+   "amount": 35,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $35 for a car boot load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Car Boot $35.00 $25.00 $25.00 $20.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 25,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $25 for a car boot load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Car Boot $35.00 $25.00 $25.00 $20.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 25,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $25 for a car boot load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Car Boot $35.00 $25.00 $25.00 $20.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "car",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $20 for a car boot load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Car Boot $35.00 $25.00 $25.00 $20.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Station Wagon",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $50 for a station wagon load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Station Wagon $50.00 $40.00 $35.00 $25.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $40 for a station wagon load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Station Wagon $50.00 $40.00 $35.00 $25.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 35,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $35 for a station wagon load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Station Wagon $50.00 $40.00 $35.00 $25.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "car",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 25,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $25 for a station wagon load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Station Wagon $50.00 $40.00 $35.00 $25.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Small Ute or Micro Trailer",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $70 for a small ute or micro trailer load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Small Ute or Micro Trailer $70.00 $55.00 $45.00 $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp10",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Small Ute or Micro Trailer",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $55 for a small ute or micro trailer load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Small Ute or Micro Trailer $70.00 $55.00 $45.00 $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp11",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Small Ute or Micro Trailer",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $45 for a small ute or micro trailer load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Small Ute or Micro Trailer $70.00 $55.00 $45.00 $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp12",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "ute-van",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Small Ute or Micro Trailer",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $30 for a small ute or micro trailer load.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Small Ute or Micro Trailer $70.00 $55.00 $45.00 $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp13",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailer up to 6x4, Level Load",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $90 for a level load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $90.00 $85.00 $45.00 $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp14",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 6x4, Level Load",
+   "amount": 85,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $85 for a level load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $90.00 $85.00 $45.00 $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp15",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 6x4, Level Load",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $45 for a level load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $90.00 $85.00 $45.00 $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp16",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 6x4, Level Load",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $40 for a level load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $90.00 $85.00 $45.00 $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp17",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailer up to 6x4, Heaped Load",
+   "amount": 120,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $120 for a heaped load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $120.00 $105.00 $55.00 $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp18",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 6x4, Heaped Load",
+   "amount": 105,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $105 for a heaped load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $120.00 $105.00 $55.00 $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp19",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 6x4, Heaped Load",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $55 for a heaped load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $120.00 $105.00 $55.00 $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp20",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 6x4, Heaped Load",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $45 for a heaped load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $120.00 $105.00 $55.00 $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp21",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailer up to 6x4, Full Load",
+   "amount": 140,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $140 for a full load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $140.00 $140.00 $70.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp22",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 6x4, Full Load",
+   "amount": 140,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $140 for a full load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $140.00 $140.00 $70.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp23",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 6x4, Full Load",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $70 for a full load in a ute, van or trailer up to 6x4.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $140.00 $140.00 $70.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp24",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailer up to 7x5, Level Load",
+   "amount": 125,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $125 for a level load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $125.00 $110.00 $55.00 $50.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp25",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 7x5, Level Load",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $110 for a level load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $125.00 $110.00 $55.00 $50.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp26",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 7x5, Level Load",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $55 for a level load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $125.00 $110.00 $55.00 $50.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp27",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 7x5, Level Load",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $50 for a level load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $125.00 $110.00 $55.00 $50.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp28",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailer up to 7x5, Heaped Load",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $145 for a heaped load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $145.00 $135.00 $70.00 $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp29",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 7x5, Heaped Load",
+   "amount": 135,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $135 for a heaped load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $145.00 $135.00 $70.00 $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp30",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 7x5, Heaped Load",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $70 for a heaped load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $145.00 $135.00 $70.00 $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp31",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 7x5, Heaped Load",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $55 for a heaped load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $145.00 $135.00 $70.00 $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp32",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailer up to 7x5, Full Load",
+   "amount": 175,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $175 for a full load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $175.00 $165.00 $80.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp33",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 7x5, Full Load",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $165 for a full load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $175.00 $165.00 $80.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp34",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 7x5, Full Load",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $80 for a full load in a ute, van or trailer up to 7x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $175.00 $165.00 $80.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp35",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailer up to 8x5, Level Load",
+   "amount": 135,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $135 for a level load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $135.00 $135.00 $70.00 $60.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp36",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 8x5, Level Load",
+   "amount": 135,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $135 for a level load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $135.00 $135.00 $70.00 $60.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp37",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 8x5, Level Load",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $70 for a level load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $135.00 $135.00 $70.00 $60.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp38",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 8x5, Level Load",
+   "amount": 60,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $60 for a level load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $135.00 $135.00 $70.00 $60.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp39",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailer up to 8x5, Heaped Load",
+   "amount": 175,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $175 for a heaped load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $175.00 $165.00 $80.00 $65.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp40",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 8x5, Heaped Load",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $165 for a heaped load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $175.00 $165.00 $80.00 $65.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp41",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 8x5, Heaped Load",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $80 for a heaped load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $175.00 $165.00 $80.00 $65.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp42",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 8x5, Heaped Load",
+   "amount": 65,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $65 for a heaped load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $175.00 $165.00 $80.00 $65.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp43",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailer up to 8x5, Full Load",
+   "amount": 220,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $220 for a full load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $220.00 $190.00 $95.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp44",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 8x5, Full Load",
+   "amount": 190,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $190 for a full load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $220.00 $190.00 $95.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp45",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailer up to 8x5, Full Load",
+   "amount": 95,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $95 for a full load in a ute, van or trailer up to 8x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $220.00 $190.00 $95.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp46",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailers larger than 10x5, Level Load",
+   "amount": 170,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $170 for a level load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $170.00 $165.00 $90.00 $70.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp47",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailers larger than 10x5, Level Load",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $165 for a level load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $170.00 $165.00 $90.00 $70.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp48",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailers larger than 10x5, Level Load",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $90 for a level load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $170.00 $165.00 $90.00 $70.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp49",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailers larger than 10x5, Level Load",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $70 for a level load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Level Load $170.00 $165.00 $90.00 $70.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp50",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailers larger than 10x5, Heaped Load",
+   "amount": 220,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $220 for a heaped load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $220.00 $195.00 $110.00 $75.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp51",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete, rubble, unclean fill or clean untreated timber",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailers larger than 10x5, Heaped Load",
+   "amount": 195,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Concrete, rubble, unclean fill or clean untreated timber costs $195 for a heaped load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $220.00 $195.00 $110.00 $75.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp52",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailers larger than 10x5, Heaped Load",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $110 for a heaped load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $220.00 $195.00 $110.00 $75.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp53",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailers larger than 10x5, Heaped Load",
+   "amount": 75,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean soil costs $75 for a heaped load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Heaped Load $220.00 $195.00 $110.00 $75.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp54",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute / Van / Trailers larger than 10x5, Full Load",
+   "amount": 275,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General household waste costs $275 for a full load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $275.00 $135.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp55",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute / Van / Trailers larger than 10x5, Full Load",
+   "amount": 135,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $135 for a full load in a ute, van or trailer larger than 10x5.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Full Load $275.00 $135.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp56",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "bag-or-bin",
+   "item": "minor charge",
+   "customer": "everyone",
+   "load": "Per bag",
+   "amount": 10,
+   "unit": "per bag",
+   "feeYear": "2026-27",
+   "text": "A minor charge of $10 per bag applies.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Minor Charge $10 Per bag",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp57",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre, off rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 15,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorcycle tyre off the rim costs $15.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Car / Motorcycle Tyres – off rim $15.00 per tyre",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp58",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre, on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorcycle tyre on the rim costs $30.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Car / Motorcycle Tyres – on rim $30.00 per tyre",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp59",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or truck tyre, off rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4WD or truck tyre off the rim costs $25.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "4WD or Truck Tyres – off rim $25.00 per tyre",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp60",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or truck tyre, on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4WD or truck tyre on the rim costs $50.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "4WD or Truck Tyres - on rim $50.00 per tyre",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp61",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "tractor tyre, 1m to 2m",
+   "customer": "everyone",
+   "load": "",
+   "amount": 350,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A tractor tyre from 1m to 2m costs $350.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Tractor Tyre – 1m to 2m $350.00 per tyre",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp62",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "single mattress or ensemble base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 45,
+   "unit": "per mattress or base",
+   "feeYear": "2026-27",
+   "text": "A single mattress or ensemble base costs $45, with the mattress and base charged separately.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Single Mattress/ Ensemble Base $45.00 per mattress / base",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp63",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "double or queen mattress or ensemble base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 45,
+   "unit": "per mattress or base",
+   "feeYear": "2026-27",
+   "text": "A double or queen mattress or ensemble base costs $45, with the mattress and base charged separately.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Double or Queen Mattress / Ensemble Base $45.00 per mattress / base",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp64",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "latex or king mattress or ensemble base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 55,
+   "unit": "per mattress or base",
+   "feeYear": "2026-27",
+   "text": "A latex or king mattress or ensemble base costs $55, with the mattress and base charged separately.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Latex / King Mattress / Ensemble Base $55.00 per mattress / base",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp65",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "oil over 30 litres",
+   "customer": "everyone",
+   "load": "over 30 litres",
+   "amount": 5,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Oil over the 30 litre limit costs $5 per litre.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Oil (over 30 litres) $5.00 per litre",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp66",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint over 100 litres",
+   "customer": "everyone",
+   "load": "over 100 litres of can volume",
+   "amount": 5,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Paint costs $5 per litre of can volume over 100 litres.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Paint (over 100 litres of can volume) $5.00 per litre of can volume over 100",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp67",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent tubes over 15",
+   "customer": "everyone",
+   "load": "Over 15 items",
+   "amount": 5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fluorescent tubes over the limit of 15 cost $5 each.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Fluorescent Tubes (Over 15 items) $5.00 per tube",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp68",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "truck",
+   "item": "general and mixed unsorted waste",
+   "customer": "everyone",
+   "load": "Larger Vehicles (Trucks/Buses)",
+   "amount": 340,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General and mixed waste in trucks and buses costs $340 per tonne, with a $51 minimum charge based on 150kg.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "General Waste & Mixed Unsorted Waste 150kg $51.00 $340.00 per tonne",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp69",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "truck",
+   "item": "concrete or rubble",
+   "customer": "everyone",
+   "load": "Larger Vehicles (Trucks/Buses)",
+   "amount": 150,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Concrete or rubble in trucks and buses costs $150 per tonne, with a $37.50 minimum charge based on 250kg.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Concrete / Rubble 250kg $37.50 $150.00 per tonne",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp70",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "truck",
+   "item": "unclean fill",
+   "customer": "everyone",
+   "load": "Larger Vehicles (Trucks/Buses)",
+   "amount": 237,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Unclean fill in trucks and buses costs $237 per tonne, with a $59.25 minimum charge based on 250kg.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Un-Clean Fill 250kg $59.25 $237.00 per tonne",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp71",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "truck",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "Larger Vehicles (Trucks/Buses)",
+   "amount": 91,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean soil in trucks and buses costs $91 per tonne, with a $45.50 minimum charge based on 500kg.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Clean Soil 500kg $45.50 $91.00 per tonne",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp72",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "truck",
+   "item": "clean untreated timber",
+   "customer": "everyone",
+   "load": "Larger Vehicles (Trucks/Buses)",
+   "amount": 141,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean untreated timber in trucks and buses costs $141 per tonne, with a $35.25 minimum charge based on 250kg.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Clean Un-treated Timber 250kg $35.25 $141.00 per tonne",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp73",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "truck",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Larger Vehicles (Trucks/Buses)",
+   "amount": 128,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste in trucks and buses costs $128 per tonne, with a $38.40 minimum charge based on 300kg.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Green Waste 300kg $38.40 $128.00 per tonne",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp74",
+   "kind": "price",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "clean sorted cardboard",
+   "customer": "everyone",
+   "load": "Greater than 10 x 5 trailer",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean sorted cardboard costs $20 per load when the load is greater than a 10x5 trailer.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Greater than 10 x 5 trailer $20.00 $20.00 per load",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "mulch for sale",
+   "customer": "everyone",
+   "load": "",
+   "amount": 60,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Mulch is sold for $60 per cubic metre.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Mulch is available to purchase from Beverley Recycling and Waste Centre for $60 per cubic metre.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "Up to 100 litres per vehicle, per visit",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Unwanted paint from trade and DIY painters is free, up to 100 litres per vehicle per visit, in secured containers of 20 litres or less.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Up to 100 litres per vehicle, per visit, secured in containers of 20 litres or less at no charge.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "oil and coolant",
+   "customer": "household",
+   "load": "Up to 30 litres per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household oil and coolant are free, up to 30 litres per day.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Oil/Coolant (Up to 30 litres per day)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car, household and lithium batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car, household and lithium batteries are free for households, but they must not be damaged.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Car batteries, household batteries, lithium batteries (must not be damaged)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "clean sorted cardboard",
+   "customer": "household",
+   "load": "less than 10 x 5 trailer",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean, sorted household cardboard is free for loads of less than a 10x5 trailer.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Cardboard (clean, sorted, non-commercial) - less than 10 x 5 trailer",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fluorescent tubes",
+   "customer": "household",
+   "load": "up to 15 per vehicle per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household fluorescent tubes are free, up to 15 per vehicle per day.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Fluorescent Tubes (up to 15 per vehicle per day)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household televisions are free, including CRT, LCD and flat panel sets.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Televisions (CRTs, LCDs/flat panels)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "computers, printers, phones and small appliances",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household computers, screens, printers, computer accessories, mobile phones, kettles, toasters and other small e-waste with a cord are free.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Computers (desktops, laptops/notebooks, tablets/palmtops, and all other computers)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf8",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridges, freezers and large e-waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Large household e-waste such as fridges and freezers is free.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Large E-Waste Items like fridges and freezers",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf9",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "steel and scrap metal",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Sorted steel and scrap metal are free to drop off, but no rebate is paid.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Steel/scrap metal",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf10",
+   "kind": "free-item",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cans and bottles",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cans and bottles are free to drop off, but no rebate is paid.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "We do not offer rebates for the following items but we still accept them free of charge.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf11",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "free item limit",
+   "customer": "household",
+   "load": "15 items per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each person is limited to 15 items per day for non-commercial disposal.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "each person is limited to 15 items per day for non-commercial disposal.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean soil must be free of contaminants such as grass and rock.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Soil must be clean free from any contaminants, eg. grass, rock, or any other foreign materials.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "untreated timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Untreated timber that is kept separate can be processed as green waste.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Segregated, untreated timber can be processed as green waste.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "refused",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted. Contact the EPA about disposal.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Asbestos - contact the EPA",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "refused",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles, helium tanks and fire extinguishers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles, helium balloon tanks, pressurised gas cylinders and fire extinguishers are not accepted.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Helium Balloon Tanks/pressurised gas cylinders",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "refused",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "solvents, garden chemicals and flammable liquids",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Solvents such as paint thinners and turpentine, gardening chemicals, empty pesticide containers and flammable or hazardous liquids are not accepted.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Solvents (including paint thinners, turpentine)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr4",
+   "kind": "refused",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "damaged batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Damaged batteries are not accepted.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Damaged batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr5",
+   "kind": "refused",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cement sheeting and vinyl flooring",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cement sheeting and dust, and vinyl flooring, are not accepted.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Cement sheeting and dust",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr6",
+   "kind": "refused",
+   "facilityIds": [
+    "beverley-recycling-and-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "medicines, oil filters, ammunition and explosives",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Medicines, oil filters, ammunition and explosives are not accepted. Take medicines to a pharmacy or doctor.",
+   "sourceUrl": "https://www.charlessturt.sa.gov.au/services/waste-and-recycling/beverley-recycling-and-waste-centre",
+   "quote": "Pharmaceuticals - take to your pharmacy or Doctor",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": [
+  "n1"
+ ]
+}

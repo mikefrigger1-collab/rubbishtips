@@ -1,0 +1,1664 @@
+{
+ "key": "vic-monash",
+ "name": "City of Monash",
+ "state": "vic",
+ "slug": "monash",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "mrwc",
+   "existingSlug": "monash-waste-transfer-and-recycling-station-notting-hill",
+   "name": "Monash Recycling & Waste Centre",
+   "address": "380 Ferntree Gully Rd, Notting Hill VIC 3168",
+   "operator": "City of Monash",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "Address: 380 Ferntree Gully Rd, Notting Hill VIC 3168",
+   "checked": "2026-12-24",
+   "path": "/melbourne/monash-waste-transfer-and-recycling-station-notting-hill/",
+   "lat": -37.901486,
+   "lng": 145.140537
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "per 1m³",
+   "amount": 220,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "General waste costs residents and ratepayers $220 per cubic metre.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "General waste* $220.00 $250.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "per 1m³",
+   "amount": 250,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "General waste costs non-residents $250 per cubic metre.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "General waste* $220.00 $250.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Sedan / Hatch (boot only)",
+   "amount": 51.41,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full sedan or hatch boot of general waste costs residents $51.41.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Sedan / Hatch (boot only) $51.41 $56.00 $23.00 $25.30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Sedan / Hatch (boot only)",
+   "amount": 56,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full sedan or hatch boot of general waste costs non-residents $56.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Sedan / Hatch (boot only) $51.41 $56.00 $23.00 $25.30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Sedan / Hatch (boot only)",
+   "amount": 23,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full sedan or hatch boot of green waste costs residents $23.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Sedan / Hatch (boot only) $51.41 $56.00 $23.00 $25.30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Sedan / Hatch (boot only)",
+   "amount": 25.3,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full sedan or hatch boot of green waste costs non-residents $25.30.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Sedan / Hatch (boot only) $51.41 $56.00 $23.00 $25.30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "SUV / Wagon (boot only)",
+   "amount": 77.12,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full SUV or wagon boot of general waste costs residents $77.12.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "SUV / Wagon (boot only) $77.12 $84.00 $34.50 $37.95",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "SUV / Wagon (boot only)",
+   "amount": 84,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full SUV or wagon boot of general waste costs non-residents $84.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "SUV / Wagon (boot only) $77.12 $84.00 $34.50 $37.95",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "SUV / Wagon (boot only)",
+   "amount": 34.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full SUV or wagon boot of green waste costs residents $34.50.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "SUV / Wagon (boot only) $77.12 $84.00 $34.50 $37.95",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Ute: Dual cab (aluminium trays up to 25cm high)",
+   "amount": 176,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full dual cab ute of general waste costs residents $176.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Dual cab (aluminium trays up to 25cm high) $176.00 $200.00 $40.00 $80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Ute: Dual cab (aluminium trays up to 25cm high)",
+   "amount": 200,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full dual cab ute of general waste costs non-residents $200.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Dual cab (aluminium trays up to 25cm high) $176.00 $200.00 $40.00 $80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Ute: Dual cab (aluminium trays up to 25cm high)",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full dual cab ute of green waste costs residents $40.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Dual cab (aluminium trays up to 25cm high) $176.00 $200.00 $40.00 $80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Ute: Dual cab (aluminium trays up to 25cm high)",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full dual cab ute of green waste costs non-residents $80.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Dual cab (aluminium trays up to 25cm high) $176.00 $200.00 $40.00 $80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Ute: Single cab (aluminium trays up to 25cm high)",
+   "amount": 242,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full single cab ute of general waste costs residents $242.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Single cab (aluminium trays up to 25cm high) $242.00 $275.00 $55.00 $110.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Ute: Single cab (aluminium trays up to 25cm high)",
+   "amount": 275,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full single cab ute of general waste costs non-residents $275.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Single cab (aluminium trays up to 25cm high) $242.00 $275.00 $55.00 $110.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Trailer flat tray: 6ft long (1.8m) up to 25cm high",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full 6ft flat tray trailer of general waste, up to 25cm high, costs residents $110.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "6ft long (1.8m) up to 25cm high $110.00 $125.00 $25.00 $50.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Trailer flat tray: 6ft long (1.8m) up to 25cm high",
+   "amount": 125,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full 6ft flat tray trailer of general waste, up to 25cm high, costs non-residents $125.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "6ft long (1.8m) up to 25cm high $110.00 $125.00 $25.00 $50.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Trailer flat tray: 6ft long (1.8m) up to 25cm high",
+   "amount": 25,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full 6ft flat tray trailer of green waste, up to 25cm high, costs residents $25.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "6ft long (1.8m) up to 25cm high $110.00 $125.00 $25.00 $50.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Trailer flat tray: 6ft long (1.8m) up to 25cm high",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full 6ft flat tray trailer of green waste, up to 25cm high, costs non-residents $50.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "6ft long (1.8m) up to 25cm high $110.00 $125.00 $25.00 $50.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Trailer box/cage: 6ft long (1.8m) up to 100cm high",
+   "amount": 440,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full 6ft box or cage trailer of general waste, up to 100cm high, costs residents $440.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "6ft long (1.8m) up to 100cm high $440.00 $500.00 $100.00 $200.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Trailer box/cage: 6ft long (1.8m) up to 100cm high",
+   "amount": 500,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full 6ft box or cage trailer of general waste, up to 100cm high, costs non-residents $500.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "6ft long (1.8m) up to 100cm high $440.00 $500.00 $100.00 $200.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Trailer box/cage: 6ft long (1.8m) up to 100cm high",
+   "amount": 100,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A full 6ft box or cage trailer of green waste, up to 100cm high, costs residents $100.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "6ft long (1.8m) up to 100cm high $440.00 $500.00 $100.00 $200.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "each",
+   "item": "general waste, small single item",
+   "customer": "resident",
+   "load": "Small single item",
+   "amount": 9.7,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small single item of general waste costs residents a fixed $9.70.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Small single item $9.70 $10.12",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "each",
+   "item": "general waste, small single item",
+   "customer": "non-resident",
+   "load": "Small single item",
+   "amount": 10.12,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small single item of general waste costs non-residents a fixed $10.12.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Small single item $9.70 $10.12",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Small wheelie bin (120L)",
+   "amount": 26.4,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste equal to a 120L wheelie bin costs residents $26.40.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Small wheelie bin (120L) $26.40 $30.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "Large wheelie bin (240L)",
+   "amount": 52.8,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste equal to a 240L wheelie bin costs residents $52.80.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Large wheelie bin (240L) $52.80 $60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "per 1m³",
+   "amount": 50,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Clean green waste with no soil costs residents $50 per cubic metre.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "Green waste - no soil, dirt",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "per 1m³",
+   "amount": 100,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Clean green waste with no soil costs non-residents $100 per cubic metre.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Green waste clean, no soil / dirt $50.00 $100.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or bed base",
+   "customer": "resident",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress or bed base costs residents $40 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Mattresses / Bed bases $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or bed base",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 44,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress or bed base costs non-residents $44 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "$44.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre without rim",
+   "customer": "resident",
+   "load": "",
+   "amount": 14,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre without a rim costs residents $14 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Car tyres (without rims) $14.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre without rim",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 15,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre without a rim costs non-residents $15 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "$15.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "resident",
+   "load": "",
+   "amount": 22,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre with a rim costs residents $22 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Car tyres (with rims) $22.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre with a rim costs non-residents $23 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "$23.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p35",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or light truck tyre without rim",
+   "customer": "resident",
+   "load": "",
+   "amount": 22,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4WD or light truck tyre without a rim costs residents $22 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "4WD / Light truck (without rims) $22.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p36",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or light truck tyre with rim",
+   "customer": "resident",
+   "load": "",
+   "amount": 45,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4WD or light truck tyre with a rim costs residents $45 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "4WD / Light truck (with rims) $45.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p37",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer, small domestic",
+   "customer": "resident",
+   "load": "small domestic sizes",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small domestic fridge or freezer costs residents $40 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Fridges / Freezers (small domestic sizes) $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p38",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer, small domestic",
+   "customer": "non-resident",
+   "load": "small domestic sizes",
+   "amount": 44,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A small domestic fridge or freezer costs non-residents $44 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "$44.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p39",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer, large",
+   "customer": "resident",
+   "load": "large domestic and commercial sizes",
+   "amount": 85,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A large domestic or commercial fridge or freezer costs residents $85 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "$85.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p40",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer, large",
+   "customer": "non-resident",
+   "load": "large domestic and commercial sizes",
+   "amount": 90,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A large domestic or commercial fridge or freezer costs non-residents $90 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "$90.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p41",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "air conditioner, compressor type",
+   "customer": "resident",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A compressor type air conditioner costs residents $40 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Air-Con Units (compressor types) $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p42",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "BBQ gas bottle up to 9kg",
+   "customer": "resident",
+   "load": "up to 9kg",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A BBQ LPG gas bottle up to 9kg costs residents $23 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "BBQ LPG gas bottles (up to 9kg) $23.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p43",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "BBQ gas bottle up to 9kg",
+   "customer": "non-resident",
+   "load": "up to 9kg",
+   "amount": 26,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A BBQ LPG gas bottle up to 9kg costs non-residents $26 each.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "$26.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p44",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "concrete and bricks",
+   "customer": "resident",
+   "load": "per 1m³",
+   "amount": 146,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Concrete and bricks cost residents $146 per cubic metre.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Concrete / Brick $146.00 $154.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p45",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "concrete and bricks",
+   "customer": "non-resident",
+   "load": "per 1m³",
+   "amount": 154,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Concrete and bricks cost non-residents $154 per cubic metre.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Concrete / Brick $146.00 $154.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p46",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "soil and rubble under 1 cubic metre",
+   "customer": "resident",
+   "load": "under 1m³",
+   "amount": 452,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Soil or rubble under 1 cubic metre is charged to residents at $452 per cubic metre.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Soil / Rubble (under 1m³) $452.00 $480.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p47",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "soil and rubble under 1 cubic metre",
+   "customer": "non-resident",
+   "load": "under 1m³",
+   "amount": 480,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Soil or rubble under 1 cubic metre is charged to non-residents at $480 per cubic metre.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Soil / Rubble (under 1m³) $452.00 $480.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p48",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "soil, 1 cubic metre and more",
+   "customer": "resident",
+   "load": "Soil - 1m3 and more",
+   "amount": 565.1,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "The web fee table charges residents and ratepayers $565.10 per cubic metre for soil of 1 cubic metre or more.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "Soil - 1m3 and more",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p49",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "other",
+   "item": "e-waste",
+   "customer": "non-resident",
+   "load": "per load = no more than a car boot",
+   "amount": 7,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "E-waste costs non-residents $7 per load.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "$7.00 per load",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p50",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "other",
+   "item": "cardboard and paper under 1 cubic metre",
+   "customer": "non-resident",
+   "load": "less than 1m3",
+   "amount": 5,
+   "unit": "flat fee",
+   "feeYear": "2026-27",
+   "text": "Cardboard and paper under 1 cubic metre costs non-residents a flat $5.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Cardboard and paper (under 1m³) $5.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p51",
+   "kind": "price",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "CDs, DVDs and cassettes",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The fee flyer charges non-residents $5 per load for CDs, DVDs and cassettes.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "CDs / DVDs / Cassettes $5.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f0",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "CDs, DVDs and cassettes",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The web fee table lists CDs, DVDs and cassette tapes as free for non-residents.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "CDs/DVDs/Cassette tapes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p52",
+   "kind": "notice",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "General and green waste vehicle fees are scaled by how full the vehicle is, in 25% steps, with overfilled vehicles charged at 125% and up.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "amount changed at 25% increments. Overfilled vehicles calculated at 125% and up",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Electronic items with a plug or cord are free for Monash residents and ratepayers, in non-commercial quantities.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "E-waste - electronic items with a plug or cord",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Scrap metal is free for residents and non-residents, in non-commercial quantities.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "Scrap metal - e.g. hot water systems, metal roofing sheets, bicycles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and paper",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Cardboard and paper are free for Monash residents and ratepayers.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "Cardboard and paper - less than 1m3",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint, up to 100 litres",
+   "customer": "everyone",
+   "load": "maximum 100L",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Paint up to 100 litres is free for residents and non-residents.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "Paint - maximum 100L",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil, up to 30 litres",
+   "customer": "resident",
+   "load": "maximum 30L",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Engine oil up to 30 litres is free for Monash residents and ratepayers. Non-residents pay $5.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "Engine oil - maximum 30L",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Lead acid batteries such as car batteries are free for residents and non-residents.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "Batteries - lead acid, e.g. car batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household batteries are free for Monash residents and ratepayers. Non-residents pay $5 per load.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "Batteries - household batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene and soft plastics",
+   "customer": "resident",
+   "load": "up to 0.5m³",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Up to 0.5 cubic metres each of clean, white, rigid polystyrene and soft plastics is free for Monash residents and ratepayers.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "Polystyrene - up to 0.5m³, clean, white and rigid packaging types",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "clothing, mixed recycling, light globes (maximum 12), printer cartridges, X-ray films",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Clothing, mixed recycling, up to 12 light globes, genuine brand printer cartridges and X-ray films are free for Monash residents and ratepayers.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "are transported to processors to be recycled and are free to dispose for Monash residents and ratepayers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre is open to everyone, but since 1 July 2025 fees apply to people who are not Monash residents or ratepayers.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "The centre is open to all members of the public. As of 1 July 2025, fees apply if you are not a Monash resident or ratepayer.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents must show original proof when they drive in: a driver's licence (physical or in the VicRoads app), a rates notice or a utility bill. Photocopies, screenshots and photos are not accepted.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "you must show our window operator original proof of residency or ratepayer status when you drive in",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste concession",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Monash residents with a valid pension, seniors, Veterans' Affairs or Health Care Card can get a concession rate on general waste.",
+   "sourceUrl": "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf",
+   "quote": "Concession rates (applicable to general waste for Monash residents only): present a valid pension, seniors",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7:30am to 3pm, 7 days a week.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "Opening hours: 7:30am – 3pm, 7 days a week",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed Christmas Day, Boxing Day, New Year's Day, Good Friday, Easter Sunday and before 1pm on Anzac Day.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "Closed: Christmas Day, Boxing Day, New Year's Day, Good Friday, Easter Sunday and before 1pm on Anzac Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council's business page says the centre is closed before noon on Anzac Day.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Business/Sustainability-for-business/Waste-management-for-business",
+   "quote": "Good Friday, Easter Sunday and before noon on Anzac Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Over Christmas 2026 the centre is closed on 25 December, 26 December and 1 January, and open 7.30am to 3pm on all other days.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Christmas-Recycling",
+   "quote": "The centre is open on all other days from 7.30am to 3pm. Extreme weather can affect opening hours.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre may close temporarily in extreme weather, including when it is above 36°C.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "This includes when temperatures are above 36°C.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre has limited capacity for soil until further notice, so call before you visit.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "Limited capacity to accept soil until further notice",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Remove any tarps when you arrive so the window operator can see the load.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "Please remove any tarps so the window operator can view the load.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tree trunks and logs must be under 20cm in diameter or they are charged as general waste.",
+   "sourceUrl": "https://www.monash.vic.gov.au/About-Us/News/2026/Cheaper-green-waste-drop-off-this-spring",
+   "quote": "Tree trunks and logs must be less than 20cm in diameter, or they will be charged as general waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Timber is accepted and charged as general waste.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+   "quote": "General waste - including timber",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "We do not accept hazardous materials, including chemicals, asbestos and domestic garbage.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "domestic garbage, chemicals, liquid and hazardous waste, fuels, car bodies, cooking oil over 20 litres, sawdust, loose-fill insulation, concrete dust",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre refuses domestic garbage, chemicals, liquid and hazardous wastes, petrol and fuels, car bodies, cooking oil over 20 litres, sawdust, loose-fill insulation and concrete dust.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "Car bodies, auto transmissions, car differential oil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "y1",
+   "kind": "payment",
+   "facilityIds": [
+    "mrwc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "EFTPOS, credit card and cash are accepted. AMEX is not.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+   "quote": "Payment: EFTPOS, credit card and cash accepted. We do not accept AMEX.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "annual hard waste collection",
+   "customer": "household",
+   "load": "up to 4 cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Eligible homes get one free annual hard waste collection of up to 4 cubic metres. The 2026-27 round has finished.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Hard-Waste/Hard-waste",
+   "quote": "Annual hard waste collection for 2026–27 has finished.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "extra hard waste collection",
+   "customer": "household",
+   "load": "up to 2 cubic metres",
+   "amount": 216,
+   "unit": "per collection",
+   "feeYear": "unknown",
+   "text": "Eligible properties can book an extra hard waste collection of up to 2 cubic metres for $216.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Hard-Waste/Additional-hard-waste-collection",
+   "quote": "You can put out up to 2 cubic metres of hard waste in your extra collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "extra hard waste collection, concession",
+   "customer": "household",
+   "load": "up to 2 cubic metres",
+   "amount": 183,
+   "unit": "per collection",
+   "feeYear": "unknown",
+   "text": "The extra hard waste collection costs $183 for eligible Centrelink Pension and DVA cardholders.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Hard-Waste/Additional-hard-waste-collection",
+   "quote": "Concession fee (for eligible Centrelink Pension and DVA cardholders)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste timing",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put hard waste out 2 to 3 days before the collection date and no later than 6am on the day.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Hard-Waste/Hard-waste",
+   "quote": "All items must be out by 6am on your collection date.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses in hard waste",
+   "customer": "household",
+   "load": "maximum 2 items",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste collections take up to 2 mattresses or bed bases.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Hard-Waste/Hard-waste",
+   "quote": "Mattresses and bed bases (maximum 2 items)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste limits",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each hard waste item must be under 1.5m long, except mattresses and soft furniture, under 1m high and 50kg or less.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Hard-Waste/Hard-waste",
+   "quote": "light enough for 2 people to safely lift (50kg or less)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste changes",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "From July 2027 eligible households will get 2 at-call hard waste bookings a year.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Hard-Waste/Hard-waste",
+   "quote": "From July 2027, eligible households will have access to 2 at-call hard waste bookings a year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Christmas pause",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paid hard waste collections are paused over Christmas. Bookings made after 4pm on 14 December 2026 are collected after 4 January 2027.",
+   "sourceUrl": "https://www.monash.vic.gov.au/Waste-Sustainability/Hard-Waste/Additional-hard-waste-collection",
+   "quote": "Bookings made after this date will be collected after Monday 4 January 2027.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Anzac Day opening time",
+   "details": "The centre's own page says closed before 1pm on Anzac Day. The council's business waste page says closed before noon.",
+   "urls": [
+    "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre",
+    "https://www.monash.vic.gov.au/Business/Sustainability-for-business/Waste-management-for-business"
+   ]
+  },
+  {
+   "what": "CDs, DVDs and cassettes for non-residents",
+   "details": "The web fee table says free for non-residents. The 2026-27 fee flyer PDF says $5.00 per load.",
+   "urls": [
+    "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+    "https://www.monash.vic.gov.au/files/assets/public/v/3/waste-sustainability/documents/mrwc-waste-fees-charges-2026-27.pdf"
+   ]
+  },
+  {
+   "what": "Who pays the $565.10 soil rate",
+   "details": "The web fee table applies $565.10 per cubic metre to residents and ratepayers for soil of 1 cubic metre and more ($610 for non-residents). The 2026-27 budget lists a line named Soil (per 1m3) - Monash businesses, and $565.10 appears to belong to it. The fee flyer lists only soil under 1 cubic metre.",
+   "urls": [
+    "https://www.monash.vic.gov.au/Waste-Sustainability/Monash-Recycling-Waste-Centre/Accepted-items-and-fees",
+    "https://www.monash.vic.gov.au/files/assets/public/v/3/about-us/documents/annual-budget-2026-27-final.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "Our page's name and address differ from the official ones: the council calls it Monash Recycling & Waste Centre, 380 Ferntree Gully Rd, Notting Hill VIC 3168, not Melbourne.",
+  "The council pages opened name only this one council-run site. The council also lists nearby Whitehorse, Knox, Boroondara, Stonnington, Kingston (Rhino Bins) and Alex Fraser Clarinda sites; these belong to other areas and were not researched.",
+  "No per-tonne prices: the centre charges by vehicle, volume or item. No minimum charge is stated; the lowest general waste fee listed is the small single item fee.",
+  "No tip shop was mentioned on the centre pages opened.",
+  "No tip vouchers or free general waste allowance were mentioned on the pages opened.",
+  "Concession prices by vehicle type were not found, only the per cubic metre rate in the budget.",
+  "The budget PDF download was cut off at about 90%. The fee pages used were readable, but the PDF text puts fee names and amounts out of line. The $192 concession rate is on the same line as its label. Other budget amounts were matched by order only and were not used as price facts, except in the soil conflict.",
+  "The budget's at-call hard waste collection fees were not read reliably, so the extra collection fees come from the web page, which does not state a fee year.",
+  "The vehicle price table has more sizes (vans, trays, other trailer lengths) than recorded here; see the 2026-27 fee PDF. Some non-resident tyre, heavy truck and motorcycle tyre, fire extinguisher and polystyrene prices were also left out.",
+  "Plasterboard: no specific rule or price found."
+ ]
+}

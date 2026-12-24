@@ -1,0 +1,1652 @@
+{
+ "key": "vic-yarra-ranges",
+ "name": "Yarra Ranges Council",
+ "state": "vic",
+ "slug": "yarra-ranges",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "coldstream",
+   "existingSlug": "coldstream-transfer-station",
+   "name": "Coldstream Transfer Station",
+   "address": "Ingram & Leonard Rd, Coldstream 3770",
+   "operator": "Yarra Ranges Recycling Services",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://yrrs.com.au/",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-transfer-stations-rubbish-tips/Coldstream-Transfer-Station",
+   "quote": "Ingram & Leonard Rd, Coldstream 3770",
+   "checked": "2026-12-24",
+   "path": "/melbourne/coldstream-transfer-station/",
+   "lat": -37.738976,
+   "lng": 145.394859
+  },
+  {
+   "id": "wesburn",
+   "existingSlug": "wesburn-transfer-station",
+   "name": "Wesburn Transfer Station",
+   "address": "689 Old Warburton Rd, Wesburn 3799",
+   "operator": "Yarra Ranges Recycling Services",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://yrrs.com.au/",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-transfer-stations-rubbish-tips/Wesburn-Transfer-Station",
+   "quote": "689 Old Warburton Rd, Wesburn 3799",
+   "checked": "2026-12-24",
+   "path": "/melbourne/wesburn-transfer-station/",
+   "lat": -37.77489,
+   "lng": 145.64936
+  },
+  {
+   "id": "montrose",
+   "existingSlug": "",
+   "name": "Montrose Transfer Station",
+   "address": "69-71 Canterbury Road, Montrose, Victoria 3765",
+   "operator": "Grosvenor Lodge Pty Ltd",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.montrosetransferstation.com.au/",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/",
+   "quote": "the Montrose Transfer Station is now open for commercial and domestic disposal of hard waste",
+   "checked": "2026-12-24",
+   "path": "/vic/yarra-ranges/montrose/"
+  },
+  {
+   "id": "lysterfield",
+   "existingSlug": "",
+   "name": "Cleanaway Lysterfield Resource Recovery Centre",
+   "address": "840 Wellington Road, Lysterfield, VIC 3156",
+   "operator": "Cleanaway",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/lysterfield",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lysterfield",
+   "quote": "Open to public",
+   "checked": "2026-12-24",
+   "path": "/vic/yarra-ranges/lysterfield/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "coldstream",
+    "wesburn",
+    "montrose",
+    "lysterfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer stations in Yarra Ranges are privately managed and are not run by the council. Contact each one for its opening hours, charges and accepted items.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-transfer-stations-rubbish-tips",
+   "quote": "Waste Transfer Stations are privately managed, and not run by Council. Contact each transfer station for opening hours, tip charges and accepted items.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "coldstream"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council page lists Coldstream as open Monday to Saturday 7:30 am to 4:30 pm and Sunday 9 am to 4 pm.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-transfer-stations-rubbish-tips/Coldstream-Transfer-Station",
+   "quote": "Sunday 09:00 AM–04:00 PM Monday 07:30 AM–04:30 PM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "wesburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council page lists Wesburn as open Monday, Friday and Saturday 8:30 am to 4 pm and Sunday 9 am to 4 pm, and closed Tuesday to Thursday.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-transfer-stations-rubbish-tips/Wesburn-Transfer-Station",
+   "quote": "Sunday 09:00 AM–04:00 PM Monday 08:30 AM–04:00 PM Tuesday Closed Wednesday Closed Thursday Closed Friday 08:30 AM–04:00 PM Saturday 08:30 AM–04:00 PM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Montrose is open Monday to Friday 7 am to 3:45 pm and Saturday and Sunday 9 am to 3:45 pm, when the gates close.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Monday to Friday 7am to 3:45pm Saturday and Sunday 9am to 3:45pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Montrose July 2026 price list gives hours of 7 am to 4 pm Monday to Friday and 9 am to 4 pm on weekends, with gates closing at 3:45 pm.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf",
+   "quote": "Gates close at 3:45pm - Hours may vary without notice",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Montrose is closed on Christmas and Good Friday, and closing times on other public holidays may vary without notice.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Closed Christmas & Good Friday Closing times may vary without notice on public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lysterfield is open Monday to Friday 7 am to 4 pm and Saturday and Sunday 8 am to 12 pm.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lysterfield",
+   "quote": "Friday 7:00 am - 4:00 pm Saturday 8:00 am - 12:00 pm Sunday 8:00 am - 12:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 72,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car boot load costs $72 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Car Boot $72",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 107,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A station wagon load costs $107 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Station Wagon $107",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "1 Tonne Ute Level / Small Van",
+   "amount": 160,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A level 1 tonne ute or small van load costs $160 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "1 Tonne Ute Level / Small Van $160",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "1 Tonne Ute Heaped / Medium Van",
+   "amount": 210,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A heaped 1 tonne ute or medium van load costs $210 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "1 Tonne Ute Heaped / Medium Van $210",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "6x4 (Max) Single Axle, level",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A level 6x4 single axle trailer of general waste costs $165 at Montrose, up to 1 tonne.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "General Waste Level $165 $210 $290",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "6x4 (Max) Single Axle, heaped",
+   "amount": 190,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A heaped 6x4 single axle trailer of general waste costs $190 at Montrose, up to 1 tonne.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "General Waste Heaped $190 $245 $350",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "6x4 (Max) Single Axle, high sided",
+   "amount": 215,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A high sided 6x4 single axle trailer of general waste costs $215 at Montrose, up to 1 tonne.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "General Waste High Sided $215 $320 $410",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Large Single Axle, level",
+   "amount": 210,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A level large single axle trailer of general waste costs $210 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "General Waste Level $165 $210 $290",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Large Single Axle, heaped",
+   "amount": 245,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A heaped large single axle trailer of general waste costs $245 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "General Waste Heaped $190 $245 $350",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Large Single Axle, high sided",
+   "amount": 320,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A high sided large single axle trailer of general waste costs $320 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "General Waste High Sided $215 $320 $410",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Tandem Trailers, level",
+   "amount": 290,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A level tandem trailer of general waste costs $290 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "General Waste Level $165 $210 $290",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Tandem Trailers, heaped",
+   "amount": 350,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A heaped tandem trailer of general waste costs $350 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "General Waste Heaped $190 $245 $350",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Tandem Trailers, high sided",
+   "amount": 410,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A high sided tandem trailer of general waste costs $410 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "General Waste High Sided $215 $320 $410",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "by Tonne",
+   "amount": 410,
+   "unit": "per tonne, 1 tonne minimum",
+   "feeYear": "2026-27",
+   "text": "General waste charged by weight costs $410 per tonne at Montrose, with a 1 tonne minimum.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "$410 per tonne / 1 Tonne minimum",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "6x4 (Max) Single Axle",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A 6x4 single axle trailer of clean green waste costs $90 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Green Waste (clean/non mixed) $90 $100 $110",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "6x4 (Max) Single Axle, Heaped/High Sided",
+   "amount": 120,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A heaped or high sided 6x4 single axle trailer of clean green waste costs $120 at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Green Waste (clean) Heaped/High Sided $120 $140 $155",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Large Single Axle",
+   "amount": 100,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A large single axle trailer of clean green waste costs $100 at Montrose, or $140 if heaped or high sided.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Green Waste (clean/non mixed) $90 $100 $110",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Tandem Trailers",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A tandem trailer of clean green waste costs $110 at Montrose, or $155 if heaped or high sided.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Green Waste (clean/non mixed) $90 $100 $110",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "by Tonne",
+   "amount": 325,
+   "unit": "per tonne, 1 tonne minimum",
+   "feeYear": "2026-27",
+   "text": "Green waste charged by weight costs $325 per tonne at Montrose, with a 1 tonne minimum.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "$325 per tonne / 1 Tonne minimum",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "e-waste",
+   "customer": "household",
+   "load": "per item",
+   "amount": 5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "E-waste costs $5 per item at Montrose, in domestic quantities only.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "E-waste (per item) $5",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or bed base",
+   "customer": "household",
+   "load": "per item",
+   "amount": 60,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress or bed base costs $60 each at Montrose, in domestic quantities only.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Mattress & Bed Bases (per item) $60",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "each",
+   "item": "motor oil",
+   "customer": "household",
+   "load": "per Litre container, max 20 Ltrs",
+   "amount": 4,
+   "unit": "per litre container",
+   "feeYear": "2026-27",
+   "text": "Motor oil costs $4 per litre container at Montrose, up to 20 litres, in domestic quantities only.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Motor Oil (per Litre container, max 20 Ltrs) $4.00",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "household",
+   "load": "per item",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre costs $50 at Montrose, in domestic quantities only.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Car Tyres (per item) $50",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "household",
+   "load": "per item",
+   "amount": 90,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre costs $90 at Montrose, in domestic quantities only.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Truck Tyres (per item) $90",
+   "moreSources": [
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "car",
+   "item": "cardboard",
+   "customer": "household",
+   "load": "Car boot",
+   "amount": 15,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "A car boot of domestic cardboard has a $15 minimum charge at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Domestic Cardboard (Car boot) $15 minimum charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "cardboard",
+   "customer": "commercial",
+   "load": "> Car boot size",
+   "amount": 290,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial cardboard larger than a car boot costs $290 per tonne at Montrose.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Commercial Cardboard (> Car boot size) $290 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal and car batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Scrap metal and car batteries are free at Montrose at the discretion of the weighbridge.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "Scrap Metal & Car Batteries Free (at discretion of weighbridge)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "asbestos, liquid and hazardous waste, food waste, domestic garbage, gas bottles, paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Montrose does not accept asbestos, liquid waste, hazardous waste, food waste, domestic garbage, BBQ gas bottles or paint.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/accepted-waste",
+   "quote": "Asbestos Liquid Waste Hazardous Waste Food Waste Domestic Garbage. BBQ Gas Bottles Paint",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "lithium batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Montrose price list prohibits lithium batteries (printed as Li Batteries).",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf",
+   "quote": "Asbestos/Hazardous Waste/Putrescible/Food Waste/Liquid Waste/Li Batteries/Gas Bottles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "general, green, demolition and bulky waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Montrose accepts general and green waste, construction and demolition waste, recyclables, whitegoods, timber, steel, car batteries, motor oil, mattresses, furniture, tyres and e-waste.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/accepted-waste",
+   "quote": "General Waste Green Waste Construction & Demolition Waste Recyclables Whitegoods Timber Steel Car Batteries Motor Oil Mattresses Furniture Tyres Electronics (E-Waste).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "y1",
+   "kind": "payment",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Montrose takes EFTPOS and cash, and you can contact the operator to set up an account.",
+   "sourceUrl": "https://www.montrosetransferstation.com.au/fees-hours",
+   "quote": "EFTPOS Cash Contact us to set up an account",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l1",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste or timber",
+   "customer": "everyone",
+   "load": "Car boot",
+   "amount": 79,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car boot of general waste or timber costs $79 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Car boot $79 $53",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l2",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste or timber",
+   "customer": "everyone",
+   "load": "Station wagon",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A station wagon of general waste or timber costs $115 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Station wagon $115 $53",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l3",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste or timber",
+   "customer": "everyone",
+   "load": "Ute, Van, Small trailer, Large trailer, Truck: up to 300kg",
+   "amount": 155,
+   "unit": "for up to 300 kg",
+   "feeYear": "unknown",
+   "text": "Utes, vans, trailers and trucks pay $155 for up to 300 kg of general waste or timber at Lysterfield, or the tonne rate.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "$155 for up to 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l4",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste or timber",
+   "customer": "everyone",
+   "load": "per tonne (vehicle table)",
+   "amount": 455,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "The vehicle table on the Lysterfield flyer gives $455 per tonne for general waste or timber.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "$455 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l5",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "General waste (weighed)",
+   "amount": 449,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "A separate line on the Lysterfield flyer gives $449 per tonne for weighed general waste.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "General waste (weighed) $449 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l6",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Car boot or Station wagon",
+   "amount": 53,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car boot or station wagon of green waste costs $53 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Car boot $79 $53",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l7",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute, Van, Small trailer, Large trailer, Truck: up to 300kg",
+   "amount": 99,
+   "unit": "for up to 300 kg",
+   "feeYear": "unknown",
+   "text": "Utes, vans, trailers and trucks pay $99 for up to 300 kg of green waste at Lysterfield, or the tonne rate.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "$99 for up to 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l8",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 282,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste costs $282 per tonne at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "$282 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l9",
+   "kind": "notice",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete, bricks, tiles, asphalt",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Concrete, bricks, tiles and asphalt are charged by the tonne at the general waste weighed rate at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Concrete, bricks, tiles, asphalt etc will be charged at a tonnage rate, based on General Waste weighed rates.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l10",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "contaminated green waste or timber handling fee",
+   "customer": "everyone",
+   "load": "",
+   "amount": 100,
+   "unit": "handling fee",
+   "feeYear": "unknown",
+   "text": "Contaminated green waste or timber loads attract a $100 handling fee at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Contaminated loads will be charged at $100 handling fee.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l11",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A mattress or base costs $63 each at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Mattresses/Base $63 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l12",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "battery",
+   "loadKey": "each",
+   "item": "car battery",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 9.65,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car battery costs $9.65 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Car batteries $9.65 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l13",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle or fire extinguisher under 9 kg",
+   "customer": "household",
+   "load": "domestic under 9kg",
+   "amount": 31,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A domestic gas bottle or fire extinguisher under 9 kg costs $31 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Gas bottles/ $31 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l14",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle 9 to 20 kg",
+   "customer": "everyone",
+   "load": "9-20kg",
+   "amount": 96,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A 9 to 20 kg gas bottle costs $96 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "9-20kg: $96 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l15",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "each",
+   "item": "used motor oil",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 4.15,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Used motor oil is listed at $4.15 each at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Used motor oil $4.15 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l16",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "other",
+   "item": "e-waste under 5 kg",
+   "customer": "everyone",
+   "load": "Under 5kg",
+   "amount": 19.85,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste under 5 kg costs $19.85 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Under 5kg: $19.85",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l17",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "other",
+   "item": "e-waste 5 to 10 kg",
+   "customer": "everyone",
+   "load": "5-10kg",
+   "amount": 32.9,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste of 5 to 10 kg costs $32.90 at Lysterfield, or $982 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "5-10kg: $32.90 or $982 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l18",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off rim",
+   "customer": "everyone",
+   "load": "Car tyre off rim",
+   "amount": 48,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre off the rim costs $48 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Car tyre off rim: $48 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l19",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "everyone",
+   "load": "Car tyre on rim",
+   "amount": 53,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre on the rim costs $53 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Car tyre on rim: $53 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l20",
+   "kind": "price",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "everyone",
+   "load": "Light truck/4WD",
+   "amount": 103,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A light truck or 4WD tyre costs $103 at Lysterfield.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "Light truck/4WD: $103 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l21",
+   "kind": "free-item",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "other",
+   "item": "paper, cardboard and metal",
+   "customer": "everyone",
+   "load": "cars & small trailers",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paper, cardboard and metal are free for cars and small trailers at Lysterfield when unloaded in the marked areas; cardboard rolls and cylinders are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "PAPER, CARDBOARD AND METAL FOR CARS & SMALL TRAILERS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "l22",
+   "kind": "refused",
+   "facilityIds": [
+    "lysterfield"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos, liquid and hazardous waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lysterfield does not accept liquid waste, hazardous waste or asbestos.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf",
+   "quote": "NO LIQUID, HAZARDOUS WASTE OR ASBESTOS ACCEPTED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "coldstream",
+    "wesburn",
+    "montrose",
+    "lysterfield"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos cannot be taken to any transfer station in Yarra Ranges or put out for hard rubbish; it must go to a landfill licensed for it.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hazardous-Waste-Disposal",
+   "quote": "Asbestos materials cannot be taken to waste transfer stations in Yarra Ranges or put out for hard rubbish collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "coldstream",
+    "wesburn",
+    "lysterfield"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "BBQ gas bottle",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "BBQ gas bottles can be taken to Coldstream, Wesburn or Lysterfield, but not Montrose.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hazardous-Waste-Disposal",
+   "quote": "BBQ gas bottles – dispose at Coldstream, Wesburn or Lysterfield",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "coldstream"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Coldstream is the only transfer station in Yarra Ranges that takes paint through the Paintback program.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hazardous-Waste-Disposal",
+   "quote": "Coldstream Waste Transfer Station is the only participating location within Yarra Ranges",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "coldstream"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "farm chemical drums",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Coldstream takes clean farm chemical drums with the Drum Muster logo, and loads of 50 or more need an appointment.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hazardous-Waste-Disposal",
+   "quote": "book an appointment for loads of 50 or more containers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "coldstream",
+    "wesburn",
+    "montrose",
+    "lysterfield"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council says car batteries can be taken to the waste transfer stations.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hazardous-Waste-Disposal",
+   "quote": "Car batteries can be disposed of at Waste Transfer Stations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "montrose"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "light globes",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council says light globes can be dropped off at Montrose.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hazardous-Waste-Disposal",
+   "quote": "Drop off at Montrose Waste Transfer Station",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "coldstream",
+    "wesburn",
+    "montrose",
+    "lysterfield"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions and computers",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council says televisions and computers can be dropped off free at waste transfer stations, while other e-waste may incur a fee.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Electronic-Waste-E-waste",
+   "quote": "Televisions and computers can be dropped off for free, other items may incur a fee.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "coldstream",
+    "wesburn",
+    "lysterfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Waste vouchers are for charities, volunteer emergency services and registered Clean Up Australia Day participants, and are accepted only at Coldstream, Wesburn and Lysterfield.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-vouchers",
+   "quote": "Waste vouchers will only be accepted at the following locations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "coldstream",
+    "wesburn",
+    "lysterfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "one cubic metre",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Eligible applicants can get up to 12 waste vouchers every 12 months, each worth one cubic metre and valid for 12 months.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-vouchers",
+   "quote": "maximum of 12 waste vouchers every 12 months, with vouchers valid for 12 months",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "coldstream",
+    "wesburn",
+    "lysterfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "To apply for waste vouchers, send a written request to the council's Resource Recovery unit at wasterequests@yarraranges.vic.gov.au.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-vouchers",
+   "quote": "To apply a written request must be forward to Council’s Resource Recovery unit",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "environmental weeds",
+   "customer": "resident",
+   "load": "one cubic metre",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents in the Weed Wipeout program can request up to 4 weed vouchers every 12 months, valid for 3 months, for listed environmental weeds only.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/files/assets/public/v/3/webdocuments/environment/waste/resource-recovery-and-waste-services-policy-2026.pdf",
+   "quote": "maximum of 4 weed vouchers every 12 months, with passes valid for 3 months",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Every residential property gets one hard rubbish collection a year, between late January and the end of March.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hard-rubbish",
+   "quote": "one annual hard rubbish collection which occurs between late January and the end of March",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "3 cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "You can put out up to 3 cubic metres each of hard waste (including e-waste and mattresses), metals and bundled branches.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hard-rubbish",
+   "quote": "3 cubic metres of hard waste (this includes e-waste and mattresses)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard rubbish must be out by the Sunday evening before your collection week and no more than one week early.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hard-rubbish",
+   "quote": "placed on the nature strip by the Sunday evening prior to the start of your collection week",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Metals, whitegoods and equipment can be up to 1.5 metres long and 50 kg per item, and fridge doors must be removed.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hard-rubbish",
+   "quote": "Maximum weight of 50kg for each individual item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items not collected",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard rubbish collection does not take asbestos, bricks, concrete, soil, tyres, batteries, paint, chemicals, gas cylinders, solar panels or household garbage.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Hard-rubbish",
+   "quote": "Bricks, rubble, excavated material, concrete, soil or earth, building, renovation or demolition material, cement sheeting",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "bundled branches",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A separate bundled branch collection runs in November and December.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste",
+   "quote": "Bundled branch collection runs in November and December.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "bundled branches",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Branch collections take up to 20 bundles and 3 cubic metres, tied with non-plastic string, each up to 1.5 metres long and 200 mm wide.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Bundled-Branch-Collection",
+   "quote": "No more than 20 bundles of branches",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household batteries, small e-waste, light globes",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Community Recycling Hubs in Belgrave, Healesville, Lilydale, Monbulk and Upwey take household batteries, small e-waste, globes, tubes, discs, tapes and X-rays.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/Our-services/Waste/Community-Recycling-Hubs",
+   "quote": "Community recycling hubs provide a convenient way to drop off select household items that cannot be placed in your kerbside bins",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council guide says some transfer stations have a second-hand goods store, but it does not say which ones.",
+   "sourceUrl": "https://www.yarraranges.vic.gov.au/files/assets/public/v/9/webdocuments/environment/waste/yarra-ranges-council-recycling-and-waste-guide-web.pdf",
+   "quote": "Some transfer stations have a second-hand goods store where items can be purchased for reuse.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Coldstream address",
+   "details": "The council facility page says Ingram & Leonard Rd, Coldstream 3770. The council waste voucher page says 200 Leonard Road, Lilydale. The facility page and council guide both use Coldstream.",
+   "urls": [
+    "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-transfer-stations-rubbish-tips/Coldstream-Transfer-Station",
+    "https://www.yarraranges.vic.gov.au/Our-services/Waste/Waste-vouchers"
+   ]
+  },
+  {
+   "what": "Lysterfield general waste tonne rate",
+   "details": "The same Cleanaway flyer shows $455 per tonne in the vehicle table (general waste/timber) and $449 per tonne on the General waste (weighed) line.",
+   "urls": [
+    "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf"
+   ]
+  },
+  {
+   "what": "Free televisions and computers",
+   "details": "The council says TVs and computers are free at waste transfer stations. Montrose lists e-waste at $5 per item and Lysterfield lists e-waste from $19.85, and neither mentions a TV or computer exemption.",
+   "urls": [
+    "https://www.yarraranges.vic.gov.au/Our-services/Waste/Electronic-Waste-E-waste",
+    "https://www.montrosetransferstation.com.au/fees-hours",
+    "https://cleanaway.bynder.com/asset/55f5e667-1bde-4f4b-a809-da19fe60cd91/CW_Web_Asset_Lysterfield-pricing-flyer-11Nov.pdf"
+   ]
+  },
+  {
+   "what": "Montrose closing time",
+   "details": "The web page says open to 3:45pm. The July 2026 price list says open to 4pm with gates closing at 3:45pm. Last entry is 3:45pm in both.",
+   "urls": [
+    "https://www.montrosetransferstation.com.au/fees-hours",
+    "https://www.montrosetransferstation.com.au/public_resources/pdfs/Montrose-Transfer-Station-Pricelist-July-2026.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "Coldstream and Wesburn: no gate prices, payment methods, public holiday hours, tip shop details or full accepted lists found. Their operator site yrrs.com.au refused access. Hours come from the council page, which itself sends people to the operator for hours.",
+  "Existing page addresses need fixing: Coldstream is Ingram & Leonard Rd, Coldstream 3770 (not Melbourne 3140), and Wesburn is 689 Old Warburton Rd, Wesburn 3799 (not Melbourne). Both are in Yarra Ranges.",
+  "The council's 2026-27 fees and charges PDF was downloaded and keyword searched. It showed bin service charges but no transfer station gate fees, consistent with the sites being private.",
+  "Lysterfield flyer does not state a fee year. Its file metadata shows it was created 11 November 2026. The Lysterfield page shows no public holiday hours or payment methods.",
+  "No resident versus non-resident pricing was found on the Montrose or Lysterfield price lists.",
+  "No fridge or whitegoods price, soil price, or plasterboard price was found for any site. Montrose has no listed concrete price.",
+  "Montrose names Christmas and Good Friday closures only. Boxing Day, New Year's Day and Anzac Day are not addressed individually.",
+  "The Montrose price list PDF also shows domestic cardboard as $15 / $25 and $40 / $50 for car boot, small and large trailer or van. The text layout was unclear, so only the web page's $15 car boot figure is recorded.",
+  "The council guide also lists Knox Transfer Station (Wantirna South) and Monash Recycling & Waste Centre (Notting Hill), which are outside Yarra Ranges and were not researched.",
+  "No general tip voucher or free tip allowance for ordinary residents was found; only community group waste vouchers and Weed Wipeout vouchers."
+ ]
+}

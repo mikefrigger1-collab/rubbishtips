@@ -1,0 +1,1642 @@
+{
+ "key": "nt-darwin",
+ "name": "City of Darwin and City of Palmerston",
+ "state": "nt",
+ "slug": "darwin",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "shoal-bay",
+   "existingSlug": "",
+   "name": "Shoal Bay Waste Management Facility",
+   "address": "Shoal Bay Access Road (off Vanderlin Drive), Karama NT",
+   "operator": "",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility-0",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/using-shoal-bay",
+   "quote": "SBWMF is the only licenced landfill in the Greater Darwin Area.",
+   "checked": "2026-12-24",
+   "path": "/nt/darwin/shoal-bay/"
+  },
+  {
+   "id": "shoal-bay-mulch",
+   "existingSlug": "",
+   "name": "Shoal Bay Mulch (Green Waste Mulch area)",
+   "address": "Inside Shoal Bay Waste Management Facility, Shoal Bay Access Road (off Vanderlin Drive), Karama NT",
+   "operator": "Not confirmed (inside the City of Darwin facility)",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/household-waste/green-waste",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/household-waste/green-waste",
+   "quote": "you can dispose your household green waste for free at Shoal Bay Mulch",
+   "checked": "2026-12-24",
+   "path": "/nt/darwin/shoal-bay-mulch/"
+  },
+  {
+   "id": "reviva-reuse-shop",
+   "existingSlug": "",
+   "name": "Reviva Reuse Shop",
+   "address": "Shoal Bay Waste Management Facility, Shoal Bay Access Road (off Vanderlin Drive), Karama NT",
+   "operator": "Resource Recovery Australia",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.darwin.nt.gov.au/reviva-reuse-shop",
+   "sourceUrl": "https://www.darwin.nt.gov.au/reviva-reuse-shop",
+   "quote": "The Reuse Shop is operated by Resource Recovery Australia (RRA), a not-for-profit social enterprise and registered charity.",
+   "checked": "2026-12-24",
+   "path": "/nt/darwin/reviva-reuse-shop/"
+  },
+  {
+   "id": "archer",
+   "existingSlug": "",
+   "name": "Archer Waste Management Facility",
+   "address": "Off Elrundie Avenue (south of Chung Wah Terrace), Palmerston NT",
+   "operator": "City of Palmerston",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://palmerston.nt.gov.au/archer-waste-management-facility",
+   "sourceUrl": "https://palmerston.nt.gov.au/archer-waste-management-facility",
+   "quote": "Visit Palmerston’s waste transfer station at the Archer Waste Management Facility",
+   "checked": "2026-12-24",
+   "path": "/nt/darwin/archer/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "free-item",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "domestic household waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Darwin residents who have paid the waste levy can drop off domestic household waste for free with an access tag.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Access tag (domestic household waste) Free Darwin Municipality residents who have paid the waste levy",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "annual access tag",
+   "customer": "household",
+   "load": "",
+   "amount": 365,
+   "unit": "per year",
+   "feeYear": "2026-27",
+   "text": "An annual access tag costs $365 for residential customers who have not paid a waste levy.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Annual access tag for residential customer who have not paid a waste levy 365.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "lost or replacement access tag",
+   "customer": "resident",
+   "load": "",
+   "amount": 32,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A lost or replacement domestic access tag costs $32.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Access tag – lost or replaced domestic 32.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 21,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "A car tyre costs $21 under domestic access.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Car tyre 21.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "household",
+   "load": "",
+   "amount": 31,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "A car tyre on a rim costs $31 under domestic access.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Car tyre on rim 31.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 41,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "A 4x4 tyre costs $41 under domestic access.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "4x4 tyre 41.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 tyre on rim",
+   "customer": "household",
+   "load": "",
+   "amount": 52,
+   "unit": "per tyre",
+   "feeYear": "2026-27",
+   "text": "A 4x4 tyre on a rim costs $52 under domestic access.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "4x4 tyre on rim 52.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "voucher",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "tyre allowance",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The access tag includes an allowance for a maximum of 5 tyres per year.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Access tag includes allowance for maximum of 5 tyres per year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 224,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste costs $224 per tonne.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "General waste 224.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste contaminated with green waste",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 303,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste contaminated with green waste costs $303 per tonne.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "General waste contaminated with green waste 303.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste, uncontaminated",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 95,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial uncontaminated green waste costs $95 per tonne.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Green waste uncontaminated 95.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste, uncontaminated",
+   "customer": "commercial",
+   "load": "minimum fee",
+   "amount": 45,
+   "unit": "minimum fee",
+   "feeYear": "2026-27",
+   "text": "The minimum fee for commercial uncontaminated green waste is $45.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Green waste uncontaminated – minimum fee 45.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste, contaminated",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 205,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial contaminated green waste costs $205 per tonne.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Green waste contaminated 205.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste, contaminated",
+   "customer": "commercial",
+   "load": "minimum fee",
+   "amount": 85,
+   "unit": "minimum fee",
+   "feeYear": "2026-27",
+   "text": "The minimum fee for commercial contaminated green waste is $85.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Green waste contaminated – minimum fee 85.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "commercial",
+   "load": "",
+   "amount": 41,
+   "unit": "per item",
+   "feeYear": "2026-27",
+   "text": "A mattress costs $41 on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Mattresses – per item 41.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 500,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $500 per tonne on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Asbestos (per tonne) 500.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 65,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean concrete with reo less than 12mm and no other contaminants costs $65 per tonne on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Clean with reo less than 12mm and no other contaminants 65.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "contaminated concrete",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 255,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Contaminated concrete costs $255 per tonne on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Contaminated 255.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "construction waste, uncontaminated",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 224,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated construction waste costs $224 per tonne on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Uncontaminated 224.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "construction waste, contaminated",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 303,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Contaminated construction waste costs $303 per tonne on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Contaminated 303.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "free-item",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "clean fill",
+   "customer": "commercial",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Clean fill is free by arrangement on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Clean fill (by arrangement) Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "contaminated soil",
+   "customer": "commercial",
+   "load": "",
+   "amount": 224,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Contaminated soil is listed at $224 by arrangement on the commercial price list, which does not state the unit.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Contaminated (by arrangement) 224.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "free-item",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "steel",
+   "customer": "commercial",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Steel is free on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Steel Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "weight",
+   "item": "whole tyres",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 1265,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Whole tyres cost $1,265 per tonne on the commercial price list, up to light truck or semitrailer size.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Tyres (whole) – per tonne Tyres up to light truck/semitrailer size (295/75F22.5) accepted 1,265.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "recyclables",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 530,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Recyclables cost $530 per tonne on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Recyclables – per tonne 530.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "special waste",
+   "customer": "commercial",
+   "load": "per tonne",
+   "amount": 448,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Special waste costs $448 per tonne on the commercial price list.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Special waste – per tonne 448.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "solar panel",
+   "customer": "commercial",
+   "load": "",
+   "amount": 26,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Standard solar panels are listed at $26 on the commercial price list, which does not state the unit.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Solar panels (standard) 26.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "notice",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "contractor waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Commercial rates apply to waste from contractors working at homes.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+   "quote": "Commercial rates apply to all waste(s) received from contractors undertaking residential activities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "home renovation waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Home renovation waste is charged and must go to the Transfer Station over the weighbridge.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+   "quote": "Home renovations waste will incur a fee and must be taken to the Transfer Station via the weighbridge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "access tag eligibility",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Any residential property that pays the Darwin waste levy is eligible for an access tag, and the tag stays with the property.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/access-tags",
+   "quote": "Any residential property that pays the waste levy is eligible for an access tag.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "renters",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Renters should ask their landlord or rental agent for the property's access tag.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/access-tags",
+   "quote": "Access tags are assigned to the property not the tenant. Please discuss with your rental agent or landlord about the property's access tag.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "apartments and units",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Apartment buildings that use a private waste service are not eligible for the standard access tag.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/access-tags",
+   "quote": "Apartment / multi-dwelling buildings that use a private waste management service won't be eligible for an access tag.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "people outside Darwin",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "People who live outside the Darwin municipality can apply for an access tag and pay an annual fee.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/access-tags",
+   "quote": "You can still apply for an access tag however an annual fee will apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r6",
+   "kind": "voucher",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "access tag application",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Apply for a tag online, then collect it from the Civic Centre or the Shoal Bay weighbridge office with proof of ID and pay on collection.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/shoal_bay_waste_management_facility_access_tag_request",
+   "quote": "Proof of id is required upon collection and needs to be reflective of the property that the applicant is applying for.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r7",
+   "kind": "price",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "access tag, new, lost or misplaced",
+   "customer": "resident",
+   "load": "",
+   "amount": 32,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "The online tag request form lists a $32 fee for new, lost or misplaced access tags.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/shoal_bay_waste_management_facility_access_tag_request",
+   "quote": "Shoal Bay Access tag ($32 fee for new, lost or misplaced tags)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "shoal-bay-mulch",
+    "shoal-bay"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "household green waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Darwin residents can drop off household green waste for free at Shoal Bay Mulch with an access tag.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/household-waste/green-waste",
+   "quote": "As a resident of City of Darwin you can dispose your household green waste for free at Shoal Bay Mulch",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Shoal Bay is open Monday to Sunday, 7:00 am to 5:45 pm. No vehicles can enter after 5:45 pm and the gates lock at 6:00 pm.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/using-shoal-bay",
+   "quote": "No vehicles can enter after 5:45 PM. Gates lock at 6:00 PM.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "shoal-bay-mulch"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Green Waste Mulch area is open Monday to Sunday, 8:00 am to 4:00 pm.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/using-shoal-bay",
+   "quote": "8:00 AM – 4:00 PM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "reviva-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip shop hours",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reviva Reuse Shop trades 9:00 am to 3:00 pm, 7 days a week, and takes donations 8:00 am to 5:00 pm.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/using-shoal-bay",
+   "quote": "Donations: 8:00 AM – 5:00 PM Trading: 9:00 AM – 3:00 PM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Archer Waste Management Facility is open Monday to Sunday, 8:00 am to 6:00 pm.",
+   "sourceUrl": "https://palmerston.nt.gov.au/archer-waste-management-facility",
+   "quote": "Open 7 days a week Monday – Sunday: 8:00 am - 6:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Christmas Day",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Shoal Bay is open 10:00 am to 3:00 pm on Christmas Day, Friday 25 December 2026.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/council/about-council/contact-council/christmas-closure",
+   "quote": "Friday 25 Dec (Christmas Day) | Closed | Closed | 10:00 am - 3:00 pm | Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Boxing Day",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Shoal Bay is open 7:00 am to 5:45 pm on Boxing Day, Saturday 26 December 2026, and on the Monday 28 December public holiday.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/council/about-council/contact-council/christmas-closure",
+   "quote": "Saturday 26 Dec (Boxing Day) | Closed | Closed | 7:00 am - 5:45 pm | 8:00 am - 7:30 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "New Year's Day",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Shoal Bay is open 7:00 am to 5:45 pm on New Year's Day, Friday 1 January 2027.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/council/about-council/contact-council/christmas-closure",
+   "quote": "Friday 1 Jan (New Year's Day) | Closed | Closed | 7:00 am - 5:45 pm | Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "shoal-bay-mulch"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Christmas Day",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Green Waste Mulch area is closed on Christmas Day.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/using-shoal-bay",
+   "quote": "Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "reviva-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Christmas Day and Boxing Day",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reviva Reuse Shop is closed on Christmas Day and Boxing Day.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/using-shoal-bay",
+   "quote": "Boxing Day | Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Christmas Day",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Archer Waste Management Facility is open 8:00 am to 12:00 noon on Christmas Day.",
+   "sourceUrl": "https://palmerston.nt.gov.au/archer-waste-management-facility",
+   "quote": "Reduced opening times on Christmas day: 8:00 am – 12:00 noon",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar1",
+   "kind": "free-item",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "domestic waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Palmerston's household Waste Service Charge includes free access to the Archer Waste Management Facility.",
+   "sourceUrl": "https://palmerston.nt.gov.au/sites/default/files/uploads/files/2026/COP_Municipal%20Plan%202026-27_WEB.pdf",
+   "quote": "free access to the Archer Waste Management Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "proof of residency",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "You must show proof that you live in Palmerston, such as a driver's licence, rates notice or household mail.",
+   "sourceUrl": "https://palmerston.nt.gov.au/archer-waste-management-facility",
+   "quote": "Proof of Palmerston residency is required (e.g., driver’s license, rates notice, or household mail).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar3",
+   "kind": "refused",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "commercial waste and waste from outside Palmerston",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Archer does not accept commercial waste or waste from outside Palmerston.",
+   "sourceUrl": "https://palmerston.nt.gov.au/archer-waste-management-facility",
+   "quote": "Commercial waste and waste from outside Palmerston cannot be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar4",
+   "kind": "accepted",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston's recycling guide sends mattresses to Archer Waste Management Facility.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "quote": "Mattress Opener Archer Waste Management Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar5",
+   "kind": "accepted",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston's recycling guide sends white goods to Archer Waste Management Facility.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "quote": "White Goods Opener Archer Waste Management Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar6",
+   "kind": "accepted",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Archer takes garden and green waste, but not commercial quantities.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "quote": "Proof of Palmerston residency is required for entry, and commercial quantities cannot be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar7",
+   "kind": "accepted",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "concrete, bricks and pavers",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston's recycling guide sends residents' concrete, bricks and pavers to Archer Waste Management Facility.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "quote": "Bricks and pavers Opener Archer Waste Management Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar8",
+   "kind": "accepted",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, TVs, laptops and mobile phones",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mobile phones, laptops, TVs and other e-waste can be recycled at Archer.",
+   "sourceUrl": "https://palmerston.nt.gov.au/recycling",
+   "quote": "Mobile phones, laptops, TVs and other eWaste products can be recycled at the Archer Waste Management Facility drop point.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar9",
+   "kind": "accepted",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston's recycling guide sends car batteries to Archer Waste Management Facility.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "quote": "Car Batteries Opener Archer Waste Management Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar10",
+   "kind": "accepted",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston's recycling guide sends paints to Archer Waste Management Facility.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "quote": "Paints Opener Archer Waste Management Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar11",
+   "kind": "accepted",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Archer accepts uncontaminated cardboard for recycling.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "quote": "Archer Waste Transfer Facility also accepts uncontaminated cardboard for recycling.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar12",
+   "kind": "notice",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "tyres from Palmerston",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston's recycling guide sends tyres to local tyre service centres and retailers or to Shoal Bay. It does not list Archer for tyres.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "quote": "Your local tyre service centres and retailers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar13",
+   "kind": "notice",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil and chemicals",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston's recycling guide sends motor oil and hazardous chemicals to NTRS, Cleanaway or Veolia. It does not list Archer for them.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide",
+   "quote": "Hazardous/chemical waste products can safely and correctly be disposed of at NTRS, Cleanaway or Veolia.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar14",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "reuse shop",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston council suggests donating reusable items to the Reuse Shop at Archer Waste Management Facility.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-community/environment/cyclone-and-storms/pre-cyclone-clean-up",
+   "quote": "Could it be donated to the Reuse Shop at Archer Waste Management Facility?",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ar15",
+   "kind": "notice",
+   "facilityIds": [
+    "archer"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "vehicle size",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Your vehicle and load must be able to move safely around the site without blocking utes or cars with trailers.",
+   "sourceUrl": "https://palmerston.nt.gov.au/archer-waste-management-facility",
+   "quote": "Ensure your vehicle size and load can manoeuvre safely without compromising the operation of normal domestic vehicles like utes or cars with trailers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "fridges, freezers, washing machines, dishwashers, microwaves and aircons",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whitegoods, including fridges and freezers, go to the drop-off area next to the Education Centre.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+   "quote": "Whitegoods can be dropped off at the designated area next to the Education Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household gas bottles under 9kg are accepted at the Transfer Station.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+   "quote": "Gas bottles under 9kg are accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The toxic waste page says gas bottles up to 9.5kg are accepted.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/household-waste/toxic-hazardous-waste",
+   "quote": "gas bottles (up to 9.5kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "oil and paint",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household oil and paint are accepted, up to 10 litres.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+   "quote": "Oil and Paint only. Up to 10 litres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Regular car batteries are accepted. EV and hybrid car batteries are not.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+   "quote": "Regular car batteries only. EV and hybrid car batteries not accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste that can no longer be sold can be dropped at the Transfer Station for recycling.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/household-waste/e-waste",
+   "quote": "e-waste that is no longer saleable can be dropped off at the Shoal Bay Transfer Station for recycling",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "accepted",
+   "facilityIds": [
+    "shoal-bay-mulch"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "tree stumps",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Types of Waste page says tree stumps up to 120cm long and 20cm in diameter are accepted.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+   "quote": "tree stumps (up to 120cm long in 20cm in diameter)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a8",
+   "kind": "accepted",
+   "facilityIds": [
+    "shoal-bay-mulch"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "tree stumps",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Green Waste page says tree stumps up to 1.5m long and 20cm in diameter are accepted.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/household-waste/green-waste",
+   "quote": "tree stumps (up to 1.5m long x 20cm diameter).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "commercial, embedded and large batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Shoal Bay does not accept commercial battery waste, embedded batteries such as vapes, or batteries over 5kg, including home battery systems.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+   "quote": "Commercial battery waste, embedded batteries (e.g. vapes) and large batteries over 5kg (including home battery systems) are not accepted at Shoal Bay.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "commercial gas bottles, oil and paint",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial gas bottles, oil and paint are not accepted at Shoal Bay.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+   "quote": "Please note that commercial gas bottles, oil or paint are not accepted at Shoal Bay.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "shoal-bay-mulch"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is not accepted at the Shoal Bay Mulch area.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+   "quote": "Soil is not accepted at Shoal Bay Mulch.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "notice",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos, soil and special waste approval",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos, soil and special waste need an approved application and a booking before you go. Applications can take up to two business days.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/business/commercial-waste/disposing-asbestos-special-waste",
+   "quote": "After you receive approval, you must book in your disposal.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "notice",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos burial times",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos and special waste burials run Monday to Friday at 9:00 am, 11:00 am and 2:00 pm, and must be booked.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/business/commercial-waste/disposing-asbestos-special-waste",
+   "quote": "The times that deep burials are conducted are Monday to Friday at: 9.00am | 11.00am |2.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "shoal-bay"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "payment methods",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The weighbridge does not take cash. It takes cheque, EFTPOS, major credit cards and approved credit accounts.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/business/commercial-waste/commercial-disposal-at-shoal-bay",
+   "quote": "Shoal Bay Weighbridge staff will no longer accept cash.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "reviva-reuse-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "reuse shop access",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Anyone can visit the Reviva Reuse Shop without an access tag.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/using-shoal-bay",
+   "quote": "Anyone can visit Reviva without an access tag.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Darwin hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Darwin's August 2026 city-wide hard waste collection was postponed to May 2027. Items must not be placed on verges and fines may apply.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/hard-waste",
+   "quote": "The August 2026 Pre-Cyclone Clean-up has been postponed to May 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Darwin assisted pick-up",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bookings for Darwin's 2026 assisted hard waste pick-up are closed.",
+   "sourceUrl": "https://www.darwin.nt.gov.au/hard-waste",
+   "quote": "Bookings for an assisted pick-up service are now closed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Palmerston hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston runs a hard rubbish collection before each wet season. The 2026 collection started zone by zone from 21 September to 12 October.",
+   "sourceUrl": "https://palmerston.nt.gov.au/your-community/environment/cyclone-and-storms/pre-cyclone-clean-up",
+   "quote": "Before each wet season, we conduct a hard rubbish collection service to help residents prepare for the cyclone season.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Palmerston hard waste items",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palmerston's hard waste collection takes white goods, air conditioners, e-waste, steel, bicycles, furniture and household building materials. It does not take green waste, tyres, batteries, paint, oils or chemicals.",
+   "sourceUrl": "https://palmerston.nt.gov.au/council/media-releases/2026/palmerstons-pre-cyclone-clean-returns",
+   "quote": "Eligible items include household white goods, air conditioners, e-waste, steel, bicycles, furniture and household building materials.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Gas bottle size limit at Shoal Bay",
+   "details": "Types of Waste says under 9kg, Sorting your Load says 9kg maximum, and the Toxic and Hazardous Waste page says up to 9.5kg.",
+   "urls": [
+    "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+    "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/sorting-your-load",
+    "https://www.darwin.nt.gov.au/resident-services/waste-recycling/household-waste/toxic-hazardous-waste"
+   ]
+  },
+  {
+   "what": "Tree stump length limit at Shoal Bay Mulch",
+   "details": "Types of Waste says up to 120cm long; the Green Waste page says up to 1.5m long. Both give 20cm diameter.",
+   "urls": [
+    "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/types-of-waste",
+    "https://www.darwin.nt.gov.au/resident-services/waste-recycling/household-waste/green-waste"
+   ]
+  },
+  {
+   "what": "Shoal Bay closing time",
+   "details": "City of Darwin says no entry after 5:45 pm, with gates locked at 6:00 pm. City of Palmerston's recycling guide says Shoal Bay is open 7.00am to 6.00pm. City of Darwin owns the site, so its hours should be used.",
+   "urls": [
+    "https://www.darwin.nt.gov.au/resident-services/waste-recycling/shoal-bay-waste-management-facility/using-shoal-bay",
+    "https://palmerston.nt.gov.au/your-services/waste-management/recycling-guide"
+   ]
+  },
+  {
+   "what": "Whether the $32 access tag fee covers a first tag",
+   "details": "The 2026-27 fee schedule lists $32 for a lost or replaced domestic tag and shows the domestic access tag as free. The online request form says $32 for new, lost or misplaced tags.",
+   "urls": [
+    "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf",
+    "https://www.darwin.nt.gov.au/shoal_bay_waste_management_facility_access_tag_request"
+   ]
+  },
+  {
+   "what": "Commercial page still links last year's fees",
+   "details": "The Commercial Disposal page links the 2025-26 weighbridge fees and words clean concrete as without large diameter reo. The 2026-27 schedule says reo less than 12mm. The 2026-27 PDF was used for all prices.",
+   "urls": [
+    "https://www.darwin.nt.gov.au/business/commercial-waste/commercial-disposal-at-shoal-bay",
+    "https://www.darwin.nt.gov.au/sites/default/files/2026-08/Waste%20Disposal%20Shoal%20Bay_Fees%20and%20Charge%202026-27.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "No existing site pages were supplied, so existingSlug is empty for every facility.",
+  "City of Darwin and City of Palmerston are two separate councils. Shoal Bay, its mulch area and Reviva belong to Darwin; Archer belongs to Palmerston.",
+  "Shoal Bay's 2026-27 schedule has no prices by car, ute or trailer, and no minimum charge for general waste. The only minimum fees are for commercial green waste.",
+  "The schedule does not say which rate applies to a resident's own home renovation waste, only that a fee applies.",
+  "The domestic price list has no mattress, fridge, asbestos, concrete or soil price. The $41 mattress price is on the commercial list. No page opened says outright whether a mattress is free with an access tag.",
+  "It is not stated whether the 5 tyres a year in the access tag allowance are free or whether the per-tyre prices apply to them.",
+  "The 2026-27 schedule gives no unit for contaminated soil, solar panels or solar inverters.",
+  "No Good Friday or Anzac Day hours found for any site.",
+  "No Boxing Day or New Year's Day hours found for Archer, which says only 7 days a week with reduced Christmas Day hours. No New Year's Day hours found for the mulch area or Reviva.",
+  "No opening hours found for the Reuse Shop at Archer. It is mentioned only on the pre-cyclone clean-up page.",
+  "No current page says outright whether Archer refuses tyres or asbestos. The recycling guide sends tyres elsewhere. A search result pointed to a 2022 council guide that refuses tyres, but it was not opened.",
+  "The Palmerston 2026-27 fees and charges PDF has no Archer gate fees. Free access comes from the 2026-27 Municipal Plan.",
+  "No payment information found for Archer.",
+  "The current operating contractor at Shoal Bay was not confirmed. Bookings use a Veolia email address, but Veolia's own page was blocked. The mulch area operator was not confirmed either.",
+  "The City of Darwin Annual Report 2025-26 PDF was downloaded but its text could not be extracted.",
+  "The 2026-27 version of Your Fees and Charges Explained, which defines contamination, was not found.",
+  "Private recyclers and scrap yards, and tips in neighbouring Litchfield, were not researched."
+ ]
+}

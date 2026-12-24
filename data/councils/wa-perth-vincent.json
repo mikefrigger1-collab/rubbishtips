@@ -1,0 +1,2232 @@
+{
+ "key": "wa-perth-vincent",
+ "name": "City of Perth and City of Vincent",
+ "state": "wa",
+ "slug": "perth-vincent",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "remida-perth",
+   "existingSlug": "reminda-wa-reuse-centre-west-perth-recycling-centre",
+   "name": "ReMida Perth (creative reuse centre)",
+   "address": "1 Prospect Place, West Perth WA",
+   "operator": "ReMida Perth Inc.",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.remidawa.com/",
+   "sourceUrl": "https://www.remidawa.com/aboutremida",
+   "quote": "ReMida Perth is Western Australia's only Reggio-inspired creative reuse centre.",
+   "checked": "2026-12-24",
+   "path": "/perth/reminda-wa-reuse-centre-west-perth-recycling-centre/",
+   "lat": -31.941347,
+   "lng": 115.851507
+  },
+  {
+   "id": "tamala-park",
+   "existingSlug": "",
+   "name": "Tamala Park Waste Management Facility",
+   "address": "1700K Marmion Avenue, Tamala Park WA 6030",
+   "operator": "Mindarie Regional Council (Workpower runs the Recycling and Reuse area and Reuse Shop)",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.mrc.wa.gov.au/tamala-park",
+   "sourceUrl": "https://www.mrc.wa.gov.au/disposal/household-hazardous-waste.aspx",
+   "quote": "Tamala Park, 1700 Marmion Avenue, Mindarie, 6030. Open 7 days a week from 8:00am - 4:45pm",
+   "checked": "2026-12-24",
+   "path": "/wa/perth-vincent/tamala-park/"
+  },
+  {
+   "id": "west-metro-recycling-centre",
+   "existingSlug": "",
+   "name": "West Metro Recycling Centre",
+   "address": "Corner Brockway Road and Lemnos Street, Shenton Park WA (entry off Brockway Road)",
+   "operator": "Western Metropolitan Regional Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "The West Metro Recycling Centre is located on the corner of Brockway Road and Lemnos Street in Shenton Park. Entry is off Brockway Road.",
+   "checked": "2026-12-24",
+   "path": "/wa/perth-vincent/west-metro-recycling-centre/"
+  },
+  {
+   "id": "recycling-centre-balcatta",
+   "existingSlug": "",
+   "name": "Recycling Centre Balcatta",
+   "address": "238 Balcatta Road, Balcatta WA 6021",
+   "operator": "City of Stirling (Workpower runs the Recycling Shop)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "238 Balcatta Road, Balcatta WA 6021",
+   "checked": "2026-12-24",
+   "path": "/wa/perth-vincent/recycling-centre-balcatta/"
+  },
+  {
+   "id": "red-hill",
+   "existingSlug": "",
+   "name": "Red Hill Waste Management Facility",
+   "address": "1094 Toodyay Road, Red Hill WA 6056",
+   "operator": "Eastern Metropolitan Regional Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.emrc.org.au/about-us/what-we-do/our-facilities/red-hill-waste-management-facility.aspx",
+   "sourceUrl": "https://www.emrc.org.au/contact2.aspx",
+   "quote": "1094 Toodyay Rd, Red Hill Western Australia 6056",
+   "checked": "2026-12-24",
+   "path": "/wa/perth-vincent/red-hill/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "r1",
+   "kind": "notice",
+   "facilityIds": [
+    "tamala-park",
+    "west-metro-recycling-centre",
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Vincent does not run its own tip. It points residents to Recycling Centre Balcatta and West Metro Recycling Centre, plus Tamala Park for hazardous waste.",
+   "sourceUrl": "https://www.vincent.wa.gov.au/your-home/waste-recycling/waste-disposal-centres.aspx",
+   "quote": "The City does not operate its own waste disposal centre, however residents can use several nearby facilities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "notice",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Perth and Vincent are both member councils of Mindarie Regional Council, which runs Tamala Park.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/our-organisation/about-us/about-mindarie-regional-council.aspx",
+   "quote": "our member councils: the cities of Joondalup, Perth, Stirling, Vincent and Wanneroo, along with the towns of Cambridge and Victoria Park",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "notice",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill at Tamala Park is expected to close in the next few years, but recycling, the Reuse Shop, the transfer station and the weighbridge will stay open.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/looking-to-the-future/what-next-for-tamala-park.aspx",
+   "quote": "The landfill at the site is in the final stages of its operational life and is expected to close in the next few years.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum entry fee",
+   "customer": "everyone",
+   "load": "up to 100 kilos of waste",
+   "amount": 29.15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum entry fee at Tamala Park is $29.15 for up to 100 kg of waste.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Minimum entry fee (up to 100 kilos of waste) | $29.15",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 291.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General waste costs $291.50 per tonne, charged pro rata by weight.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "General waste (per tonne) | $291.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Up to 100 kgs",
+   "amount": 29.15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste up to 100 kg costs $29.15.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/documents/131/schedule-of-fees-and-charges-202627",
+   "quote": "Green waste – (Up to 100 kgs)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t4",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 291.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $291.50 per tonne.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Green waste (per tonne) | $291.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t5",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 43.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses cost $43.50 each.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Mattresses (per item) | $43.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t6",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, 4WD or motorbike tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 30.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car, 4WD and motorbike tyres cost $30.50 each. Truck tyres are not taken.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Tyres (per item - car/4WD/motorbike tyres only - no truck tyres) | $30.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t7",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "Up to 100 kgs",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Asbestos up to 100 kg costs $45.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/documents/131/schedule-of-fees-and-charges-202627",
+   "quote": "Asbestos – (Up to 100 kgs)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t8",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 450,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $450 per tonne.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Asbestos (per tonne) | $450.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t9",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": 28,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "From 27 July 2026 each fridge, freezer or air conditioner costs $28 to drop off at the Recycling and Reuse area.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/news/fridgefreezerair-cons-drop-off-changes-from-27-july/58",
+   "quote": "will charge a $28 processing fee for each fridge, freezer, air-conditioner or other similar item they receive",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t10",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "car gas cylinder",
+   "customer": "everyone",
+   "load": "",
+   "amount": 77.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car gas cylinders cost $77.50 each.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Car gas cylinders (per item) | $77.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t11",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "timber",
+   "loadKey": "each",
+   "item": "wooden pallet",
+   "customer": "everyone",
+   "load": "",
+   "amount": 6,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Wooden pallets cost $6 each.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Wooden pallets (per item) | $6.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t12",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "bulk clean fill",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Bulk clean fill such as sand and soil blends is price on application.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/documents/131/schedule-of-fees-and-charges-202627",
+   "quote": "Bulk Cleanfill Disposal Charge (Mixed Sand/Soil blends (Rocks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t13",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent tube",
+   "customer": "commercial",
+   "load": "",
+   "amount": 0.75,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fluorescent tubes in commercial loads cost $0.75 each.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Fluorescent tubes (per item) | $0.75",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t13b",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent tube",
+   "customer": "everyone",
+   "load": "more than 4 tubes",
+   "amount": 0.63,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "The free drop off page says up to 4 fluorescent tubes are free and extra tubes cost $0.63 each.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Maximum of 4 per drop off, more than 4 tubes fees apply, over the weighbridge $0.63 per tube.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t14",
+   "kind": "payment",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tamala Park takes cash or EFTPOS only.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Payment is accepted by cash or EFTPOS only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t15",
+   "kind": "hours",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tamala Park is open every day from 8am to 4.45pm.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "Tamala Park is open daily from 8AM to 4:45PM, seven days a week, with the exception of Christmas Day, New Year's Day and Good Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t16",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station is open 8am to 4.45pm on public holidays, but closed Good Friday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "Open 7 days a week from 8.00am to 4.45pm including public holidays Closed Good Friday, Christmas Day and New Year's Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t17",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "For 2026/27, Tamala Park is open 8am to 4.45pm on Christmas Eve and Boxing Day, and closed on 25 December 2026 and 1 January 2027.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/news/public-opening-hours-christmas-and-new-year-2026-2027/66",
+   "quote": "Saturday 26 December 2026 (Boxing Day) | 8:00AM - 4:45PM",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t18",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop is open 9am to 4pm every day including public holidays, and closed Good Friday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "Open 7 days a week from 9.00am - 4.00pm including public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t19",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "household",
+   "load": "20 litres or 20kg per day",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household chemicals, paint, batteries, gas bottles and similar are free, up to 20 litres or 20 kg per day. Containers must be labelled and sealed.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/disposal/household-hazardous-waste.aspx",
+   "quote": "Maximum quantities of these items listed below are accepted for FREE at Tamala Park's Drop Off per day: 20 litres or 20kg.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t20",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste with a cord or a battery compartment is on the free drop off list. Take the batteries out first.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Electrical equipment with a cord or equipment which has a place for batteries. (Please remove batteries prior to disposal.)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t21",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "television",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Televisions are on the free drop off list as e-waste.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Televisions | Received in Recycling, e-waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t22",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Flattened, clean, dry cardboard is on the free drop off list.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Flattened, clean, dry cardboard is received.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t23",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil",
+   "customer": "everyone",
+   "load": "Maximum of 20 litres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 20 litres of engine oil per visit is on the free drop off list, in a sealed and labelled container.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Maximum of 20 litres, per drop off received in Recycling in a sealed and labelled container.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t24",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "everyone",
+   "load": "Maximum of 4 per drop off",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 4 gas bottles or small cylinders per visit are on the free drop off list. BOC cylinders are not taken.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Maximum of 4 per drop off. BOC gas cylinders are not received in Recycling return to BOC.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t25",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "washing machine",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Washing machines are on the free drop off list at the Recycling area.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Washing machine | Received at Recycling",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t26",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "everyone",
+   "load": "Maximum of 10 batteries per drop off",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 10 car or large batteries per visit are on the free drop off list.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx",
+   "quote": "Maximum of 10 batteries per drop off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t27",
+   "kind": "free-item",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable furniture and household goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household goods in good condition are taken free for the Reuse Shop.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/the-reuse-shop.aspx",
+   "quote": "We accept household goods in good condition, for free, at our Recycling and Reuse area.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t28",
+   "kind": "notice",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free Sunday asbestos drop off ended on 13 July 2026. Asbestos is still taken over the weighbridge for a fee.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/publicnotices/public-notice-sunday-asbestos-disposal-service-to-end-from-13-july-2026/26",
+   "quote": "From 13 July 2026, MRC will no longer offer free Sunday asbestos disposal at Tamala Park waste management facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t29",
+   "kind": "accepted",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be double wrapped in 200 micron builder's plastic, taped, labelled CAUTION ASBESTOS and unloaded by hand by you.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/disposal-guides/asbestos.aspx",
+   "quote": "must be double wrapped in heavy duty (200 micron) builder’s plastic and sealed with strong duct tape",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t30",
+   "kind": "refused",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Liquid waste, swill and semi-liquid waste are not taken at the transfer station.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/plan-your-visit.aspx",
+   "quote": "Liquid waste, swill or semi-liquid waste is not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t31",
+   "kind": "refused",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "foam mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Foam and memory foam mattresses are not taken unless they also have springs.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/plan-your-visit.aspx",
+   "quote": "Inner spring only – no foam or memory foam mattresses unless they also have springs.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t32",
+   "kind": "notice",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The certified vehicle and trailer weighing service is currently unavailable.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "We are currently unable to offer a vehicle / trailer weighing service at Tamala Park.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Anyone can use the centre, but fees depend on your council. Perth and Vincent are not on the member or participating council lists.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "Anyone can drop off waste at the West Metro Recycling Centre, but fees vary based on council of residence.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w2",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "bulk waste",
+   "customer": "non-resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A bootload (0.5 m3) of bulk waste costs $40 for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $35.00 | $40.00 | $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w3",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "bulk waste",
+   "customer": "non-resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 85,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A small ute tray (1 m3) of bulk waste costs $85 for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $70.00 | $80.00 | $85.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w4",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "bulk waste",
+   "customer": "non-resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 160,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A large ute tray (2 m3) of bulk waste costs $160 for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $130.00 | $150.00 | $160.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w5",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "bulk waste",
+   "customer": "non-resident",
+   "load": "Per tonne",
+   "amount": 315,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Weighed bulk waste costs $315 per tonne, with a minimum of $80 per load, for non-member council residents and commercial customers.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "$315.00 (min. $80.00 per load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w5b",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "bulk waste",
+   "customer": "commercial",
+   "load": "Per tonne",
+   "amount": 315,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial bulk waste costs $315 per tonne, with a minimum of $80 per load.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "Bulk Waste $ 266.59 $ 293.25 $ 286.36 $ 315.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w6",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A bootload (0.5 m3) of green waste costs $30 for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $20.00 | $25.00 | $30.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w7",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 60,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A small ute tray (1 m3) of green waste costs $60 for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $45.00 | $50.00 | $60.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w8",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A large ute tray (2 m3) of green waste costs $90 for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $65.00 | $75.00 | $90.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w9",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Per tonne",
+   "amount": 145,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Weighed green waste costs $145 per tonne, with a minimum of $50 per load, for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "$145.00 (min. $50.00 per load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w10",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "construction and demolition waste",
+   "customer": "non-resident",
+   "load": "0.5m3 (~bootload)",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A bootload (0.5 m3) of construction and demolition waste costs $40 for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "0.5m3 (~bootload) inc GST | $35.00 | $40.00 | $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w11",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "construction and demolition waste",
+   "customer": "non-resident",
+   "load": "1m3 (~small ute tray)",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A small ute tray (1 m3) of construction and demolition waste costs $80 for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "1m3 (~small ute tray) inc GST | $70.00 | $80.00 | $80.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w12",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "construction and demolition waste",
+   "customer": "non-resident",
+   "load": "2m3 (~large ute tray)",
+   "amount": 130,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A large ute tray (2 m3) of construction and demolition waste costs $130 for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "2m3 (~large ute tray) inc GST | $110.00 | $120.00 | $130.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w13",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "construction and demolition waste",
+   "customer": "non-resident",
+   "load": "Per tonne",
+   "amount": 135,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Weighed construction and demolition waste costs $135 per tonne, with a minimum of $80 per load, for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "$135.00 (min. $80.00 per load)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w14",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or mattress base",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 65,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses and mattress bases cost $65 each for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "Mattresses & mattress bases | $55.00 each | $65.00 each | $65.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w15",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Degassing a fridge, freezer or air conditioner costs $30 each for non-member council residents.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "Degassing refrigerated appliances | $25.00 each | $30.00 each | $30.00 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w16",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "other",
+   "item": "asbestos",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 40,
+   "unit": "from",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs from $40 for non-member council residents. Commercial quantities are not taken.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "From $40.00 (no commercial quantities accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w17",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 20,
+   "unit": "each, from",
+   "feeYear": "2026-27",
+   "text": "Car tyres cost from $20 each for non-member council residents. Commercial quantities are not taken.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "From $20.00 each (no commercial quantities accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w18",
+   "kind": "price",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "larger trailer loads",
+   "customer": "everyone",
+   "load": "All larger trailers",
+   "amount": null,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Trailers bigger than 6x4 ft are charged at the per tonne rate, and all trailer loads of sand or aggregate must be weighed.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/wp-content/uploads/2026/06/9.1B-Fees-Charges-2026-2027.pdf",
+   "quote": "All larger trailers will be charged at the per tonne rate. All trailer loads of sand or aggregate must be weighed and charged at the per tonne rate.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w19",
+   "kind": "payment",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The centre takes cash and EFTPOS, but not Amex.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/fees-charges/",
+   "quote": "The West Metro Recycling Centre accepts cash and EFTPOS. Amex is not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w20",
+   "kind": "hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7.30am to 4pm and weekends 8am to 4pm. Last entry is 3.50pm.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "Monday – Friday: 7.30AM – 4.00PM (3.50PM last entry) Saturday and Sunday: 8.00AM – 4.00PM (3.50PM last entry)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w21",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Public holiday hours are 7.30am to 2pm. The centre is closed Good Friday, Easter Sunday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/",
+   "quote": "*Only closed on Good Friday, Easter Sunday, Christmas Day and New Year’s Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w22",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "For 2026/27 the centre is open 7.30am to 4pm on Christmas Eve, 8am to 4pm on 26 December and 7.30am to 2pm on 28 December, and closed 25 December and 1 January.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/news/holiday-trading-hours-2026-27/",
+   "quote": "You can drop off waste every day except Christmas Day and New Year’s Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w23",
+   "kind": "voucher",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents outside the member and participating councils cannot get a waste pass for this centre. Perth and Vincent are not on the 2026/27 waste pass table.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/waste-passes/",
+   "quote": "I’m not a member or participating council resident. Can I get a waste pass? No,",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w24",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "E-waste such as TVs, computers and phones is free. Commercial quantities are not taken.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "TVs, computers, mobile phones, electronics and accessories",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w25",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "household",
+   "load": "up to 20kg / 20L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household hazardous waste is free up to 20 kg or 20 litres, and paint up to 100 litres.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "Household Hazardous Waste (up to 20kg / 20L)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w26",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is free, including old BBQs and broken washing machines, dryers, ovens and dishwashers.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "old metal BBQs; broken washing machines, tumble-dryers, ovens and dishwashers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w27",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Flattened cardboard with the tape removed is free.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "Flattened, with tape removed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w28",
+   "kind": "free-item",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "everyone",
+   "load": "up to 20L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 20 litres of motor oil is free.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "Motor oil (up to 20L)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w29",
+   "kind": "refused",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "clothing and donated goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clothing and charity donations are not being taken at the moment.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/accepted-items-free-for-a-fee/",
+   "quote": "We are not currently accepting clothing and other goods for donation.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w30",
+   "kind": "refused",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "lawn clippings",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lawn clippings are not taken as clean green waste.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/greenwaste/",
+   "quote": "Lawn clippings are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w31",
+   "kind": "accepted",
+   "facilityIds": [
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Only cement-bonded asbestos is taken, wetted, double wrapped in 200 micron plastic, one sheet per package and labelled. Loose fibrous asbestos is refused.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/recycling-disposal/west-metro-recycling-centre/asbestos/",
+   "quote": "Cement-bonded only. Fibrous loose asbestos is not accepted and must only be handled by a licensed asbestos contractor.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b1",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed general waste",
+   "customer": "everyone",
+   "load": "up to 300kg",
+   "amount": 51,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Mixed general waste up to 300 kg costs $51.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Mixed general waste | $51.00 | $315.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b2",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed general waste",
+   "customer": "everyone",
+   "load": "over 300kg",
+   "amount": 315,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed general waste over 300 kg is charged pro rata at $315 per tonne.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Mixed general waste | $51.00 | $315.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b3",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "sand, bricks, roof tiles and concrete",
+   "customer": "everyone",
+   "load": "up to 300kg",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean sand, bricks, roof tiles and concrete up to 300 kg cost $40.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Construction waste (sand, bricks, roof tiles and concrete only) | $40.00 | $133.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b4",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "sand, bricks, roof tiles and concrete",
+   "customer": "everyone",
+   "load": "over 300kg",
+   "amount": 133,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean sand, bricks, roof tiles and concrete over 300 kg are charged pro rata at $133 per tonne.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Construction waste (sand, bricks, roof tiles and concrete only) | $40.00 | $133.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b5",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste (tree prunings only)",
+   "customer": "everyone",
+   "load": "up to 300kg",
+   "amount": 28.3,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Tree prunings up to 300 kg cost $28.30.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Green garden waste (tree prunings only) | $28.30 | $90.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b6",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste (tree prunings only)",
+   "customer": "everyone",
+   "load": "over 300kg",
+   "amount": 90,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Tree prunings over 300 kg are charged pro rata at $90 per tonne.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Green garden waste (tree prunings only) | $28.30 | $90.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b7",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": 35,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fridges, freezers and air conditioners cost $35 each.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Air conditioners, fridges and freezers | $35.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b8",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses and bases cost $50 each.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Mattresses and bases | $50.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b9",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car tyres cost $23 each, with a maximum of four.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Car tyres (max four) | $23.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b10",
+   "kind": "refused",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not taken at Balcatta.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Please note that the Recycling Centre Balcatta does not accept asbestos.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b11",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "People from outside Stirling can use the centre without paperwork and pay standard fees. Tip passes from other councils are not accepted.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "tip passes issued by other local governments are not accepted at Recycling Centre Balcatta and standard fees will apply",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b12",
+   "kind": "hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre page lists Monday to Saturday 7.30am to 4pm and Sunday 8am to 4pm.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Monday - Saturday 7.30am to 4.00pm Sunday 8.00am to 4.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b13",
+   "kind": "hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The redevelopment page, updated 19 November 2026, says the centre now opens at 7am on weekdays. The shop and most free recycling still open at 7.30am.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "the centre now opens earlier at 7.00am on weekdays, except where changes to operating hours are listed above",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b14",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed Christmas Day, New Year's Day and Good Friday. Christmas Eve hours are 7.30am to noon.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Christmas Eve 7.30am to 12.00noon Christmas Day, New Year's Day, Good Friday Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b15",
+   "kind": "notice",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Building works on the general waste shed run until mid-2027, so expect delays and some temporary closures.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "Major works on the heavily used general waste drop-off shed will continue until mid-2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b16",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Recycling Shop is open Monday to Saturday 7.30am to 4pm and Sunday 8am to 4pm. It takes EFTPOS and cash.",
+   "sourceUrl": "https://www.workpower.com.au/balcatta-recycling-shop",
+   "quote": "Monday – Saturday: 7:30am – 4:00pm Sunday: 8:00am – 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b17",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste such as televisions, computers and printers is free.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Electronic waste i.e. televisions, computers, printers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b18",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods except fridges and freezers",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "White goods are free, except fridges and freezers.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "White goods (excluding fridges and freezers)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b19",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is free to drop off, along with dry cardboard, paper, polystyrene, bicycles and glass bottles.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "The following items can be dropped off at the recycling centre free of charge:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b20",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household hazardous waste is free, including up to 100 litres of paint per day. Commercial quantities are refused.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Paint (a limit of 100 litres per day will be accepted, commercial painters waste paint also accepted).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "accepted",
+   "facilityIds": [
+    "red-hill",
+    "tamala-park",
+    "west-metro-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Vincent names Tamala Park, West Metro Recycling Centre and Red Hill as sites that can take asbestos.",
+   "sourceUrl": "https://www.vincent.wa.gov.au/your-home/waste-recycling/household-hazardous-waste.aspx",
+   "quote": "Asbestos is classified as a Type 1 special waste and must only be taken to disposal sites licensed to accept it",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos (wrapped)",
+   "customer": "not-stated",
+   "load": "1 tonne",
+   "amount": 330,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Wrapped asbestos costs $330 per tonne. A cheaper rate is for member council residents only.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Asbestos (Wrapped) | 1 tonne | 330.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos (wrapped)",
+   "customer": "not-stated",
+   "load": "Minimum Charge",
+   "amount": 42,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for wrapped asbestos is $42.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Asbestos (Wrapped) - Minimum Charge | 42.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Cars / Station Wagons",
+   "amount": 46,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste by car or station wagon costs $46, for loads under 1 tonne.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Cars / Station Wagons * | N/A | 46.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailers (6 x 4)",
+   "amount": 78,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste by 6x4 trailer costs $78, for loads under 1 tonne.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Trailers (6 x 4) * | N/A | 78.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Vans / Utes",
+   "amount": 78,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste by van or ute costs $78, for loads under 1 tonne.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Vans / Utes * | N/A | 78.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial general waste",
+   "customer": "commercial",
+   "load": "1 tonne",
+   "amount": 236,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste costs $236 per tonne, with a minimum charge of $118.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Commercial (General) | 1 tonne | 236.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h8",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": 38,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses cost $38 each for member and non-member council residents.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Mattress disposal fee (Member and Non-Member Council Residents) | each | 38.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h9",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyre",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tyres are only taken from residents of member councils, up to 4 per person.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "*Only car and 4 wheel drive vehicle tyres accepted. Member Council residents only maximum 4 per person.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h10",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden organics",
+   "customer": "non-resident",
+   "load": "1 tonne",
+   "amount": 98,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean garden waste costs $98 per tonne on the commercial and non-member council rate.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Garden Organics - Commercial and Non-Member Council (Uncontaminated - Red hill) | 1 tonne | 98.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h11",
+   "kind": "hours",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Red Hill is open Monday to Saturday 8am to 4pm and Sunday 10am to 4pm.",
+   "sourceUrl": "https://www.emrc.org.au/contact2.aspx",
+   "quote": "Monday to Saturday 8:00am - 4:00pm, Sunday 10:00am - 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h12",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Red Hill is open on all public holidays except Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.emrc.org.au/contact2.aspx",
+   "quote": "Open all Public Holidays except for Christmas Day, New Years Day and Good Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "hours",
+   "facilityIds": [
+    "remida-perth"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "ReMida lists Monday to Thursday 9am to 5pm, Friday and Saturday 8am to noon, and closed Sunday. It also closes on the Monday and Saturday of a long weekend.",
+   "sourceUrl": "https://www.remidawa.com/aboutremida",
+   "quote": "CLOSED THE MONDAY AND SATURDAY OF A LONG WEEKEND",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m2",
+   "kind": "accepted",
+   "facilityIds": [
+    "remida-perth"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "clean unused offcuts and craft materials",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "ReMida is not a tip. It takes limited donations of clean, reusable materials for art and education, and asks people to check first.",
+   "sourceUrl": "https://www.remidawa.com/remidamaterials",
+   "quote": "We do accept limited donations from individuals, but please check with us first before dropping items off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m3",
+   "kind": "refused",
+   "facilityIds": [
+    "remida-perth"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items never taken",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "ReMida never takes batteries, gas bottles, light globes, furniture, clothes, shoes, printers, kitchen appliances, used food containers, toiletries or broken toys.",
+   "sourceUrl": "https://www.remidawa.com/remidamaterials",
+   "quote": "There are some materials we never collect: - Batteries - Gas bottles and cylinders - Light globes - Furniture",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m4",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "remida-perth"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "You can visit ReMida without a membership and pay for the materials you collect on the day.",
+   "sourceUrl": "https://www.remidawa.com/aboutremida",
+   "quote": "If you're not a current member, and you would like to collect materials, you just pay for what you collect on the day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Vincent residents can book two Verge Valet collections each financial year: two bulk, two green, or one of each. Extra collections cost a fee.",
+   "sourceUrl": "https://www.vincent.wa.gov.au/your-home/waste-recycling/verge-collection.aspx",
+   "quote": "One green waste and one bulk waste collection; or Two bulk waste collections. Two green waste collections.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "3 metres wide by 1 metre deep by 1 metre high",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "In Vincent, each pile can be up to 3 m by 1 m by 1 m. Put it out no more than 3 days before and by 7am on the day.",
+   "sourceUrl": "https://www.vincent.wa.gov.au/your-home/waste-recycling/verge-collection.aspx",
+   "quote": "The maximum pile size for all verge collections is 3 metres wide by 1 metre deep by 1 metre high.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Verge Valet bulk collections do not take asbestos, batteries, building materials, glass panels, paint, soil, sand or tyres.",
+   "sourceUrl": "https://www.vergevalet.com.au/faqs/",
+   "quote": "NO building materials (brick, rubble, concrete, tiles, pavers, sand etc.)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vincent says bookings can be changed or cancelled until 3.30pm on the business day before collection.",
+   "sourceUrl": "https://www.vincent.wa.gov.au/your-home/waste-recycling/verge-collection.aspx",
+   "quote": "You can change, cancel, or postpone your booking by 3:30pm on the business day before your collection date",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Verge Valet's own site says bookings can be changed or cancelled until 3pm on the business day before collection.",
+   "sourceUrl": "https://www.vergevalet.com.au/faqs/",
+   "quote": "You can change, cancel, or postpone your booking by 3:00pm on the business day before your collection date",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Verge Valet has no collections from 21 December 2026 and returns on 4 January 2027. Online booking stays open.",
+   "sourceUrl": "https://www.wmrc.wa.gov.au/news/holiday-trading-hours-2026-27/",
+   "quote": "team will be taking a break from Monday 21st December, returning on Monday 4th January",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "free-item",
+   "facilityIds": [],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "small batteries, globes and ink cartridges",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vincent has recycling stations for batteries, light globes and ink cartridges, including at the City of Vincent Library and Beatty Park Leisure Centre.",
+   "sourceUrl": "https://www.vincent.wa.gov.au/your-home/waste-recycling/household-hazardous-waste.aspx",
+   "quote": "The City provides several recycling stations where you can drop off small hazardous or hard-to-recycle household items",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Recycling Centre Balcatta weekday opening time",
+   "details": "The City of Stirling centre page lists Monday to Saturday from 7.30am. Its redevelopment page (updated 19 November 2026) says the centre now opens at 7am on weekdays, with the shop and most free recycling from 7.30am.",
+   "urls": [
+    "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+    "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment"
+   ]
+  },
+  {
+   "what": "Tamala Park fluorescent tube fee",
+   "details": "The 2026/27 fees page says $0.75 per tube. The free drop off page says $0.63 per tube for more than 4 tubes, with no fee year stated.",
+   "urls": [
+    "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+    "https://www.mrc.wa.gov.au/tamala-park/disposal/items-received-in-recycling.aspx"
+   ]
+  },
+  {
+   "what": "Verge Valet change or cancel cut-off for Vincent",
+   "details": "The City of Vincent says 3.30pm on the business day before collection. Verge Valet says 3pm.",
+   "urls": [
+    "https://www.vincent.wa.gov.au/your-home/waste-recycling/verge-collection.aspx",
+    "https://www.vergevalet.com.au/faqs/"
+   ]
+  },
+  {
+   "what": "Recycling Centre Balcatta street number",
+   "details": "The City of Stirling and Workpower say 238 Balcatta Road. The Mindarie Regional Council hazardous waste page says 228 Balcatta Road.",
+   "urls": [
+    "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+    "https://www.mrc.wa.gov.au/disposal/household-hazardous-waste.aspx"
+   ]
+  }
+ ],
+ "gaps": [
+  "City of Perth: its own pages could not be opened, so its bulk verge collection rules, any tip passes, and the list of sites it sends residents to are not recorded. A search summary suggested a bulk verge collection every 6 months and a list of four council facilities plus one community facility, but this is unverified.",
+  "Existing page name is misspelled: the operator calls itself ReMida Perth, not REminda WA. It is a creative reuse centre, not a tip or general recycling centre. The operator's site gives 1 Prospect Place, West Perth; the postcode 6003 on our page was not confirmed there.",
+  "ReMida Perth Christmas and New Year hours were not found on the pages opened.",
+  "No City of Vincent tip pass or voucher was found on the Vincent waste pages opened.",
+  "The West Metro centre page says selected residents from some other Verge Valet councils can use waste passes, without naming them. Vincent is a Verge Valet council but is not on the 2026/27 waste pass table.",
+  "Verge Valet Extra price for Vincent: the West Metro schedule lists prices only for member and participating councils, and Vincent is neither.",
+  "Tamala Park: no fixed price by car, ute or trailer was found; general waste is charged by weight with a minimum fee. No separate concrete or brick price was found.",
+  "Tamala Park schedule heads the general entry prices as non-member fees and charges. No separate discount for individual residents of member councils was found.",
+  "Tamala Park accepts asbestos up to 100 kg for $45 and per tonne for $450 in the PDF, whose text layout separates labels from prices. The per tonne price was confirmed on the web page; the $45 and the $29.15 green waste (up to 100 kg) prices come from the order of rows in the PDF only.",
+  "Anzac Day is not named on any site's hours page. Tamala Park, West Metro and Red Hill give general public holiday hours; Balcatta lists only its closed days.",
+  "Boxing Day hours for Recycling Centre Balcatta are not stated on the pages opened.",
+  "Payment methods at Red Hill were not found. For Balcatta, the City page mentions cash or EFTPOS only in connection with tip passes, and the shop takes both.",
+  "Household hazardous waste limits at Red Hill were not checked.",
+  "Red Hill is included only because the City of Vincent names it for asbestos disposal."
+ ]
+}

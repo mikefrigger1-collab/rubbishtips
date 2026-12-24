@@ -1,0 +1,1949 @@
+{
+ "key": "vic-merri-bek",
+ "name": "Merri-bek City Council",
+ "state": "vic",
+ "slug": "merri-bek",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "east-brunswick-transfer-station",
+   "existingSlug": "kartaway-east-brunswick-public-transfer-station",
+   "name": "East Brunswick Transfer Station (Kartaway)",
+   "address": "32 Kirkdale Street, Brunswick East VIC 3057",
+   "operator": "Kartaway",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.ebts.com.au/",
+   "sourceUrl": "https://www.kartaway.com.au/public-transfer-station/",
+   "quote": "East Brunswick Public Transfer Station 32 Kirkdale St, Brunswick East VIC 3057",
+   "checked": "2026-12-24",
+   "path": "/melbourne/kartaway-east-brunswick-public-transfer-station/",
+   "lat": -37.770248,
+   "lng": 144.982574
+  },
+  {
+   "id": "calleja-coburg-transfer-station",
+   "existingSlug": "",
+   "name": "Coburg Transfer Station (Calleja Group)",
+   "address": "172 Newlands Road, Coburg North VIC",
+   "operator": "Calleja Group",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://callejagroup.com.au/transfer-stations",
+   "sourceUrl": "https://callejagroup.com.au/transfer-stations",
+   "quote": "Coburg Transfer Station. 172 Newlands Road, Coburg North.",
+   "checked": "2026-12-24",
+   "path": "/vic/merri-bek/calleja-coburg-transfer-station/"
+  },
+  {
+   "id": "moonee-valley-transfer-station",
+   "existingSlug": "",
+   "name": "Moonee Valley Transfer Station",
+   "address": "188 Holmes Road, Aberfeldie VIC 3040",
+   "operator": "Moonee Valley City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "The Transfer Station is open to all residents and trade customers.",
+   "checked": "2026-12-24",
+   "path": "/vic/merri-bek/moonee-valley-transfer-station/"
+  },
+  {
+   "id": "the-green-centre-keilor-park",
+   "existingSlug": "",
+   "name": "The Green Centre (garden waste only)",
+   "address": "48 Stadium Drive, Keilor Park VIC 3042",
+   "operator": "The Green Centre",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "sourceUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "quote": "Bring it to 48 Stadium Drive, Keilor Park. No booking needed",
+   "checked": "2026-12-24",
+   "path": "/vic/merri-bek/the-green-centre-keilor-park/"
+  },
+  {
+   "id": "recycling-station-coburg",
+   "existingSlug": "",
+   "name": "Merri-bek Recycling Station, Coburg",
+   "address": "Merri-bek Civic Centre, 90 Bell Street, Coburg VIC",
+   "operator": "Merri-bek City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-stations/",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-stations/",
+   "quote": "Merri-bek Civic Centre, 90 Bell Street, Coburg",
+   "checked": "2026-12-24",
+   "path": "/vic/merri-bek/recycling-station-coburg/"
+  },
+  {
+   "id": "recycling-station-brunswick",
+   "existingSlug": "",
+   "name": "Merri-bek Recycling Station, Brunswick",
+   "address": "Brunswick Customer Service Centre, 233 Sydney Road, Brunswick VIC",
+   "operator": "Merri-bek City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-stations/",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-stations/",
+   "quote": "233 Sydney Road, Brunswick",
+   "checked": "2026-12-24",
+   "path": "/vic/merri-bek/recycling-station-brunswick/"
+  },
+  {
+   "id": "recycling-station-glenroy",
+   "existingSlug": "",
+   "name": "Merri-bek Recycling Station, Glenroy",
+   "address": "Glenroy Customer Service Centre, 50 Wheatsheaf Road, Glenroy VIC",
+   "operator": "Merri-bek City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-stations/",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-stations/",
+   "quote": "Glenroy Customer Service Centre, 50 Wheatsheaf Road, Glenroy",
+   "checked": "2026-12-24",
+   "path": "/vic/merri-bek/recycling-station-glenroy/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "e1",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "CAR BOOT",
+   "amount": 65,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A car boot of general or light waste costs $65.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "CAR BOOT $65.00 $50.00 $90.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e2",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "vegetation",
+   "customer": "everyone",
+   "load": "CAR BOOT",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A car boot of vegetation costs $50.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "CAR BOOT $65.00 $50.00 $90.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e3",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "car",
+   "item": "mixed heavy waste",
+   "customer": "everyone",
+   "load": "CAR BOOT",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A car boot of mixed heavy waste costs $90.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "CAR BOOT $65.00 $50.00 $90.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e4",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "6 X 4 FLAT TRAILER",
+   "amount": 146,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A flat 6 x 4 trailer of general or light waste costs $146.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "6 X 4 FLAT TRAILER $146.00 $95.00 $226.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e5",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "vegetation",
+   "customer": "everyone",
+   "load": "6 X 4 FLAT TRAILER",
+   "amount": 95,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A flat 6 x 4 trailer of vegetation costs $95.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "6 X 4 FLAT TRAILER $146.00 $95.00 $226.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e6",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "trailer",
+   "item": "mixed heavy waste",
+   "customer": "everyone",
+   "load": "6 X 4 FLAT TRAILER",
+   "amount": 226,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A flat 6 x 4 trailer of mixed heavy waste costs $226.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "6 X 4 FLAT TRAILER $146.00 $95.00 $226.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e7",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "6 X 4 RAISED TRAILER",
+   "amount": 230,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A raised 6 x 4 trailer of general or light waste costs $230.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "6 X 4 RAISED TRAILER $230.00 $110.00 $273.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e8",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "vegetation",
+   "customer": "everyone",
+   "load": "6 X 4 RAISED TRAILER",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A raised 6 x 4 trailer of vegetation costs $110.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "6 X 4 RAISED TRAILER $230.00 $110.00 $273.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e9",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "trailer",
+   "item": "mixed heavy waste",
+   "customer": "everyone",
+   "load": "6 X 4 RAISED TRAILER",
+   "amount": 273,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A raised 6 x 4 trailer of mixed heavy waste costs $273.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "6 X 4 RAISED TRAILER $230.00 $110.00 $273.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e10",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "6 X 4 CAGED TRAILER",
+   "amount": 335,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A caged 6 x 4 trailer of general or light waste costs $335.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "6 X 4 CAGED TRAILER $335.00 $160.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e11",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "vegetation",
+   "customer": "everyone",
+   "load": "6 X 4 CAGED TRAILER",
+   "amount": 160,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A caged 6 x 4 trailer of vegetation costs $160.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "6 X 4 CAGED TRAILER $335.00 $160.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e12",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "STANDARD UTE",
+   "amount": 146,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A standard ute of general or light waste costs $146.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "STANDARD UTE $146.00 $95.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e13",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "vegetation",
+   "customer": "everyone",
+   "load": "STANDARD UTE",
+   "amount": 95,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A standard ute of vegetation costs $95.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "STANDARD UTE $146.00 $95.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e14",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "STANDARD UTE ROOFLINE",
+   "amount": 335,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A standard ute loaded to the roofline with general or light waste costs $335.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "STANDARD UTE ROOFLINE $335.00 $121.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e15",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "vegetation",
+   "customer": "everyone",
+   "load": "STANDARD UTE ROOFLINE",
+   "amount": 121,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A standard ute loaded to the roofline with vegetation costs $121.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "STANDARD UTE ROOFLINE $335.00 $121.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e16",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "7 X 5 FLAT TRAILER",
+   "amount": 200,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A flat 7 x 5 trailer of general or light waste costs $200.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "7 X 5 FLAT TRAILER $200.00 $102.00 $273.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e17",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "7 X 5 CAGED TRAILER",
+   "amount": 450,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A caged 7 x 5 trailer of general or light waste costs $450.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "7 X 5 CAGED TRAILER $450.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e18",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "8 X 5 FLAT TRAILER",
+   "amount": 255,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A flat 8 x 5 trailer of general or light waste costs $255.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "8 X 5 FLAT TRAILER $255.00 $163.00 $368.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e19",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "vegetation",
+   "customer": "everyone",
+   "load": "8 X 5 FLAT TRAILER",
+   "amount": 163,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A flat 8 x 5 trailer of vegetation costs $163.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "8 X 5 FLAT TRAILER $255.00 $163.00 $368.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e20",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "large-trailer",
+   "item": "mixed heavy waste",
+   "customer": "everyone",
+   "load": "8 X 5 FLAT TRAILER",
+   "amount": 368,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A flat 8 x 5 trailer of mixed heavy waste costs $368.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "8 X 5 FLAT TRAILER $255.00 $163.00 $368.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e21",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "8 X 5 CAGED TRAILER",
+   "amount": 545,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A caged 8 x 5 trailer of general or light waste costs $545.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "8 X 5 CAGED TRAILER $545.00 $235.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e22",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "UTE TRAY FLAT",
+   "amount": 200,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A flat ute tray of general or light waste costs $200.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "UTE TRAY FLAT $200.00 $110.00 $273.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e23",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "ute-van",
+   "item": "mixed heavy waste",
+   "customer": "everyone",
+   "load": "UTE TRAY FLAT",
+   "amount": 273,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A flat ute tray of mixed heavy waste costs $273.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "UTE TRAY FLAT $200.00 $110.00 $273.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e24",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "VAN",
+   "amount": 375,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A van of general or light waste costs $375.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "VAN $375.00 $147.00 $273.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e25",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "vegetation",
+   "customer": "everyone",
+   "load": "VAN",
+   "amount": 147,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "A van of vegetation costs $147.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "VAN $375.00 $147.00 $273.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e26",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "truck",
+   "item": "general or light waste",
+   "customer": "everyone",
+   "load": "TRUCK (M3)",
+   "amount": 190,
+   "unit": "per cubic metre",
+   "feeYear": "effective 1 July 2026",
+   "text": "Truck loads of general or light waste cost $190 per cubic metre.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "TRUCK (M3) $190.00 $121.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e27",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "single mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 100,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "A single mattress costs $100.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "MATTRESS - SINGLE $100.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e28",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "double mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 110,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "A double mattress costs $110.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "MATTRESS - DOUBLE $110.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e29",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "other",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "per m3",
+   "amount": 22,
+   "unit": "per cubic metre",
+   "feeYear": "effective 1 July 2026",
+   "text": "Cardboard costs $22 per cubic metre.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "CARDBOARD $22.00 per m3",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e30",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "white goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "White goods such as a washing machine cost $30 per item.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "WHITE GOODS $30 per item e.g Fridge / Washing Machine",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e31",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "A fridge costs $30.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "WHITE GOODS $30 per item e.g Fridge / Washing Machine",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e32",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre without rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 90,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "A car tyre without a rim costs $90.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "TYRES - CAR (without rims) $90 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e33",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 100,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "A car tyre with a rim costs $100.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "TYRES - CAR (with rims) $100 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e34",
+   "kind": "price",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 15,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "E-waste costs $15 per item.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "E-WASTE $15 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e35",
+   "kind": "hours",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7am to 3:45pm and Saturday 9am to 12:45pm, closed Sunday.",
+   "sourceUrl": "https://www.ebts.com.au/services",
+   "quote": "Mon - Fri: 7am - 3.45pm Saturday: 9am - 12.45pm Closed on Sundays & Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e36",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on all public holidays.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "CLOSED ON PUBLIC HOLIDAYS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e37",
+   "kind": "hours",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Merri-bek council page lists weekday hours of 7am to 3:45pm and weekend hours of 9am to 12:45pm.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/waste-and-recycling-locations/",
+   "quote": "Open weekdays 7 am to 3:45 pm, and weekends from 9 am to 12:45 pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e38",
+   "kind": "refused",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "Asbestos",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e39",
+   "kind": "refused",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "liquids, chemicals, gas bottles, paint, food waste, contaminated soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Liquid waste, contaminated soil, food waste, gas bottles, chemical waste, oils and paint are not accepted.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "Liquids, oils & paint",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e40",
+   "kind": "accepted",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "building and demolition waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Building and demolition waste including wood, bricks, tiles, asphalt and concrete is accepted.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "including wood, bricks, tiles, asphalt, and concrete",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e41",
+   "kind": "accepted",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "clean soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean, uncontaminated soil is accepted.",
+   "sourceUrl": "https://www.ebts.com.au/",
+   "quote": "Clean, uncontaminated soils",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e42",
+   "kind": "notice",
+   "facilityIds": [
+    "east-brunswick-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Merri-bek council describes the Brunswick East transfer station as privately run and points residents to public sites in nearby council areas.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/waste-and-recycling-locations/",
+   "quote": "There is a privately run transfer station in Brunswick East, as well as public transfer stations and resource recovery centres in nearby municipalities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "hours",
+   "facilityIds": [
+    "calleja-coburg-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 6:30am to 3:45pm and Saturday 7:30am to 12pm.",
+   "sourceUrl": "https://callejagroup.com.au/transfer-stations",
+   "quote": "6.30am - 3.45pm Mon-Fri 7.30am - 12.00pm Sat",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "accepted",
+   "facilityIds": [
+    "calleja-coburg-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "construction waste, furniture, timber, green waste, cardboard, metal, plasterboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Calleja lists construction waste, furniture, timber, green waste, cardboard, metal, plasterboard, plastics and textiles as accepted.",
+   "sourceUrl": "https://callejagroup.com.au/transfer-stations",
+   "quote": "Plasterboards and plastics disposal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "kind": "refused",
+   "facilityIds": [
+    "calleja-coburg-transfer-station"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals, solvents and bio waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals, solvents and bio waste are not accepted.",
+   "sourceUrl": "https://callejagroup.com.au/transfer-stations",
+   "quote": "Chemicals and Solvents",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "kind": "accepted",
+   "facilityIds": [
+    "calleja-coburg-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyres",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Merri-bek council's A to Z guide sends residents to this site for car tyres.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-a-to-z-guide/",
+   "quote": "Tyres (car) - Calleja Group (Coburg Transfer Station)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "hard and general waste",
+   "customer": "resident",
+   "load": "Car boot load (sedan)",
+   "amount": 31.5,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "Moonee Valley residents pay $31.50 for a sedan boot of hard or general waste.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car boot load (sedan) $31.50 $22.00 $87.00 $84.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m2",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "hard and general waste",
+   "customer": "non-resident",
+   "load": "Car boot load (sedan)",
+   "amount": 87,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "Non-residents, including Merri-bek residents, pay $87 for a sedan boot of hard or general waste.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car boot load (sedan) $31.50 $22.00 $87.00 $84.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m3",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "hard and general waste",
+   "customer": "non-resident",
+   "load": "Station wagon",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "Non-residents pay $115 for a station wagon of hard or general waste.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Station wagon $61.50 $49.00 $115.00 $115.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m4",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "hard and general waste",
+   "customer": "resident",
+   "load": "Single trailer / single & dual cab ute",
+   "amount": 123,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "Moonee Valley residents pay $123 for a single trailer or ute of hard or general waste.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer / single & dual cab ute $123.00 $103.00 $192.00 $192.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m5",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "hard and general waste",
+   "customer": "non-resident",
+   "load": "Single trailer / single & dual cab ute",
+   "amount": 192,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "Non-residents pay $192 for a single trailer or ute of hard or general waste.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer / single & dual cab ute $123.00 $103.00 $192.00 $192.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m6",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "hard and general waste",
+   "customer": "non-resident",
+   "load": "Tandem trailer",
+   "amount": 221,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "Non-residents pay $221 for a tandem trailer of hard or general waste.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Tandem trailer $184.00 $135.00 $221.00 $221.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m7",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Car boot load (sedan)",
+   "amount": 28,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "Non-residents pay $28 for a sedan boot of green waste. It is free for Moonee Valley residents.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car boot load (sedan) FREE FREE $28.00 $28.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m8",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Single trailer / single & dual cab ute",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "Non-residents pay $115 for a single trailer or ute of green waste.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Single trailer / single & dual cab ute $60.00 $47.00 $115.00 $115.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m9",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "Non-residents pay $63 for a mattress of any size.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Mattresses (any size) $47.00 $63.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m10",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": 47,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "Moonee Valley residents pay $47 for a mattress of any size.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Mattresses (any size) $47.00 $63.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m11",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "domestic fridge or freezer",
+   "customer": "everyone",
+   "load": "",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "The degassing fee for a domestic fridge or freezer is $25.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Domestic fridges and freezers (de-gas fee) $25.00 $25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m12",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "A car tyre costs $20.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Car $20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m13",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "A car tyre on a rim costs $25.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "tyre on rim $25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m14",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "LPG gas bottle 0.5kg to 9kg",
+   "customer": "non-resident",
+   "load": "",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "effective 1 July 2026",
+   "text": "Non-residents pay $63 for an LPG gas bottle up to 9kg.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "LPG gas bottles (0.5kg to 9kg max) and fire extinguishers $47.00 $63.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m15",
+   "kind": "free-item",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "metals, white goods except fridges, computers, TVs, paint, fluoro tubes, e-waste, batteries, recyclables",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective 1 July 2026",
+   "text": "Metals, white goods except fridges and freezers, computers, TVs, paint, fluorescent tubes, e-waste, batteries, clean soft plastics and commingled recycling are free. The price list heads this list with 'any resident'.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "no charge, any resident",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m16",
+   "kind": "price",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "car",
+   "item": "cardboard and paper",
+   "customer": "non-resident",
+   "load": "Car boot load (sedan)",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "effective 1 July 2026",
+   "text": "Non-residents pay $20 for a sedan boot of cardboard and paper. It is free for Moonee Valley residents.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "FREE $20.00 0.25 m³",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m17",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective 1 July 2026",
+   "text": "Resident rates need photo ID showing a Moonee Valley address or a current rates notice.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Valley address, or a current rates notice.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m18",
+   "kind": "hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Saturday 8am to 4pm and Sunday 8am to 1pm.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Monday to Saturday: 8am–4pm Sunday: 8am–1pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m19",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on all public holidays.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Closed on all public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m20",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "This summer it opens 8am to 12pm on 24 December, is closed 25 to 28 December, reopens 29 December and is closed 1 January.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "Thursday, 24 December | 8am – 12pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m21",
+   "kind": "payment",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site is cashless and takes EFTPOS.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "We are a cashless facility, please ensure you are able to pay by eftpos.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m22",
+   "kind": "refused",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective 1 July 2026",
+   "text": "Asbestos and suspected asbestos materials are not accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "Asbestos or suspected asbestos-containing materials",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m23",
+   "kind": "refused",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "soil, concrete, bricks, rubble, food waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "effective 1 July 2026",
+   "text": "Food waste, soil, concrete, bricks, rocks, tiles, rubble and sand are not accepted.",
+   "sourceUrl": "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf",
+   "quote": "We cannot accept: food waste, soil, concrete, bricks, rocks, tiles, rubble or sand.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m24",
+   "kind": "notice",
+   "facilityIds": [
+    "moonee-valley-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site closes to the public when the temperature goes above 36 degrees.",
+   "sourceUrl": "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+   "quote": "The Transfer Station will close to the public when temperatures reach above 36°C",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g1",
+   "kind": "price",
+   "facilityIds": [
+    "the-green-centre-keilor-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Car boot or wagon load",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car boot or wagon load of green waste costs $50.",
+   "sourceUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "quote": "Car boot or wagon load $50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g2",
+   "kind": "price",
+   "facilityIds": [
+    "the-green-centre-keilor-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute load",
+   "amount": 130,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A ute load of green waste, with or without a cage, costs $130.",
+   "sourceUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "quote": "With or without a cage $130",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g3",
+   "kind": "price",
+   "facilityIds": [
+    "the-green-centre-keilor-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "6' × 4' trailer",
+   "amount": 155,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A 6 x 4 trailer of green waste costs $155.",
+   "sourceUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "quote": "The standard mowing-contractor trailer. With or without a cage. $155",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g4",
+   "kind": "price",
+   "facilityIds": [
+    "the-green-centre-keilor-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Tandem trailer",
+   "amount": 250,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A tandem trailer of green waste costs $250.",
+   "sourceUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "quote": "Double axle, with or without a cage $250",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g5",
+   "kind": "price",
+   "facilityIds": [
+    "the-green-centre-keilor-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "truck",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Small single-axle truck",
+   "amount": 470,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A small single axle truck of green waste costs $470.",
+   "sourceUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "quote": "Small single-axle truck $470",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g6",
+   "kind": "hours",
+   "facilityIds": [
+    "the-green-centre-keilor-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste drop off is open Monday to Friday 7am to 4pm, and closed on weekends.",
+   "sourceUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "quote": "Monday to Friday, 7am – 4pm Closed weekends and public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "the-green-centre-keilor-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "quote": "Closed weekends and public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g8",
+   "kind": "refused",
+   "facilityIds": [
+    "the-green-centre-keilor-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "palms, yuccas, soil, rocks, bricks, treated timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palms, yuccas, soil, rocks, bricks, plastic, glass, treated timber and anything with nails or wire are not accepted.",
+   "sourceUrl": "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+   "quote": "Treated timber, fence posts, trellis",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g9",
+   "kind": "hours",
+   "facilityIds": [
+    "the-green-centre-keilor-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Merri-bek council page also lists Saturday opening from 8am to 2pm.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/waste-and-recycling-locations/",
+   "quote": "Open Saturday from 8 am to 2 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-station-coburg",
+    "recycling-station-brunswick",
+    "recycling-station-glenroy"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "phones, cameras, vapes, CDs, DVDs, household batteries, light globes",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mobile phones, digital cameras, vapes, CDs and DVDs, household batteries, and fluorescent and LED globes can be dropped off for free. Video and cassette tapes are taken at Coburg only.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-stations/",
+   "quote": "Drop off a range of household items into our yellow recycling cabinets for free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "recycling-station-coburg",
+    "recycling-station-brunswick",
+    "recycling-station-glenroy"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "pens, highlighters, textas and glasses",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pens, highlighters, textas and eye glasses are no longer accepted at the recycling stations.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/recycling-stations/",
+   "quote": "We no longer accept pens, highlighters and textas at our recycling stations.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "recycling-station-coburg"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Coburg Civic Centre closes at 2pm on 24 December, reopens at 8:30am on 29 December 2026 and is closed on 1 January 2027.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/service-changes-holiday-period/",
+   "quote": "This centre is closed from 2:00pm Thursday, 24 December and reopens at 8:30am Tuesday, 29 December 2026.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "recycling-station-glenroy"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Glenroy centre closes at 2pm on 24 December, reopens at 9am on 29 December 2026 and is closed on 1 January 2027.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/service-changes-holiday-period/",
+   "quote": "This centre is closed from 2:00pm Thursday, 24 December and reopens at 9am Tuesday, 29 December 2026.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "recycling-station-brunswick"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Brunswick centre closes at 2pm on 24 December 2026 and reopens at 8:30am on 18 January 2027.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/my-council/news-and-publications/news/service-changes-holiday-period/",
+   "quote": "This centre is closed from 2:00pm Thursday 24 December 2026 and reopens at 8:30am Monday 18 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "hard waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Any property with council bins can have 2 cubic metres of hard waste collected a year at no extra charge, renewed on 1 July. Take it as two 1 cubic metre pickups or one of 2 cubic metres.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/bins-and-collection-services/hard-waste-collection/",
+   "quote": "This can be either 2 collections of up to 1 cubic metre or 1 collection of 2 cubic metres per financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste booking",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Book online or by calling the council's contractor, WM Waste Management. Bookings can usually be made within 2 to 4 weeks, and tenants can book.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/bins-and-collection-services/hard-waste-collection/",
+   "quote": "bookings can usually be made within a 2-4 week timeframe.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "extra hard waste collection",
+   "customer": "everyone",
+   "load": "Booked waste - 1 cubic metre",
+   "amount": 100,
+   "unit": "per booking",
+   "feeYear": "2026-27",
+   "text": "An extra paid hard waste collection costs $100 for 1 cubic metre.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/globalassets/website-merri-bek/areas/my-council/about-council/council-budget/merri-bek-city-council-2026-30-budget---adopted.pdf",
+   "quote": "Booked waste - 1 cubic metre $100.00 $100.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "extra hard waste collection",
+   "customer": "everyone",
+   "load": "Booked waste - 2 cubic metres",
+   "amount": 200,
+   "unit": "per booking",
+   "feeYear": "2026-27",
+   "text": "An extra paid hard waste collection costs $200 for 2 cubic metres.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/globalassets/website-merri-bek/areas/my-council/about-council/council-budget/merri-bek-city-council-2026-30-budget---adopted.pdf",
+   "quote": "Booked waste - 2 cubic metres $200.00 $200.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "other",
+   "item": "paid bulk cardboard collection",
+   "customer": "everyone",
+   "load": "1 cubic metre",
+   "amount": 50,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "A paid bulk cardboard collection costs $50 for 1 cubic metre.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/bins-and-collection-services/hard-waste-collection/",
+   "quote": "$50 fee for 1 cubic metre of bulk cardboard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "paid bundled branches collection",
+   "customer": "everyone",
+   "load": "1 cubic metre",
+   "amount": 55,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "A paid bundled branches collection costs $55 for 1 cubic metre.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/bins-and-collection-services/hard-waste-collection/",
+   "quote": "$55 fee for 1 cubic metre of bundled branches",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress, whitegoods, e-waste, furniture",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste takes one mattress and bed base per household, furniture, whitegoods with doors removed, e-waste, and up to 10 pieces of timber no longer than 1.5 metres.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/bins-and-collection-services/hard-waste-collection/",
+   "quote": "Mattress and bed base (one per household).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "items refused in hard waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste does not take asbestos, chemicals, building materials, tyres, car batteries, paint, motor oil, gas bottles, household batteries or household garbage.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/bins-and-collection-services/hard-waste-collection/",
+   "quote": "Building/construction/renovation materials (cement sheeting, rubble, bricks, plasterboard and concrete)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k9",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste placement",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put items out on the weekend before your collection week. Items must be under 1.5 metres long and able to be lifted by two people.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/bins-and-collection-services/hard-waste-collection/",
+   "quote": "All items must be less than 1.5 metres in length and able to be lifted by two people or they will not be collected.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k10",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "illegal dumping",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Putting goods on the nature strip outside a booked collection is illegal and can bring a fine of up to $9,000.",
+   "sourceUrl": "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/bins-and-collection-services/hard-waste-collection/",
+   "quote": "This is illegal and you could receive a fine of up to $9,000.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "East Brunswick Transfer Station Sunday opening",
+   "details": "The operator says closed on Sundays. The Merri-bek council page says open weekends 9am to 12:45pm. The operator's own site is the better source.",
+   "urls": [
+    "https://www.ebts.com.au/services",
+    "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/waste-and-recycling-locations/"
+   ]
+  },
+  {
+   "what": "The Green Centre address and Saturday hours",
+   "details": "The operator lists 48 Stadium Drive and closed weekends. The Merri-bek page lists 1 Stadium Drive and Saturday 8am to 2pm.",
+   "urls": [
+    "https://www.thegreencentre.com.au/pages/green-waste-recycling",
+    "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/waste-and-recycling-locations/"
+   ]
+  },
+  {
+   "what": "Darebin Resource Recovery Centre holiday closures",
+   "details": "Darebin says closed on public holidays, and closed 25 December 2026 to 3 January 2027. The Merri-bek page lists only Christmas Day, Boxing Day, New Year's Day, Good Friday and Anzac Day.",
+   "urls": [
+    "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+    "https://www.merri-bek.vic.gov.au/living-in-merri-bek/waste-and-recycling/waste-and-recycling-locations/"
+   ]
+  },
+  {
+   "what": "Hume motor oil charge",
+   "details": "The same Hume page lists engine oil at $3 per 10 litres in the fee table, but says motor oil is free up to 10 litres and then $2 per litre.",
+   "urls": [
+    "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres"
+   ]
+  },
+  {
+   "what": "Bolinda Road resale shop",
+   "details": "The same Hume page says the shop is temporarily closed but still lists hours of Monday to Sunday 8am to 3:30pm.",
+   "urls": [
+    "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres"
+   ]
+  },
+  {
+   "what": "Banyule tyre prices",
+   "details": "In the same table row, small tyres are $18 to $23 in the cost column but $17 or $22 in the details column. Large tyres are $24 to $29 versus $23 or $28.",
+   "urls": [
+    "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre"
+   ]
+  },
+  {
+   "what": "Moonee Valley vehicle limit",
+   "details": "The web page says vehicles up to 3.5 tonnes are accepted and also says no trucks over 2.5 GVM. The price list PDF says no vehicles over 2.5 tonne GVM.",
+   "urls": [
+    "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/",
+    "https://mvcc.vic.gov.au/wp-content/uploads/2026/09/Transfer-Station-Prices-FY2627.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "The existing page address should be 32 Kirkdale Street, Brunswick East VIC 3057, not Melbourne. The Merri-bek council area is correct. The operator's own brand is East Brunswick Transfer Station (EBTS), run by Kartaway.",
+  "Merri-bek council names no transfer station of its own. Its locations page points to a private site in Brunswick East and to sites in nearby council areas.",
+  "East Brunswick: no payment methods, resident rules, free items, minimum charge or per-tonne prices found on the operator site. No separate price for clean concrete or soil, only a 'mixed heavy' column. No prices for mattress sizes other than single and double.",
+  "East Brunswick: the price table also has rows for 7 x 5 raised, 8 x 5 raised, ute tray raised and ute tray roof line, and some vegetation and mixed heavy cells, that were not recorded here.",
+  "Calleja Coburg Transfer Station: no prices, public holiday hours or payment methods on the operator page. Public access is not stated. The operator's accepted list does not mention tyres, although the council sends residents there for car tyres.",
+  "Darebin and Banyule fee pages do not state a fee year. Their full fees and charges schedules were not opened. Darebin gate payment methods were not found.",
+  "Neighbouring sites: only the main load sizes were recorded. Heaped, high-sided and pension rates exist on the source pages.",
+  "The Merri-bek booked hard waste user guide PDF did not finish downloading, so it was not read.",
+  "Normal weekly opening hours of the three Merri-bek customer service centres with recycling stations were not collected.",
+  "The Detox Your Home page still shows a past event (8 March 2026) as the next one, so no upcoming date is recorded.",
+  "No asbestos disposal site was found. Every site whose asbestos rule was found refuses it. Calleja does not state a rule."
+ ]
+}

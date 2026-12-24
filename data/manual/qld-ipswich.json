@@ -1,0 +1,161 @@
+{
+ "key": "qld-ipswich",
+ "council": "Ipswich City Council",
+ "facilities": [
+  {
+   "id": "lantrak-swanbank",
+   "existingSlug": "lantrak-waste-and-recycling-facility-swanbank-rubbish-tip",
+   "name": "Lantrak Swanbank Waste & Recycling Facility",
+   "address": "1 Memorial Drive, Swanbank QLD",
+   "operator": "Lantrak",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "The facility is open 6 days a week with all-weather access."
+  }
+ ],
+ "facts": [
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 6am to 6pm, and Saturday, 6am to 2pm. Closed Sunday.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "The facility is open 6 days a week with all-weather access.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Sunday & Public Holidays",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos soil and sheeting",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos sheeting and soil containing asbestos are accepted.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Asbestos Soil & Sheeting",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "construction and demolition waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Construction and demolition waste is accepted.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Construction & Demolition Waste",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma3",
+   "kind": "accepted",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil and fill",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Assorted fill including topsoil, low contaminated soils and acid sulphate soils are accepted.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Low Contaminated Soils",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma4",
+   "kind": "accepted",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste is accepted.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Green Waste",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site has an 80 tonne weighbridge and also supplies landscaping soils and fill.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Supply of quality landscaping soils and fill materials",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": []
+}

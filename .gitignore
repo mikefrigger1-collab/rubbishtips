@@ -43,3 +43,8 @@ next-env.d.ts
 .vercel
 
 .vercel
+/research/raw/
+
+# Working notes stay on this computer: the repository is public.
+/research/
+CLAUDE.md

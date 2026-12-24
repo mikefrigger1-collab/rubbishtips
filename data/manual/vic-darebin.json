@@ -1,0 +1,1197 @@
+{
+ "key": "vic-darebin",
+ "council": "Darebin City Council",
+ "facilities": [
+  {
+   "id": "darebin-resource-recovery-centre",
+   "existingSlug": "",
+   "name": "Darebin Resource Recovery Centre",
+   "address": "30 Kurnai Avenue (off Henty Street), Reservoir VIC 3073",
+   "operator": "Darebin City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "The DRRC and Recycled Goods Shop are located at 30 Kurnai Avenue, Reservoir."
+  }
+ ],
+ "facts": [
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Half-boot load (minimum charge)",
+   "amount": 29.85,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a half-boot load costs $29.85, which is the minimum charge.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Half-boot load (minimum charge) | $29.85 | $29.85 | $29.85 | $29.85",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Boot load",
+   "amount": 59.5,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a car boot costs $59.50 per load.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Boot load | $59.50 | $59.50 | $59.50 | $59.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Station wagon",
+   "amount": 77,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a station wagon costs $77 per load.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Station wagon | $77.00 | $77.00 | $77.00 | $77.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Per cubic metre rate",
+   "amount": 162.5,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "General waste costs $162.50 per cubic metre.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Per cubic metre rate | $162.50 | $77.00 | $85.50 | $113.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Per tonne rate (minimum 1 tonne limit)",
+   "amount": 267.5,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "General waste costs $267.50 per tonne, with a 1 tonne minimum.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Per tonne rate (minimum 1 tonne limit) | $267.50 | $231.75 | $221.00 | $173.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Half-boot load (minimum charge)",
+   "amount": 29.85,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a half-boot load costs $29.85, which is the minimum charge.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Half-boot load (minimum charge) | $29.85 | $29.85 | $29.85 | $29.85",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Boot load",
+   "amount": 59.5,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a car boot costs $59.50 per load.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Boot load | $59.50 | $59.50 | $59.50 | $59.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Station wagon",
+   "amount": 77,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a station wagon costs $77 per load.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Station wagon | $77.00 | $77.00 | $77.00 | $77.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Per cubic metre rate",
+   "amount": 77,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "Green waste costs $77 per cubic metre.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Per cubic metre rate | $162.50 | $77.00 | $85.50 | $113.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp10",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Per tonne rate (minimum 1 tonne limit)",
+   "amount": 231.75,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste costs $231.75 per tonne, with a 1 tonne minimum.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Per tonne rate (minimum 1 tonne limit) | $267.50 | $231.75 | $221.00 | $173.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp11",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "minimum",
+   "item": "timber waste",
+   "customer": "not-stated",
+   "load": "Half-boot load (minimum charge)",
+   "amount": 29.85,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Timber waste in a half-boot load costs $29.85, which is the minimum charge.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Half-boot load (minimum charge) | $29.85 | $29.85 | $29.85 | $29.85",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp12",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "car",
+   "item": "timber waste",
+   "customer": "not-stated",
+   "load": "Boot load",
+   "amount": 59.5,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Timber waste in a car boot costs $59.50 per load.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Boot load | $59.50 | $59.50 | $59.50 | $59.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp13",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "car",
+   "item": "timber waste",
+   "customer": "not-stated",
+   "load": "Station wagon",
+   "amount": 77,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Timber waste in a station wagon costs $77 per load.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Station wagon | $77.00 | $77.00 | $77.00 | $77.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp14",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "other",
+   "item": "timber waste",
+   "customer": "not-stated",
+   "load": "Per cubic metre rate",
+   "amount": 85.5,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "Timber waste costs $85.50 per cubic metre.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Per cubic metre rate | $162.50 | $77.00 | $85.50 | $113.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp15",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "timber waste",
+   "customer": "not-stated",
+   "load": "Per tonne rate (minimum 1 tonne limit)",
+   "amount": 221,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Timber waste costs $221 per tonne, with a 1 tonne minimum.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Per tonne rate (minimum 1 tonne limit) | $267.50 | $231.75 | $221.00 | $173.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp16",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "clean concrete and bricks",
+   "customer": "not-stated",
+   "load": "Half-boot load (minimum charge)",
+   "amount": 29.85,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean concrete and bricks in a half-boot load cost $29.85, which is the minimum charge.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Half-boot load (minimum charge) | $29.85 | $29.85 | $29.85 | $29.85",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp17",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "clean concrete and bricks",
+   "customer": "not-stated",
+   "load": "Boot load",
+   "amount": 59.5,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean concrete and bricks in a car boot cost $59.50 per load.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Boot load | $59.50 | $59.50 | $59.50 | $59.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp18",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "clean concrete and bricks",
+   "customer": "not-stated",
+   "load": "Station wagon",
+   "amount": 77,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Clean concrete and bricks in a station wagon cost $77 per load.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Station wagon | $77.00 | $77.00 | $77.00 | $77.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp19",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "clean concrete and bricks",
+   "customer": "not-stated",
+   "load": "Per cubic metre rate",
+   "amount": 113,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "Clean concrete and bricks cost $113 per cubic metre.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Per cubic metre rate | $162.50 | $77.00 | $85.50 | $113.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp20",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete and bricks",
+   "customer": "not-stated",
+   "load": "Per tonne rate (minimum 1 tonne limit)",
+   "amount": 173,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Clean concrete and bricks cost $173 per tonne, with a 1 tonne minimum.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Per tonne rate (minimum 1 tonne limit) | $267.50 | $231.75 | $221.00 | $173.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp21",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger car tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 24.5,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Passenger car tyres cost $24.50 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Tyres – passenger car | $24.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp22",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "medium four-wheel drive tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 55.5,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Medium four-wheel drive tyres cost $55.50 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Medium four-wheel drive | $55.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp23",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "medium truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 66.5,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Medium truck tyres cost $66.50 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Tyre truck (medium) | $66.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp24",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "large truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 108,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Large truck tyres cost $108 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Tyre truck (large) | $108.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp25",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 37,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Mattresses cost $37 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Mattress | $37.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp26",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "baby mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 22.5,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Baby mattresses cost $22.50 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Baby mattress | $22.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp27",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "bed base",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 37,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Bed bases cost $37 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Bed base | $37.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp28",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle up to 9kg",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 12,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "BBQ gas bottles up to 9kg cost $12 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Gas bottles (up to 9kg) | $12.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp29",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or air conditioner",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 36,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Fridges and air conditioners cost $36 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Fridges and air conditioners | $36.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp30",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 1,
+   "unit": "per litre",
+   "feeYear": "unknown",
+   "text": "Motor oil costs $1 per litre.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Motor oil (per litre) | $1.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp31",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "large e-waste item",
+   "customer": "not-stated",
+   "load": "over 11kg",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Large e-waste items over 11kg cost $11 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Large e-waste items (over 11kg) | $11.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp32",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "medium e-waste item",
+   "customer": "not-stated",
+   "load": "6kg to 10kg",
+   "amount": 5.5,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Medium e-waste items of 6kg to 10kg cost $5.50 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Medium e-waste items (6kg to 10kg) | $5.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp33",
+   "kind": "price",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "small e-waste item",
+   "customer": "not-stated",
+   "load": "1kg to 5kg",
+   "amount": 2,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Small e-waste items of 1kg to 5kg cost $2 each.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Small e-waste items (1kg to 5kg) | $2.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of cardboard are free if it is clean and folded flat.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Cardboard – must be clean and folded flat",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "steel",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of steel, aluminium cans and tins are free.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Aluminium cans and tins",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of car and household batteries are free.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Car and household batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 100 litres of paint is free, and it must have its original labelling.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Paint – max. 100 litres, must have original labelling",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cooking oil",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 40 litres of cooking oil is free.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Cooking oil – max. 40 litres",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "light globes and fluorescent tubes",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of light globes and fluorescent globes or tubes are free.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Light globes and fluorescent globes/tubes",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "glass bottles and jars",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of glass bottles and jars are free.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Glass bottles and jars",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf8",
+   "kind": "free-item",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "clothing and shoes",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of reusable clothing and shoes are free.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Reusable clothing and shoes",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7 days, 8am to 3pm. Closed public holidays.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Open 7 days a week from 8am–3pm. Closed public holidays.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed from Friday 25 December 2026 to Sunday 3 January 2027.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "The DRRC will be closed from Friday 25 December 2026 to Sunday 3 January 2027.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh3",
+   "kind": "notice",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Saturday 9 January for electrical works.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Saturday 9 January closure: The DRRC will be closed due to electrical works.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre may close early in extreme heat, wind or storms, and may partly close in severe rain.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "The Resource Recovery Centre may close early due to the following weather conditions:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "clean concrete",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean concrete must be in large pieces, no smaller than a cricket ball, without excessive steel reinforcing.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "will accept large pieces only, no smaller than a cricket ball",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "clean bricks",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean bricks can be whole or partly broken, but not with excessive mortar on them.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "will accept whole or partially broken bricks",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma3",
+   "kind": "accepted",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "terracotta roof tiles",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean terracotta roof tiles are accepted whole or partly broken, after a visual check by gate staff.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "will accept whole or partially broken terracotta roof tiles",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma4",
+   "kind": "accepted",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Separate concrete, bricks and roof tiles before you arrive, or the load may be rejected.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Accepted items must be separated prior to entry. If not, the load may be rejected.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma5",
+   "kind": "accepted",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre takes domestic quantities of a range of items, with some restrictions.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "The DRRC takes domestic quantities of a range of items, with some restrictions.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx1",
+   "kind": "refused",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "We do not accept asbestos or mixed building materials at Darebin Resource Recovery Centre.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx2",
+   "kind": "refused",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "mixed rubble",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mixed rubble is not accepted, meaning any two or more building materials mixed together, such as concrete, cement sheeting, brick, floor tiles and soil.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Any two or more materials that are mixed in together will not be accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx3",
+   "kind": "refused",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is not accepted.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Prescribed waste (includes anything hazardous or dangerous) Soil",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx4",
+   "kind": "refused",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals and hazardous waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals, medical and liquid waste, hot ashes and anything hazardous or dangerous are not accepted.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Prescribed waste (includes anything hazardous or dangerous)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx5",
+   "kind": "refused",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "paper",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paper is not accepted. Put it in your household recycling bin.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Paper (use your household recycling bin)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mt1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Recycled Goods Shop at the same address is open 7 days, 8.30am to 3pm. Closed public holidays.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Open 7 days a week from 8.30am–3pm. Closed public holidays.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mt2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "darebin-resource-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "You can donate items in good condition to the Recycled Goods Shop.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "You can also donate items that are in good condition to the Recycled Goods Shop.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mk1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bins are not collected on Friday 25 December 2026. They are collected on Saturday 26 December.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Friday 25 December 2026: No collections. Bins collected on Saturday 26 December.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mk2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bins are not collected on Friday 1 January 2027. They are collected on Saturday 2 January.",
+   "sourceUrl": "https://www.darebin.vic.gov.au/Waste-environment-and-climate/Resource-Recovery-Centre",
+   "quote": "Friday 1 January 2027: No collections. Bins collected on Saturday 2 January.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": []
+}

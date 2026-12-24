@@ -1,0 +1,905 @@
+{
+ "key": "wa-cockburn",
+ "name": "City of Cockburn",
+ "state": "wa",
+ "slug": "cockburn",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "henderson-waste-recovery-park",
+   "existingSlug": "henderson-waste-recovery-park-rubbish-tip",
+   "name": "Henderson Waste Recovery Park",
+   "address": "48 Dalison Avenue, Wattleup WA 6166",
+   "operator": "City of Cockburn",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "The public waste drop-off area is located at 48 Dalison Avenue, Wattleup.",
+   "checked": "2026-12-24",
+   "path": "/perth/henderson-waste-recovery-park-rubbish-tip/",
+   "lat": -32.16505,
+   "lng": 115.800755
+  },
+  {
+   "id": "veolia-bibra-lake",
+   "existingSlug": "suez-bibra-lake-resource-recovery-park-transfer-station",
+   "name": "Veolia Bibra Lake",
+   "address": "65 Howson Way, Bibra Lake WA",
+   "operator": "Veolia",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.anz.veolia.com/our-facilities/sorting-recycling-facilities/bibra-lake-resource-recovery-park",
+   "sourceUrl": "https://www.dpird.wa.gov.au/siteassets/documents/biosecurity/incidents/pshb/approved-waste-sites---09.2025.pdf",
+   "quote": "Not open to the public:",
+   "checked": "2026-12-24",
+   "path": "/perth/suez-bibra-lake-resource-recovery-park-transfer-station/",
+   "lat": -32.110156,
+   "lng": 115.806054
+  }
+ ],
+ "facts": [
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "You do not need to live in the City of Cockburn to drop off household hazardous waste for free.",
+   "sourceUrl": "https://www.kwinana.wa.gov.au/property-and-pets/waste-and-recycling/household-hazardous-waste-and-disposal-sites",
+   "quote": "You do not need to be a resident of the Local Governments managing these facilities to be able to drop off your household hazardous waste for free.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "explosives and medical waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Explosives and medical waste are not accepted under the household hazardous waste service.",
+   "sourceUrl": "https://www.kwinana.wa.gov.au/property-and-pets/waste-and-recycling/household-hazardous-waste-and-disposal-sites",
+   "quote": "Explosives",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "commercial or industrial hazardous waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial or industrial waste is not accepted under the household hazardous waste service. This does not describe the site's general commercial waste service.",
+   "sourceUrl": "https://www.kwinana.wa.gov.au/property-and-pets/waste-and-recycling/household-hazardous-waste-and-disposal-sites",
+   "quote": "Commercial or industrial waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste transport",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste must be securely transported in a fully sealed and covered skip bin, trailer or truck because of shot-hole borer rules. Check the current quarantine rules before you go.",
+   "sourceUrl": "https://www.dpird.wa.gov.au/siteassets/documents/biosecurity/incidents/pshb/approved-waste-sites---09.2025.pdf",
+   "quote": "must be securely transported in a fully sealed and covered skip bin, trailer, or truck.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-bibra-lake"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A September 2025 WA Government list has Veolia Bibra Lake under sites that are not open to the public.",
+   "sourceUrl": "https://www.dpird.wa.gov.au/siteassets/documents/biosecurity/incidents/pshb/approved-waste-sites---09.2025.pdf",
+   "quote": "Not open to the public:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general or green waste",
+   "customer": "everyone",
+   "load": "Per Car (Sedan) boot not exceeding 1m3",
+   "amount": 65,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A car (sedan) boot load of up to 1 cubic metre costs $65 without a trailer pass.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Per Car (Sedan) boot not exceeding 1m3",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or green waste",
+   "customer": "everyone",
+   "load": "Van, Utility or Trailer up to but not exceeding 1m3",
+   "amount": 96,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A van, ute or trailer load of up to 1 cubic metre costs $96 without a trailer pass.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Van, Utility or Trailer up to but not exceeding 1m3",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or green waste",
+   "customer": "everyone",
+   "load": "Van, Utility or Trailer up to but not exceeding 1m3 1-2.5m3",
+   "amount": 161,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A van, ute or trailer load of 1 to 2.5 cubic metres costs $161 without a trailer pass.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Van, Utility or Trailer up to but not exceeding 1m3 1-2.5m3",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or green waste",
+   "customer": "everyone",
+   "load": "Van, Utility or Trailer exceeding 2.5m3 but less than 3m3",
+   "amount": 217,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A van, ute or trailer load of more than 2.5 but less than 3 cubic metres costs $217 without a trailer pass.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Van, Utility or Trailer exceeding 2.5m3 but less than 3m3",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general or green waste",
+   "customer": "everyone",
+   "load": "Van, Utility or Trailer exceeding 4 m3",
+   "amount": 246,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A van, ute or trailer load of more than 4 cubic metres is listed at $246. Loads over 3 cubic metres must enter through the weighbridge at 920 Rockingham Road.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Van, Utility or Trailer exceeding 4 m3",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "innerspring mattress",
+   "customer": "household",
+   "load": "",
+   "amount": 55,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "An innerspring mattress costs $55 each for households, with a maximum of four per load. A trailer pass does not cover this charge.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Mattress Innerspring (Max of four per driver/load)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "innerspring mattress, commercial",
+   "customer": "commercial",
+   "load": "",
+   "amount": 59,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "An innerspring mattress costs $59 each for commercial customers, with a maximum of four per load.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Fee: $55 per mattress (domestic) or $59 per mattress (commercial)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, 4x4 or motorcycle tyre off the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 12,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A car, 4x4 or motorcycle tyre off the rim costs $12 each, with a maximum of four per driver.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Motorcycle, Passenger, 4*4 off rims (MAX 4 per driver)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, 4x4 or motorcycle tyre on the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A car, 4x4 or motorcycle tyre on the rim costs $23 each, with a maximum of four per driver.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Motorcycle, Passenger, 4*4 on rims (MAX 4 per driver)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Green waste is charged at the same rate as mixed waste, so it needs a trailer pass or the entry fee.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Mixed Waste and Green Waste are charged at the same rate",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Thursday to Tuesday, 8am to 4pm. Last entry is 3:45pm. Closed every Wednesday.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "The park is open daily from 8am to 4pm, except on Wednesdays.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Good Friday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "The park is closed on Wednesdays, Good Friday, Christmas Day, and New Year's Day.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Over the 2026 Christmas period, closed on Friday 25 December 2026 and Friday 1 January 2027, as well as every Wednesday.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "the Public Waste Drop Off will be closed on Friday 25 December 2026 and Friday 1 January 2027.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mv1",
+   "kind": "voucher",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "trailer passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ratepayers receive six trailer passes each year with their rates notice. A pass covers entry with eligible household waste or green waste at no extra cost.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Each year, ratepayers receive six trailer passes with their rates notice.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mv2",
+   "kind": "voucher",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "trailer passes for renters",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Renters can ask their landlord or agent for the property's trailer passes. Show proof of residence, such as a driver's licence, when you use a pass.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Proof of residence, such as a driver’s licence, must be shown when using a pass.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mv3",
+   "kind": "voucher",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "trailer pass rules",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Trailer passes cannot be sold or transferred, and only cover waste generated at that property. They do not cover commercial quantities or loads over 3 cubic metres.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Trailer passes can only be used by the ratepayer for waste generated at that property.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mv4",
+   "kind": "voucher",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "showing a trailer pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Present your trailer pass at the gate. Paper vouchers must be intact, or the pass can be scanned from a mobile device.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Please present your trailer pass at the gate.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mv5",
+   "kind": "voucher",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste at Canning Vale",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Cockburn trailer passes can also be used at the Regional Resource Recovery Centre in Canning Vale, for green waste only.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "They also allow for green waste disposal only at the Regional Resource Recovery Centre",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mv6",
+   "kind": "voucher",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "extra charges on top of a trailer pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Innerspring mattresses, tyres and class II and III waste cost extra, even with a trailer pass.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Please note there is an additional charge for the disposal of innerspring mattresses,",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "People who live outside the City of Cockburn can use the site by paying the standard entry fee. So can residents who have no trailer passes left.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "You are not a City of Cockburn resident",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and polystyrene",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean, flat-packed cardboard and hard polystyrene are free for residents and non-residents, with no trailer pass needed.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Cardboard, polystyrene and e-waste can be delivered by residents and non-residents for free and do not require a trailer pass.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, including TVs, computers and phones",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "E-waste such as TVs, computers, laptops, keyboards and phones is free for residents and non-residents, with no trailer pass needed.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "E-Waste (e.g. computer, keyboard, laptop, phone, TV)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "resident",
+   "load": "up to 20 litres or 20 kilograms",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Cockburn residents can drop off up to 20 litres or 20 kg of household hazardous waste free each day. No trailer pass is needed if that is all you bring.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "City of Cockburn residents can dispose of up to 20 litres or 20 kilograms of household hazardous waste free of charge each day.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "maximum of 100 litres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Paint is free to drop off, up to 100 litres.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Paint (maximum of 100 litres)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil",
+   "customer": "not-stated",
+   "load": "maximum of 20 litres per person per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Engine oil is free to drop off, up to 20 litres per person per day.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Engine oil (maximum of 20 litres per person per day)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles up to 10 kg",
+   "customer": "not-stated",
+   "load": "max 10kg",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Butane, propane and helium gas bottles are free to drop off, up to a maximum size of 10 kg. No other gas bottles are on the free list.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Butane, Propane and Helium Gas Bottles ONLY (max 10kg)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Car batteries and household batteries are free to drop off.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Car and household batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "types of household hazardous waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household hazardous waste includes acids, aerosols, coolants, non-halon fire extinguishers, flammable liquids, flares, fluorescent tubes, cleaners, pesticides, solvents, pool chemicals and smoke detectors.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Fire extinguishers (non Halon)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "furniture and whitegoods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General household waste, furniture and whitegoods are accepted with a trailer pass or the entry fee.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "General household waste including furniture and whitegoods",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma3",
+   "kind": "accepted",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "construction and demolition waste, timber, metal, clean fill",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Construction and demolition waste, timber, metal, clean fill and sand are accepted with a trailer pass or the entry fee.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Items that require a trailer pass or fee",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx1",
+   "kind": "refused",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted. Residents can use Millar Road Landfill or the Ranford Road waste transfer station, and should contact them first about asbestos requirements.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Asbestos is not accepted at Henderson Waste Recovery Park.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx2",
+   "kind": "refused",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "vapes",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vapes are not accepted. Take disposable vapes to Tamala Park Recycling Centre or a store that accepts e-waste, such as Officeworks.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Vapes are not accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site is cashless. Pay by EFTPOS only.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Payment is by EFTPOS only.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "loads over 3 cubic metres",
+   "customer": "everyone",
+   "load": "greater than three cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Loads over 3 cubic metres, and any load in a heavy vehicle, must enter through the weighbridge at 920 Rockingham Road. They are charged as commercial waste.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "If your load is greater than three cubic metres you must enter the site via the weighbridge at 920 Rockingham Road.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn3",
+   "kind": "notice",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "sorting your load",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Separate recyclables from general waste before you arrive. Unsorted loads can be rejected or charged extra.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "All recyclable items and general waste must be separated prior to arriving on site.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn4",
+   "kind": "notice",
+   "facilityIds": [
+    "henderson-waste-recovery-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "site rules",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Stop at the gatehouse on arrival, keep children inside vehicles and do not smoke on site. The attendant's assessment of your load is final.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "Stop at the gatehouse on arrival",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn5",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "community recycling hubs",
+   "customer": "not-stated",
+   "load": "small quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Small quantities of batteries, globes, mobile phones and toner cartridges can go to community recycling hubs, including Cockburn ARC and the Spearwood and Success libraries.",
+   "sourceUrl": "https://www.cockburn.wa.gov.au/Environment-and-Waste/Rubbish-Waste-and-Recycling/Public-Waste-Drop-Off",
+   "quote": "You can drop off small quantities of batteries, globes, mobile phones and toner cartridges at the following locations:",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Henderson Waste Recovery Park opening hours",
+   "details": "City of Kwinana (undated page, showing a December 2026 alert) says 7am to 4pm Monday to Friday, closed weekends. WasteSorted (July 2020) says 8am to 4.30pm, 7 days. Search summaries of the City of Cockburn site suggest a third version for public drop-off: 8am to 4pm daily except Wednesday, last entry 3.45pm, with the 7am weekday hours being the commercial weighbridge. That page could not be opened, so this is an unverified lead. Do not publish hours until checked on the council page.",
+   "urls": [
+    "https://www.kwinana.wa.gov.au/property-and-pets/waste-and-recycling/household-hazardous-waste-and-disposal-sites",
+    "https://www.wastesorted.wa.gov.au/blog/hazardous-waste-the-things-you-just-cant-bin"
+   ]
+  },
+  {
+   "what": "Henderson Waste Recovery Park address",
+   "details": "City of Kwinana and the September 2025 DPIRD list give 48 Dalison Avenue (Wattleup per Kwinana). WasteSorted (2020) and a November 2021 HHW flyer give 920 Rockingham Road, Henderson. Search summaries suggest the public drop-off moved and the commercial weighbridge stays at 920 Rockingham Road, but this was not verified. Our existing page uses Rockingham Road, so it may send residents to the wrong entrance.",
+   "urls": [
+    "https://www.kwinana.wa.gov.au/property-and-pets/waste-and-recycling/household-hazardous-waste-and-disposal-sites",
+    "https://www.dpird.wa.gov.au/siteassets/documents/biosecurity/incidents/pshb/approved-waste-sites---09.2025.pdf",
+    "https://www.wastesorted.wa.gov.au/blog/hazardous-waste-the-things-you-just-cant-bin",
+    "https://www.vincent.wa.gov.au/Profiles/vincent/Assets/ClientData/HHW_Program_permanent_facilities_flyer_Nov2021_V2_web.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "No gate prices recorded: the council fee pages and fee schedule PDFs are on the blocked council site. Missing: general waste, green waste, mattress, tyres, fridge, asbestos, concrete, soil, minimum charge and commercial per-tonne rates for 2026-27.",
+  "Trailer passes, non-resident entry fees, payment methods, asbestos acceptance, Reuse Shop hours and kerbside bulky collection rules were not verified. Search summaries mention six trailer passes with rates notices, card-only payment, no asbestos, and a Reuse Shop open Friday and Saturday. These are leads only.",
+  "Christmas 2026 closures were not confirmed on the council page. The only opened source for Christmas Day, New Year's Day and Good Friday closures dates from July 2020. Boxing Day and Anzac Day were not found.",
+  "Veolia Bibra Lake: the operator's own page was blocked, so not-public status rests on a September 2025 DPIRD list, not the operator. A July 2023 DWER notice uses the name SUEZ Bibra Lake Resource Recovery Park; that the two names are the same site is inferred from the Howson Way address, not stated on an opened page. The site is in Bibra Lake.",
+  "In the DPIRD PDF the address column is offset from the names in extracted text. The pairing of Veolia Bibra Lake with 65 Howson Way follows the row order and should be checked by eye.",
+  "Community Greenwaste Recycling Processing Wattleup appears in the public section of the September 2025 DPIRD list. No operator page was opened, so its status, prices, hours and current public access are unknown.",
+  "No complete list of council-run sites could be confirmed because the council site was blocked."
+ ]
+}

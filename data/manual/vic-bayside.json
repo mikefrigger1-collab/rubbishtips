@@ -1,0 +1,2201 @@
+{
+ "key": "vic-bayside",
+ "council": "Bayside City Council",
+ "facilities": [
+  {
+   "id": "bayside-wrc",
+   "existingSlug": "bayside-waste-and-recycling-centre-cheltenham",
+   "name": "Bayside Waste and Recycling Centre",
+   "address": "144 Talinga Road, Cheltenham VIC 3192",
+   "operator": "Future Recycling Pty Ltd (leases the site from Bayside City Council)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://futurerecycling.com.au/waste-transfer/bayside-waste-and-recycling-centre/",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/bayside-waste-and-recycling-centre/",
+   "quote": "Future Recycling is the new leaseholder of the Bayside Waste and Recycling Centre at Cheltenham."
+  }
+ ],
+ "facts": [
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Wheelie Bin (small)",
+   "amount": 39,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small wheelie bin of general waste costs $39.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (small) | $39.00 | $24.00 | $16.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Wheelie Bin (large)",
+   "amount": 48,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large wheelie bin of general waste costs $48.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (large) | $48.00 | $30.00 | $19.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 81,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A car boot of general waste costs $81.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Boot | $81.00 | $53.00 | $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 118,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A station wagon of general waste costs $118.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Station Wagon | $118.00 | $68.00 | $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute (small)",
+   "amount": 234,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small ute of general waste costs $234.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (small) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute (medium)",
+   "amount": 270,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A medium ute of general waste costs $270.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (medium) | $270.00 | $162.00 | $104.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute (large)",
+   "amount": 360,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large ute of general waste costs $360.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (large) | $360.00 | $205.00 | $137.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (level)",
+   "amount": 146,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 6x4 trailer of general waste costs $146.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (level) | $146.00 | $90.00 | $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (heaped)",
+   "amount": 197,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 6x4 trailer of general waste costs $197.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (heaped) | $197.00 | $119.00 | $81.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp10",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (caged)",
+   "amount": 276,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 6x4 trailer of general waste costs $276.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (caged) | $276.00 | $154.00 | $106.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp11",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (level)",
+   "amount": 168,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 7x4 trailer of general waste costs $168.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (level) | $168.00 | $102.00 | $64.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp12",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (heaped)",
+   "amount": 220,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 7x4 trailer of general waste costs $220.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (heaped) | $220.00 | $133.00 | $89.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp13",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (caged)",
+   "amount": 306,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 7x4 trailer of general waste costs $306.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (caged) | $306.00 | $172.00 | $118.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp14",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (level)",
+   "amount": 234,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 8x5 trailer of general waste costs $234.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (level) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp15",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (heaped)",
+   "amount": 291,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 8x5 trailer of general waste costs $291.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (heaped) | $291.00 | $177.00 | $111.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp16",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (caged)",
+   "amount": 393,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 8x5 trailer of general waste costs $393.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (caged) | $393.00 | $225.00 | $151.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp17",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (level)",
+   "amount": 259,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 10x5 trailer of general waste costs $259.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (level) | $259.00 | $154.00 | $102.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp18",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (heaped)",
+   "amount": 363,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 10x5 trailer of general waste costs $363.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (heaped) | $363.00 | $211.00 | $140.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp19",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (caged)",
+   "amount": 486,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 10x5 trailer of general waste costs $486.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (caged) | $486.00 | $281.00 | $186.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp20",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (level)",
+   "amount": 284,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 12x7 trailer of general waste costs $284.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (level) | $284.00 | $171.00 | $111.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp21",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (heaped)",
+   "amount": 437,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 12x7 trailer of general waste costs $437.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (heaped) | $437.00 | $244.00 | $171.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp22",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (caged)",
+   "amount": 577,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 12x7 trailer of general waste costs $577.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (caged) | $577.00 | $335.00 | $224.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp23",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Misc. (truck, van, float per cubic metre)",
+   "amount": 234,
+   "unit": "per cubic metre",
+   "feeYear": "from 1 December 2026",
+   "text": "General waste in a van, float or other vehicle costs $234 per cubic metre.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Misc. (truck, van, float per cubic metre) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp24",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Per Tonne (min 0.5 t for General / 0.3 t for Green Waste)",
+   "amount": 470,
+   "unit": "per tonne",
+   "feeYear": "from 1 December 2026",
+   "text": "General waste charged by weight costs $470 per tonne, with a 0.5 tonne minimum.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Per Tonne (min 0.5 t for General / 0.3 t for Green Waste) | $470.00 | $279.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg1",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "bag-or-bin",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Wheelie Bin (small)",
+   "amount": 24,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small wheelie bin of green waste costs $24.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (small) | $39.00 | $24.00 | $16.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg2",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "bag-or-bin",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Wheelie Bin (large)",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large wheelie bin of green waste costs $30.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (large) | $48.00 | $30.00 | $19.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg3",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 53,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A car boot of green waste costs $53.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Boot | $81.00 | $53.00 | $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg4",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 68,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A station wagon of green waste costs $68.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Station Wagon | $118.00 | $68.00 | $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg5",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute (small)",
+   "amount": 134,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small ute of green waste costs $134.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (small) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg6",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute (medium)",
+   "amount": 162,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A medium ute of green waste costs $162.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (medium) | $270.00 | $162.00 | $104.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg7",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute (large)",
+   "amount": 205,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large ute of green waste costs $205.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (large) | $360.00 | $205.00 | $137.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg8",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (level)",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 6x4 trailer of green waste costs $90.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (level) | $146.00 | $90.00 | $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg9",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (heaped)",
+   "amount": 119,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 6x4 trailer of green waste costs $119.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (heaped) | $197.00 | $119.00 | $81.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg10",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (caged)",
+   "amount": 154,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 6x4 trailer of green waste costs $154.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (caged) | $276.00 | $154.00 | $106.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg11",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (level)",
+   "amount": 102,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 7x4 trailer of green waste costs $102.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (level) | $168.00 | $102.00 | $64.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg12",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (heaped)",
+   "amount": 133,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 7x4 trailer of green waste costs $133.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (heaped) | $220.00 | $133.00 | $89.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg13",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (caged)",
+   "amount": 172,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 7x4 trailer of green waste costs $172.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (caged) | $306.00 | $172.00 | $118.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg14",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (level)",
+   "amount": 134,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 8x5 trailer of green waste costs $134.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (level) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg15",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (heaped)",
+   "amount": 177,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 8x5 trailer of green waste costs $177.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (heaped) | $291.00 | $177.00 | $111.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg16",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (caged)",
+   "amount": 225,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 8x5 trailer of green waste costs $225.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (caged) | $393.00 | $225.00 | $151.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg17",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (level)",
+   "amount": 154,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 10x5 trailer of green waste costs $154.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (level) | $259.00 | $154.00 | $102.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg18",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (heaped)",
+   "amount": 211,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 10x5 trailer of green waste costs $211.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (heaped) | $363.00 | $211.00 | $140.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg19",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (caged)",
+   "amount": 281,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 10x5 trailer of green waste costs $281.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (caged) | $486.00 | $281.00 | $186.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg20",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (level)",
+   "amount": 171,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 12x7 trailer of green waste costs $171.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (level) | $284.00 | $171.00 | $111.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg21",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (heaped)",
+   "amount": 244,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 12x7 trailer of green waste costs $244.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (heaped) | $437.00 | $244.00 | $171.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg22",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (caged)",
+   "amount": 335,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 12x7 trailer of green waste costs $335.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (caged) | $577.00 | $335.00 | $224.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg23",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Misc. (truck, van, float per cubic metre)",
+   "amount": 134,
+   "unit": "per cubic metre",
+   "feeYear": "from 1 December 2026",
+   "text": "Green waste in a van, float or other vehicle costs $134 per cubic metre.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Misc. (truck, van, float per cubic metre) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg24",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Per Tonne (min 0.5 t for General / 0.3 t for Green Waste)",
+   "amount": 279,
+   "unit": "per tonne",
+   "feeYear": "from 1 December 2026",
+   "text": "Green waste charged by weight costs $279 per tonne, with a 0.3 tonne minimum.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Per Tonne (min 0.5 t for General / 0.3 t for Green Waste) | $470.00 | $279.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc1",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "bag-or-bin",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Wheelie Bin (small)",
+   "amount": 16.5,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small wheelie bin of cardboard costs $16.50.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (small) | $39.00 | $24.00 | $16.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc2",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "bag-or-bin",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Wheelie Bin (large)",
+   "amount": 19,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large wheelie bin of cardboard costs $19.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (large) | $48.00 | $30.00 | $19.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc3",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "car",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A car boot of cardboard costs $30.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Boot | $81.00 | $53.00 | $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc4",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "car",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A station wagon of cardboard costs $45.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Station Wagon | $118.00 | $68.00 | $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc5",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "ute-van",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Ute (small)",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small ute of cardboard costs $90.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (small) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc6",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "ute-van",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Ute (medium)",
+   "amount": 104,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A medium ute of cardboard costs $104.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (medium) | $270.00 | $162.00 | $104.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc7",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "ute-van",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Ute (large)",
+   "amount": 137,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large ute of cardboard costs $137.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (large) | $360.00 | $205.00 | $137.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc8",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (level)",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 6x4 trailer of cardboard costs $55.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (level) | $146.00 | $90.00 | $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc9",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (heaped)",
+   "amount": 81,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 6x4 trailer of cardboard costs $81.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (heaped) | $197.00 | $119.00 | $81.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc10",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (caged)",
+   "amount": 106,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 6x4 trailer of cardboard costs $106.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (caged) | $276.00 | $154.00 | $106.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc11",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (level)",
+   "amount": 64,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 7x4 trailer of cardboard costs $64.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (level) | $168.00 | $102.00 | $64.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc12",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (heaped)",
+   "amount": 89,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 7x4 trailer of cardboard costs $89.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (heaped) | $220.00 | $133.00 | $89.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc13",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (caged)",
+   "amount": 118,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 7x4 trailer of cardboard costs $118.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (caged) | $306.00 | $172.00 | $118.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc14",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (level)",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 8x5 trailer of cardboard costs $90.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (level) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc15",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (heaped)",
+   "amount": 111,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 8x5 trailer of cardboard costs $111.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (heaped) | $291.00 | $177.00 | $111.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc16",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (caged)",
+   "amount": 151,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 8x5 trailer of cardboard costs $151.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (caged) | $393.00 | $225.00 | $151.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc17",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (level)",
+   "amount": 102,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 10x5 trailer of cardboard costs $102.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (level) | $259.00 | $154.00 | $102.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc18",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (heaped)",
+   "amount": 140,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 10x5 trailer of cardboard costs $140.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (heaped) | $363.00 | $211.00 | $140.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc19",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (caged)",
+   "amount": 186,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 10x5 trailer of cardboard costs $186.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (caged) | $486.00 | $281.00 | $186.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc20",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (level)",
+   "amount": 111,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 12x7 trailer of cardboard costs $111.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (level) | $284.00 | $171.00 | $111.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc21",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (heaped)",
+   "amount": 171,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 12x7 trailer of cardboard costs $171.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (heaped) | $437.00 | $244.00 | $171.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc22",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "large-trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (caged)",
+   "amount": 224,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 12x7 trailer of cardboard costs $224.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (caged) | $577.00 | $335.00 | $224.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc23",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "ute-van",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Misc. (truck, van, float per cubic metre)",
+   "amount": 90,
+   "unit": "per cubic metre",
+   "feeYear": "from 1 December 2026",
+   "text": "Cardboard in a van, float or other vehicle costs $90 per cubic metre.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Misc. (truck, van, float per cubic metre) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi1",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base with springs",
+   "customer": "everyone",
+   "load": "",
+   "amount": 93,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A mattress or base with springs costs $93.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Mattress / Base (inc. springs) | $93.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi2",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": 29,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A fridge costs $29.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Fridges | $29.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi3",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A car tyre off the rim costs $40.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Tyre (off rim) | $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi4",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 62,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A car tyre on the rim costs $62.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Tyre (on rim) | $62.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi5",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 tyre off the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 59,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A 4x4 tyre off the rim costs $59.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "4x4 Tyre (off rim) | $59.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi6",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 tyre on the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 94,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A 4x4 tyre on the rim costs $94.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "4x4 Tyre (on rim) | $94.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi7",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorbike tyre off the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 19,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A motorbike tyre off the rim costs $19.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Motorbike Tyre (off rim) | $19.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi8",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorbike tyre on the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 29,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A motorbike tyre on the rim costs $29.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Motorbike Tyre (on rim) | $29.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi9",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck or tractor tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 148,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A truck or tractor tyre costs $148.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Truck / Tractor Tyre | $148.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi10",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "small LPG gas bottle, up to 9 kg",
+   "customer": "everyone",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A small LPG gas bottle of up to 9 kg costs $40.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Gas Bottle (small LPG ≤9kg) | $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi11",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "large LPG gas bottle",
+   "customer": "everyone",
+   "load": "",
+   "amount": 52,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A large LPG gas bottle costs $52.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Gas Bottle (large LPG) | $52.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi12",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "car LPG cylinder",
+   "customer": "everyone",
+   "load": "",
+   "amount": 82,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A car LPG gas cylinder costs $82.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Gas Cylinder (LPG) | $82.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi13",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": 3,
+   "unit": "per litre",
+   "feeYear": "from 1 December 2026",
+   "text": "Oil costs $3 per litre.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Oil (per Litre) | $3.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi14",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "each",
+   "item": "oil container",
+   "customer": "everyone",
+   "load": "",
+   "amount": 2,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "An oil container costs $2.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Oil Container | $2.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi15",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "clean concrete",
+   "customer": "everyone",
+   "load": "",
+   "amount": 205,
+   "unit": "per cubic metre",
+   "feeYear": "from 1 December 2026",
+   "text": "Clean concrete costs $205 per cubic metre.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Clean Concrete (per cubic metre) | $205.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi16",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "each",
+   "item": "lithium battery",
+   "customer": "everyone",
+   "load": "",
+   "amount": 6,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "Lithium batteries cost $6 each.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Lithium batteries (per item) | $6.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi17",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "non-scheme e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 2,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "E-waste outside the free recycling scheme costs $2 per item.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Non scheme E-waste (per item) | $2.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi18",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent tube or light globe",
+   "customer": "everyone",
+   "load": "",
+   "amount": 2,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "Fluorescent tubes and light globes cost $2 each.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Fluorescent tubes / light globes (per item) | $2.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi19",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "everyone",
+   "load": "",
+   "amount": 29,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Solar panels are charged at $29.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Solar Panels | $29.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi20",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "aerosol can",
+   "customer": "everyone",
+   "load": "",
+   "amount": 3,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "Aerosol cans cost $3 each.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Aerosol Cans (per item) | $3.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi21",
+   "kind": "price",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "public weighbridge ticket",
+   "customer": "everyone",
+   "load": "",
+   "amount": 34.65,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A public weighbridge ticket costs $34.65.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Public Weighbridge Ticket | $34.65",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "computers, televisions and peripherals",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Computers, televisions and their peripherals are free to drop off.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "FREE OF CHARGE (COMPUTERS, TELEVISIONS + PERIPHERALS)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Scrap metal is free to drop off.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Scrap Metal | FREE",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car batteries and non-lithium batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Car batteries and other non-lithium batteries are free to drop off.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "FREE OF CHARGE (CAR BATTERIES + NON-LITHIUM BATTERIES ONLY)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "liquid paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Liquid paint is free to drop off at the Bayside centre.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "FREE OF CHARGE (*PAKENHAM & BAYSIDE ONLY)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods and air conditioners",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "White goods and air conditioners are taken free as metal. Fridges have their own charge.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/waste-stream-frequently-asked-questions/#1590628898957-42c84d66-600b",
+   "quote": "Metal items accepted include white goods, air conditioners, scrap metal and copper cables",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "accepted materials",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Most waste is accepted, including builders waste, general waste, green waste, cardboard, car batteries, white goods and electronics.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/bayside-waste-and-recycling-centre/",
+   "quote": "Most waste types accepted including builders’ waste, general waste, green waste and recyclables such as cardboard, car batteries and metals including white goods and electronics.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste preparation",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Keep green waste separate from other waste, bundled or loose, with no plastic bags or ties.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/waste-stream-frequently-asked-questions/#1590628898957-42c84d66-600b",
+   "quote": "Please separate from other waste, bundle or keep branches loose and do not use plastic bags or ties.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma3",
+   "kind": "accepted",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard preparation",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Separate paper and cardboard and keep it out of plastic bags. Cardboard with food or oil on it cannot be recycled.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/waste-stream-frequently-asked-questions/#1590628898957-42c84d66-600b",
+   "quote": "Cardboard that is contaminated with food or oil cannot be recycled.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "refused",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Asbestos is not accepted at our Waste Transfer Stations.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "refused",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "fire extinguishers and pressurised cylinders",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fire extinguishers, nitrous oxide cylinders and other pressurised cylinders are refused. Only household LPG bottles and vehicle LPG tanks are taken.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "fire extinguishers, nitrous oxide cylinders and any other pressurised cylinders are no longer accepted at Future Recycling sites.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "refused",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household and farm chemicals, dead animals, contaminated soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household and farm chemicals, dead animals, offal, seafood waste, bulk vegetable waste and contaminated soil are refused.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/recycling-guide/",
+   "quote": "Dead animals, sheep skins, offal or seafood waste and bulk vegetable waste",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Future Recycling holds the lease and is redeveloping the centre in three stages. The centre stays open throughout the works.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/bayside-waste-and-recycling-centre/",
+   "quote": "The redevelopment will take place over three stages and the centre will remain fully operational throughout all stages of development.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "container refund point",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre has a container deposit scheme refund point.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/bayside-waste-and-recycling-centre/",
+   "quote": "Refund Point Container Deposit Scheme (CDS) – Open Now",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn3",
+   "kind": "notice",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "heavy loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "All trucks are weighed and charged per tonne. Trailers with heavy materials or building and renovation waste may be weighed too.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "All trucks will be weighed and charged at the applicable per tonne rate.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn4",
+   "kind": "notice",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "price changes",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Listed prices are a guide only and can change without notice.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Guide only – all prices are subject to change without notice.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mt1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "bayside-wrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "recycling shop",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A recycling shop run with Vinnies is part of the upgrade and was planned for 2026.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/bayside-waste-and-recycling-centre/",
+   "quote": "A recycling shop (in association with Vinnies) – coming in 2026",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": [
+  "p1",
+  "p2",
+  "p3",
+  "p4",
+  "p5",
+  "p6",
+  "p7",
+  "p8",
+  "p9",
+  "p10",
+  "p11",
+  "p12",
+  "p13",
+  "p14",
+  "f1",
+  "f2",
+  "a1",
+  "n1",
+  "n2"
+ ]
+}

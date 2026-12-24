@@ -1,0 +1,1082 @@
+{
+ "key": "tas-hobart",
+ "name": "City of Hobart",
+ "state": "tas",
+ "slug": "hobart",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "mcrobies-gully",
+   "existingSlug": "mcrobies-gully-waste-management-centre",
+   "name": "McRobies Gully Waste Management Centre (The Tip)",
+   "address": "McRobies Road, South Hobart TAS 7004",
+   "operator": "City of Hobart",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "The Tip is open",
+   "checked": "2026-12-24",
+   "path": "/hobart/mcrobies-gully-waste-management-centre/",
+   "lat": -42.887382,
+   "lng": 147.287049
+  },
+  {
+   "id": "south-hobart-tip-shop",
+   "existingSlug": "",
+   "name": "South Hobart Tip Shop",
+   "address": "McRobies Gully Waste Management Centre, end of McRobies Road, South Hobart TAS",
+   "operator": "Resource Work Cooperative",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://resourcetipshop.com/tip-shop/",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Located at the McRobies Gully Waste Management Centre and run by the Resource Work Cooperative.",
+   "checked": "2026-12-24",
+   "path": "/tas/hobart/south-hobart-tip-shop/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste, minimum fee",
+   "customer": "not-stated",
+   "load": "loads under 100kgs",
+   "amount": 19.3,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "The minimum disposal fee is $19.30 per vehicle for loads under 100 kg, excluding green waste and domestic clean fill.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Minimum fee will be applied to loads under 100kgs, includes State Waste Levy component",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general mixed waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 223,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General mixed waste costs $223 per tonne, including the state waste levy.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "General Mixed Waste fee (includes State Waste Levy component)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "sorted recyclable material (including timber, steel, concrete)",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 104,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Sorted recyclable material, including timber, steel and concrete, costs $104 per tonne with a $19.30 minimum fee.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Sorted recyclable material (including timber, steel, concrete etc)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "weight",
+   "item": "recycling over 100 kg",
+   "customer": "not-stated",
+   "load": "Quantities exceeding 100kg",
+   "amount": 155,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Items on the no charge list are charged at the recycling rate of $155 per tonne once the quantity exceeds 100 kg.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Quantities exceeding 100kg will be charged at the applicable recycling rate, currently $155 per tonne.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste, minimum fee",
+   "customer": "not-stated",
+   "load": "loads under 100kgs",
+   "amount": 12.8,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "The minimum green waste fee is $12.80 per vehicle for loads under 100 kg.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Minimum green waste disposal fee - up to 100kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 124,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste costs $124 per tonne.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Minimum green waste disposal fee of $12.80",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 37.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses cost $37.50 each; the fee schedule lists this for innerspring mattresses of all sizes.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Innerspring Mattresses - All sizes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer, degassed with certificate",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 37.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Degassed fridges and freezers with a degassing certificate cost $37.50 each.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Fee for degassed units with certificate",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or freezer, not degassed",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 47.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fridges and freezers without a degassing certificate cost $47.50 each.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Fee for units without a degassing certificate",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorbike tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 16,
+   "unit": "per tyre",
+   "feeYear": "unknown",
+   "text": "Car and motorbike tyres cost $16 each.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Car and motorbike tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorbike tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 30,
+   "unit": "per tyre",
+   "feeYear": "unknown",
+   "text": "Car and motorbike tyres with rims cost $30 each.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Car and motorbike tyres with rims",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 34.3,
+   "unit": "per tyre",
+   "feeYear": "unknown",
+   "text": "Light truck and four-wheel drive tyres cost $34.30 each.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Light truck and 4-wheel drive tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 50,
+   "unit": "per tyre",
+   "feeYear": "unknown",
+   "text": "Light truck and four-wheel drive tyres with rims cost $50 each.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Light truck and 4-wheel drive tyres with rims",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 98,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill costs $98 per tonne, including the state waste levy, and conditions apply.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Rate includes State Waste Levy component, Conditions apply",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "controlled waste class 2 soil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 220,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Class 2 controlled waste soil costs $220 per tonne, with bulk loads priced on application.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Price on application for bulk loads",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "controlled waste, domestic",
+   "customer": "household",
+   "load": "Domestic quantity up to 25kg",
+   "amount": 259,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Domestic controlled waste is charged at $259 per tonne and only domestic quantities up to 25 kg are accepted.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "No Commercial loads or Domestic quantities greater than 25kg will be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "other",
+   "loadKey": "minimum",
+   "item": "controlled waste, domestic, minimum fee",
+   "customer": "household",
+   "load": "Domestic quantity up to 25kg",
+   "amount": 53.8,
+   "unit": "minimum fee",
+   "feeYear": "2026-27",
+   "text": "The minimum fee for domestic controlled waste is $53.80.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Minimum waste disposal fee is $53.80.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "food or animal waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 78,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Food and animal waste costs $78 per tonne with a $19.30 minimum fee.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "Minimum food/animal waste disposal fee $19.30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "other",
+   "loadKey": "minimum",
+   "item": "secure burial",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 289,
+   "unit": "minimum charge, plus $289 per tonne thereafter",
+   "feeYear": "unknown",
+   "text": "Secure burial has a minimum charge of $289 plus $289 per tonne thereafter.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Minimum charge $289 plus $289 per tonne thereafter",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Batteries can be dropped off for recycling at no charge.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "The following items can be dropped off for recycling at The Tip for no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and household recycling",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cardboard, books and household recycling can be dropped off at no charge for quantities up to 100 kg.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "The following items can be dropped off for recycling at The Tip for no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste is free to drop off, but this does not include household appliances such as coffee machines, toasters, microwaves and kettles.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "E-waste (not including household appliances such as coffee machines, toasters, microwaves, kettles etc.)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Engine oil can be dropped off for recycling at no charge.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Engine oil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "flares, light globes, polystyrene, toner cartridges, X-rays",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Flares, light globes, polystyrene, toner cartridges and X-rays are on the council's no charge drop-off list.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "The following items can be dropped off for recycling at The Tip for no charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fluorescent tubes and globes, first 10",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The first 10 fluorescent tubes or globes are free, and extra quantities are charged at the $19.30 general waste minimum fee.",
+   "sourceUrl": "https://www.hobartcity.com.au/files/assets/public2/v/4/council/fees-and-charges/city-of-hobart-fees-and-charges-2026-27-updated-12-october-2026.pdf",
+   "quote": "First 10 free - extra at general waste charge minimum disposal fee of $19.30.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "mcrobies-gully",
+    "south-hobart-tip-shop"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "soft plastics",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean, dry household soft plastics can be dropped off at The Tip free of charge, and the South Hobart Tip Shop is also a collection point.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/Soft-plastics-recycling",
+   "quote": "recycling soft plastics at The Tip is free of charge, but disposal of other items will cost usual waste fee.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "south-hobart-tip-shop"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste donation point",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The South Hobart Tip Shop is one of Resource Work Cooperative's four free e-waste donation points.",
+   "sourceUrl": "https://resourcetipshop.com/",
+   "quote": "4 Free E-waste Donation Points",
+   "moreSources": [
+    "https://resourcetipshop.com/e-waste/"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Tip is open Monday to Friday from 7.30 am to 4 pm.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "7.30 am - 4 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Tip is open Saturday and Sunday from 10 am to 4 pm.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "10 am - 4 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "large-trailer",
+   "item": "",
+   "customer": "everyone",
+   "load": "Trucks and large trailer loads",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Trucks and large trailer loads must arrive before 3.30 pm.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Trucks and large trailer loads must arrive before the 3.30 pm cut-off time.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Tip is open from 10 am to 4 pm on public holidays other than its three closed days.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Tip is closed on Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Christmas Day, New Years Day and Good Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Christmas 2026: The Tip is open 7.30 am to 4 pm on Thursday 24 December and closed on Friday 25 December.",
+   "sourceUrl": "https://www.hobartcity.com.au/Council/Contact-us/Christmas-to-New-Year-operating-hours",
+   "quote": "7.30 am to 4 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Tip is open 10 am to 4 pm on Saturday 26 December (Boxing Day), Sunday 27 December and Monday 28 December 2026.",
+   "sourceUrl": "https://www.hobartcity.com.au/Council/Contact-us/Christmas-to-New-Year-operating-hours",
+   "quote": "10 am to 4 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Tip is open 7.30 am to 4 pm from Tuesday 29 to Thursday 31 December 2026, closed on Friday 1 January 2027, and returns to normal hours on Saturday 2 January.",
+   "sourceUrl": "https://www.hobartcity.com.au/Council/Contact-us/Christmas-to-New-Year-operating-hours",
+   "quote": "Return to normal hours",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "High winds, fire danger or black ice can close The Tip at short notice, and a banner on the council's tip page shows when it is closed.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Dangerous weather such as high-winds, fire danger and black ice can cause The Tip to close at short notice.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council has a target date of 2030 to stop operating the McRobies Gully landfill.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "A target date of 2030 has been set to stop the operation of the landfill at McRobies Gully in South Hobart.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Hobart does not offer tip vouchers for hard rubbish.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "We do not offer vouchers for hard rubbish.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Tip is cashless and accepts EFTPOS only.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "The Tip is a cashless facility, we accept EFTPOS only. No cash is accepted on site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "up to 25kg per customer",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Tip accepts up to 25 kg of asbestos per customer, wrapped in two layers of thick black builders' plastic or approved asbestos bags and taped up.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide",
+   "quote": "The Tip accepts up to 25kg per customer",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "not-stated",
+   "load": "maximum of 10 litres per visit",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Tip accepts up to 10 litres of motor oil per visit.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide",
+   "quote": "The Tip accepts a maximum of 10 litres per visit",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "mcrobies-gully",
+    "south-hobart-tip-shop"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "maximum volume of 100 litres per visit",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint can go in the Paintback bin at The Tip, up to 100 litres per visit in containers no larger than 20 litres. The Tip Shop is listed for paint that is more than half full with clear labels.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide",
+   "quote": "Paintback Bin at The Tip or South Hobart Tip Shop (more than half full with clear labels)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "empty gas bottles",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Empty gas bottles and cylinders can be taken to The Tip or a SWAP'n'GO program.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide",
+   "quote": "SWAP'n'GO program or The Tip",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council's waste guide sends plasterboard to The Tip.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide",
+   "quote": "Plasterboard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "mcrobies-gully",
+    "south-hobart-tip-shop"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council's waste guide lists the South Hobart Tip Shop, Recycal or The Tip for televisions.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide",
+   "quote": "Televisions (TVs)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "hazardous waste and household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hazardous waste cannot be disposed of at The Tip or in household bins. Residents can use TasWaste South's free collection days.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "Hazardous waste cannot be disposed at The Tip or in household bins.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "contaminated tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Contaminated tyres are not accepted.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+   "quote": "No contaminated tyres will be accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "small or bagged polystyrene",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Polystyrene must be clean, in large pieces and not bagged; small pieces and bag-filled material are not accepted.",
+   "sourceUrl": "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide",
+   "quote": "Small pieces and bag-filled material are not accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "mcrobies-gully"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "TasWaste South's next southern Tasmanian hazardous waste collection days are due in 2027, with a limit of 100 kg or 100 L per customer.",
+   "sourceUrl": "https://www.taswastesouth.tas.gov.au/hhw",
+   "quote": "More southern Tasmanian collection days coming in 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "south-hobart-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The South Hobart Tip Shop is open 8 am to 4 pm Monday to Friday and 10 am to 4 pm Saturday and Sunday.",
+   "sourceUrl": "https://resourcetipshop.com/contact/",
+   "quote": "8am-4pm Monday – Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "south-hobart-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "You can drop off reusable goods at the Tip Shop's drive-through recovery area before going to the tip face.",
+   "sourceUrl": "https://resourcetipshop.com/tip-shop/",
+   "quote": "We encourage customers and tip users to drop off their reusables before going to the tip face",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "south-hobart-tip-shop"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Resource Work Cooperative collects reusable goods for free from homes and businesses in the Greater Hobart area.",
+   "sourceUrl": "https://resourcetipshop.com/collection-service/",
+   "quote": "Resource runs a FREE collection service for reusable goods, including residential and commercial pickups.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There are no bin collections on Friday 25 December 2026; those bins are collected on Saturday 26 December instead.",
+   "sourceUrl": "https://www.hobartcity.com.au/Council/Contact-us/Christmas-to-New-Year-operating-hours",
+   "quote": "If this is your bin collection day, your bins will be collected on Saturday 26 December instead.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Marine flares",
+   "details": "The council's tip page lists flares as a no charge drop-off item at The Tip, but its A to Z waste guide lists only Marine and Safety Tasmania (MAST) for flares.",
+   "urls": [
+    "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip",
+    "https://www.hobartcity.com.au/Services/Waste-and-recycling/A-to-Z-waste-guide"
+   ]
+  },
+  {
+   "what": "Postcode of the existing page",
+   "details": "The existing page uses McRobies Road, Hobart 7008. The council gives McRobies Road, South Hobart TAS 7004.",
+   "urls": [
+    "https://www.hobartcity.com.au/Services/Waste-and-recycling/McRobies-Gully-Waste-Management-Centre-The-Tip"
+   ]
+  }
+ ],
+ "gaps": [
+  "No car, ute or trailer price bands found: loads are weighed, with a minimum fee under 100 kg. The fee schedule also has volumetric rates for use only when the weighbridge is inoperable; these were not recorded.",
+  "No separate resident and non-resident prices or residency rule found in the tip section of the fee schedule or on the tip page.",
+  "No fee is published under the name asbestos. The schedule has a 'Controlled waste domestic' line with the same 25 kg limit, but the pages opened do not say that it covers asbestos.",
+  "No specific price found for gas bottles, televisions, plasterboard, paint or whitegoods other than fridges and freezers.",
+  "No kerbside bulky or hard rubbish collection was found on the council waste pages opened; no page states outright that there is none.",
+  "Tip Shop public holiday and Christmas hours are not stated on the operator pages opened, and the council's former Tip Shop page now returns 404.",
+  "Tip Shop payment methods not found.",
+  "Anzac Day is not named; only the general public holiday hours of 10 am to 4 pm apply.",
+  "The tip page fee table does not state a fee year. Its prices match the 2026-27 schedule for the lines compared. Tyre, secure burial and free-item facts cite the web page, so their fee year is marked unknown.",
+  "No other council-run tip was found. For mattresses the council's A to Z guide also names Jackson Street Waste Management Centre and Mornington Park Waste Transfer Station, which were not researched here.",
+  "The Kemp Street compactors are for eligible businesses with a swipe card and are not for public use, so they are not listed as a facility."
+ ]
+}

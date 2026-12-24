@@ -1,0 +1,1179 @@
+{
+ "key": "tas-meander-valley",
+ "name": "Meander Valley Council",
+ "state": "tas",
+ "slug": "meander-valley",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "deloraine",
+   "existingSlug": "deloraine-waste-depot",
+   "name": "Deloraine Waste Depot",
+   "address": "54 Tip Road, Deloraine",
+   "operator": "Meander Valley Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Council operates a Waste Disposal Depot at Deloraine and a Waste Transfer Station at Mole Creek.",
+   "checked": "2026-12-24",
+   "path": "/hobart/deloraine-waste-depot/",
+   "lat": -41.553653,
+   "lng": 146.673489
+  },
+  {
+   "id": "deloraine-tip-shop",
+   "existingSlug": "",
+   "name": "Deloraine Tip Shop",
+   "address": "54 Tip Road, Deloraine",
+   "operator": "",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.meander.tas.gov.au/deloraine-tip-shop",
+   "sourceUrl": "https://www.meander.tas.gov.au/deloraine-tip-shop",
+   "quote": "Swing by the newly refurbished and upgraded Deloraine Tip Shop on Tip Road, Deloraine.",
+   "checked": "2026-12-24",
+   "path": "/tas/meander-valley/deloraine-tip-shop/"
+  },
+  {
+   "id": "mole-creek",
+   "existingSlug": "mole-creek-waste-transfer-station",
+   "name": "Mole Creek Waste Transfer Station",
+   "address": "64 Mersey Hill Road, Chudleigh",
+   "operator": "Meander Valley Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "64 Mersey Hill Road, Chudleigh | Open: Wednesday: 1pm - 4pm and Sunday: 10am - 3pm",
+   "checked": "2026-12-24",
+   "path": "/hobart/mole-creek-waste-transfer-station/",
+   "lat": -41.541426,
+   "lng": 146.451101
+  },
+  {
+   "id": "westbury",
+   "existingSlug": "westbury-waste-depot",
+   "name": "Westbury Waste Depot (Cluan landfill)",
+   "address": "",
+   "operator": "Meander Valley Council",
+   "type": "landfill",
+   "status": "closed",
+   "officialUrl": "https://www.meander.tas.gov.au/westbury-waste-depot-closure",
+   "sourceUrl": "https://www.meander.tas.gov.au/westbury-waste-depot-closure",
+   "quote": "The last day for waste disposal at the Westbury Waste Depot is 29 June 2025.",
+   "checked": "2026-12-24",
+   "path": "/hobart/westbury-waste-depot/",
+   "lat": -41.57951,
+   "lng": 146.829872
+  },
+  {
+   "id": "meander-independent",
+   "existingSlug": "",
+   "name": "Meander Independent Waste Transfer Station",
+   "address": "21 East Meander Road, Meander",
+   "operator": "Meander Progress Association",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "There is also an independent waste transfer station located at 21 East Meander Road, Meander. This facility is operated by the Meander Progress Association",
+   "checked": "2026-12-24",
+   "path": "/tas/meander-valley/meander-independent/"
+  },
+  {
+   "id": "launceston",
+   "existingSlug": "",
+   "name": "Launceston Waste Centre",
+   "address": "Cavalry Road, Mowbray",
+   "operator": "City of Launceston",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-vouchers",
+   "quote": "Launceston Waste Centre, Cavalry Road, Mowbray. For opening times and more information click here",
+   "checked": "2026-12-24",
+   "path": "/tas/meander-valley/launceston/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste",
+   "customer": "household",
+   "load": "minimum charge (up to 40kg)",
+   "amount": 8.6,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for general domestic waste at Deloraine is $8.60, covering up to 40 kg.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "General Domestic Waste minimum charge (up to 40kg) $8.60*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "household",
+   "load": "per tonne",
+   "amount": 216,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General domestic waste at Deloraine costs $216 per tonne.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "General Domestic Waste per tonne $216.00*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "weight",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "household",
+   "load": "per tonne",
+   "amount": 216,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Fridges, freezers and air conditioners at Deloraine are charged by weight as general domestic waste at $216 per tonne.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/docs/Helpful-Documents/Waste-Recycling/Jul2026_Deloraine-Waste-Depot-Pricing-List.pdf",
+   "quote": "General domestic waste per tonne, including refrigerators, freezers, air conditioners, concrete and rubble",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete and rubble",
+   "customer": "household",
+   "load": "per tonne",
+   "amount": 216,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Concrete and rubble at Deloraine are charged as general domestic waste at $216 per tonne.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/docs/Helpful-Documents/Waste-Recycling/Jul2026_Deloraine-Waste-Depot-Pricing-List.pdf",
+   "quote": "General domestic waste per tonne, including refrigerators, freezers, air conditioners, concrete and rubble",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "minimum charge (up to 40kg)",
+   "amount": 6.45,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for clean green waste at Deloraine is $6.45, covering up to 40 kg.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Green Waste minimum charge (up to 40kg) $6.45*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 162,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean green waste at Deloraine costs $162 per tonne.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Green Waste per tonne $162.00*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, 4WD or light truck tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 18.2,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car, 4WD and light truck tyres cost $18.20 each at Deloraine, without rims.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/docs/Helpful-Documents/Waste-Recycling/Jul2026_Deloraine-Waste-Depot-Pricing-List.pdf",
+   "quote": "Car, 4WD and light truck tyres each No rims or contaminated tyres will be accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 54.1,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Truck tyres cost $54.10 each at Deloraine, without rims.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Truck tyres (each). No rims or contaminated tyres will be accepted $54.10*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 12.4,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses cost $12.40 each at Deloraine.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Mattresses (each) $12.40*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Minimum Charge (per bin/bag)",
+   "amount": 8.6,
+   "unit": "per bin or bag",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for general domestic waste at Mole Creek is $8.60 per bin or bag.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Minimum Charge (per bin/bag) $8.60*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Car, SUV or station wagon",
+   "amount": 26.6,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car, SUV or station wagon load of general domestic waste costs $26.60 at Mole Creek.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Car, SUV or station wagon $26.60*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Ute (up to 1.5 cubic metres)",
+   "amount": 47.6,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A ute load of general domestic waste up to 1.5 cubic metres costs $47.60 at Mole Creek.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Ute (up to 1.5 cubic metres) $47.60*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Trailer - single or dual axle (up to 3 cubic metres)",
+   "amount": 47.6,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A single or dual axle trailer load of general domestic waste up to 3 cubic metres costs $47.60 at Mole Creek.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Trailer - single or dual axle (up to 3 cubic metres) $47.60*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, 4WD or light truck tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 18.2,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car, 4WD and light truck tyres cost $18.20 each at Mole Creek, without rims.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/docs/Helpful-Documents/Waste-Recycling/Jul2026_Molecreek-Waste-Depot-Pricing-List.pdf",
+   "quote": "Car, 4WD and light truck tyres each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "each",
+   "amount": 54.1,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Truck tyres cost $54.10 each at Mole Creek, without rims.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Truck tyres (each). No rims or contaminated tyres will be accepted $54.10*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "launceston"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste",
+   "customer": "household",
+   "load": "minimum gate fee",
+   "amount": 18,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "Meander Valley Council says the minimum gate fee at the Launceston Waste Centre is $18.00, which takes two Meander Valley vouchers.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-vouchers",
+   "quote": "When used at the Launceston Waste Centre in Mowbray, two vouchers will be required to cover the minimum gate fee of $18.00.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "clean fill",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Clean fill is free at Deloraine if it has no rocks over 150 mm, no concrete and no contamination.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/docs/Helpful-Documents/Waste-Recycling/Jul2026_Deloraine-Waste-Depot-Pricing-List.pdf",
+   "quote": "No rocks greater than 150mm, no concrete and no contamination",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine",
+    "mole-creek"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Scrap metal is free to drop off, but motor vehicle bodies are not accepted.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/docs/Helpful-Documents/Waste-Recycling/Jul2026_Molecreek-Waste-Depot-Pricing-List.pdf",
+   "quote": "Scrap metal including ferrous and non-ferrous metals (no motor vehicle bodies)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "household",
+   "load": "up to 0.5 cubic metres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "E-waste such as televisions, computers and screens is free at Deloraine in household sized loads up to 0.5 cubic metres.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "E-waste (televisions, computers, screens and other computer parts) Free of charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and car batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household and car batteries are free to drop off at Deloraine.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Batteries (household and car) Free of charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car batteries are free at Mole Creek, but household batteries are not accepted there.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Car batteries only (no household batteries) Free of charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor and cooking oil",
+   "customer": "household",
+   "load": "20 litres or less",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Motor oil and cooking oil are free at Deloraine, with a limit of 20 litres.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Motor oil and cooking oil (volume limit of 20 litres or less) Free of charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and paint tins",
+   "customer": "household",
+   "load": "100 litres per visit in containers 20 litres or less",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Wet or dry paint and paint tins are free at Deloraine, up to 100 litres per visit in containers of 20 litres or less.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Wet/dry paint tins (up to 100 litres per visit in containers of 20 litres or less)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine",
+    "mole-creek"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "sorted recyclables",
+   "customer": "household",
+   "load": "up to 0.5 cubic metres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Paper, cardboard, empty cans and hard plastics are free when sorted, in household sized loads up to 0.5 cubic metres.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Limits apply, household sized loads only, up to 0.5 cubic metres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine",
+    "mole-creek"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable tip shop items",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Items suitable for the tip shop can be dropped off free if the operator approves them.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Items suitable for tip shop (subject to operator approval) Free of charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "drumMUSTER chemical containers",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "drumMUSTER chemical containers that meet the collection criteria and are triple washed are free at Deloraine. Book 24 hours ahead. They are processed 11am to 4pm each Wednesday.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Disposal of chemical containers through the drumMUSTER program must be booked 24hrs in advance.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "household",
+   "load": "up to 0.5 cubic metres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Clean polystyrene is free to recycle at Deloraine.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Polystyrene Free of charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Deloraine Waste Depot is open seven days a week from 10am to 5pm, with last entry at 4:45pm.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Open: Seven days a week: 10am - 5pm (last entry 4:45pm)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mole Creek Waste Transfer Station is open Wednesday 1pm to 4pm and Sunday 10am to 3pm.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Open: Wednesday: 1pm - 4pm and Sunday: 10am - 3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "meander-independent"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council's current facilities page lists the Meander station as open Tuesday 8:30am to 10:30am and Saturday 2pm to 4pm.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "is open Tuesdays 8:30am -10:30am and Saturdays 2pm - 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "meander-independent"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council's 2025 Westbury closure page lists the Meander station as open Tuesday 8:30am to 10:30am and Sunday 2pm to 4pm.",
+   "sourceUrl": "https://www.meander.tas.gov.au/westbury-waste-depot-closure",
+   "quote": "Open:Tuesday: 8:30am – 10:30am and Sunday: 2pm – 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Deloraine Waste Depot is closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.meander.tas.gov.au/news/your-holiday-season-waste-disposal-guide",
+   "quote": "Closed: Good Friday and Christmas Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mole Creek keeps its normal opening hours over the 2026 Christmas and New Year period.",
+   "sourceUrl": "https://www.meander.tas.gov.au/news/your-holiday-season-waste-disposal-guide",
+   "quote": "Normal opening hours apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mole Creek Waste Transfer Station is closed on Christmas Day.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Closed: Monday, Tuesday, Thursday, Friday, Saturday and Christmas Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "deloraine-tip-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Deloraine Tip Shop is open seven days a week from 10am to 5pm and closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.meander.tas.gov.au/deloraine-tip-shop",
+   "quote": "Open: Seven days a week: 10am - 5pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "deloraine-tip-shop"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable household goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Donated appliances must be in working order.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Appliances must be in working order.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "deloraine",
+    "mole-creek",
+    "launceston"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "waste vouchers",
+   "customer": "resident",
+   "load": "",
+   "amount": 9,
+   "unit": "per voucher",
+   "feeYear": "2026-27",
+   "text": "Six waste vouchers worth $9.00 each come with the 2026-27 annual rates notice issued in July.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-vouchers",
+   "quote": "Six waste vouchers of $9.00 each will be included with the 2026-27 annual rates notices issued to residents in July.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "deloraine",
+    "mole-creek",
+    "launceston"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "You can use up to six vouchers per visit, and they are valid until 30 June 2027.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-vouchers",
+   "quote": "You can use a maximum of six (6) vouchers per visit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "deloraine",
+    "mole-creek",
+    "launceston"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Vouchers cover general domestic waste, mattresses, fridges and tyres, but not commercial loads or freezers.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-vouchers",
+   "quote": "Vouchers can only be used for general domestic waste, mattresses, fridges and tyres. No commercial loads.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "meander-independent"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Council vouchers are not accepted at the independently operated Meander Waste Transfer Station.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-vouchers",
+   "quote": "vouchers are not accepted at the Meander Waste Transfer Station which is independently operated",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "launceston"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Meander Valley vouchers must be validated at the Recycling Shed before use at the Launceston Waste Centre.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-vouchers",
+   "quote": "vouchers must first be validated at the Recycling Shed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos, chemicals and gas cylinders",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Deloraine does not accept asbestos, chemicals, liquid waste, hospital waste, sharps, animal carcasses, low-level contaminated soil, sewage sludge, marine flares or gas cylinders.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/docs/Helpful-Documents/Waste-Recycling/Jul2026_Deloraine-Waste-Depot-Pricing-List.pdf",
+   "quote": "animal carcasses, low-level contaminated soil, sewage sludge, marine flares and gas cylinders.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses, fridges, green waste, clean fill, asbestos and gas cylinders",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mole Creek does not accept green waste, clean fill, asbestos, chemicals, fridges, freezers, air conditioners, gas cylinders or mattresses.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "marine flares, refrigerators, freezers, air conditioners, gas cylinders and mattresses.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "building materials over 0.5 cubic metres",
+   "customer": "everyone",
+   "load": "over 0.5 cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mole Creek takes domestic waste only and refuses building materials over 0.5 cubic metres, including bricks, plasterboard and concrete.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/img/site/MVC-Fees-and-Charges-2026-27-20261111_2026-11-11-043239_lhcx.pdf",
+   "quote": "Domestic disposal only. Building materials over 0.5 cubic metres, including bricks, mortar, plasterboard,",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "mole-creek"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, paint, oil and polystyrene for recycling",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mole Creek lists e-waste, polystyrene, paint, motor oil, cooking oil and fluorescent tubes as not suitable for recycling there.",
+   "sourceUrl": "https://www.meander.tas.gov.au/assets/docs/Helpful-Documents/Waste-Recycling/Jul2026_Molecreek-Waste-Depot-Pricing-List.pdf",
+   "quote": "wet/dry paint and paint tins, motor oil and cooking oil, fluorescent tubes and light bulbs.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "notice",
+   "facilityIds": [
+    "deloraine",
+    "mole-creek"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council tells people with asbestos, hospital waste, controlled waste or low level contaminated soil to contact City of Launceston.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Asbestos, hospital waste, controlled waste and low level contaminated soil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r6",
+   "kind": "refused",
+   "facilityIds": [
+    "deloraine",
+    "mole-creek"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household chemicals are not accepted at any of the council's waste facilities.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Household chemicals are not accepted at any waste facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "deloraine",
+    "mole-creek"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cash and EFTPOS are accepted at both Deloraine and Mole Creek.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Cash and EFTPOS are accepted at both locations.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "household",
+   "load": "",
+   "amount": 15,
+   "unit": "per registration",
+   "feeYear": "2026-27",
+   "text": "The 2027 hard waste collection costs $15 to register, with registrations open from 8:30am on 1 February to 5pm on 19 February 2027.",
+   "sourceUrl": "https://www.meander.tas.gov.au/hard-waste",
+   "quote": "For 2027, a registration fee of $15 will apply to help cover the cost of providing the service.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "household",
+   "load": "two cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste is limited to two cubic metres per property, with each item no longer than 1.9 metres and no heavier than 40 kg.",
+   "sourceUrl": "https://www.meander.tas.gov.au/hard-waste",
+   "quote": "Hard waste must not exceed a total volume of two cubic metres of hard waste items per property.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridges and freezers",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges and freezers put out for hard waste collection must have their doors removed.",
+   "sourceUrl": "https://www.meander.tas.gov.au/hard-waste",
+   "quote": "Fridges and freezers must have their doors removed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "westbury"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Westbury Waste Depot, also called the Cluan landfill, closed with its last day of disposal on 29 June 2025.",
+   "sourceUrl": "https://www.meander.tas.gov.au/westbury-waste-depot-closure",
+   "quote": "The last day for waste disposal at the Westbury Waste Depot is 29 June 2025.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vehicles using the general waste and green waste areas at Deloraine are weighed on entry and exit.",
+   "sourceUrl": "https://www.meander.tas.gov.au/waste-disposal-facilities",
+   "quote": "Vehicles using the general waste and green waste disposal areas are weighed on entry and exit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "deloraine"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Work on a new transfer station at Deloraine was due to start in February 2026 and take about seven months, after which public access to the tip face ends.",
+   "sourceUrl": "https://www.meander.tas.gov.au/deloraine-waste-depot-transfer-station-works",
+   "quote": "Public access to the landfill tip face will end.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Mole Creek street address",
+   "details": "The facilities page and the Westbury closure page say 64 Mersey Hill Road, Chudleigh. The vouchers page says 84 Mersey Hill Road, Mole Creek.",
+   "urls": [
+    "https://www.meander.tas.gov.au/waste-disposal-facilities",
+    "https://www.meander.tas.gov.au/waste-disposal-vouchers"
+   ]
+  },
+  {
+   "what": "Meander Independent station weekend opening day",
+   "details": "The current facilities page says Saturday 2pm to 4pm. The 2025 Westbury closure page says Sunday 2pm to 4pm and closed Saturday.",
+   "urls": [
+    "https://www.meander.tas.gov.au/waste-disposal-facilities",
+    "https://www.meander.tas.gov.au/westbury-waste-depot-closure"
+   ]
+  },
+  {
+   "what": "Recyclables accepted at Mole Creek",
+   "details": "The facilities page gives one general free list for the waste facilities that includes e-waste, household batteries, oils, paint, polystyrene and fluorescent tubes. The Mole Creek price list says those are not suitable for recycling there and that household batteries are not accepted. The site-specific price list is used in the facts.",
+   "urls": [
+    "https://www.meander.tas.gov.au/waste-disposal-facilities",
+    "https://www.meander.tas.gov.au/assets/docs/Helpful-Documents/Waste-Recycling/Jul2026_Molecreek-Waste-Depot-Pricing-List.pdf"
+   ]
+  },
+  {
+   "what": "Whether vouchers can be shared",
+   "details": "The same vouchers page says you can give vouchers to others to use on your behalf, but its terms say vouchers are non-transferable.",
+   "urls": [
+    "https://www.meander.tas.gov.au/waste-disposal-vouchers"
+   ]
+  }
+ ],
+ "gaps": [
+  "Launceston Waste Centre: only the $18.00 minimum fee and voucher rules quoted by Meander Valley Council are recorded. Its own prices and hours were not read because the City of Launceston page returned 403. The Meander Valley closure page from 2025 gives 8am to 4:45pm daily, but a search summary of Launceston's own page suggests hours have changed, so hours were left out. Its status, operator and landfill type were also not checked on Launceston's own site.",
+  "Meander Independent Waste Transfer Station: no prices, payment methods, accepted items or holiday hours found on the council site, and no operator site was looked for.",
+  "No non-resident gate price or rule found for Deloraine or Mole Creek.",
+  "No separate commercial per-tonne price found. The schedule labels its rates general domestic waste.",
+  "Deloraine has no car, ute or trailer flat prices in the schedule. It charges by weight.",
+  "No specific statement found for Boxing Day, New Year's Day or Anzac Day. Pages list only Good Friday and Christmas Day as Deloraine closures, and only Christmas Day for Mole Creek.",
+  "Whether the new Deloraine transfer station is finished is not confirmed, so Deloraine is typed as landfill from the 2025 closure page describing a landfill area there.",
+  "The council pages read did not give a street address for Westbury Waste Depot. The closure page calls it the Cluan landfill. The Cluan Road, Bracknell address on our page was not verified.",
+  "The operator of the Deloraine Tip Shop is not stated on the page read.",
+  "The council news list links to a notice titled Deloraine Waste Depot closed on Friday 23 October and a household hazardous waste drop-off event. Neither page was opened.",
+  "The two July 2026 price lists are image PDFs and were read visually. Their prices match the text of the full fees schedule."
+ ]
+}

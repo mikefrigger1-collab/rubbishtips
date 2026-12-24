@@ -1,0 +1,1057 @@
+{
+ "key": "sa-port-adelaide-enfield",
+ "name": "City of Port Adelaide Enfield",
+ "state": "sa",
+ "slug": "port-adelaide-enfield",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "cleanaway-wingfield",
+   "existingSlug": "cleanaway-wingfield-resource-recovery-centre-dry-creek-transfer-station",
+   "name": "Cleanaway Wingfield Resource Recovery Centre",
+   "address": "Hanson Road, Wingfield, SA 5013",
+   "operator": "Cleanaway",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/wingfield",
+   "sourceUrl": "https://www.cleanaway.com.au/location/wingfield",
+   "quote": "This site is for account customers only and is not open to the public",
+   "checked": "2026-12-24",
+   "path": "/adelaide/cleanaway-wingfield-resource-recovery-centre-dry-creek-transfer-station/",
+   "lat": -34.829509,
+   "lng": 138.547059
+  },
+  {
+   "id": "iws-wingfield",
+   "existingSlug": "",
+   "name": "IWS Wingfield Processing Facility (transfer station and recycling centre)",
+   "address": "Lot 254, Cnr Hines and Wingfield Roads, Wingfield SA 5013",
+   "operator": "Integrated Waste Services (IWS)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.iwsgroup.com.au/wingfield-processing-facility/",
+   "sourceUrl": "https://www.iwsgroup.com.au/wingfield-processing-facility/",
+   "quote": "our transfer station and recycling centre, which is open to the public 7 days a week.",
+   "checked": "2026-12-24",
+   "path": "/sa/port-adelaide-enfield/iws-wingfield/"
+  },
+  {
+   "id": "iws-newton",
+   "existingSlug": "",
+   "name": "IWS Newton Transfer and Recycling Centre",
+   "address": "Cnr Papagni Avenue & Virginia Road, Newton SA 5074",
+   "operator": "Integrated Waste Services (IWS)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.iwsgroup.com.au/newton-transfer-centre/",
+   "sourceUrl": "https://www.iwsgroup.com.au/newton-transfer-centre/",
+   "quote": "Newton is home to our second transfer station and recycling centre, which is open to the public 6 days a week.",
+   "checked": "2026-12-24",
+   "path": "/sa/port-adelaide-enfield/iws-newton/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Car Boot (minimum charge)",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "General waste in a car boot costs $55, which is the minimum charge.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Car Boot (minimum charge) $55",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Wagon/Small Ute",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "General waste in a wagon or small ute costs $80.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Wagon/Small Ute $80",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Ute/Van (medium)",
+   "amount": 130,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "General waste in a medium ute or van costs $130.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Ute/Van (medium) $130",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "commercial",
+   "load": "Commercial Ute/Van (large)",
+   "amount": 320,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "General waste in a large commercial ute or van costs $320.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Commercial Ute/Van (large) $320",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Single Axle 6 x 4 Trailer, Uncaged",
+   "amount": 130,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "General waste in an uncaged single axle 6 x 4 trailer costs $130.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Uncaged $130",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Single Axle 6 x 4 Trailer, Caged",
+   "amount": 195,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "General waste in a caged single axle 6 x 4 trailer costs $195.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Caged $195",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Single Axle Trailer greater than 6 x 4, less than 8 x 5, Uncaged",
+   "amount": 195,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "General waste in an uncaged single axle trailer larger than 6 x 4 and smaller than 8 x 5 costs $195.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Uncaged $195",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Single Axle Trailer greater than 6 x 4, less than 8 x 5, Caged",
+   "amount": 235,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "General waste in a caged single axle trailer larger than 6 x 4 and smaller than 8 x 5 costs $235.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Caged $235",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "organics (including dirt)",
+   "customer": "not-stated",
+   "load": "Car Boot (minimum charge)",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Organics, including dirt, in a car boot cost $45.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Organics (inc Dirt) $45",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "organics (including dirt)",
+   "customer": "not-stated",
+   "load": "Wagon/Small Ute",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Organics, including dirt, in a wagon or small ute cost $70.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Organics (inc Dirt) $70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "organics (including dirt)",
+   "customer": "not-stated",
+   "load": "Ute/Van (medium)",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Organics, including dirt, in a medium ute or van cost $80.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Organics (inc Dirt) $80",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "organics (including dirt)",
+   "customer": "not-stated",
+   "load": "Single Axle 6 x 4 Trailer, Uncaged",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Organics, including dirt, in an uncaged single axle 6 x 4 trailer cost $80.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Organics (inc Dirt) $80",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "organics (including dirt)",
+   "customer": "not-stated",
+   "load": "Single Axle 6 x 4 Trailer, Caged",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Organics, including dirt, in a caged single axle 6 x 4 trailer cost $110.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Organics (inc Dirt) $110",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "organics (including dirt)",
+   "customer": "not-stated",
+   "load": "Single Axle Trailer greater than 6 x 4, less than 8 x 5, Uncaged",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Organics, including dirt, in an uncaged single axle trailer larger than 6 x 4 and smaller than 8 x 5 cost $110.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Organics (inc Dirt) $110",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "organics (including dirt)",
+   "customer": "not-stated",
+   "load": "Single Axle Trailer greater than 6 x 4, less than 8 x 5, Caged",
+   "amount": 130,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Organics, including dirt, in a caged single axle trailer larger than 6 x 4 and smaller than 8 x 5 cost $130.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Organics (inc Dirt) $130",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "car",
+   "item": "clean brick or soil",
+   "customer": "not-stated",
+   "load": "Car Boot (minimum charge)",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Clean brick or soil in a car boot costs $55.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Clean Brick/Soil $55",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "clean brick or soil",
+   "customer": "not-stated",
+   "load": "Wagon/Small Ute",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Clean brick or soil in a wagon or small ute costs $80.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Clean Brick/Soil $80",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "ute-van",
+   "item": "clean brick or soil",
+   "customer": "not-stated",
+   "load": "Ute/Van (medium)",
+   "amount": 130,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Clean brick or soil in a medium ute or van costs $130.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Clean Brick/Soil $130",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean brick or soil",
+   "customer": "not-stated",
+   "load": "Single Axle 6 x 4 Trailer, Uncaged",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Clean brick or soil in an uncaged single axle 6 x 4 trailer costs $110.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Clean Brick/Soil $110",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "clean brick or soil",
+   "customer": "not-stated",
+   "load": "Single Axle 6 x 4 Trailer, Caged",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Clean brick or soil in a caged single axle 6 x 4 trailer costs $165.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Clean Brick/Soil $165",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean brick or soil",
+   "customer": "not-stated",
+   "load": "Single Axle Trailer greater than 6 x 4, less than 8 x 5, Uncaged",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Clean brick or soil in an uncaged single axle trailer larger than 6 x 4 and smaller than 8 x 5 costs $165.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Clean Brick/Soil $165",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "clean brick or soil",
+   "customer": "not-stated",
+   "load": "Single Axle Trailer greater than 6 x 4, less than 8 x 5, Caged",
+   "amount": 215,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Clean brick or soil in a caged single axle trailer larger than 6 x 4 and smaller than 8 x 5 costs $215.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Clean Brick/Soil $215",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 80,
+   "unit": "in addition to the trailer load pricing",
+   "feeYear": "1 July 2026",
+   "text": "A mattress costs $80, in addition to the trailer load price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Mattress $80",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 70,
+   "unit": "household item, in addition to the trailer load pricing",
+   "feeYear": "1 July 2026",
+   "text": "A fridge is charged as a household item at $70, in addition to the trailer load price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Household item (couch, TV, computer monitor, fridge etc) $70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "tv",
+   "loadKey": "each",
+   "item": "TV or computer monitor",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 70,
+   "unit": "household item, in addition to the trailer load pricing",
+   "feeYear": "1 July 2026",
+   "text": "A TV or computer monitor is charged as a household item at $70, in addition to the trailer load price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Household item (couch, TV, computer monitor, fridge etc) $70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "couch",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 70,
+   "unit": "household item, in addition to the trailer load pricing",
+   "feeYear": "1 July 2026",
+   "text": "A couch is charged as a household item at $70, in addition to the trailer load price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Household item (couch, TV, computer monitor, fridge etc) $70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 70,
+   "unit": "in addition to the trailer load pricing",
+   "feeYear": "1 July 2026",
+   "text": "A gas bottle costs $70, in addition to the trailer load price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Gas Bottle $70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorbike tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 40,
+   "unit": "in addition to the trailer load pricing",
+   "feeYear": "1 July 2026",
+   "text": "A car or motorbike tyre costs $40, in addition to the trailer load price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Car/Motorbike Tyre $40",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 60,
+   "unit": "in addition to the trailer load pricing",
+   "feeYear": "1 July 2026",
+   "text": "A 4WD tyre costs $60, in addition to the trailer load price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "4WD Tyre $60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 80,
+   "unit": "in addition to the trailer load pricing",
+   "feeYear": "1 July 2026",
+   "text": "A truck tyre costs $80, in addition to the trailer load price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Truck Tyre $80",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "The price list shows asbestos as POA, with no set price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Asbestos POA",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "large-trailer",
+   "item": "larger trailers",
+   "customer": "not-stated",
+   "load": "Larger Trailers",
+   "amount": null,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "Larger trailers are POA, with no set price.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "* Larger Trailers: POA",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "organics (including dirt)",
+   "customer": "commercial",
+   "load": "Commercial Ute/Van (large)",
+   "amount": 215,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Organics, including dirt, in a large commercial ute or van cost $215.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Organics (inc Dirt) $215",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "clean brick or soil",
+   "customer": "commercial",
+   "load": "Commercial Ute/Van (large)",
+   "amount": 215,
+   "unit": "per load",
+   "feeYear": "1 July 2026",
+   "text": "Clean brick or soil in a large commercial ute or van costs $215.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "Clean Brick/Soil $215",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "Listed prices are a general guide for a level load, and the weighbridge confirms the price after inspecting the load.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "THE WEIGHBRIDGE WILL ADVISE THE CORRECT PRICE ONCE YOUR LOAD HAS BEEN INSPECTED.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "clean brick or soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "1 July 2026",
+   "text": "The clean brick and soil price does not cover loads with green organics, timber, building materials, rubble or concrete.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wp-content/uploads/2026/07/Pricelist-Wingfield-Jul-2026-Website.pdf",
+   "quote": "no green organics, timber, building materials, rubble or concrete etc.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green organics",
+   "customer": "resident",
+   "load": "utes/trailers only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Port Adelaide Enfield residents can drop off green organics at IWS Wingfield at no cost, by ute or trailer only.",
+   "sourceUrl": "https://www.iwsgroup.com.au/our-services/public-drop-off/",
+   "quote": "residents can deliver green organic material direct to IWS Wingfield at no cost (utes/trailers only).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green organics",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Port Adelaide Enfield residents must fill in the IWS online form before using the green organics drop-off; it asks for drop-off date, car registration, address and trailer size.",
+   "sourceUrl": "https://www.iwsgroup.com.au/pt-enfield-customers/",
+   "quote": "Please fill in this form prior to disposal at Wingfield",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 4am to 5pm, Saturday 6am to 4pm and Sunday 10am to 3pm.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wingfield-processing-facility/",
+   "quote": "Mon-Fri 4.00am - 5.00pm Sat 6.00am - 4.00pm Sun 10.00am - 3.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Public holiday hours are 6am to 4pm, except on the listed closure days.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wingfield-processing-facility/",
+   "quote": "Public holidays 6.00am - 4.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Good Friday, Easter Sunday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wingfield-processing-facility/",
+   "quote": "We are closed for Good Friday/ Easter Sunday/ Christmas Day/ New Year’s Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "iws-newton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Saturday 8am to 4pm and closed on Sunday.",
+   "sourceUrl": "https://www.iwsgroup.com.au/newton-transfer-centre/",
+   "quote": "Mon-Sat 8.00am - 4.00pm Sun Closed - Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "iws-newton"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.iwsgroup.com.au/newton-transfer-centre/",
+   "quote": "Public holidays Closed - Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-wingfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Business hours for account customers are Monday to Friday 5am to 5pm, closed Saturday and Sunday.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/wingfield",
+   "quote": "Friday 5:00 am - 5:00 pm Saturday Closed Sunday Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "cleanaway-wingfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "This site is for Cleanaway account customers only and is not open to the public.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/wingfield",
+   "quote": "This site is for account customers only and is not open to the public",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general and construction waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts general waste and mixed construction and demolition waste such as gyprock, rubble, concrete, metal, timber and bricks.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wingfield-processing-facility/",
+   "quote": "Gyprock, rubble, concrete, metal, timber, bricks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "clean greens",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts clean greens including grass cuttings, prunings, palms, branches and tree trunks.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wingfield-processing-facility/",
+   "quote": "Grass cuttings, prunings, palms, branches, tree trunks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "clean cardboard, paper and metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts clean cardboard and paper as sheets and boxes, plus metals such as steel, aluminium, copper and brass. The page does not say whether these are free.",
+   "sourceUrl": "https://www.iwsgroup.com.au/wingfield-processing-facility/",
+   "quote": "Clean cardboard/paper Sheets and boxes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "iws-newton"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general and construction waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts general waste and mixed construction and demolition waste such as gyprock, rubble, concrete, metal, timber and bricks.",
+   "sourceUrl": "https://www.iwsgroup.com.au/newton-transfer-centre/",
+   "quote": "Gyprock, rubble, concrete, metal, timber, bricks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "iws-wingfield"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "non-friable asbestos",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household quantities of non-friable asbestos are accepted.",
+   "sourceUrl": "https://www.iwsgroup.com.au/our-services/public-drop-off/",
+   "quote": "Household quantities of non-friable asbestos",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "iws-wingfield",
+    "iws-newton"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "small and lithium batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "IWS public drop-off takes vehicle batteries only, not small or lithium batteries.",
+   "sourceUrl": "https://www.iwsgroup.com.au/our-services/public-drop-off/",
+   "quote": "Batteries (vehicle only – no small or lithium batteries)",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Public access at Cleanaway Wingfield",
+   "details": "The same Cleanaway page is headed Closed to public and says the site is for account customers only, but its older description says it accepts waste from contractors and the public. The bold access notice was treated as current.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/wingfield"
+   ]
+  },
+  {
+   "what": "IWS Newton opening days",
+   "details": "The IWS home page says Newton is open to the public 7 days a week. The Newton page says 6 days a week and lists Sunday as closed.",
+   "urls": [
+    "https://www.iwsgroup.com.au/",
+    "https://www.iwsgroup.com.au/newton-transfer-centre/"
+   ]
+  }
+ ],
+ "gaps": [
+  "No City of Port Adelaide Enfield page or fees schedule could be opened (HTTP 403), so nothing here comes from the council itself. Whether the council runs its own tip was not confirmed.",
+  "Kerbside hard waste rules and hard waste vouchers not recorded. Search summaries mention council hard waste collections and drop-off vouchers, but the council pages could not be opened to confirm limits, eligibility or how to book.",
+  "Council conditions for the free garden waste drop-off (such as visit limits, proof of address, or Sunday availability) not confirmed. Only the IWS wording was read.",
+  "Address on our existing page looks wrong: it says Hanson Road, Adelaide, 5013, while Cleanaway gives Hanson Road, Wingfield, SA 5013. No street number is given by Cleanaway.",
+  "No Wingfield prices found on Cleanaway's site. The Cleanaway waste charges brochure (effective 1 May 2026) prices only Artarmon, Auburn, Belrose, Rockdale, Ryde and Lucas Heights, so it was not used.",
+  "No IWS Newton price list was found. The price list linked from the site is headed Wingfield only.",
+  "IWS Newton is outside the main Wingfield area and was included only because IWS lists it as a public drop-off site. The council was not seen sending residents there. IWS also runs a public site at Seaford Heights, in the southern suburbs, left out as too far away.",
+  "No per-tonne prices published for IWS Wingfield. Asbestos, specialised waste and larger trailers are POA.",
+  "Boxing Day and Anzac Day are not named by IWS. Wingfield gives only a general public holiday time and its list of closure days.",
+  "Payment methods, tip shop, and a site-specific refused items list not found for IWS Wingfield.",
+  "No non-resident surcharge or rule found for IWS Wingfield, apart from the free green organics service being for Port Adelaide Enfield residents.",
+  "The IWS price list is dated 1 July 2026 but does not use the words 2026-27.",
+  "The PDF price quotes join a row or column label with its price, because the source is a table."
+ ]
+}

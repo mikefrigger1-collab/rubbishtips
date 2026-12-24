@@ -1,0 +1,361 @@
+{
+ "key": "nsw-parramatta-cumberland",
+ "council": "City of Parramatta and Cumberland City Council",
+ "facilities": [
+  {
+   "id": "parramatta-crc",
+   "existingSlug": "",
+   "name": "Parramatta Community Recycling Centre",
+   "address": "104 Grose Street, North Parramatta NSW 2151",
+   "operator": "City of Parramatta",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "104 Grose Street, North Parramatta 2151"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Tuesday to Friday 8am to 4pm and Saturday 8am to 12pm. Closed Sunday, Monday and public holidays.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Tuesday to Friday | 8am to 4pm | Saturday | 8am to 12pm | Sunday to Monday | Closed",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "Closed Friday 25 December to Monday 28 December 2026, Friday 1 January, Sunday 3 January and Monday 4 January 2027. Normal hours resume Tuesday 5 January.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Closed: Friday 25 December to Monday 28 December, Friday 1 January, Sunday 3 January and Monday 4 January",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "Temporary traffic arrangements apply from 18 December 2026 to 27 January 2027. Entry from Grose Street may be left turn only, via Buller Street, and 22 December to 9 January is expected to be busiest.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "From 18 December 2026 to 27 January 2027, temporary traffic arrangements will be in place",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mrr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents and non-residents can drop off paint, oils, batteries, gas bottles, aerosols, fluoro lights, fire extinguishers, smoke detectors and vapes. Commercial use is not allowed.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Residents of the City of Parramatta and non-residents can drop the following EPA items to the CRC:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mrr2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Only City of Parramatta residents can drop off e-waste, polystyrene, textiles and cardboard.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Only residents of the City of Parramatta can drop the following items to the CRC:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "quantity limit",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "per EPA waste type, per day",
+   "feeYear": "unknown",
+   "text": "Only small household quantities are accepted, up to 20 litres or 20 kilograms per EPA waste type, per day.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Only small, household quantities are accepted, with a limit of 20 litres or 20 kilograms per EPA waste type, per day.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Water based and oil based paint is free to drop off in household quantities. Other chemicals are not accepted.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Bring your problem waste to our free, permanent drop-off spot in North Parramatta.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car batteries and household batteries are free to drop off.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Car batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles and fire extinguishers",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles and fire extinguishers are free to drop off.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Got old batteries, paint or gas bottles that you can’t put in your household bin?",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil and other oils",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor oils and other oils are free to drop off in household quantities.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Motor oils",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, including televisions and computers",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "up to 5 items per day",
+   "feeYear": "unknown",
+   "text": "City of Parramatta residents can drop off up to 5 electronic items a day free, such as televisions, monitors, PCs, laptops, gaming consoles, stereos and mobile phones.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Up to 5 electronic items per day.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "up to 8 pieces per day",
+   "feeYear": "unknown",
+   "text": "City of Parramatta residents can drop off up to 8 pieces a day of clean, white, rigid polystyrene packaging stamped #6. Coloured or flexible foam, meat trays and takeaway containers are refused.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Up to 8 pieces per day of clean, white rigid polystyrene used for packaging.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "bag-or-bin",
+   "item": "worn-out clothing and textiles",
+   "customer": "resident",
+   "load": "1 shopping bag",
+   "amount": 0,
+   "unit": "per day",
+   "feeYear": "unknown",
+   "text": "City of Parramatta residents can drop off up to 1 shopping bag a day of washed and dried clothing at the end of its life. Shoes, sheets, towels, bedding, underwear and good reusable clothing are refused.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Up to 1 shopping bag per day of washed and dried clothing or textiles that are at the end of their life.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf8",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Parramatta residents can drop off household quantities of clean, dry cardboard, flattened to around 1 metre x 1 metre.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Flatten cardboard to around 1 metre x 1 metre in size.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "refused",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car tyres are not accepted.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "See EPA responsible tyre disposal instructions",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "refused",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "chemicals, building waste, plastics and flares",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals, building waste, soft plastics, hard plastics, plastic plant pots and flares are not accepted.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Common items that are not accepted in the Parramatta CRC are:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "refused",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "products with embedded batteries and medical devices",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Medical devices and products with built-in batteries, such as electric toothbrushes, powerpacks, light-up toys and smart watches, are not accepted as e-waste. Vapes are accepted.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Not accepted: Medical devices and products with in-built batteries known as ‘embedded batteries’.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": []
+}

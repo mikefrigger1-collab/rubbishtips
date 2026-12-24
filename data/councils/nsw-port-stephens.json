@@ -1,0 +1,410 @@
+{
+ "key": "nsw-port-stephens",
+ "name": "Port Stephens Council (and City of Newcastle, Summerhill)",
+ "state": "nsw",
+ "slug": "port-stephens",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "salamander-bay-wts",
+   "existingSlug": "",
+   "name": "Salamander Bay Waste Transfer Station and Community Recycling Centre",
+   "address": "4 Tarrant Road, Salamander Bay NSW",
+   "operator": "Port Stephens Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "4 Tarrant Rd Salamander Bay",
+   "checked": "2026-12-24",
+   "path": "/nsw/port-stephens/salamander-bay-wts/"
+  },
+  {
+   "id": "remondis-tomago-rrf",
+   "existingSlug": "",
+   "name": "REMONDIS Tomago Resource Recovery Facility",
+   "address": "21D and 21F School Drive, Tomago NSW 2322",
+   "operator": "REMONDIS Australia",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.remondis.com.au/locations/nsw/remondis-tomago-rrf/",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-tomago-rrf/",
+   "quote": "Closed weekends Closed public holidays Commercial customers only, induction required",
+   "checked": "2026-12-24",
+   "path": "/nsw/port-stephens/remondis-tomago-rrf/"
+  },
+  {
+   "id": "veolia-raymond-terrace",
+   "existingSlug": "",
+   "name": "Veolia Raymond Terrace Resource Recovery Park",
+   "address": "Newline Road, Raymond Terrace NSW",
+   "operator": "Veolia",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Veolia Raymond Terrace Resource Recovery Park is a privately run commercially operated waste site located on Newline Road",
+   "checked": "2026-12-24",
+   "path": "/nsw/port-stephens/veolia-raymond-terrace/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household problem waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Community Recycling Centres take paint, gas bottles, fluoro globes and tubes, smoke detectors, motor oils, other oils, household batteries and car batteries.",
+   "sourceUrl": "https://hunterjo.nsw.gov.au/wp-content/uploads/2022/03/20221128-Hunter-CRC-DL-Brochure_Central-Coast-and-MidCoast_updated-version.pdf",
+   "quote": "You can drop off:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "problem waste size limit",
+   "customer": "household",
+   "load": "20kg or 20L maximum container size",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Community Recycling Centres take household quantities only, in containers of up to 20kg or 20L.",
+   "sourceUrl": "https://hunterjo.nsw.gov.au/wp-content/uploads/2022/03/20221128-Hunter-CRC-DL-Brochure_Central-Coast-and-MidCoast_updated-version.pdf",
+   "quote": "Only household quantities accepted 20kg or 20L maximum container size",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household problem waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents across the Hunter can use any Community Recycling Centre in the region for household quantities of problem waste, not only the one in their own council area.",
+   "sourceUrl": "https://hunterjo.nsw.gov.au/projects/community-recycling-centre/",
+   "quote": "Residents across the Hunter can visit any CRC in the region to safely dispose of household quantities (less 20L or 20kg) of problem wastes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "remondis-tomago-rrf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The REMONDIS Tomago facility is for commercial customers only and an induction is required.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-tomago-rrf/",
+   "quote": "Commercial customers only, induction required",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "remondis-tomago-rrf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The REMONDIS Tomago page shows two Monday to Friday lines, 8.30am to 5pm and 4am to 5pm, without saying what each covers. The site is closed on weekends.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-tomago-rrf/",
+   "quote": "Mon-Fri: 04:00 - 17:00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "remondis-tomago-rrf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The REMONDIS Tomago facility is closed on public holidays.",
+   "sourceUrl": "https://www.remondis.com.au/locations/nsw/remondis-tomago-rrf/",
+   "quote": "Closed public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 7.15am to 3.30pm, and Sunday, 8am to 2pm. Closed Saturday.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Monday - Friday | 7.15am to 3.30pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Public holidays | Closed",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh2",
+   "kind": "hours",
+   "facilityIds": [
+    "veolia-raymond-terrace"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 6am to 4.30pm, and Saturday, 8am to 12pm. Closed Sunday.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Monday to Friday | 6am to 4.30pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "none",
+   "loadKey": "minimum",
+   "item": "weighbridge charging",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All vehicles are weighed on the way in and out. You pay by weight, and a minimum fee applies to every vehicle.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "You will pay by weight, and a minimum fee applies to all vehicles.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household recycling, cardboard and paper, metals, paint, car batteries, motor oil, electronic waste and gas bottles",
+   "customer": "household",
+   "load": "household quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household amounts of household recycling, cardboard and paper, metals, paint, car batteries, motor oil, electronic waste and gas bottles are free all year round.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "accepts the following household quantities of problem waste, for free, all year round:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "general waste, green waste, tyres, mattresses, construction and demolition waste, old furniture and polystyrene",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General waste, green waste, tyres, mattresses, construction and demolition waste, old furniture and polystyrene are accepted for a fee.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "The following waste types are accepted, but incur a fee.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx1",
+   "kind": "refused",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos, ammunition and chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos, ammunition and chemicals are not accepted.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "The following waste is not accepted:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx2",
+   "kind": "notice",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Take chemicals to a Chemical CleanOut event, because the transfer station does not accept them.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Chemicals – find a Chemical CleanOut event near you.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-raymond-terrace"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "weighbridge charging",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All vehicles are weighed in and out to work out the net weight, which is rounded to the nearest 20kg.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Weight is rounded to the nearest 20kg.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn3",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-raymond-terrace"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "fees",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "This is a private site, so ask Veolia for its fees before you go.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "For up to date fees and charges for this private facility please contact Veolia",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mv1",
+   "kind": "voucher",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "free disposal for charities",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Charitable, not for profit and benevolent organisations can apply online to the council's Financial Assistance Program to dispose of waste at no cost.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "allows charitable, not for profit and benevolent organisations to dispose of waste at no cost to the organisation",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "REMONDIS Tomago weekday opening time",
+   "details": "The same page lists Monday to Friday twice, 08:30 to 17:00 and 04:00 to 17:00, with no label explaining the difference.",
+   "urls": [
+    "https://www.remondis.com.au/locations/nsw/remondis-tomago-rrf/"
+   ]
+  }
+ ],
+ "gaps": [
+  "No gate prices were found for Salamander Bay or Summerhill for any year: both councils' sites refused access, so general waste, green waste, mattress, tyre, fridge, asbestos, concrete, soil and minimum charges are all missing.",
+  "The 2026-27 fee schedules for both councils were not opened. Someone should open them in a normal browser. Leads from search results, not opened: https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities and https://ncc.nsw.gov.au/living/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
+  "Hours for Salamander Bay and Summerhill come from a Hunter Joint Organisation brochure whose file name is dated 28 November 2022. They are listed for the Community Recycling Centres and were not confirmed against current council pages. Check before publishing.",
+  "The 'open' status of Salamander Bay and Summerhill rests on that 2022 brochure, which is still linked from the Hunter Joint Organisation's project page. No current council page was opened.",
+  "Unconfirmed lead: a search summary suggested Salamander Bay may open on Easter Monday despite the public holiday closure. Not recorded as a fact because the council page could not be opened.",
+  "Tomago Recycling Centre, Laverick Avenue: no official source confirmed the operator, address, hours or whether it is open. A directory result names BINGO Industries at 29 Laverick Ave. BINGO's site loads its centre map by script, so the map list was not read. Two guessed BINGO Tomago page addresses returned 404, and its NSW price list from 1 July 2026 has no Tomago column.",
+  "The existing page gives the locality as Newcastle-Maitland. Search results place Laverick Avenue in Tomago NSW 2322. The council area for the street was not confirmed from an official page.",
+  "The Laverick Avenue page should not be merged with REMONDIS Tomago, which is at a different address on School Drive.",
+  "No information was obtained on vouchers or free allowances, non-resident rules, payment methods, refused items, tip shops or kerbside bulky collection for either council.",
+  "Christmas Day, Boxing Day, New Year's Day, Good Friday and Anzac Day hours are known only through the general public holiday wording in the 2022 brochure.",
+  "It was not confirmed whether Port Stephens Council runs any tip other than Salamander Bay.",
+  "Summerhill is run by City of Newcastle, a neighbouring council, not by Port Stephens Council.",
+  "The landfill type for Summerhill was not stated in a page opened in this session; it comes from a search summary only.",
+  "Veolia's Newcastle Resource Recovery Centre appeared in search results but its site refused access, so it is not listed as a facility."
+ ]
+}

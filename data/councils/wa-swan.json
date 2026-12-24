@@ -1,0 +1,1665 @@
+{
+ "key": "wa-swan",
+ "name": "City of Swan",
+ "state": "wa",
+ "slug": "swan",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "red-hill",
+   "existingSlug": "red-hill-waste-management-facility-rubbish-tip",
+   "name": "Red Hill Waste Management Facility",
+   "address": "1094 Toodyay Road, Red Hill WA 6056",
+   "operator": "Eastern Metropolitan Regional Council (EMRC)",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.emrc.org.au/about-us/what-we-do/our-facilities/red-hill-waste-management-facility.aspx",
+   "sourceUrl": "https://www.emrc.org.au/contact2.aspx",
+   "quote": "1094 Toodyay Rd, Red Hill Western Australia 6056",
+   "checked": "2026-12-24",
+   "path": "/perth/red-hill-waste-management-facility-rubbish-tip/",
+   "lat": -31.836756,
+   "lng": 116.106682
+  },
+  {
+   "id": "bullsbrook-recycling-centre",
+   "existingSlug": "",
+   "name": "Recycling Centre - Bullsbrook",
+   "address": "121 Stock Road, Bullsbrook WA 6084",
+   "operator": "City of Swan",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "121 Stock Rd, Bullsbrook WA 6084",
+   "checked": "2026-12-24",
+   "path": "/wa/swan/bullsbrook-recycling-centre/"
+  },
+  {
+   "id": "malaga-recycling-centre",
+   "existingSlug": "",
+   "name": "Recycling Centre - Malaga",
+   "address": "7 Cogla Street, Malaga WA 6090",
+   "operator": "City of Swan",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "7 Cogla Street, Malaga, 6090",
+   "checked": "2026-12-24",
+   "path": "/wa/swan/malaga-recycling-centre/"
+  },
+  {
+   "id": "bullsbrook-reuse-shop",
+   "existingSlug": "",
+   "name": "Reuse Shop, Recycling Centre - Bullsbrook",
+   "address": "121 Stock Road, Bullsbrook WA 6084",
+   "operator": "City of Swan",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Located at the Recycling Centre – Bullsbrook, the Reuse Shop stocks as-is artwork, large pieces of furniture, tools, barbecues, toys, dinner sets and knick-knacks at low prices.",
+   "checked": "2026-12-24",
+   "path": "/wa/swan/bullsbrook-reuse-shop/"
+  },
+  {
+   "id": "hazelmere",
+   "existingSlug": "",
+   "name": "Hazelmere Resource Recovery Park and Waste Transfer Station",
+   "address": "77 Lakes Road, Hazelmere WA 6055",
+   "operator": "Eastern Metropolitan Regional Council (EMRC)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.emrc.org.au/hazelmere-waste-transfer-station.aspx",
+   "sourceUrl": "https://www.emrc.org.au/hazelmere-waste-transfer-station.aspx",
+   "quote": "Hazelmere Waste Transfer Station helps commercial waste operators keep vehicles moving, reduce downtime and simplify waste transfer operations across Perth.",
+   "checked": "2026-12-24",
+   "path": "/wa/swan/hazelmere/"
+  },
+  {
+   "id": "brajkovich-bullsbrook",
+   "existingSlug": "brajkovich-demolition-and-salvage-bullsbrook-rubbish-tip",
+   "name": "Brajkovich Landfill North",
+   "address": "91 Walyunga Road, Bullsbrook WA 6084",
+   "operator": "",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.brajkovichdemolition.com.au/landfill/",
+   "sourceUrl": "https://www.dpird.wa.gov.au/siteassets/documents/biosecurity/incidents/pshb/approved-waste-sites---09.2025.pdf",
+   "quote": "Bullsbrook Brajkovic Landfill North 91 Walyunga Road",
+   "checked": "2026-12-24",
+   "path": "/perth/brajkovich-demolition-and-salvage-bullsbrook-rubbish-tip/",
+   "lat": -31.73553,
+   "lng": 116.044551
+  },
+  {
+   "id": "brajkovich-upper-swan",
+   "existingSlug": "brajkovich-demolition-and-salvage-upper-swan-rubbish-tip",
+   "name": "Brajkovich Demolition & Salvage, salvage yard",
+   "address": "1686 Great Northern Highway, Upper Swan WA 6059",
+   "operator": "Brajkovich Demolition & Salvage",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://www.brajkovichdemolition.com.au/",
+   "sourceUrl": "https://www.brajkovichdemolition.com.au/",
+   "quote": "Salvage Yard: 1686 Great Northern Hwy, Upper Swan, WA 6059",
+   "checked": "2026-12-24",
+   "path": "/perth/brajkovich-demolition-and-salvage-upper-swan-rubbish-tip/",
+   "lat": -31.745868,
+   "lng": 116.039872
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Cars / Station Wagons (under 1 tonne)",
+   "amount": 46,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a car or station wagon costs $46 at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Cars / Station Wagons * | N/A | 46.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailers (6 x 4) (under 1 tonne)",
+   "amount": 78,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a 6 x 4 trailer costs $78 at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Trailers (6 x 4) * | N/A | 78.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Vans / Utes (under 1 tonne)",
+   "amount": 78,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a van or ute costs $78 at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Vans / Utes * | N/A | 78.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailers (6 x 4) High Sides (under 1 tonne)",
+   "amount": 97,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a 6 x 4 trailer with high sides costs $97 at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Trailers (6 x 4) High Sides * | N/A | 97.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Tandem/ Horse Floats (< 1 tonne)",
+   "amount": 143,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a tandem trailer or horse float under 1 tonne costs $143 at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Tandem/ Horse Floats (< 1 tonne) * | N/A | 143.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Up to 240 Litre Mobile Garbage Bin",
+   "amount": 14,
+   "unit": "per bin",
+   "feeYear": "2026-27",
+   "text": "General waste in a wheelie bin of up to 240 litres costs $14 at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Up to 240 Litre Mobile Garbage Bin * | N/A | 14.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial general waste",
+   "customer": "commercial",
+   "load": "Commercial (General)",
+   "amount": 236,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste costs $236 per tonne at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Commercial (General) | 1 tonne | 236.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "commercial minimum charge",
+   "customer": "commercial",
+   "load": "0.50 tonne",
+   "amount": 118,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum commercial charge at Red Hill is $118, for half a tonne.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Minimum Commercial Charges | 0.50 tonne | 118.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden organics",
+   "customer": "commercial",
+   "load": "Garden Organics - Commercial and Non-Member Council (Uncontaminated)",
+   "amount": 98,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated garden organics from commercial customers and non-member councils cost $98 per tonne at Red Hill, with a minimum charge of half a tonne.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Garden Organics - Commercial and Non-Member Council (Uncontaminated - Red hill) | 1 tonne | 98.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill",
+    "hazelmere"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": 38,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Residents of member and non-member councils pay $38 per mattress.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Mattress disposal fee (Member and Non-Member Council Residents) | each | 38.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "hazelmere"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "commercial",
+   "load": "",
+   "amount": 47,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Commercial customers pay $47 per mattress at Hazelmere.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Mattress disposal fee (Commercial) | each | 47.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "wrapped asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": 330,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Wrapped asbestos costs $330 per tonne at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Asbestos (Wrapped) | 1 tonne | 330.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "wrapped asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": 42,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for wrapped asbestos at Red Hill is $42.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Asbestos (Wrapped) - Minimum Charge | | 42.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "wrapped asbestos, EMRC member council residents only",
+   "customer": "resident",
+   "load": "Member Council residents only",
+   "amount": 126,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Only residents of EMRC member councils (Bassendean and Bayswater, not Swan) get the $126 per tonne wrapped asbestos rate at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Asbestos (Wrapped) - Member Council residents only | 1 tonne | 126.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or 4WD tyre, off rim, EMRC member council residents only",
+   "customer": "resident",
+   "load": "off rim",
+   "amount": 12,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Red Hill charges $12 per car or 4WD tyre off the rim, for EMRC member council residents only, maximum 4 per person.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Tyre Disposal (off rim) * | each | 12.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or 4WD tyre, with rim, EMRC member council residents only",
+   "customer": "resident",
+   "load": "with rim",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Red Hill charges $20 per car or 4WD tyre with the rim, for EMRC member council residents only, maximum 4 per person.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Tyre Disposal (with rim) * | each | 20.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyre",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Red Hill takes tyres only from residents of EMRC member councils, up to 4 per person, and only car and 4WD tyres.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "*Only car and 4 wheel drive vehicle tyres accepted. Member Council residents only maximum 4 per person.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Swan left the EMRC from 1 July 2025, so it is not a member council.",
+   "sourceUrl": "https://www.emrc.org.au/news/emrc-restructures-following-council-changes/309",
+   "quote": "Effective 1 July 2025, the City of Swan and the Shire of Mundaring will withdraw from the EMRC, as per formal resolutions passed by their respective councils.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The EMRC still serves the general public and non-member councils.",
+   "sourceUrl": "https://www.emrc.org.au/news/emrc-restructures-following-council-changes/309",
+   "quote": "including both member and non-member local governments, commercial clients, and the general public.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "e-waste after quota is reached",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 14,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The Red Hill schedule lists e-waste at $14 each once a quota has been reached.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "E-Waste (Price applicable after quota has been reached under Interlocal agreement) | each | 14.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "timber, wood and cotton reels",
+   "customer": "commercial",
+   "load": "Commercial (Low Density)",
+   "amount": 374,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial loads of timber, wood or cotton reels cost $374 per tonne at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Timber/Wood/Cotton Reels | 1 tonne | 374.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "Class III contaminated soil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 238,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Class III contaminated soil costs $238 per tonne at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "Class III Contaminated Soil ** | 1 tonne | 238.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "hazelmere"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial general waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": 293,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste costs $293 per tonne at the Hazelmere transfer station.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+   "quote": "General Waste - Handling & EMRC Site Disposal (commercial)* | 1 tonne | 293.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "free-item",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "recyclable and non recyclable items",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "City of Swan residents and ratepayers pay no charge for recyclable and non recyclable items on the accepted list, within the vehicle and load limits. Tyres cost extra.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "Recyclable and Non Recyclable Material/Items (City residents & ratepayers) (refer to item list, vehicle and load limits) No Charge No Charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "tyre off rim",
+   "customer": "resident",
+   "load": "off rims",
+   "amount": 13,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Tyres off the rim cost $13, maximum 4 per resident. Bullsbrook is not taking tyres for now.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "- Tyres (off rims) (max 4 per resident) 13.00 13.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "tyre on rim",
+   "customer": "resident",
+   "load": "on rims",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Tyres on the rim cost $25, maximum 4 per resident. Bullsbrook is not taking tyres for now.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "- Tyres (on rims) (max 4 per resident) 25.00 25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "car",
+   "item": "recyclable materials",
+   "customer": "non-resident",
+   "load": "Cars and station wagons",
+   "amount": 54,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $54 to drop off recyclable materials by car or station wagon.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "- Cars and Station Wagons 62.00 54.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "ute-van",
+   "item": "recyclable materials",
+   "customer": "non-resident",
+   "load": "Utes and vans",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $110 to drop off recyclable materials by ute or van.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "- Utes and Vans 124.00 110.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "trailer",
+   "item": "recyclable materials",
+   "customer": "non-resident",
+   "load": "Trailer length ≤ 7ft",
+   "amount": 188,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $188 to drop off recyclable materials with a trailer up to 7ft long.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Trailer length ≤ 7ft: $188",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "large-trailer",
+   "item": "recyclable materials",
+   "customer": "non-resident",
+   "load": "Trailer length 7ft< length ≤ 9ft",
+   "amount": 240,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $240 to drop off recyclable materials with a trailer over 7ft and up to 9ft long.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Trailer length 7ft< length ≤ 9ft: $240",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Cars and station wagons",
+   "amount": 129,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $129 for general waste by car or station wagon.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "- Cars and Station Wagons 117.00 129.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Utes and vans",
+   "amount": 260,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $260 for general waste by ute or van.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "- Utes and Vans 234.00 260.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p33",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Trailer length ≤ 7ft",
+   "amount": 445,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $445 for general waste with a trailer up to 7ft long.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Trailer length ≤ 7ft: $445",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p34",
+   "kind": "price",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "Trailer length 7ft< length ≤ 9ft",
+   "amount": 568,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-residents pay $568 for general waste with a trailer over 7ft and up to 9ft long.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Trailer length 7ft< length ≤ 9ft: $568",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Red Hill tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The City gives Red Hill tip passes to properties that are not eligible for the pre-booked verge collection.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "Tip passes to Red Hill Waste Management Facility are provided to those ineligible for the Pre Booked Verge Collection service.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "residential bulk waste disposal pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Disposal passes are sent automatically to eligible residents. Contact the City if yours does not arrive.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Passes are automatically sent to eligible residents, if you do not receive your residential bulk waste disposal pass please contact us.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "each",
+   "item": "additional general waste entry pass",
+   "customer": "resident",
+   "load": "",
+   "amount": 98,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "An additional general waste entry pass for Red Hill costs $98 from the City of Swan.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "Additional General Waste Entry Pass (Each) 93.00 98.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "each",
+   "item": "replacement tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": 77,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A replacement Red Hill tip pass costs $77 from the City of Swan.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "Replacement Tip Pass (each) 73.00 77.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Council tip passes cannot be used for asbestos at Red Hill.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/waste/asbestos-and-asbestos-cement.aspx",
+   "quote": "Please note that Council issued tip passes are not valid for the disposal of asbestos.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "commercial recycling pass",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Businesses in the City of Swan that pay a City waste charge and have City bins can apply to use the Malaga centre twice each financial year.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Businesses located in the City of Swan can apply to use the Recycling Centre – Malaga twice each financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents must show proof they live in the City of Swan, such as a driver's licence with their address.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "To drop off materials, residents must show proof of residency in the City of Swan. All visitors must provide ID.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Red Hill is open Monday to Saturday 8am to 4pm and Sunday 10am to 4pm.",
+   "sourceUrl": "https://www.emrc.org.au/contact2.aspx",
+   "quote": "Monday to Saturday 8:00am - 4:00pm, Sunday 10:00am - 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Red Hill is open on all public holidays except Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.emrc.org.au/contact2.aspx",
+   "quote": "Open all Public Holidays except for Christmas Day, New Years Day and Good Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both City of Swan recycling centres are open Thursday to Sunday 8:30am to 4:30pm and closed Monday to Wednesday.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Thursday - Sunday: 8:30am - 4:30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both centres close on Good Friday, Easter Sunday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Closed Good Friday, Easter Sunday, Christmas Day and New Year's Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "For the 2026 holidays, the recycling centres and Containers for Change are closed on 25 December, 28 December and 1 January.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "The recycling centres, including Containers for Change, will be closed on:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Standard hours apply on Boxing Day, Saturday 26 December 2026.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Standard opening hours apply on Saturday, 26 December, Sunday, 27 December and all other days during the holiday period.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h7",
+   "kind": "hours",
+   "facilityIds": [
+    "bullsbrook-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "Containers for Change",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Containers for Change point at Bullsbrook is open Monday 8:30am to 11:30am except public holidays, and Thursday to Sunday 8:30am to 4:30pm.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Monday: 8.30-11.30am (except public holidays)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h8",
+   "kind": "hours",
+   "facilityIds": [
+    "hazelmere"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hazelmere is open Monday to Friday 7am to 3pm. It no longer accepts wood waste.",
+   "sourceUrl": "https://www.emrc.org.au/contact2.aspx",
+   "quote": "Monday to Friday 7:00am - 3:00pm - Please note: wood waste is no longer accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h9",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "hazelmere"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hazelmere is closed on all public holidays.",
+   "sourceUrl": "https://www.emrc.org.au/contact2.aspx",
+   "quote": "Closed all Public Holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "bullsbrook-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Because of works, Bullsbrook cannot take mattresses, motor oil, batteries, tyres or e-waste for now. Take them to Malaga or Red Hill, where limits and charges may apply.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Due to ongoing works at Recycling Centre – Bullsbrook, we are currently unable to accept the following materials:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "refused",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "truck",
+   "item": "trucks and commercial loads",
+   "customer": "commercial",
+   "load": "Trucks and commercial loads",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Trucks and commercial loads are not accepted at either recycling centre.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Trucks and commercial loads are not accepted at any of our centres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "large-trailer",
+   "item": "trailer size limit",
+   "customer": "everyone",
+   "load": "9ftx5ft",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The largest trailer allowed at the recycling centres is 9ft by 5ft.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf",
+   "quote": "The maximum trailer size allowed at the recycling centres is 9ftx5ft",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Malaga accepts up to 5 mattresses per drop.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Mattresses (max. five per drop)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste is accepted up to 1.5m long and 300mm wide. Grass clippings are not accepted, and weeds must be bagged and put in general waste.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Green waste (max. 1.5m long X 300mm wide). Grass clippings are not accepted and weeds must be bagged and put in general waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "brick rubble",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both recycling centres list brick rubble as accepted.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Brick rubble",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both recycling centres accept white goods.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "White goods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "untreated timber",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Untreated and unpainted timber is accepted, but not MDF or CCA treated products.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Untreated/unpainted timber (no MDF or CCA treated products)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "used motor oil",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Malaga accepts used motor oil, limited to 20 litres per resident.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Used motor oil (limit 20L per resident)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "refused",
+   "facilityIds": [
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Malaga's brick and rubble area does not take cement based fencing material or asbestos.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Waste%20and%20Sustainability/Recycling-Centre-Malaga-leaflet.pdf",
+   "quote": "(excludes cement based fencing material & asbestos)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions and IT equipment",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Televisions and IT equipment can be dropped at Red Hill for recycling free of charge.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/waste/household-and-domestic-waste.aspx",
+   "quote": "You can dispose of unwanted televisions and IT equipment FREE of charge for RECYCLING",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 20 kg or 20 litres per material type of household hazardous waste is free to drop off at Red Hill.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/hazardous-and-e-waste",
+   "quote": "It is also a permanent household hazardous waste (HHW) facility which means up to 20kg/20L of HHW is free to drop off.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "accepted",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas cylinder",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Red Hill takes camping and BBQ gas cylinders only, as household hazardous waste.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/waste/household-hazardous-waste.aspx",
+   "quote": "Gas cylinders (camping and BBQ cylinders only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "accepted",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Red Hill lists whitegoods, scrap steel, cardboard, batteries and up to 20 litres of motor oil among the recyclable items it accepts.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/waste/household-and-domestic-waste.aspx",
+   "quote": "Whitegoods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "accepted",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "non-friable asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Non-friable asbestos must be kept separate, double wrapped in heavy duty plastic, taped and labelled CAUTION ASBESTOS. Tell the weighbridge attendant when you arrive.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/waste/asbestos-and-asbestos-cement.aspx",
+   "quote": "Double wrapped in heavy duty plastic (available from most hardware stores) and sealed with adhesive tape to prevent asbestos fibres from being released.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "accepted",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Garden organics at Red Hill should be under 1.5m long and no more than 300mm in diameter. Fees apply.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/waste/household-and-domestic-waste.aspx",
+   "quote": "Garden Organics should be less than 1.5m long and no more than 300mm in diameter.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "bullsbrook-recycling-centre",
+    "malaga-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "EFTPOS is available at both City of Swan recycling centres.",
+   "sourceUrl": "https://www.swan.wa.gov.au/awcontent/Web/Documents/Waste%20and%20Sustainability/0002WAS-Waste-and-Recycling-Guide-DIGITAL.pdf",
+   "quote": "EFTPOS available",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "bullsbrook-reuse-shop",
+    "bullsbrook-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop at Bullsbrook sells furniture, tools, barbecues, toys and homewares at low prices, sold as-is.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+   "quote": "Located at the Recycling Centre – Bullsbrook, the Reuse Shop stocks as-is artwork, large pieces of furniture, tools, barbecues, toys, dinner sets and knick-knacks at low prices.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "bulk verge collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Eligible properties can book up to two bulk verge collections each financial year, for bulk waste, garden organics or one of each.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/verge-collections",
+   "quote": "Eligible City of Swan properties can request up to two bulk verge collections for bulk waste each financial year (July 1 to June 30).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to three mattresses can be collected each financial year if booked. They do not count towards the two verge collections.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/verge-collections",
+   "quote": "Up to three mattresses can be collected each financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "rural properties",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Rural properties do not get verge collections. They get annual disposal passes and can still book up to three mattresses.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/verge-collections",
+   "quote": "Rural properties are not eligible for the pre-booked verge collection service and are issued annual Disposal Passes instead.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "pile size",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A verge pile can be no larger than three cubic metres.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/verge-collections",
+   "quote": "Ensure that your pile is no larger than three cubic metres in size (3m x 1m x 1m)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "set out time",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put items out by 6am on collection day, and no more than 48 hours before.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/verge-collections",
+   "quote": "Items can be set out up to 48 hours before the collection date.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "general-waste",
+   "loadKey": "each",
+   "item": "additional verge collection, general waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 186,
+   "unit": "per collection",
+   "feeYear": "unknown",
+   "text": "An additional pre-booked general waste verge collection costs $186.",
+   "sourceUrl": "https://www.swan.wa.gov.au/services-and-community/council-rates/your-rates-explained/additional-rate-charges",
+   "quote": "An additional pre-booked verge collection (general waste) | $186",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "each",
+   "item": "additional verge collection, green waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 85,
+   "unit": "per collection",
+   "feeYear": "unknown",
+   "text": "An additional pre-booked green waste verge collection costs $85.",
+   "sourceUrl": "https://www.swan.wa.gov.au/services-and-community/council-rates/your-rates-explained/additional-rate-charges",
+   "quote": "An additional pre-booked verge collection (green waste) | $85",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "refused verge items",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Verge collections do not take tyres, asbestos, paint, batteries, gas bottles, bricks, rubble, concrete or items longer than 1.5m.",
+   "sourceUrl": "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/verge-collections",
+   "quote": "Items longer than 1.5m",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "brajkovich-upper-swan"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Upper Swan site is a demolition company's salvage yard, with salvaged items for DIY projects and collectors.",
+   "sourceUrl": "https://www.brajkovichdemolition.com.au/",
+   "quote": "we have collected a wide assortment of salvage items. This is ideal for DIY projects and collectors.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "brajkovich-bullsbrook"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Brajkovich Demolition & Salvage lists 91 Walyunga Road, Bullsbrook among its landfill and recycling facilities.",
+   "sourceUrl": "https://www.brajkovichdemolition.com.au/",
+   "quote": "Address: 91 Walyunga Rd Bullsbrook WA 6084",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Whether Swan residents can take tyres to Red Hill",
+   "details": "The City of Swan page sends residents to Red Hill for tyres while Bullsbrook cannot take them (limits and charges may apply). The EMRC schedule and household waste page limit tyres to residents of member councils, named as Bassendean and Bayswater only. Swan left the EMRC on 1 July 2025.",
+   "urls": [
+    "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+    "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx",
+    "https://www.emrc.org.au/our-services-and-products/our-services/waste/household-and-domestic-waste.aspx"
+   ]
+  },
+  {
+   "what": "Tyre types accepted at the City of Swan recycling centres",
+   "details": "The web page says only passenger and 4x4 tyres are accepted. The 2026/27 fee schedule says passenger, 4x4 and light commercial tyres.",
+   "urls": [
+    "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+    "https://www.swan.wa.gov.au/awcontent/Web/Documents/Fees-Charges/2026-27-Schedule-of-Fees-and-Charges.pdf"
+   ]
+  },
+  {
+   "what": "E-waste charge at Red Hill",
+   "details": "The household waste page says televisions and IT equipment are free. The 2026/27 schedule lists e-waste at $14 each after a quota has been reached under an interlocal agreement, without saying who that applies to.",
+   "urls": [
+    "https://www.emrc.org.au/our-services-and-products/our-services/waste/household-and-domestic-waste.aspx",
+    "https://www.emrc.org.au/our-services-and-products/our-services/fees-and-charges.aspx"
+   ]
+  },
+  {
+   "what": "E-waste, oil and batteries at Bullsbrook",
+   "details": "The hazardous and e-waste page still lists Bullsbrook for e-waste, motor oil and batteries. The recycling centres page says these are not accepted there for now because of works.",
+   "urls": [
+    "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/hazardous-and-e-waste",
+    "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres"
+   ]
+  },
+  {
+   "what": "Street name of the Bullsbrook centre",
+   "details": "The web page says 121 Stock Road. The City's waste guide says 121 Stock West Road.",
+   "urls": [
+    "https://www.swan.wa.gov.au/waste-and-sustainability/waste-and-recycling-services/recycling-centres",
+    "https://www.swan.wa.gov.au/awcontent/Web/Documents/Waste%20and%20Sustainability/0002WAS-Waste-and-Recycling-Guide-DIGITAL.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "Red Hill is in the City of Swan area but is run by the EMRC. Swan is no longer an EMRC member, so member council rates should not be shown as Swan resident prices.",
+  "Red Hill: no household price by vehicle for green waste. Only per tonne lines and council tip pass lines are listed.",
+  "Red Hill: no price found for fridges or whitegoods, clean concrete, bricks or clean soil.",
+  "Red Hill: payment methods not found on the pages opened.",
+  "Red Hill: Boxing Day and Anzac Day are not named. The page says it opens on all public holidays except Christmas Day, New Year's Day and Good Friday. A search summary said a 2022 EMRC agenda added Boxing Day to the closures, but that document was not opened.",
+  "Red Hill tip passes: the number issued each year, the load each covers and expiry were not found.",
+  "City of Swan recycling centres: Anzac Day hours are not named.",
+  "The Reuse Shop has no separate hours listed.",
+  "Mattresses, tyres, oil, batteries and e-waste at Bullsbrook are suspended with no end date given.",
+  "Hazelmere transfer station is aimed at commercial operators. The EMRC says residents can take mattresses to Hazelmere for a fee.",
+  "Brajkovich Bullsbrook: only a September 2025 state list of green waste sites approved for shot-hole borer (PSHB) material was opened, which gives the name and 91 Walyunga Road. Public access, hours, prices, accepted waste and current status are not confirmed.",
+  "Brajkovich Upper Swan: no official page could be opened. Search results suggest a demolition salvage yard and not a public tip, but this is not confirmed, so status is unclear."
+ ]
+}

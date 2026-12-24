@@ -1,0 +1,256 @@
+{
+ "key": "nsw-port-stephens",
+ "council": "Port Stephens Council",
+ "facilities": [
+  {
+   "id": "salamander-bay-wts",
+   "existingSlug": "",
+   "name": "Salamander Bay Waste Transfer Station and Community Recycling Centre",
+   "address": "4 Tarrant Road, Salamander Bay NSW",
+   "operator": "Port Stephens Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "4 Tarrant Rd Salamander Bay"
+  },
+  {
+   "id": "veolia-raymond-terrace",
+   "existingSlug": "",
+   "name": "Veolia Raymond Terrace Resource Recovery Park",
+   "address": "Newline Road, Raymond Terrace NSW",
+   "operator": "Veolia",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Veolia Raymond Terrace Resource Recovery Park is a privately run commercially operated waste site located on Newline Road"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 7.15am to 3.30pm, and Sunday, 8am to 2pm. Closed Saturday.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Monday - Friday | 7.15am to 3.30pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Public holidays | Closed",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh2",
+   "kind": "hours",
+   "facilityIds": [
+    "veolia-raymond-terrace"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 6am to 4.30pm, and Saturday, 8am to 12pm. Closed Sunday.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Monday to Friday | 6am to 4.30pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "none",
+   "loadKey": "minimum",
+   "item": "weighbridge charging",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All vehicles are weighed on the way in and out. You pay by weight, and a minimum fee applies to every vehicle.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "You will pay by weight, and a minimum fee applies to all vehicles.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household recycling, cardboard and paper, metals, paint, car batteries, motor oil, electronic waste and gas bottles",
+   "customer": "household",
+   "load": "household quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household amounts of household recycling, cardboard and paper, metals, paint, car batteries, motor oil, electronic waste and gas bottles are free all year round.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "accepts the following household quantities of problem waste, for free, all year round:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "general waste, green waste, tyres, mattresses, construction and demolition waste, old furniture and polystyrene",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General waste, green waste, tyres, mattresses, construction and demolition waste, old furniture and polystyrene are accepted for a fee.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "The following waste types are accepted, but incur a fee.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx1",
+   "kind": "refused",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos, ammunition and chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos, ammunition and chemicals are not accepted.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "The following waste is not accepted:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx2",
+   "kind": "notice",
+   "facilityIds": [
+    "salamander-bay-wts"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Take chemicals to a Chemical CleanOut event, because the transfer station does not accept them.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Chemicals – find a Chemical CleanOut event near you.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-raymond-terrace"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "weighbridge charging",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All vehicles are weighed in and out to work out the net weight, which is rounded to the nearest 20kg.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "Weight is rounded to the nearest 20kg.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn3",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-raymond-terrace"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "fees",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "This is a private site, so ask Veolia for its fees before you go.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "For up to date fees and charges for this private facility please contact Veolia",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mv1",
+   "kind": "voucher",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "free disposal for charities",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Charitable, not for profit and benevolent organisations can apply online to the council's Financial Assistance Program to dispose of waste at no cost.",
+   "sourceUrl": "https://www.portstephens.nsw.gov.au/services/waste-and-recycling/waste-management-facilities",
+   "quote": "allows charitable, not for profit and benevolent organisations to dispose of waste at no cost to the organisation",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": [
+  "h1",
+  "hh1",
+  "f1",
+  "n1"
+ ]
+}

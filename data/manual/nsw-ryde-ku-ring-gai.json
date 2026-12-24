@@ -1,0 +1,155 @@
+{
+ "key": "nsw-ryde-ku-ring-gai",
+ "council": "City of Ryde and Ku-ring-gai Council",
+ "facilities": [
+  {
+   "id": "cleanaway-ryde",
+   "existingSlug": "cleanaway-ryde-resource-recovery-centre-north-ryde-transfer-station",
+   "name": "Cleanaway Ryde Resource Recovery Centre",
+   "address": "145 Wicks Road, North Ryde NSW 2113",
+   "operator": "Cleanaway",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/ryde-resource-recovery-centre",
+   "sourceUrl": "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre",
+   "quote": "can be disposed of at the Cleanaway Ryde Resources Recovery Centre located at 145 Wicks Road, North Ryde."
+  }
+ ],
+ "facts": [
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "large branches, tree trunks and untreated timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Large branches, tree trunks and untreated timber are accepted. Fees may apply.",
+   "sourceUrl": "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre",
+   "quote": "Untreated timber",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods, televisions and computers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whitegoods, televisions, computers and computer peripherals are accepted. Fees may apply.",
+   "sourceUrl": "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre",
+   "quote": "Televisions, computers and computer peripherals",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma3",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "sump oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "up to 20 litres",
+   "feeYear": "unknown",
+   "text": "Sump oil is accepted up to 20 litres.",
+   "sourceUrl": "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre",
+   "quote": "Sump oil (up to 20 litres)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-ryde"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre is privately owned and run by Cleanaway, not City of Ryde. Confirm items and fees with Cleanaway before going.",
+   "sourceUrl": "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre",
+   "quote": "Please note that the Cleanaway facilities are privately owned and operated and are not affiliated with Council.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "weekend drop-off",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Ryde points residents to Cleanaway Artarmon Resource Recovery Centre, 12 Lanceley Place, Artarmon, for weekend drop-offs.",
+   "sourceUrl": "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre",
+   "quote": "The nearest facility available over the weekend is Cleanaway Artarmon Resource Recovery Centre, located at 12 Lanceley Place, Artarmon.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn3",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "longer weekday hours",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Ryde also lists Cleanaway Auburn Resource Recovery Centre at Old Hill Link, Homebush, which is open longer hours through the week.",
+   "sourceUrl": "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre",
+   "quote": "Cleanaway Auburn Resource Recovery Centre, located at Old Hill Link, Homebush NSW 2144, is open longer hours throughout the week.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mk1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items refused in the Ryde household clean up",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Most items that cannot go out in City of Ryde's Household CleanUp Collection can be taken to Cleanaway Ryde.",
+   "sourceUrl": "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre",
+   "quote": "Most unacceptable or non-compliant items, which cannot be presented in your Household CleanUp Collection service",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": []
+}

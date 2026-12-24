@@ -1,0 +1,1539 @@
+{
+ "key": "wa-armadale",
+ "name": "City of Armadale",
+ "state": "wa",
+ "slug": "armadale",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "armadale-landfill",
+   "existingSlug": "armadale-landfill-hilbert-rubbish-tip",
+   "name": "Armadale Landfill and Recycling Facility",
+   "address": "145 Hopkinson Road, Hilbert WA 6112 (entry from roundabout at Gloaming Way)",
+   "operator": "City of Armadale",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "145 Hopkinson Road, Hilbert (entry from roundabout at Gloaming Way)",
+   "checked": "2026-12-24",
+   "path": "/perth/armadale-landfill-hilbert-rubbish-tip/",
+   "lat": -32.193755,
+   "lng": 115.971628
+  },
+  {
+   "id": "drop-n-shop",
+   "existingSlug": "",
+   "name": "Drop 'n' Shop Reuse Centre",
+   "address": "Within Armadale Landfill and Recycling Facility, 145 Hopkinson Road, Hilbert WA 6112",
+   "operator": "City of Armadale",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/drop-n-shop-reuse-centre-open-thursday-and-fridays-10am-2pm/",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/drop-n-shop-reuse-centre-open-thursday-and-fridays-10am-2pm/",
+   "quote": "The Reuse Centre is operated by the City of Armadale.",
+   "checked": "2026-12-24",
+   "path": "/wa/armadale/drop-n-shop/"
+  },
+  {
+   "id": "roleystone-green-waste",
+   "existingSlug": "",
+   "name": "Roleystone Green Waste Facility",
+   "address": "Springdale Road off Chevin Rd, Roleystone WA 6111",
+   "operator": "City of Armadale",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/roleystone-green-waste-facility/",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/roleystone-green-waste-facility/",
+   "quote": "This facility accepts green waste only. Fees and charges apply.",
+   "checked": "2026-12-24",
+   "path": "/wa/armadale/roleystone-green-waste/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "sorted general waste",
+   "customer": "household",
+   "load": "not exceeding 1.3m3",
+   "amount": 61.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Sorted general waste up to 1.3 cubic metres costs $61.50 without a tip pass.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Sorted General Waste not exceeding 1.3m3 - without valid pass $61.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "sorted general waste",
+   "customer": "household",
+   "load": "not exceeding 2.6m3",
+   "amount": 99.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Sorted general waste up to 2.6 cubic metres costs $99.50 without a tip pass.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Sorted General Waste not exceeding 2.6m3 - without valid pass $99.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "unsorted general waste",
+   "customer": "household",
+   "load": "not exceeding 1.3m3",
+   "amount": 167,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Unsorted general waste up to 1.3 cubic metres costs $167.00 and tip passes cannot be used.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Unsorted General Waste not exceeding 1.3m3 - no pass allowed $167.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "unsorted general waste",
+   "customer": "household",
+   "load": "not exceeding 2.6m3",
+   "amount": 207,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Unsorted general waste up to 2.6 cubic metres costs $207.00 and tip passes cannot be used.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Unsorted General Waste not exceeding 2.6m3 - no pass allowed $207.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "household",
+   "load": "not exceeding 1.3m3",
+   "amount": 40.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste up to 1.3 cubic metres costs $40.50 without a tip pass.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Green Waste not exceeding 1.3m3 - without valid pass $40.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "household",
+   "load": "not exceeding 2.6m3",
+   "amount": 55.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste up to 2.6 cubic metres costs $55.50 without a tip pass.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Green Waste not exceeding 2.6m3 - without valid pass $55.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "sorted waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 215.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Sorted waste charged by weight costs $215.50 per tonne.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Sorted waste - per tonne $215.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "sorted waste",
+   "customer": "not-stated",
+   "load": "minimum",
+   "amount": 99.5,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for sorted waste charged by weight is $99.50.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Sorted waste - minimum $99.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "unsorted waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 228.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Unsorted waste charged by weight costs $228.50 per tonne.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Unsorted waste - per tonne $228.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "unsorted waste",
+   "customer": "not-stated",
+   "load": "minimum",
+   "amount": 207,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for unsorted waste charged by weight is $207.00.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Unsorted waste - minimum $207.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 92.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste charged by weight costs $92.50 per tonne, with pieces up to 30 cm in diameter only.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Green waste - per tonne (Up to 30cm diameter only) $92.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "minimum",
+   "amount": 56,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for green waste charged by weight is $56.00.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Green waste - minimum (Up to 30cm diameter only) $56.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean bricks and unreinforced concrete",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 117,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean bricks and unreinforced concrete cost $117.00 per tonne.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Clean bricks, unreinforced concrete, sand, soil - per tonne $117.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean sand and soil",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 117,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean sand and soil cost $117.00 per tonne.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Clean bricks, unreinforced concrete, sand, soil - per tonne $117.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "clean bricks, unreinforced concrete, sand and soil",
+   "customer": "not-stated",
+   "load": "minimum",
+   "amount": 99.5,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for clean bricks, unreinforced concrete, sand or soil is $99.50.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Clean bricks, unreinforced concrete, sand, soil - minimum $99.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "reinforced concrete",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 176,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Reinforced concrete costs $176.00 per tonne.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Reinforced concrete - per tonne $176.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "reinforced concrete",
+   "customer": "not-stated",
+   "load": "minimum",
+   "amount": 99.5,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for reinforced concrete is $99.50.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Reinforced concrete - minimum $99.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 12.5,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car tyres off the rim are listed at $12.50.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Car tyres - off rim $12.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 24.5,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car tyres on the rim are listed at $24.50.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Car tyres - on rim $24.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "small truck or 4x4 tyre off rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 17.5,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Small truck and 4x4 tyres off the rim are listed at $17.50.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Small truck tyres and 4x4 tyres - off rim $17.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "small truck or 4x4 tyre on rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 35.5,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Small truck and 4x4 tyres on the rim are listed at $35.50.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Small truck tyres and 4x4 tyres - on rim $35.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre off rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 34,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Truck tyres off the rim are listed at $34.00.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Truck tyres - off rim $34.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre on rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 68.5,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Truck tyres on the rim are listed at $68.50.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Truck tyres - on rim $68.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "other",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "Max 2 per load",
+   "amount": 40,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mattresses are listed at $40.00 without a tip pass, with a maximum of 2 per load; the schedule does not say whether the price is per mattress.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Mattresses - Max 2 per load $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "small dead animal",
+   "customer": "not-stated",
+   "load": "per animal",
+   "amount": 37.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Disposal of a small animal such as a dog costs $37.50 per animal.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Small animals (dogs etc) - per animal $37.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "additional green waste tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": 34.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Armadale residents can buy an additional green waste tip pass for $34.50 with photo ID and proof of residence.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Additional tip pass (Armadale residents) - green waste * $34.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "additional sorted rubbish tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": 49,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Armadale residents can buy an additional sorted rubbish tip pass for $49.00 with photo ID and proof of residence.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Additional tip pass (Armadale residents) - rubbish (sorted) * $49.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "roleystone-green-waste"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Up to 1.3m3",
+   "amount": 40.5,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste up to 1.3 cubic metres costs $40.50 at Roleystone.",
+   "sourceUrl": "https://images.ctfassets.net/p4i5hqtl4d48/1HipK2C9GbTuunJKpWuGA5/e69d39bf71376aae4dbf35de041f4a3d/Roleystone_Green_Waste_Facility_Tipping_Fees.png",
+   "quote": "Up to 1.3m3 Green Waste $40.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "roleystone-green-waste"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Up to 2.6m3",
+   "amount": 55.5,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste up to 2.6 cubic metres costs $55.50 at Roleystone.",
+   "sourceUrl": "https://images.ctfassets.net/p4i5hqtl4d48/1HipK2C9GbTuunJKpWuGA5/e69d39bf71376aae4dbf35de041f4a3d/Roleystone_Green_Waste_Facility_Tipping_Fees.png",
+   "quote": "Up to 2.6m3 Green Waste $55.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "roleystone-green-waste"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Over 2.6m3",
+   "amount": null,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste loads over 2.6 cubic metres at Roleystone are priced on an estimate per tonne.",
+   "sourceUrl": "https://images.ctfassets.net/p4i5hqtl4d48/1HipK2C9GbTuunJKpWuGA5/e69d39bf71376aae4dbf35de041f4a3d/Roleystone_Green_Waste_Facility_Tipping_Fees.png",
+   "quote": "Over 2.6m3 Green Waste Price estimated per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "armadale-landfill",
+    "roleystone-green-waste"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The residential rates notice includes four tip passes, shown as four circles at the bottom of the notice, which are hole punched at the gatehouse.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/7xm4e9XAP2pyXP6qBz6CSc/b519c676c177583fa35aa72912dff662/Rates_Booklet_2026-2027_WEB__1_.pdf",
+   "quote": "Your Residential Rates Notice includes four tip passes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "armadale-landfill",
+    "roleystone-green-waste"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Current tip passes are valid from 1 September 2026 to 31 August 2027.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Tip passes are valid from 1st September 2026 – 31st August 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "tip pass value",
+   "customer": "resident",
+   "load": "up to 1.3M3",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "One tip pass covers up to 1.3 cubic metres of sorted general waste, or up to 4 cubic metres of green waste, or 4 small car tyres off rim, or 2 four-wheel-drive tyres off rim, or 2 mattresses.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "of Green waste or 4 small car tyres (off rim)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "A maximum of four tip passes can be used per entry.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Maximum of four tip passes per entry for Mixed general waste, Green waste, Mattress & Tyres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Tip passes cannot be used for asbestos.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Tip passes are not accepted for asbestos",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "roleystone-green-waste"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Up to 4m3",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "One tip pass covers up to 4 cubic metres of green waste at Roleystone.",
+   "sourceUrl": "https://images.ctfassets.net/p4i5hqtl4d48/1HipK2C9GbTuunJKpWuGA5/e69d39bf71376aae4dbf35de041f4a3d/Roleystone_Green_Waste_Facility_Tipping_Fees.png",
+   "quote": "Up to 4m3 1 Tip Pass",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal, cardboard, whitegoods, non-lithium batteries and motor oil",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Armadale residents can drop off cardboard, scrap metal, whitegoods, non-lithium batteries and motor oil free if not mixed with other waste.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Recyclable materials (Cardboard, Scrap Metal, Whitegoods, Batteries (Non Lithium) and Motor Oil) No Charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "other",
+   "item": "fridges, freezers and washing machines",
+   "customer": "resident",
+   "load": "up to 1.3M3",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Whitegoods such as fridges, freezers and washing machines are free for City of Armadale residents if they contain no waste. The car, ute or trailer must carry only free recyclables, up to 1.3 cubic metres.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Whitegoods, e.g. fridges, freezers and washing machines (must not contain any waste or mixed waste fees apply).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "other",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "Max 4 per load",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "E-waste including screens and small appliances is free for Armadale residents, up to 4 items per load.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "E-Waste Including Screens and small appliances (Max 4 per load) No Charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "tv",
+   "loadKey": "other",
+   "item": "televisions, computers and monitors",
+   "customer": "household",
+   "load": "limit of 4 items per load per day",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Televisions, computers, monitors and laptops are free as e-waste, up to 4 items per load per day; commercial loads are not accepted.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/e-waste-recycling/",
+   "quote": "You can dispose of e-waste at the Armadale Landfill and Recycling Facility for free.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "household hazardous waste",
+   "customer": "resident",
+   "load": "Maximum 20 litres or 20 kg per material type",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household hazardous waste is free for Armadale residents, up to 20 litres or 20 kg per material type.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Household Hazardous Waste - Maximum 20 litres or 20 kg per material type No Charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "Maximum of 100 litres per visit",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Residents and painters can drop off unused paint free through Paintback, up to 100 litres per visit in secure containers no larger than 20 litres.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/hazardous-waste-disposal/",
+   "quote": "Residents and painters can drop off their unused paint in secure containers for free under the following conditions",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "LPG gas bottle",
+   "customer": "not-stated",
+   "load": "9 Kg maximum size",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "LPG gas bottles up to 9 kg can be recycled at no cost.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-education/a-z-waste-guide/",
+   "quote": "LPG gas bottles (9 Kg maximum size) may be recycled at the designated area at the landfill site at no cost.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "other",
+   "item": "asbestos small pack",
+   "customer": "resident",
+   "load": "Up to 5kg",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Armadale residents can drop off up to 5 kg of wrapped and labelled asbestos free, 8.30am to 2pm Monday to Friday, with photo ID and a declaration.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Up to 5kg delivered to site between 8.30am and 2.00pm Monday to Friday (Photo ID and declaration required)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "not-stated",
+   "load": "20 Litres per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Motor oil is limited to 20 litres per day and must be in its original container with the lid on.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Motor Oil - 20 Litres per day (must be in original container with lids on)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "trailer",
+   "item": "mulch, self-loaded",
+   "customer": "resident",
+   "load": "Self-loaded trailer to 3m3",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Armadale residents can self-load a trailer with up to 3 cubic metres of mulch free.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Mulch - Self-loaded trailer to 3m3 No Charge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The landfill is open seven days a week from 8am to 4.45pm; gates close at 4.30pm and all vehicles must be off site by 5pm.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Gates close at 4:30pm sharp, all vehicles must be off site by 5pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The rates booklet gives the landfill hours as 8am to 4.30pm, seven days a week.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/7xm4e9XAP2pyXP6qBz6CSc/b519c676c177583fa35aa72912dff662/Rates_Booklet_2026-2027_WEB__1_.pdf",
+   "quote": "days a week from 8am to 4.30pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The facility page lists commercial load hours as 8am to 3pm Monday to Friday.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Commercial Loads (8am-3pm Mon-Fri).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "drop-n-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The Drop 'n' Shop is open Thursday and Friday from 10am to 2pm, with entry through the landfill weighbridge and no admission before 10am.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/drop-n-shop-reuse-centre-open-thursday-and-fridays-10am-2pm/",
+   "quote": "Customers arriving before 10:00 AM will not be admitted and will be required to return at opening time.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "roleystone-green-waste"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Roleystone opens only on advertised weekends, 8am to 4.30pm, and closes on Total Fire Ban days.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/roleystone-green-waste-facility/",
+   "quote": "*The facility is closed on Total Fire Ban days.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "roleystone-green-waste"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Roleystone 2027 open days are 9-10, 16-17, 23-24 and 30-31 January; 6-7, 13-14, 20-21 and 27-28 February; 13-14 and 20-21 March; 3-4 and 17-18 April; 15 May; 19 June; 17 July; 7-8, 14-15, 21-22 and 28-29 August; and 4-5, 11-12 and 18-19 September.",
+   "sourceUrl": "https://images.ctfassets.net/p4i5hqtl4d48/2UZeF3tTFfg9egir4rzAAN/cef272743fd51a93f3fb5b56ae80ee7d/edited_23.11.26_RGWF_open_days_2026_2027_.jpg",
+   "quote": "Open 8am to 4:30pm – advertised weekends only",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The landfill is closed all day on New Year's Day, Good Friday and Christmas Day.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "CLOSED ALL DAY:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "On Christmas Eve and New Year's Eve the landfill closes at 12 noon, with the last car in at 11.30am and all customers out by 11.45am.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "(last car in at 11:30am, All customers to leave site by 11:45am , site CLOSES at 12pm).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The landfill is open 8am to 4.45pm on Boxing Day, Saturday 26 December 2026, and on the Monday 28 December 2026 public holiday.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/2Bd1kNbLmfPnHJMPr4mBSs/82bba7c5bd8fcd72e28151d0cdcf502c/EOY_City_2026_A1_PROOF.pdf",
+   "quote": "and Recycling Facility 8am-12 noon CLOSED 8am-4.45pm 8am-4.45pm 8am-4.45pm 8am-4.45pm 8am-4.45pm 8am-12 noon CLOSED 8am-4.45pm 8am-4.45pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "drop-n-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "From 24 December 2026 to 3 January 2027 the Drop 'n' Shop opens only on Thursday 31 December, 10am to 12 noon.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/2Bd1kNbLmfPnHJMPr4mBSs/82bba7c5bd8fcd72e28151d0cdcf502c/EOY_City_2026_A1_PROOF.pdf",
+   "quote": "Reuse Centre CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED 10am-12 noon CLOSED CLOSED CLOSED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "roleystone-green-waste"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Roleystone Green Waste Facility is closed every day from 24 December 2026 to 3 January 2027.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/2Bd1kNbLmfPnHJMPr4mBSs/82bba7c5bd8fcd72e28151d0cdcf502c/EOY_City_2026_A1_PROOF.pdf",
+   "quote": "Roleystone Green Waste Facility CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "roleystone-green-waste"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "All City of Armadale residents can use Roleystone for residential quantities of green waste, with evidence of residency.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/2r6ocjKirRIZqfZyBlbXD5/343b56296f2d9607baeabffd2e02a73b/Waste___Recycling_Guide_2027_WEB.pdf",
+   "quote": "Evidence of City of Armadale residency is required.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tip passes and the free services at the landfill are for City of Armadale residents only.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Free Services (City of Armadale Residents only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "commercial waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The fee schedule says commercial waste is not accepted, and staff can refuse loads deemed commercial, contaminated or oversized.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "Commercial waste not accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "other",
+   "item": "asbestos over 5 kg",
+   "customer": "everyone",
+   "load": "quantities greater than 5kg",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Asbestos over 5 kg is not accepted at the landfill.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-education/a-z-waste-guide/",
+   "quote": "Asbestos (quantities greater than 5kg) NOT accepted at Armadale Landfill & Recycling Facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "lithium-ion batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Lithium-ion batteries need to go to a specialised battery recycler.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Li-ion (Lithium) batteries need to be taken to a specialised battery recycler.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "roleystone-green-waste"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "anything other than green waste; commercial loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Roleystone accepts green waste only and commercial operators cannot use the site.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/roleystone-green-waste-facility/",
+   "quote": "Commercial operators are not permitted to use this site. This facility is for residential use only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Large quantities of plasterboard can be taken to the landfill; fees and conditions apply.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-education/a-z-waste-guide/",
+   "quote": "Large quantities may be disposed of at the Armadale Landfill and Recycling facility, fees and conditions apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Payment can be split between tip passes and cash.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Payment can be split Tip pass/Cash.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "drop-n-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "reusable goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Reusable items can be dropped at the shop, but minimum fees apply to all materials coming into the landfill facility.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/drop-n-shop-reuse-centre-open-thursday-and-fridays-10am-2pm/",
+   "quote": "minimum fees apply to all materials coming into the landfill facility",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "The City provides one bulk waste verge collection a year, sorted into metal, white goods, and furniture and bulky items.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/verge-collections/bulk-waste-verge-collection/",
+   "quote": "The City provides an annual bulk waste verge collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "no more than 4 cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Bulk verge piles are limited to 4 cubic metres of general bulk waste plus 4 cubic metres of combined metals and white goods, with no item over 1.8 metres long.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/verge-collections/bulk-waste-verge-collection/",
+   "quote": "no more than 4 cubic metres of general bulk waste and no more than 4 cubic metres combined metals and white goods.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "bulk waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Bulk waste goes out on the nominated weekend only; putting it out early may bring a $200 litter infringement.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/verge-collections/bulk-waste-verge-collection/",
+   "quote": "Do not put bulk waste out prior to your nominated weekend as you may receive a $200 litter infringement.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "maximum of 4.5 cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "There are two green waste verge collections a calendar year, each up to 4.5 cubic metres, with branches up to 1.5 metres long and 30 cm in diameter.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/verge-collections/green-waste-collection/",
+   "quote": "The City provides two green waste collections per calendar year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Residential properties paying the Domestic Rubbish Charge can book one free collection of up to two mattresses or fabric covered bases each financial year.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/verge-collections/booked-mattress-collection/",
+   "quote": "one collection of up to two mattresses each financial year for residential properties paying the Domestic Rubbish Charge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "verge collection zones",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "From 1 January 2027 new lettered verge collection zones replace the numbered zones, so residents need to check their zone again.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/verge-collections/bulk-waste-verge-collection/",
+   "quote": "From 1 January 2027, new collection zones will replace the existing zones.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "armadale-landfill",
+    "drop-n-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Hopkinson Road is currently closed with diversions in place, so visitors should allow extra travel time.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Hopkinson Road is currently closed, with diversions in place.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "All domestic and commercial loads must be weighed in and out.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "Must be weighed IN and OUT",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "armadale-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The landfill may close at short notice in extreme weather such as high temperatures, electrical storms, strong winds or flooding.",
+   "sourceUrl": "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+   "quote": "the Landfill may close at short notice due to extreme weather conditions",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "armadale-landfill",
+    "roleystone-green-waste"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "not stated",
+   "text": "Because of polyphagous shot-hole borer, green waste should be securely contained in a covered trailer, truck or skip bin.",
+   "sourceUrl": "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+   "quote": "All green waste should be securely contained for transport in a covered trailer, truck or skip bin.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Landfill closing time",
+   "details": "The facility page, 2026/27 fee schedule and end of year PDF say 8am to 4.45pm (gates close 4.30pm). The 2026-27 rates booklet and 2027 waste guide say 8am to 4.30pm. Practically, last entry is 4.30pm.",
+   "urls": [
+    "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+    "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf",
+    "https://assets.ctfassets.net/p4i5hqtl4d48/7xm4e9XAP2pyXP6qBz6CSc/b519c676c177583fa35aa72912dff662/Rates_Booklet_2026-2027_WEB__1_.pdf",
+    "https://assets.ctfassets.net/p4i5hqtl4d48/2r6ocjKirRIZqfZyBlbXD5/343b56296f2d9607baeabffd2e02a73b/Waste___Recycling_Guide_2027_WEB.pdf"
+   ]
+  },
+  {
+   "what": "Commercial loads at the landfill",
+   "details": "The facility page lists commercial load hours (8am-3pm Mon-Fri) and says commercial loads must be weighed. The 2026/27 fee schedule says commercial waste is not accepted.",
+   "urls": [
+    "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/armadale-landfill-and-recycling-facility/",
+    "https://assets.ctfassets.net/p4i5hqtl4d48/6cx6mrVJXdBzrtWCAajZ8k/6c4d3fea978f9a2ad19410fed60cb572/Armadale_Landfill_Schedule_of_Tipping_Fees_2026-27_-_WEB.pdf"
+   ]
+  },
+  {
+   "what": "Who can use Roleystone Green Waste Facility",
+   "details": "The facility page says it is available to City of Armadale residents living in the hills. The 2027 waste guide says all residents are eligible.",
+   "urls": [
+    "https://my.armadale.wa.gov.au/service/waste-and-recycling/waste-disposal-and-recycling-centres/roleystone-green-waste-facility/",
+    "https://assets.ctfassets.net/p4i5hqtl4d48/2r6ocjKirRIZqfZyBlbXD5/343b56296f2d9607baeabffd2e02a73b/Waste___Recycling_Guide_2027_WEB.pdf"
+   ]
+  },
+  {
+   "what": "Mattress collection put-out time",
+   "details": "The same booked mattress page says mattresses must be on the verge by 6am in one place and by 7am in its FAQ.",
+   "urls": [
+    "https://my.armadale.wa.gov.au/service/waste-and-recycling/verge-collections/booked-mattress-collection/"
+   ]
+  }
+ ],
+ "gaps": [
+  "Area is correct: Hilbert is in the City of Armadale. The existing page address should be 145 Hopkinson Road, Hilbert WA 6112, with entry from the roundabout at Gloaming Way.",
+  "No prices by vehicle type (car, ute, trailer); the City charges by volume (1.3 and 2.6 cubic metres) or by weight.",
+  "No separate non-resident price or non-resident access rule found for the landfill; the fee schedule only limits tip passes, free services and mulch to residents.",
+  "The fee schedule does not state a unit for tyres or mattresses, so it is not confirmed whether $40.00 is per mattress.",
+  "The Roleystone price sign carries no fee year, though its $40.50 and $55.50 match the 2026/27 landfill schedule. No per-tonne figure is given for loads over 2.6 cubic metres there.",
+  "EFTPOS or card acceptance is not stated.",
+  "Anzac Day hours are not stated. The facility page does not list Anzac Day as a closure, and Easter hours other than Good Friday are not stated.",
+  "The full City of Armadale adopted fees and charges schedule was not located; the dedicated 2026/27 landfill fee schedule was used.",
+  "The asbestos preparation page printed in the 2027 guide (armadale.wa.gov.au/asbestos-disposal) returned a 404.",
+  "No facility-specific refused items list was found beyond commercial waste, asbestos over 5 kg and lithium-ion batteries.",
+  "Roleystone is a green waste drop-off site; transfer-station is the closest available type."
+ ]
+}

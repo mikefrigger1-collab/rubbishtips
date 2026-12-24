@@ -1,0 +1,1120 @@
+{
+ "key": "nsw-wollongong",
+ "name": "Wollongong City Council",
+ "state": "nsw",
+ "slug": "wollongong",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "wollongong-waste-park",
+   "existingSlug": "",
+   "name": "Wollongong Waste and Resource Recovery Park",
+   "address": "133 Reddalls Road, Kembla Grange NSW 2526",
+   "operator": "Wollongong City Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.wollongongwaste.com.au/the-landfill-site/",
+   "sourceUrl": "https://www.wollongongwaste.com.au/the-landfill-site/",
+   "quote": "133 Reddalls Road, Kembla Grange, NSW, 2526",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollongong/wollongong-waste-park/"
+  },
+  {
+   "id": "wollongong-crc",
+   "existingSlug": "",
+   "name": "Wollongong Community Recycling Centre",
+   "address": "133 Reddalls Road, Kembla Grange NSW 2526",
+   "operator": "Wollongong City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "sourceUrl": "https://www.wollongongwaste.com.au/service-changes-during-the-festive-season/",
+   "quote": "The Community Recycling Centre (CRC) at Kembla Grange is also open every day except for Christmas Day.",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollongong/wollongong-crc/"
+  },
+  {
+   "id": "revolve-centre",
+   "existingSlug": "",
+   "name": "The Revolve Centre",
+   "address": "133 Reddalls Road, Kembla Grange NSW 2526",
+   "operator": "Wollongong City Council",
+   "type": "tip-shop",
+   "status": "temporarily-closed",
+   "officialUrl": "https://www.wollongongwaste.com.au/the-revolve-centre/",
+   "sourceUrl": "https://www.wollongongwaste.com.au/the-revolve-centre/",
+   "quote": "Please be advised that The Revolve Centre is temporarily closed for essential works until further notice!",
+   "checked": "2026-12-24",
+   "path": "/nsw/wollongong/revolve-centre/"
+  },
+  {
+   "id": "bingo-kembla-grange",
+   "existingSlug": "kembla-grange-recycling-center",
+   "name": "BINGO Kembla Grange Recycling Centre",
+   "address": "50 Wyllie Rd, Kembla Grange NSW 2526",
+   "operator": "BINGO Industries",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/kembla-grange",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/kembla-grange",
+   "quote": "making it ideal for tradies and building projects in the area wanting to dispose of building and demolition waste",
+   "checked": "2026-12-24",
+   "path": "/sydney/kembla-grange-recycling-center/",
+   "lat": -34.467489,
+   "lng": 150.819755
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed general waste",
+   "customer": "household",
+   "load": "Minimum charge 40kg or less",
+   "amount": 20.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Household mixed general waste has a minimum charge of $20.50 for loads of 40 kg or less.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Minimum charge 40kg or less $20.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed general waste",
+   "customer": "household",
+   "load": "Loads greater than 40kg",
+   "amount": 510,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Household mixed general waste over 40 kg costs $510 per tonne.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Loads greater than 40kg $510 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed general waste",
+   "customer": "commercial",
+   "load": "Minimum charge 100kg or less",
+   "amount": 51,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Commercial and business mixed general waste has a minimum charge of $51 for loads of 100 kg or less.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Minimum charge 100kg or less $51",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed general waste",
+   "customer": "commercial",
+   "load": "Loads greater than 100kg",
+   "amount": 510,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial and business mixed general waste over 100 kg costs $510 per tonne.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Loads greater than 100kg $510 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "special waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": 550,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial special waste costs $550 per tonne. The price list does not say what counts as special waste.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Special waste $550 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "garden and wood waste",
+   "customer": "not-stated",
+   "load": "Minimum charge 100kg or less",
+   "amount": 19,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Garden and wood waste has a minimum charge of $19 for loads of 100 kg or less.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Minimum charge 100kg or less $19",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden and wood waste",
+   "customer": "not-stated",
+   "load": "Loads greater than 100kg",
+   "amount": 191,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Garden and wood waste over 100 kg costs $191 per tonne.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Loads greater than 100kg $191 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress, cot, single or king single",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 51,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A cot, single or king single mattress costs $51.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Mattresses: Cot, Single, King Single $51 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress, double, queen or king",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 51,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A double, queen or king mattress costs $51.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Mattresses: Double, Queen, King $51 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A fridge, freezer or air conditioner costs $20.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Fridge, Freezer & Air Conditioner $20 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 12,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorcycle tyre costs $12.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Car & Motorcycle tyres $12 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorcycle tyre with a rim costs $25.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Car & Motorcycle tyres with rims $25 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 21.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck or 4WD tyre costs $21.50.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Light Truck & 4WD tyres $21.50 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 41,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck or 4WD tyre with a rim costs $41.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Light Truck & 4WD tyres with rims $41 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "polystyrene",
+   "customer": "not-stated",
+   "load": "2 Cubic Metre limit",
+   "amount": 20.5,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Polystyrene costs $20.50 per cubic metre, with a 2 cubic metre limit.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Polystyrene (2 Cubic Metre limit) $20.50 per m3",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The weighbridge takes card only (Visa, Mastercard and eftpos). Cash and cheques are not accepted.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Card Payments Only. Cash and cheques are NOT accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Enclosed shoes must be worn, and children under 12 must stay in the vehicle.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/wp-content/uploads/2026/06/Weighbridge-Price-Brochure-for-Website-26-27-27707281.pdf",
+   "quote": "Children under 12 years old must remain in the vehicle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "wollongong-waste-park",
+    "wollongong-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7.30am to 4.30pm on weekdays and 8am to 4pm on weekends.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "7:30 a.m. – 4:30 p.m. Weekdays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wollongong-waste-park",
+    "wollongong-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 8am to 4pm on public holidays, but closed on Christmas Day.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/the-landfill-site/",
+   "quote": "8:00 a.m. – 4:00 p.m. Weekends & Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "wollongong-waste-park",
+    "wollongong-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The park, including the Community Recycling Centre, is closed on Christmas Day 2026.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/service-changes-during-the-festive-season/",
+   "quote": "The Wollongong Waste and Resource Recovery Park (including the Community Recycling Centre) will also be closed on Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household problem waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Community Recycling Centre is free for Wollongong residents dropping off accepted household problem waste.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "offers a FREE and EASY solution for Wollongong residents to recycle household problem waste items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off paint for free.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "Paint",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off gas bottles for free.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "Gas Bottles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil and cooking oil",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off motor oil and cooking oil for free.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "Motor oil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and car batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household and car batteries can be dropped off for free.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/potentially-hazardous-household-waste/",
+   "quote": "Household and car batteries can be dropped off for free at our Community Recycling Centre (CRC).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off scrap metal for free.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "Scrap Metal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off televisions for free.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "Televisions",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "selected e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off selected e-waste for free, including computers, printers, phones and small appliances. All batteries must be taken out first.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "All batteries must be removed and recycled separately",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and recyclables",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Community Recycling Centre takes extra cardboard and other household recyclables for free.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/service-changes-during-the-festive-season/",
+   "quote": "They accept free drop-offs of additional cardboard and other recyclable household items.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "other problem waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre also accepts aerosols, fluoro globes and tubes, fire extinguishers, smoke detectors, X-rays, vapes and polystyrene.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "Vapes and e-cigarettes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "wollongong-crc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "some e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The e-waste drop-off does not take lamp and light fittings, battery operated toys or oil heaters. Oil heaters can go in scrap metal once the oil is removed.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/community-recycling-centre-crc/",
+   "quote": "Oil heaters (can be recycled as scrap metal if oil is removed and recycled separately)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste can be grass clippings, leaves, prunings, untreated timber and branches under 150 mm in diameter. Fees apply.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/green-waste/",
+   "quote": "Small branches less than 150mm in diameter.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted at the landfill.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/the-landfill-site/",
+   "quote": "Asbestos",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "wollongong-waste-park"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "landfill refused items",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill itself does not take green waste, food scraps, hot ashes, ink cartridges, medical waste, chemicals, paints, oils, fire extinguishers, batteries, e-waste or gas bottles.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/the-landfill-site/",
+   "quote": "What WILL NOT be accepted at The Landfill Site",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "revolve-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Revolve Centre tip shop is temporarily closed for essential works until further notice.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/the-revolve-centre/",
+   "quote": "Please be advised that The Revolve Centre is temporarily closed for essential works until further notice!",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "revolve-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The hours listed for the Revolve Centre, which do not apply during the closure, are 7.30am to 4.30pm weekdays and 8am to 4pm weekends and public holidays, closed Christmas Day.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/the-revolve-centre/",
+   "quote": "8:00 a.m. – 4:00 p.m. Weekends & Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "household cleanup",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each premises gets two booked household cleanup collections per financial year. Unused collections do not carry over.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/household-cleanup/",
+   "quote": "premises are entitled to two (2) collections each financial year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "household cleanup size limit",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each cleanup is limited to 2 cubic metres of landfill items, about one small box trailer load. Recycling items in a separate pile are extra but have their own limits.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/household-cleanup/",
+   "quote": "You can only place 2m3 per Household Cleanup Service, approximately one small box trailer load (2m wide x 1m height x 1m deep)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cleanup recycling limits",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each cleanup can include up to 2 mattresses, 2 tyres, 2 computers or laptops, 4 televisions and 1 cubic metre of scrap metal, in separate piles.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/household-cleanup/",
+   "quote": "Mattresses (maximum of 2)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cleanup refused items",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The cleanup does not take fridges and other white goods, building material, garden vegetation, glass, batteries, chemicals, paint, oils, gas bottles, car parts or cardboard.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/household-cleanup/",
+   "quote": "White Good items (including but not limited to Fridges, Air Conditioners & Washing Machines, etc)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "cleanup timing",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put items out by 6am on the booked day, but no more than 24 hours before.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/household-cleanup/",
+   "quote": "place items out by 6:00 a.m. on your scheduled collection day, but no more than 24 hours before",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "holiday cardboard and recycling drop-off events",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Free cardboard and recycling drop-off events run on 29 December at Rex Jackson Park, Helensburgh, 30 December at Ray Robinson Oval, Towradgi, and 31 December at Fred Finch Park, Berkeley. Bring proof that you live in the council area.",
+   "sourceUrl": "https://www.wollongongwaste.com.au/service-changes-during-the-festive-season/",
+   "quote": "Please carry proof that you live in the Wollongong City Council area, such as a driver’s license.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b1",
+   "kind": "hours",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7am to 4pm Monday to Friday and 7am to 12pm Saturday. Closed Sundays and public holidays.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/kembla-grange",
+   "quote": "Monday-Friday 7:00am-4:00pm Saturday 7:00am-12:00pm Sunday & Public Holidays Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open 7am to 4pm on 24 December 2026, then closed from 25 December 2026 to 3 January 2027.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "KEMBLA GRANGE CLOSED CLOSED CLOSED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "From 4 to 8 January 2027 it opens 7am to 3pm, and on Saturday 9 January 7am to 12pm. It opens 7am to 4pm on Monday 11 January.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "NSW B&D Recycling Christmas 2026 Site Opening Hours",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b4",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "mixed waste, no food or liquid",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 480,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Mixed waste with no food or liquid costs $480 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/7a8f01dc-719f-448a-b6ca-5f1a9faba5eb/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MIXED WASTE (per tonne) No food or liquid",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b5",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "other",
+   "loadKey": "minimum",
+   "item": "minimum charge",
+   "customer": "not-stated",
+   "load": "MINIMUM CHARGE",
+   "amount": 100,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge is $100 excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/7a8f01dc-719f-448a-b6ca-5f1a9faba5eb/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MINIMUM CHARGE $100.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b6",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean brick, or concrete under 500 mm",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean brick, and clean concrete in pieces under 500 mm, each cost $60 per tonne excluding GST. Concrete over 500 mm costs $80 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/7a8f01dc-719f-448a-b6ca-5f1a9faba5eb/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "CONCRETE less than 500mm (per tonne) Only clean individual pieces of concrete – No fines",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b7",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean heavies: brick, concrete, asphalt, sand, soil and fines",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 235,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Loads of only brick, concrete, asphalt, sand, soil and fines cost $235 per tonne excluding GST. Clay is not allowed.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/7a8f01dc-719f-448a-b6ca-5f1a9faba5eb/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "Only contain brick, concrete, asphalt, sand, soil and fines. No Clay",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b8",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 125,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Mattresses cost $125 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/7a8f01dc-719f-448a-b6ca-5f1a9faba5eb/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MATTRESSES (per unit) $125.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b9",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 100,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Car tyres cost $100 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/7a8f01dc-719f-448a-b6ca-5f1a9faba5eb/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "CAR TYRES (per unit) $100.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b10",
+   "kind": "accepted",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "building waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts mixed building waste, clean brick, concrete, timber and wood waste, vegetation, stumps and mattresses.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/kembla-grange",
+   "quote": "Mixed building waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b11",
+   "kind": "refused",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, asbestos, fibro, batteries and liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Does not accept general waste, asbestos, fibro, batteries or liquid waste.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/kembla-grange",
+   "quote": "General Waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b12",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-kembla-grange"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Every vehicle needs a UHF radio on site, which can be bought at the weighbridge. Hi-vis must be worn at all times.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/kembla-grange",
+   "quote": "All vehicles entering our recycling centres require a UHF radio to communicate on-site.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Car tyres at BINGO Kembla Grange",
+   "details": "The price list gives a Kembla Grange rate of $100 each excluding GST for car tyres, but tyres are not in the accepted or prohibited lists on the site's own page.",
+   "urls": [
+    "https://www.bingoindustries.com.au/getattachment/7a8f01dc-719f-448a-b6ca-5f1a9faba5eb/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+    "https://www.bingoindustries.com.au/our-services/tip-your-waste/kembla-grange"
+   ]
+  }
+ ],
+ "gaps": [
+  "The existing page is a private BINGO Industries building and demolition recycling centre at 50 Wyllie Rd, not a council tip. The Wollongong area is right.",
+  "BINGO prices are published excluding GST only. Amounts are left null and the ex GST figure is in the text; nothing was converted.",
+  "The council weighbridge price list does not say whether its prices include GST. It says they include the NSW EPA levy.",
+  "The 2026-27 fee year for the weighbridge prices comes from the PDF file name (26-27), not from wording printed in the brochure.",
+  "The weighbridge price list was read from the page image because its text layer holds only the hours and contacts.",
+  "The full 2026-27 council fees and charges schedule was not found. The council waste site still links the 2025-26 Revenue Policy, which was not used.",
+  "No flat prices by car, ute or trailer were found. The council charges by weight.",
+  "No separate council price was found for concrete, bricks, soil, plasterboard or treated timber.",
+  "No council asbestos disposal option or price was found. The landfill page refuses asbestos and the special waste line is not defined.",
+  "No tip vouchers or free tipping allowance were found on the pages opened. This is not confirmation that none exist.",
+  "No non-resident price or rule was found for the weighbridge. The recycling centre page describes its service as for Wollongong residents.",
+  "No quantity limits were found for the Community Recycling Centre.",
+  "Good Friday, Anzac Day, Boxing Day and New Year's Day are not named individually for the council site. It says only that public holidays are 8am to 4pm and Christmas Day is closed.",
+  "No reopening date was found for the Revolve Centre.",
+  "BINGO shows accepted payment types as unlabelled logos, so they are not recorded.",
+  "The council green waste page says green waste is sent to a SOILCO facility at Kembla Grange. Whether SOILCO takes public drop-offs was not confirmed, so it is not listed."
+ ]
+}

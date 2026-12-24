@@ -1,0 +1,385 @@
+{
+ "key": "vic-melbourne",
+ "council": "City of Melbourne",
+ "facilities": [],
+ "facts": [
+  {
+   "id": "mp1",
+   "kind": "notice",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Car boot",
+   "amount": null,
+   "unit": "per load",
+   "feeYear": "as of 5 May 2026",
+   "text": "The council's own price list, correct as of 5 May 2026, is lower than the operator's: $91 for a car boot, $280 for a level 6x4 trailer and $88 for a mattress. Confirm the price before you go.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "$91 per load",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "kerbside recycling",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Melbourne residents can drop off kerbside recycling free with proof of residency.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Residents can drop off kerbside recycling, green waste or e-waste free of charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Melbourne residents can drop off green waste free with proof of residency.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Residents can drop off kerbside recycling, green waste or e-waste free of charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Melbourne residents can drop off e-waste free with proof of residency.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Residents can drop off kerbside recycling, green waste or e-waste free of charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "metal and steel for recycling",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "as of 5 May 2026",
+   "text": "Non-residential metal and steel for recycling is free.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Metal (non-residential) steel for recycling | Free",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "To drop off for free, show a current City of Melbourne rates notice, driver's licence or utility bill.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "by producing a current City of Melbourne rates notice, driver's licence or utility bill.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The drop-off service is for City of Melbourne residents only and is not intended for commercial quantities.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "This service is not intended for commercial quantities and is provided for City of Melbourne residents only.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "notice",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Keep general waste separate from recycling.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "It is vital that general waste is separated from recycling so the service is sustainable.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open to residents 7 days, 9am to 3pm.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "For residents: 9am to 3pm, 7 days a week (including Christmas and Good Friday)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open to residents 9am to 3pm on Christmas and Good Friday too.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "For residents: 9am to 3pm, 7 days a week (including Christmas and Good Friday)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx1",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paints and solvents",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paints and solvents are not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "paints and solvents",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx2",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "bricks, concrete and asphalt",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Building materials including bricks, concrete and asphalt are not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "building materials including bricks, concrete, asphalt and soil",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx3",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "building materials including bricks, concrete, asphalt and soil",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx4",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "tyres and car bodies",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tyres and car bodies are not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "tyres and car bodies",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx5",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas cylinders, chemicals and hazardous waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hazardous or dangerous waste, including chemicals and gas cylinders, is not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "hazardous or dangerous waste including chemicals and gas cylinders",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx6",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "industrial waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Industrial waste is not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "industrial waste.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "my1",
+   "kind": "payment",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The main gate takes EFTPOS, Visa and MasterCard only. Cash is not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Only EFTPOS, Visa, MasterCard are accepted at the main gate of the waste and recycling centre. Cash is not accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fees apply to non-recyclable items, household waste and commercial waste.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Fees apply for non-recyclable items, household waste and commercial waste.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": [
+  "f1",
+  "f2",
+  "f3",
+  "f4",
+  "r1",
+  "r2",
+  "h1",
+  "h2",
+  "x1",
+  "x2",
+  "x3",
+  "x4",
+  "x5",
+  "x6",
+  "m1",
+  "n1"
+ ]
+}

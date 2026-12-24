@@ -1,0 +1,1258 @@
+{
+ "key": "vic-frankston",
+ "name": "Frankston City Council",
+ "state": "vic",
+ "slug": "frankston",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "frrrc",
+   "existingSlug": "frankston-transfer-station-skye",
+   "name": "Frankston Regional Recycling and Recovery Centre (FRRRC)",
+   "address": "20 Harold Road, Skye VIC (off Ballarto Road, opposite the Skye Recreation Reserve)",
+   "operator": "Frankston City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Visiting-FRRRC",
+   "quote": "The Centre is open 7 days a week to residents, non-residents and commercial customers.",
+   "checked": "2026-12-24",
+   "path": "/melbourne/frankston-transfer-station-skye/",
+   "lat": -38.122577,
+   "lng": 145.218024
+  },
+  {
+   "id": "treasure-chest",
+   "existingSlug": "",
+   "name": "The Treasure Chest (recycled goods shop at FRRRC)",
+   "address": "20 Harold Road, Skye VIC (off Ballarto Road, opposite the Skye Recreation Reserve)",
+   "operator": "Frankston City Council",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/The-Treasure-Chest",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/The-Treasure-Chest",
+   "quote": "a recycled goods shop selling recovered furniture, household goods and bric-a-brac",
+   "checked": "2026-12-24",
+   "path": "/vic/frankston/treasure-chest/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "hard waste",
+   "customer": "resident",
+   "load": "Price per cubic metre",
+   "amount": 170,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Hard waste costs residents $170 per cubic metre.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Hard waste | $170 | $197",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "hard waste",
+   "customer": "non-resident",
+   "load": "Price per cubic metre",
+   "amount": 197,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Hard waste costs non-residents $197 per cubic metre.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Hard waste | $170 | $197",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Price per cubic metre",
+   "amount": 49.5,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Green waste costs residents $49.50 per cubic metre.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Green waste | $49.50 | $51.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Price per cubic metre",
+   "amount": 51.5,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Green waste costs non-residents $51.50 per cubic metre.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Green waste | $49.50 | $51.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "Price per cubic metre, 0.5 cubic metre limit",
+   "amount": 275,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Soil costs $275 per cubic metre for residents and non-residents, with a limit of 0.5 cubic metres.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Soil (0.5 cubic metre limit) | $275 | $275",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "soil, bricks and concrete (mixed load)",
+   "customer": "everyone",
+   "load": "Price per cubic metre",
+   "amount": 275,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "A mixed load of soil, bricks and concrete costs $275 per cubic metre for residents and non-residents.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Soil, bricks and concrete (mixed load) | $275 | $275",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "clean concrete and bricks",
+   "customer": "everyone",
+   "load": "Price per cubic metre",
+   "amount": 140,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Clean concrete and bricks cost $140 per cubic metre for residents and non-residents.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Concrete and bricks (clean) | $140 | $140",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "hard waste",
+   "customer": "resident",
+   "load": "Bag (no putrescible waste)",
+   "amount": 15.5,
+   "unit": "per bag",
+   "feeYear": "2026-27",
+   "text": "A bag of hard waste, with no putrescible waste, costs residents $15.50.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Bag (no putrescible waste) | $15.50 | $17.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "hard waste",
+   "customer": "non-resident",
+   "load": "Bag (no putrescible waste)",
+   "amount": 17.5,
+   "unit": "per bag",
+   "feeYear": "2026-27",
+   "text": "A bag of hard waste, with no putrescible waste, costs non-residents $17.50.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Bag (no putrescible waste) | $15.50 | $17.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "hard waste",
+   "customer": "resident",
+   "load": "Car boot",
+   "amount": 44.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car boot of hard waste costs residents $44.50.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Car boot | $44.50 | $49",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "hard waste",
+   "customer": "non-resident",
+   "load": "Car boot",
+   "amount": 49,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car boot of hard waste costs non-residents $49.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Car boot | $44.50 | $49",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "hard waste",
+   "customer": "resident",
+   "load": "Car wagon",
+   "amount": 73.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car wagon load of hard waste costs residents $73.50.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Car wagon | $73.50 | $77.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "hard waste",
+   "customer": "non-resident",
+   "load": "Car wagon",
+   "amount": 77.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car wagon load of hard waste costs non-residents $77.50.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Car wagon | $73.50 | $77.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "hard waste",
+   "customer": "everyone",
+   "load": "Large utility (1 tonne); Small or large van",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Hard waste in a large 1 tonne ute or a small or large van is listed as POA for residents and non-residents.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Large utility (1 tonne) | POA | POA",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "hard waste",
+   "customer": "everyone",
+   "load": "6x4, 7x5 and 8x5 trailers, heaped or high sides",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Hard waste in 6x4, 7x5 and 8x5 trailers, heaped or with high sides, is listed as POA for residents and non-residents.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "6x4 trailer, heaped | POA | POA",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "truck",
+   "item": "hard waste",
+   "customer": "everyone",
+   "load": "Truck (less than 4.5 tonnes, up to 3 cubic metres)",
+   "amount": 380,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Hard waste in a truck under 4.5 tonnes, up to 3 cubic metres, costs $380 per tonne for residents and non-residents.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Truck (less than 4.5 tonnes, up to 3 cubic metres) | $380 per tonne | $380 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "Tyre only",
+   "amount": 14.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre without a rim costs $14.50.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Car | $14.50 | $23",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "not-stated",
+   "load": "Tyre with rim",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre with a rim costs $23.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Car | $14.50 | $23",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck tyre",
+   "customer": "not-stated",
+   "load": "Tyre only",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck tyre without a rim costs $23.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Light truck | $23 | $30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck tyre with rim",
+   "customer": "not-stated",
+   "load": "Tyre with rim",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck tyre with a rim costs $30.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Light truck | $23 | $30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "large truck tyre",
+   "customer": "not-stated",
+   "load": "Tyre only",
+   "amount": 37,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A large truck tyre costs $37 and is not accepted with a rim.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Large truck | $37 | not accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 33,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress costs $33 for residents and non-residents.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Mattress | $33 | $33",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "each",
+   "item": "Christmas tree",
+   "customer": "everyone",
+   "load": "",
+   "amount": 7,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A Christmas tree costs $7 for residents and non-residents.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Christmas tree | $7 | $7",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "non-resident",
+   "load": "per litre, maximum of 49 litres",
+   "amount": 0.5,
+   "unit": "per litre",
+   "feeYear": "2026-27",
+   "text": "Motor oil costs non-residents 50 cents per litre, up to a maximum of 49 litres.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/files/assets/public/v/1/environment-and-waste/waste-and-recycling/frrrc/pdfs/frrrc-price-list-26-27.pdf",
+   "quote": "Motor Oil (per litre-49 litre max - EPA) FREE 50C",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "resident",
+   "load": "maximum of 49L",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off up to 49 litres of motor oil for free in a clearly labelled motor oil container.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "free for residents only up to a maximum of 49L",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1b",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "resident",
+   "load": "up to 50 litres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "A footnote on the same price page says residents can dispose of up to 50 litres of motor oil for free, then pay 50 cents for each additional litre.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Residents can dispose of up to 50 litres of motor oil for free. After that, the cost is 50 cents per each additional litre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "BBQ gas bottle",
+   "customer": "everyone",
+   "load": "4.5 to 9kgs",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "BBQ gas bottles from 4.5 to 9 kg are accepted for free.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "BBQ gas bottles (4.5 to 9kgs)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and paper",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Cardboard and paper are accepted for free.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "cardboard and paper",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "household",
+   "load": "small amounts",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "E-waste, including mobile phones, is free for households only in small amounts.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "e-waste (electronic goods including mobile phones) *",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Scrap metal is accepted for free.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "scrap metal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "televisions and computers",
+   "customer": "household",
+   "load": "small amounts",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Televisions and computers are free for households only in small amounts.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "televisions and computers *",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "lead and alkaline batteries",
+   "customer": "household",
+   "load": "small amounts",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Lead and alkaline batteries are free for households only in small amounts. Full-size EV battery packs are not accepted.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "batteries (lead and alkaline) * (Please note: Full-Size EV battery packs not accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods",
+   "customer": "household",
+   "load": "small amounts",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "White goods are free for households only in small amounts.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "White Goods*",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "bottles, cans and jars",
+   "customer": "household",
+   "load": "small amounts",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Co-mingled recyclables such as bottles, cans and jars are free for households only in small amounts.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "co-mingled recyclables such as bottles, cans and jars *",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "light globes, X-rays, vapes and clean polystyrene",
+   "customer": "household",
+   "load": "small amounts",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Light globes, X-rays, vapes and clean polystyrene are free for households only in small amounts.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "*free for households only, in small amounts",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "maximum sealed container of 20 litres, maximum of 100 litres per visit",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Paint is accepted for free in sealed containers of up to 20 litres, with a maximum of 100 litres per visit.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "A maximum sealed container of 20 litres applies, with a maximum of 100 litres per visit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Frankston City residents must show a valid driver's licence as proof of residency.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "license as proof of residency.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents, non-residents and commercial customers can use the centre, and Frankston City residents get discounted hard waste rates.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Visiting-FRRRC",
+   "quote": "The Centre offers discounted rates to Frankston City residents for the disposal of hard waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "FRRRC is open 7 days a week, 8am to 4pm.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Visiting-FRRRC",
+   "quote": "FRRRC is open 7 days a week, 8am to 4pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "FRRRC is closed on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Visiting-FRRRC",
+   "quote": "Closed Christmas Day and Good Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "FRRRC is open on Australia Day.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Visiting-FRRRC",
+   "quote": "Open Australia Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "notice",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "FRRRC can close because of weather, so contact the council on days of extreme weather to confirm hours.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Visiting-FRRRC",
+   "quote": "Please contact us on days of extreme weather to confirm any changes to opening hours.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "As seen on 24 December 2026, the council warns of very high traffic and delays at FRRRC.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC",
+   "quote": "FRRRC is experiencing very high volumes of traffic and delays will be experienced.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "treasure-chest"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Treasure Chest is open 7 days a week, 10am to 3pm.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/The-Treasure-Chest",
+   "quote": "Open 7 days a week, 10am to 3pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "treasure-chest"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Treasure Chest does not accept donations, and visitors should report to the gatehouse first.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/The-Treasure-Chest",
+   "quote": "The Treasure Chest does not accept donations.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "frrrc",
+    "treasure-chest"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The FRRRC price list shows the centre and The Treasure Chest hours together with a closure on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/files/assets/public/v/1/environment-and-waste/waste-and-recycling/frrrc/pdfs/frrrc-price-list-26-27.pdf",
+   "quote": "(Closed Good Friday and Christmas Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "timber, furniture, carpet, cement sheeting, solar panels and building materials",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Timber, reusable furniture, clothing, carpet, cement sheeting, solar panels and all building materials are accepted as paid hard waste.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "all building materials.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Garden trimmings, lawn clippings and branches are accepted at cost, and stumps and roots must be no more than 30 cm in diameter.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "stumps and roots (maximum 30cm in diameter)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "plasterboard",
+   "loadKey": "none",
+   "item": "plasterboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The FRRRC brochure lists plasterboard among its charged items.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/files/assets/public/environment-and-waste/waste-and-recycling/frrrc/pdfs/frrrc_6ppdl-brochure_2022.pdf",
+   "quote": "PLASTERBOARD",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Asbestos is not accepted at FRRRC.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "asbestos",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "domestic garbage and food waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "FRRRC is not a landfill, so domestic garbage and food, liquid, hazardous and medical waste are not accepted.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "FRRRC Is not a landfill site. No food, liquid or hazardous waste accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals, solvents, fuels, flares and aerosol paint cans",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Chemicals, solvents, fuels, combustible chemicals such as marine flares, and aerosol paint cans are not accepted.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "chemicals, solvents and fuels",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles other than BBQ",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Gas bottles other than 4.5 to 9 kg BBQ bottles are not accepted.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "gas bottles other than BBQ (4.5 to 9kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fuel-operated vehicles and oil other than motor oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Fuel-operated vehicles and any oil other than motor oil are not accepted.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "any oil other than motor oil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x6",
+   "kind": "refused",
+   "facilityIds": [
+    "frrrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "loads with prohibited items",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Any load containing prohibited items may be refused entry.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+   "quote": "Any load containing prohibited items may be refused entry.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "up to 2 cubic metres",
+   "amount": 0,
+   "unit": "per financial year",
+   "feeYear": "unknown",
+   "text": "Households with a paid Frankston Council residential bin service get one free hard waste collection of up to 2 cubic metres each financial year, on a set date.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Hard-waste-collection/Free-Annual-Hard-Waste-Collection",
+   "quote": "one municipal wide free hard waste collection of up to 2 cubic metres of hard waste items and/or bundled green waste within each financial (ratings) year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "For the free annual collection, put items out no earlier than two days before and no later than 6am on the Monday of your collection week.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Hard-waste-collection/Free-Annual-Hard-Waste-Collection",
+   "quote": "no earlier than two days before your scheduled collection and no later than 6am on the Monday of your collection week",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "booked hard waste collection",
+   "customer": "household",
+   "load": "no more than 2 cubic metres in total",
+   "amount": 204,
+   "unit": "per booking",
+   "feeYear": "unknown",
+   "text": "A booked hard waste collection of up to 2 cubic metres costs $204 at any time of year.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Hard-waste-collection/Book-a-hard-waste-collection",
+   "quote": "Standard: $204.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "booked hard waste collection, concession",
+   "customer": "household",
+   "load": "no more than 2 cubic metres in total",
+   "amount": 164,
+   "unit": "per booking",
+   "feeYear": "unknown",
+   "text": "A booked hard waste collection costs $164 for pensioner or health care card holders.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Hard-waste-collection/Book-a-hard-waste-collection",
+   "quote": "Concession (pensioner or health care card holders): $164.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base in booked collection",
+   "customer": "household",
+   "load": "",
+   "amount": 26.5,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Each mattress or mattress base adds $26.50 to a booked hard waste collection.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Hard-waste-collection/Book-a-hard-waste-collection",
+   "quote": "Additional Fee for Mattress or Mattress base: $26.50 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Booked collections happen on Mondays, and there are none in the week of 28 December 2026. Those will be collected on Monday 4 January 2027.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Hard-waste-collection/Book-a-hard-waste-collection",
+   "quote": "There will be no collections during the week of 28 December 2026. Collections due that week will be collected on Monday 4 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste collections do not take tyres, batteries, rubble, soil, bricks, concrete, asbestos, cement sheeting, gas bottles, chemicals or commercial waste.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Hard-waste-collection/Our-collection-dos-and-donts",
+   "quote": "fencing, rubble, soil, bricks or concrete",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Sort kerbside hard waste into five piles: hard waste, green waste, e-waste and fridges, scrap metal and whitegoods, and mattresses.",
+   "sourceUrl": "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Hard-waste-collection/Our-collection-dos-and-donts",
+   "quote": "As there will be 5 different vehicles collecting your waste, you should organise items into 5 categories:",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Free motor oil limit for residents",
+   "details": "The accepted items page says free for residents up to a maximum of 49L, and the 2026-27 price list PDF also shows a 49 litre maximum. A footnote on the same web page says residents can dispose of up to 50 litres for free, then 50 cents per additional litre. The older FRRRC brochure adds a maximum 20 litre container.",
+   "urls": [
+    "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+    "https://www.frankston.vic.gov.au/files/assets/public/v/1/environment-and-waste/waste-and-recycling/frrrc/pdfs/frrrc-price-list-26-27.pdf",
+    "https://www.frankston.vic.gov.au/files/assets/public/environment-and-waste/waste-and-recycling/frrrc/pdfs/frrrc_6ppdl-brochure_2022.pdf"
+   ]
+  },
+  {
+   "what": "Who gets cardboard, paper and white goods for free",
+   "details": "The accepted items page and price list do not limit free cardboard and paper to households, and the page limits white goods to households. The older brochure lists cardboard, paper, scrap metal and paint under free for household quantities only.",
+   "urls": [
+    "https://www.frankston.vic.gov.au/My-Property/Waste-and-recycling/Frankston-Regional-Recycling-and-Recovery-Centre-FRRRC/Accepted-items-and-prices",
+    "https://www.frankston.vic.gov.au/files/assets/public/environment-and-waste/waste-and-recycling/frrrc/pdfs/frrrc_6ppdl-brochure_2022.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "Our page name Frankston Transfer Station - Skye is not the official name. The council calls the site Frankston Regional Recycling and Recovery Centre (FRRRC), 20 Harold Road, Skye.",
+  "No other council tip was found on the council pages opened. The Treasure Chest is a shop on the same site, not a second tip.",
+  "Payment methods at the gate were not stated on any page opened.",
+  "Boxing Day, New Year's Day and Anzac Day hours are not stated specifically. The council lists only Christmas Day and Good Friday as closures.",
+  "Ute, van and trailer prices are POA, so no dollar figure is published for them. Tractor and earth mover tyres are also POA.",
+  "No minimum charge is stated.",
+  "No separate commercial price list was found. The only per-tonne line is $380 for trucks under 4.5 tonnes, up to 3 cubic metres.",
+  "No tip vouchers or free gate allowance were found on the pages opened.",
+  "Fridges are not named separately in the FRRRC price list, only white goods. No degassing fee is stated.",
+  "Bed bases are accepted and charged separately from hard waste, but the price list shows only a mattress price.",
+  "The booked hard waste page does not state a fee year. The council's 2026-27 budget fee schedule shows the same $204, $164 and $26.50 figures.",
+  "The hard waste landing page still refers to 2025/2026 collection dates. Free collection dates by address were not checked.",
+  "The pages opened do not say whether a contractor runs FRRRC or The Treasure Chest. The council is recorded as operator because it publishes the site's hours and prices.",
+  "The budget fee schedule PDF extracted with columns out of line, so prices were taken from the web page and the FRRRC price list PDF."
+ ]
+}

@@ -1,0 +1,1332 @@
+{
+ "key": "wa-rockingham",
+ "name": "City of Rockingham",
+ "state": "wa",
+ "slug": "rockingham",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "millar-road-landfill",
+   "existingSlug": "",
+   "name": "Millar Road Landfill Facility",
+   "address": "204 Millar Road West, Baldivis WA 6171",
+   "operator": "City of Rockingham",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "Millar Road Landfill is open daily from 7.30am to 4pm, except Christmas Day and Good Friday.",
+   "checked": "2026-12-24",
+   "path": "/wa/rockingham/millar-road-landfill/"
+  },
+  {
+   "id": "millar-road-reuse-shop",
+   "existingSlug": "",
+   "name": "Millar Road Landfill Reuse Shop",
+   "address": "204 Millar Road West, Baldivis WA 6171",
+   "operator": "City of Rockingham",
+   "type": "tip-shop",
+   "status": "closed",
+   "officialUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "The Reuse Shop permanently closed on Sunday 25 August in preparation for the stage 1 redevelopment",
+   "checked": "2026-12-24",
+   "path": "/wa/rockingham/millar-road-reuse-shop/"
+  },
+  {
+   "id": "wolfram-metal-recyclers",
+   "existingSlug": "wolfram-metal-recyclers-port-kennedy-recycling-centre",
+   "name": "Wolfram Metal Recyclers (rebranding to King Scrap Metal)",
+   "address": "3 Bessemer Road, Port Kennedy WA 6172",
+   "operator": "Wolfram Metal Recyclers, parent company King Scrap Metal",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://wmr.net.au/",
+   "sourceUrl": "https://wmr.net.au/contact/",
+   "quote": "3 Bessemer Road, Port Kennedy WA 6172",
+   "checked": "2026-12-24",
+   "path": "/perth/wolfram-metal-recyclers-port-kennedy-recycling-centre/",
+   "lat": -32.368109,
+   "lng": 115.761981
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Cars: up to 0.5 cubic metres",
+   "amount": 32,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "A car with up to 0.5 cubic metres of general waste costs $32.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Cars: up to 0.5 cubic metres $32",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Vehicle or Trailer: up to 1.5 cubic metres",
+   "amount": 95,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "A vehicle or trailer with up to 1.5 cubic metres of general waste costs $95. The full fees schedule words this as trailer or utility.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Vehicle or Trailer: up to 1.5 cubic metres $95",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Vehicle or Trailer: 1.5 to 3 cubic metres",
+   "amount": 189,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "A vehicle or trailer with 1.5 to 3 cubic metres of general waste costs $189.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Vehicle or Trailer: 1.5 to 3 cubic metres $189",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "clean green waste",
+   "customer": "everyone",
+   "load": "up to 1.5 cubic metres",
+   "amount": 45,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "Up to 1.5 cubic metres of clean green waste, free from weeds, grass and soil, costs $45.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Clean Green Waste (free from contamination, weeds, grass, soil): up to 1.5 cubic metres $45",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "clean green waste",
+   "customer": "everyone",
+   "load": "1.5 up to 3 cubic metres",
+   "amount": 90,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "From 1.5 up to 3 cubic metres of clean green waste costs $90. Larger loads go over the weighbridge.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "1.5 up to 3 cubic metres (In excess of this charge will be required to go over the weighbridge) $90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "additional mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 53,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "One mattress per load is included in the standard charge, and each additional mattress costs $53.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/0b05f96b-af30-4d43-bed4-6364f9da96de/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Fees-and-Charges-2026-2027.pdf?language=en",
+   "quote": "One mattress per Load included in standard charges.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "maximum of 4 car tyres per load",
+   "amount": 22,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car tyres cost $22 each, with a maximum of 4 per load.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Tyres (maximum of 4 car tyres per load, truck tyres not accepted) Cars $22 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD tyre",
+   "customer": "everyone",
+   "load": "A maximum of 4 tyres accepted per load.",
+   "amount": 34,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "4WD tyres cost $34 each, with a maximum of 4 tyres per load.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "4WD $34 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "LPG conversion tank, high pressure gas cylinder or scuba tank",
+   "customer": "everyone",
+   "load": "",
+   "amount": 71,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "LPG conversion tanks, high pressure gas cylinders and scuba tanks cost $71 each.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "LPG Conversion Tanks/ High Pressure Gas Cylinders/Scuba Tanks $71 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "trailer",
+   "item": "wrapped asbestos",
+   "customer": "everyone",
+   "load": "up to 1.5 cubic metres",
+   "amount": 95,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "Up to 1.5 cubic metres of wrapped asbestos costs $95.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Wrapped Asbestos: up to 1.5 cubic metres $95",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "large-trailer",
+   "item": "wrapped asbestos",
+   "customer": "everyone",
+   "load": "1.5 up to 3 cubic metres",
+   "amount": 189,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "From 1.5 up to 3 cubic metres of wrapped asbestos costs $189. Larger loads go over the weighbridge.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Wrapped Asbestos: 1.5 up to 3 cubic metres (In excess of this charge will be required to go over the weighbridge) $189",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general, commercial and industrial waste, contaminated soil up to class III",
+   "customer": "commercial",
+   "load": "Landfill Fee $/t",
+   "amount": 208,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General and commercial waste over the weighbridge costs $208 per tonne.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+   "quote": "General Waste/Commercial Industrial Waste/Contaminated Soil up to class III $208",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean bricks, concrete and builders rubble",
+   "customer": "commercial",
+   "load": "Landfill Fee $/t",
+   "amount": 129,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean bricks, concrete and builders rubble over the weighbridge cost $129 per tonne. Large concrete is $208 per tonne.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+   "quote": "Clean Bricks/Concrete/Builders Rubble $129",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "uncontaminated green waste",
+   "customer": "commercial",
+   "load": "Landfill Fee $/t",
+   "amount": 108,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Uncontaminated green waste over the weighbridge costs $108 per tonne.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+   "quote": "Green Waste Uncontaminated (Not including processed, mulch or woodchips) $108",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "large green waste including stumps and large logs",
+   "customer": "commercial",
+   "load": "Landfill Fee $/t",
+   "amount": 130,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Large green waste such as stumps and large logs costs $130 per tonne over the weighbridge.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+   "quote": "Large Green Waste Uncontaminated (including stumps and large logs) $130",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c5",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "wrapped asbestos",
+   "customer": "commercial",
+   "load": "Landfill Fee $/t",
+   "amount": 180,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Wrapped asbestos over the weighbridge costs $180 per tonne.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+   "quote": "Low Level Hazardous Waste Wrapped Asbestos $180",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c6",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "weight",
+   "item": "bulk mattresses",
+   "customer": "commercial",
+   "load": "Weighbridge Entry-Heavy Vehicles (Per Tonne)",
+   "amount": 2171,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Bulk mattresses are listed at $2,171 in the per tonne weighbridge section of the full fees schedule, with no minimum weight.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/0b05f96b-af30-4d43-bed4-6364f9da96de/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Fees-and-Charges-2026-2027.pdf?language=en",
+   "quote": "Bulk Mattresses (No minimum Weight)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c7",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "bulk mattresses",
+   "customer": "commercial",
+   "load": "",
+   "amount": 2171,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The landfill commercial fee sheet prints the bulk mattress charge as $2,171 (each).",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+   "quote": "Bulk Mattresses (No minimum charge) $2,171 (each)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c8",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "minimum",
+   "item": "minimum weighbridge charge",
+   "customer": "commercial",
+   "load": "0.5 tonne",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The weighbridge minimum charge is 0.5 tonne of the waste category unless otherwise stated.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+   "quote": "Minimum charge is 0.5 tonne of the particular waste category unless otherwise stated",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c9",
+   "kind": "price",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean fill, not Landfill Levy exempt, and cover material",
+   "customer": "commercial",
+   "load": "Landfill Fee $/t",
+   "amount": 112,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill that is not Landfill Levy exempt, and fill containing grass, costs $112 per tonne over the weighbridge.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+   "quote": "Cover Material (Including Screened Waste/Fill containing grass/Cleanfill (not Landfill levy exempt) $112",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridges and freezers",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges and freezers are accepted free of charge, subject to acceptance by landfill staff.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "all scrap metal including fridges, freezers, washing machines, dryers and microwaves",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal, washing machines and microwaves",
+   "customer": "everyone",
+   "load": "For Car, Utility, Van or Trailer",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "All scrap metal, including fridges, washing machines and microwaves, is accepted free from a car, ute, van or trailer.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "All scrap metal, including fridges, washing machines and microwaves",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "For Car, Utility, Van or Trailer",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Cardboard is accepted free of charge.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Cardboard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "butane, propane and helium gas bottles",
+   "customer": "everyone",
+   "load": "max 10 kg",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Butane, propane and helium gas bottles up to 10 kg are accepted free of charge.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Butane, propane and helium gas bottles ONLY (max 10 kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car batteries and household batteries are accepted free of charge.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Car and household batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil",
+   "customer": "everyone",
+   "load": "maximum of 20 litres per vehicle per day",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Engine oil is accepted free, up to 20 litres per vehicle per day.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Engine oil (maximum of 20 litres per vehicle per day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "maximum of 100 litres per visit, maximum container size 20 litre",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Decorative and architectural paint is accepted free through Paintback, up to 100 litres per visit in containers of up to 20 litres.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "accepted free of charge to a maximum of 100 litres (maximum container size 20 litre) per visit",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "resident",
+   "load": "maximum of 20kg or 20 litres per material (per day)",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off household chemicals free, up to 20 kg or 20 litres per material per day.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "A maximum of 20kg or 20 litres per material of unwanted chemicals (per day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "clean sand or fill",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Clean sand and fill is free, subject to Landfill Levy exemption. Commercial quantities need pre-approval.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Clean sand/fill (subject to Landfill Levy exemption)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "mulch to take home",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mulch is free for residents to collect. You load it yourself and it depends on availability.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Shredded green waste (mulch) is available free of charge to residents (this must be loaded by resident and is subject to availability)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "car bodies",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car bodies are free if they contain no rubbish and all tyres are removed.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Car bodies may be disposed of free of charge provided they contain no rubbish and all tyres are removed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "free-item",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cooking oil",
+   "customer": "resident",
+   "load": "maximum 5 litres per visit",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residential cooking oil is accepted free, up to 5 litres per visit.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "cooking oil (residential use only, maximum 5 litres per visit, no commercial cooking oil)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip pass",
+   "customer": "resident",
+   "load": "up to 1.5m3",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "City of Rockingham ratepayers get four free entries a year on their rates notice, each for up to 1.5 cubic metres of general or green waste.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "receive tip passes for the facility each year on their rates notice, allowing four free \"multi-purpose\" entries per household",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip pass expiry",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The barcode is on the detachable section at the bottom of the original rates notice, and 2026/2027 barcodes expire on 31 July 2027.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "The 2026/2027 barcodes expire on 31 July 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "lost tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lost tip passes can be replaced by contacting the City. The ratepayer or property manager must ask.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "The ratepayer of the property or property manager are authorised to make the request.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses with a tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "A tip pass covers one mattress per load. Up to two more are accepted per pass and are charged separately.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "One mattress per load is included with a tip pass. Additional mattresses will be charged separately.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip pass limits",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Up to four tip passes can be used on one load. Trucks cannot use tip passes.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "A maximum of four (4) tip passes can be used on any single load.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "tyres and asbestos with a tip pass",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Car tyres and asbestos are charged separately even when you use a tip pass.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Asbestos waste will be charged separately. Up to 1.5 cubic metres of asbestos is accepted per tip pass.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip pass eligibility",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Free entry with a current tip pass is for City of Rockingham ratepayers who pay for a household waste service. The pass must be shown on entry.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Ratepayers of the City of Rockingham who pay for a Household Waste Service are entitled to free entry with a current tip pass.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tenants",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tenants should ask their landlord about tip passes.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/97ce571b-f554-49c8-aa47-53fb06a42196/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Waste-Services-Guide-2026-2027.pdf?language=en",
+   "quote": "If you're a tenant, check with your landlord.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open 7.30am to 4pm, seven days a week.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "7.30am - 4pm | 7 days a week",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "(closed Good Friday and Christmas Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Boxing Day 2026",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open 7.30am to 4pm on Boxing Day, 26 December 2026.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-city/news/christmas-and-new-year-opening-hours",
+   "quote": "26 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "New Year's Day 2027",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open 7.30am to 4pm on New Year's Day, 1 January 2027.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-city/news/christmas-and-new-year-opening-hours",
+   "quote": "1 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Christmas Eve 2026",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open 7.30am to 4pm on Christmas Eve, 24 December 2026.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-city/news/christmas-and-new-year-opening-hours",
+   "quote": "24 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "truck tyres and bulk loads of tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Truck tyres and bulk loads of tyres are not accepted.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/0b05f96b-af30-4d43-bed4-6364f9da96de/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Fees-and-Charges-2026-2027.pdf?language=en",
+   "quote": "Truck Tyres and Bulk Loads of Tyres are Not Accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "vapes",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vapes are not accepted.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "vapes can not be accepted at the Millar Road Landfill and are not recyclable at this time",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "EPIRBs and yellow halon fire extinguishers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "EPIRB distress beacons and yellow halon fire extinguishers are not accepted.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "EPIRB (not accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "PFAS waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The commercial waste page says PFAS is not currently accepted.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-commercial-waste",
+   "quote": "Currently the City of Rockingham is not accepting PFAS for disposal at the Millar Road Landfill Site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste is no longer free. Computers, peripherals, TVs and DVD players are accepted for a fee.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "The Millar Road Landfill no longer accepts e-waste free of charge (fees apply, subject to the acceptance of landfill staff).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos booking",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "All asbestos must be booked 24 hours before disposal.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "All asbestos disposal MUST be booked 24 hours prior to disposal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos wrapping",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be double wrapped in heavy duty plastic, labelled, unloaded by hand and delivered before 3pm.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "Double wrap the asbestos in heavy duty plastic (available from most hardware stores) and seal it with adhesive tape",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "large items such as boats and caravans",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Boats, caravans, swimming pools and pipes are accepted if booked at least 24 hours ahead and delivered before 3pm.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "Millar Road Landfill can accept large items with prior notice. Large items include boats, swimming pools, pipes and caravans",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "loads over 3 cubic metres",
+   "customer": "everyone",
+   "load": "in excess of three cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Loads over 3 cubic metres are treated as commercial and charged by weight.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "Loads in excess of three cubic metres are deemed to be commercial and will be charged by weight.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "site rules",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Enclosed shoes must be worn at all times and staff cannot help unload.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/ee51e52a-12b6-481d-9728-fab29ffc47a9/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Residential-2026-2027.pdf?language=en",
+   "quote": "Enclosed shoes must be worn to access the facility and be worn at all times.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "cover green waste loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Because of the polyphagous shot-hole borer, green waste should be transported in a covered trailer, truck or skip bin.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "All green waste should be securely contained for transport in a covered trailer, truck or skip bin.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residential customers pay by tip pass, cash or EFTPOS.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "Residential customers entering the landfill are required to pay by tip pass, cash or EFTPOS.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m2",
+   "kind": "payment",
+   "facilityIds": [
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Commercial customers pay in full on entry by cash, business cheque or EFTPOS, or by an approved credit account.",
+   "sourceUrl": "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+   "quote": "PAYMENT IS REQUIRED IN FULL BY CASH, BUSINESS CHEQUE OR EFTPOS AT TIME OF ENTRY",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "millar-road-reuse-shop",
+    "millar-road-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop at Millar Road closed permanently on 25 August 2024.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-residential",
+   "quote": "Reuse Shop Closed from 25 August 2024",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general verge collection",
+   "customer": "resident",
+   "load": "maximum of two cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There is one scheduled general waste verge collection a year, with a limit of two cubic metres per residential property.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/verge-waste-collection",
+   "quote": "A maximum of two cubic metres applies per residential property.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green verge collection",
+   "customer": "resident",
+   "load": "maximum of three cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There are two green waste verge collections per financial year, each with a limit of three cubic metres per residential property.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/verge-waste-collection",
+   "quote": "Two green waste verge collections are scheduled per financial year; one prior to summer and one prior to winter",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "when to put waste out",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Waste can go on the verge no more than two days before the scheduled collection date. Dates are in the City's Near Me tool.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/verge-waste-collection",
+   "quote": "Waste can only be placed on your verge no more than two days prior to your scheduled collection date.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items not collected from the verge",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The general verge collection does not take tyres, batteries, paint, chemicals, oil, gas bottles, asbestos, bricks, concrete, glass or anything over 1.5 metres long.",
+   "sourceUrl": "https://rockingham.wa.gov.au/your-services/waste-and-recycling/verge-waste-collection",
+   "quote": "Paints, chemicals, oils or gas bottles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w1",
+   "kind": "hours",
+   "facilityIds": [
+    "wolfram-metal-recyclers"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 8am to 4pm, closed Saturday and Sunday.",
+   "sourceUrl": "https://www.kingscrapmetals.com.au/contact/",
+   "quote": "Mon – Fri: 8:00 am – 4:00 pm Saturday: Closed Sunday: Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w2",
+   "kind": "accepted",
+   "facilityIds": [
+    "wolfram-metal-recyclers"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "This is a private scrap metal yard that buys metals such as copper, brass, aluminium and stainless steel. It is not a council tip.",
+   "sourceUrl": "https://wmr.net.au/",
+   "quote": "We buy all metals and specialise in Copper, Brass, Aluminium, Tungsten, Titanium, Nickel Alloys, Stainless Steel and more.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w3",
+   "kind": "notice",
+   "facilityIds": [
+    "wolfram-metal-recyclers"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "rebrand",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wolfram Metal Recyclers says it is rebranding to King Scrap Metal, its parent company.",
+   "sourceUrl": "https://wmr.net.au/",
+   "quote": "We are currently undergoing a rebranding process to become King Scrap Metal.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Unit for the bulk mattress charge",
+   "details": "The commercial landfill fee sheet prints $2,171 (each). The full 2026-27 fees and charges schedule lists $2,171 under Weighbridge Entry-Heavy Vehicles (Per Tonne). Per tonne looks like the intended unit, but the two documents differ.",
+   "urls": [
+    "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+    "https://rockingham.wa.gov.au/getContentAsset/0b05f96b-af30-4d43-bed4-6364f9da96de/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Fees-and-Charges-2026-2027.pdf?language=en"
+   ]
+  },
+  {
+   "what": "PFAS waste",
+   "details": "The commercial fee sheet lists PFAS within a $280 per tonne line, while the commercial waste page says the City is not currently accepting PFAS.",
+   "urls": [
+    "https://rockingham.wa.gov.au/getContentAsset/273af5ba-e600-41f5-bfe9-8fe561b227ec/3ca954ad-3848-47c6-8f97-68cebe0b47a2/Landfill-Entry-Fees-Commercial-2026-2027.pdf?language=en",
+    "https://rockingham.wa.gov.au/your-services/waste-and-recycling/millar-road-landfill-facility-commercial-waste"
+   ]
+  }
+ ],
+ "gaps": [
+  "No separate non-resident gate price or non-resident access rule was found. The residential fee sheet states no residency condition for paid entry, so customer is recorded as everyone on that basis.",
+  "No specific e-waste or TV price was found. The City only says fees apply.",
+  "No resident per-load price for concrete, bricks or soil was found, only weighbridge rates.",
+  "The fee sheet does not say what a mattress costs when brought alone. It says one is included per load and additional mattresses are $53.",
+  "Anzac Day is not mentioned by name. The City lists only Good Friday and Christmas Day as closures.",
+  "The Boxing Day, New Year's Day and Christmas Eve quotes are the date row labels from a table. The hours 7.30am-4pm were read from the Millar Road Landfill column of each row.",
+  "Wolfram Metal Recyclers: no buying prices or accepted payment methods at the yard were recorded. Its own site shows no opening hours, so hours come from the parent company's site.",
+  "King Scrap Metal posts Christmas trading hours (open 24 December 7am to 12 noon, closed from Christmas Day to 28 December, open 29 and 30 December 7am to 5pm, closed 31 December to 3 January, reopening 4 January), but does not say whether they apply to the Port Kennedy yard, so they are not recorded as facts.",
+  "The Reuse Shop's operator is not stated. City of Rockingham is assumed because it was at the City's landfill.",
+  "The area given for the Wolfram page is right: Port Kennedy is served by the yard at 3 Bessemer Road. The existing page lacks the street number."
+ ]
+}

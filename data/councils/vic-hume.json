@@ -1,0 +1,1954 @@
+{
+ "key": "vic-hume",
+ "name": "Hume City Council",
+ "state": "vic",
+ "slug": "hume",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "bolinda-road-rrc",
+   "existingSlug": "",
+   "name": "Bolinda Road Resource Recovery Centre",
+   "address": "71 Bolinda Road, Campbellfield VIC 3061",
+   "operator": "Hume City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres/Bolinda-Road-Resource-Recovery-Centre",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Hume City Council manages two Resource Recovery Centres located in Sunbury and Campbellfield.",
+   "checked": "2026-12-24",
+   "path": "/vic/hume/bolinda-road-rrc/"
+  },
+  {
+   "id": "sunbury-rrc",
+   "existingSlug": "",
+   "name": "Sunbury Resource Recovery Centre",
+   "address": "515 Riddell Road, Sunbury VIC 3429",
+   "operator": "Hume City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Hume City Council manages two Resource Recovery Centres located in Sunbury and Campbellfield.",
+   "checked": "2026-12-24",
+   "path": "/vic/hume/sunbury-rrc/"
+  },
+  {
+   "id": "bolinda-road-resale-shop",
+   "existingSlug": "",
+   "name": "Bolinda Rd Recycled Goods Store",
+   "address": "71 Bolinda Road, Campbellfield VIC 3061",
+   "operator": "Hume City Council",
+   "type": "tip-shop",
+   "status": "temporarily-closed",
+   "officialUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Bolinda rd Resource Recovery Centre (Resale Shop) is temporarily closed.",
+   "checked": "2026-12-24",
+   "path": "/vic/hume/bolinda-road-resale-shop/"
+  },
+  {
+   "id": "sunbury-recycled-goods-store",
+   "existingSlug": "",
+   "name": "Recycled Goods Store (Sunbury Resource Recovery Centre)",
+   "address": "515 Riddell Road, Sunbury VIC 3429",
+   "operator": "Hume City Council",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Recycled Goods Store (Sunbury Resource Recovery Centre)",
+   "checked": "2026-12-24",
+   "path": "/vic/hume/sunbury-recycled-goods-store/"
+  },
+  {
+   "id": "bingo-campbellfield",
+   "existingSlug": "campbellfield-recycling-centre",
+   "name": "BINGO Campbellfield Recycling Centre",
+   "address": "Northbourne Road, Campbellfield VIC 3061",
+   "operator": "BINGO Industries",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste",
+   "sourceUrl": "https://www.bingoindustries.com.au/who-we-are/regulations-compliance/site-compliance-documents",
+   "quote": "Campbellfield Recycling Centre Safety Map",
+   "checked": "2026-12-24",
+   "path": "/melbourne/campbellfield-recycling-centre/",
+   "lat": -37.648662,
+   "lng": 144.957957
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Car boot",
+   "amount": 36,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "Mixed waste in a car boot costs Hume residents $36.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Car boot | $36 | $45",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Car boot",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "Mixed waste in a car boot costs non-residents and commercial customers $45.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Car boot | $36 | $45",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Station wagon/4WD",
+   "amount": 80,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "Mixed waste in a station wagon or 4WD costs Hume residents $80.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Station wagon/4WD | $80 | $100",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Station wagon/4WD",
+   "amount": 100,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "Mixed waste in a station wagon or 4WD costs non-residents and commercial customers $100.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Station wagon/4WD | $80 | $100",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Single axle trailer, ute, van (standard/low level)",
+   "amount": 122,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A low level single axle trailer, ute or van of mixed waste costs Hume residents $122.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (standard/low level) | $122 | $150",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Single axle trailer, ute, van (standard/low level)",
+   "amount": 150,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A low level single axle trailer, ute or van of mixed waste costs non-residents and commercial customers $150.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (standard/low level) | $122 | $150",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Single axle trailer, ute, van (heaped)",
+   "amount": 210,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A heaped single axle trailer, ute or van of mixed waste costs Hume residents $210.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (heaped) | $210 | $250",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Single axle trailer, ute, van (heaped)",
+   "amount": 250,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A heaped single axle trailer, ute or van of mixed waste costs non-residents and commercial customers $250.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (heaped) | $210 | $250",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Single axle trailer, ute, van (high-sided/caged)",
+   "amount": 380,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A high-sided or caged single axle trailer, ute or van of mixed waste costs Hume residents $380.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (high-sided/caged) | $380 | $456",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Single axle trailer, ute, van (high-sided/caged)",
+   "amount": 456,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A high-sided or caged single axle trailer, ute or van of mixed waste costs non-residents and commercial customers $456.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (high-sided/caged) | $380 | $456",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Tandem axle trailer (standard/low level)",
+   "amount": 200,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A low level tandem axle trailer of mixed waste costs Hume residents $200.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (standard/low level) | $200 | $250",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer (standard/low level)",
+   "amount": 250,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A low level tandem axle trailer of mixed waste costs non-residents and commercial customers $250.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (standard/low level) | $200 | $250",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Tandem axle trailer (heaped)",
+   "amount": 380,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A heaped tandem axle trailer of mixed waste costs Hume residents $380.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (heaped) | $380 | $460",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer (heaped)",
+   "amount": 460,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A heaped tandem axle trailer of mixed waste costs non-residents and commercial customers $460.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (heaped) | $380 | $460",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Mixed Waste - Tandem (high side/caged)",
+   "amount": 465,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A high-sided or caged tandem trailer of mixed waste costs Hume residents $465.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Mixed Waste - Tandem (high side/caged) | $465 | $535",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Mixed Waste - Tandem (high side/caged)",
+   "amount": 535,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A high-sided or caged tandem trailer of mixed waste costs non-residents and commercial customers $535.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Mixed Waste - Tandem (high side/caged) | $465 | $535",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g1",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Car boot",
+   "amount": 23,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "Green waste in a car boot costs Hume residents $23.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Car boot | $23 | $29",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g2",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Car boot",
+   "amount": 29,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "Green waste in a car boot costs non-residents and commercial customers $29.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Car boot | $23 | $29",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g3",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Station wagon/4WD",
+   "amount": 61.48,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "Green waste in a station wagon or 4WD costs Hume residents $61.48.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Station wagon/4WD | $61.48 | $66",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g4",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Station wagon/4WD",
+   "amount": 66,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "Green waste in a station wagon or 4WD costs non-residents and commercial customers $66.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Station wagon/4WD | $61.48 | $66",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g5",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Single axle trailer, ute, van (standard/low level)",
+   "amount": 76,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A low level single axle trailer, ute or van of green waste costs Hume residents $76.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (standard/low level) | $76 | $100",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g6",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Single axle trailer, ute, van (standard/low level)",
+   "amount": 100,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A low level single axle trailer, ute or van of green waste costs non-residents and commercial customers $100.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (standard/low level) | $76 | $100",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g7",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Single axle trailer, ute, van (heaped)",
+   "amount": 130.7,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A heaped single axle trailer, ute or van of green waste costs Hume residents $130.70.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (heaped) | $130.70 | $160",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g8",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Single axle trailer, ute, van (heaped)",
+   "amount": 160,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A heaped single axle trailer, ute or van of green waste costs non-residents and commercial customers $160.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (heaped) | $130.70 | $160",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g9",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Single axle trailer, ute, van (high-sided/caged)",
+   "amount": 200,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A high-sided or caged single axle trailer, ute or van of green waste costs Hume residents $200.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (high-sided/caged) | $200 | $250",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g10",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Single axle trailer, ute, van (high-sided/caged)",
+   "amount": 250,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A high-sided or caged single axle trailer, ute or van of green waste costs non-residents and commercial customers $250.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van (high-sided/caged) | $200 | $250",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g11",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Tandem axle trailer (standard/low level)",
+   "amount": 125,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A low level tandem axle trailer of green waste costs Hume residents $125.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (standard/low level) | $125 | $165",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g12",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer (standard/low level)",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A low level tandem axle trailer of green waste costs non-residents and commercial customers $165.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (standard/low level) | $125 | $165",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g13",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Tandem axle trailer (heaped)",
+   "amount": 225,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A heaped tandem axle trailer of green waste costs Hume residents $225.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (heaped) | $225 | $300",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g14",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer (heaped)",
+   "amount": 300,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A heaped tandem axle trailer of green waste costs non-residents and commercial customers $300.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (heaped) | $225 | $300",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g15",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Tandem axle trailer (high-sided/caged)",
+   "amount": 348,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A high-sided or caged tandem axle trailer of green waste costs Hume residents $348.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (high-sided/caged) | $348 | $430",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g16",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer (high-sided/caged)",
+   "amount": 430,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A high-sided or caged tandem axle trailer of green waste costs non-residents and commercial customers $430.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer (high-sided/caged) | $348 | $430",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "concrete",
+   "customer": "resident",
+   "load": "Single axle trailer, ute, van",
+   "amount": 88,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A single axle trailer, ute or van of concrete costs Hume residents $88.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van | $88 | $150",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "concrete",
+   "customer": "non-resident",
+   "load": "Single axle trailer, ute, van",
+   "amount": 150,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A single axle trailer, ute or van of concrete costs non-residents and commercial customers $150.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Single axle trailer, ute, van | $88 | $150",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete",
+   "customer": "resident",
+   "load": "Tandem axle trailer",
+   "amount": 248.4,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A tandem axle trailer of concrete costs Hume residents $248.40.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer | $248.40 | $320",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete",
+   "customer": "non-resident",
+   "load": "Tandem axle trailer",
+   "amount": 320,
+   "unit": "per load",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A tandem axle trailer of concrete costs non-residents and commercial customers $320.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Tandem axle trailer | $248.40 | $320",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A mattress or mattress base of any size costs $40.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Mattress or mattress base (any size) | Each | $40",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 21,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A car tyre with rim costs $21.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Car tyre (with rim) | Each | $21",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre without rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 11.5,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A car tyre without a rim costs $11.50.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Car tyre (without rim) | Each | $11.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or light truck tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A 4WD or light truck tyre with rim costs $40.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "4WD/light truck tyre (with rim) | Each | $40",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t4",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or light truck tyre without rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A 4WD or light truck tyre without a rim costs $20.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "4WD/light truck tyre (without rim) | Each | $20",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t5",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 83,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A truck tyre with rim costs $83.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Truck tyre (with rim) | Each | $83",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t6",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre without rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 35.2,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A truck tyre without a rim costs $35.20.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Truck tyre (without rim) | Each | $35.20",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t7",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 21,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A motorcycle tyre with rim costs $21.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Motorcycle tyre (with rim) | Each | $21",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t8",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle tyre without rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A motorcycle tyre without a rim costs $11.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Motorcycle tyre (without rim) | Each | $11",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t9",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "super tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 135,
+   "unit": "each",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "A super tyre costs $135.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Super tyre | Each | $135",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "o1",
+   "kind": "price",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "engine oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 3,
+   "unit": "10 litres",
+   "feeYear": "effective as of 1 August 2026",
+   "text": "The fee table lists engine oil at $3 per 10 litres.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Engine oil | 10 litres | $3",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 10 litres of motor oil is free, then $2 per litre up to 100 litres, in original labelled containers of 20 litres or less.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Motor oil (up to 10L free of charge, then $2 per litre. Maximum 100L) Must be in original labelled containers, no larger than 20L container.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household quantities of paint are free, up to 100 litres of tin capacity per customer per day.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Paint (Maximum of 100L tin capacity per customer per day. i.e. an empty 20L tin is classed as 20L).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car batteries and other household batteries are free in household quantities.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Car batteries and other household batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "empty LPG gas bottles",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Empty LPG gas bottles are free in household quantities.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Empty LPG gas bottles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is free in household quantities.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Scrap metal including white goods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whitegoods are free in household quantities.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Scrap metal including white goods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges are on the list of e-waste accepted free in household quantities.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Large appliances: refrigerators, washing machines, cookers, microwaves, electric fans, air conditioners;",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste with a plug, battery or cord is free in household quantities.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "E-waste, which is an item listed below with a plug, battery or cord that is no longer working or wanted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "television",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Televisions are on the list of e-waste accepted free in household quantities.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "IT, telecommunications and TV equipment: computers, laptops, printers, mobile phones, televisions, remote controls, modems;",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper, cardboard and cans",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paper, cardboard, steel cans and aluminium cans are free in household quantities.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Select household recyclables including paper and cardboard, steel and aluminium cans.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fluorescent tubes and CFLs",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fluorescent tubes and compact fluorescent lamps are free in household quantities.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Fluorescent tubes and Compact Fluorescent Lamps (CFLs)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "solar panels, e-scooters and e-bikes",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Solar panels and electric scooters and bikes are not treated as free e-waste and are charged for.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Solar panels and electronic vehicles such as scooters and bikes are not considered e-waste, these items incur a charge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "To get resident prices or use vouchers, show a driver's licence with your Hume address, or proof of address with matching ID.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "To use your waste vouchers or access residential pricing, you must provide a drivers licence with your Hume residential address on it or proof of address with matching ID.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residential ratepayers who live outside Hume must also show their rates notice.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Residential ratepayers living outside of Hume must also show their rates notice.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each Hume household has five waste vouchers for home collections or free drop-off at the resource recovery centres.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Your-options-for-waste-disposal",
+   "quote": "Each household has five waste vouchers that can be used to book at-home waste collections and/or take waste to our Resource Recovery Centres for free.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each voucher covers up to 2 cubic metres, a total of 10 cubic metres free each year.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Each voucher allows up to 2 cubic metres of accepted waste to be disposed of. This provides a total of 10 cubic metres of waste to be disposed of for free each year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to three vouchers, or 6 cubic metres, can be used in one visit.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "A maximum of three waste vouchers (up to 6 cubic metres of waste) can be used in one visit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers are allocated automatically each year from 1 July to 30 June, there is no paper voucher, and unused ones do not carry over.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Vouchers are automatically allocated each year between 1 July and 30 June. No physical vouchers are provided.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "mattresses and tyres",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers cover at most 4 mattresses and 10 tyres per household each year.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Waste vouchers can be used to dispose of a maximum of 4 mattresses and 10 tyres per household each year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "building waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers cannot be used for commercial, building, construction or renovation waste.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "No commercial. building, construction, or renovation waste can be disposed of using a voucher.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v7",
+   "kind": "voucher",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "To use a voucher, tell staff at the gatehouse when you arrive and show ID and proof of address.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "To use your waste vouchers, let staff know when you arrive at the gatehouse and show them your ID and proof of your address requirements listed below.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v8",
+   "kind": "voucher",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "couches, mattresses, tyres, garden clippings",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026 calendar year",
+   "text": "On each quarterly Hume Clean Day, each household can drop off up to 15 items in total of couches, tyres and mattresses, plus up to 4 cubic metres of garden clippings, for free.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Your-options-for-waste-disposal",
+   "quote": "Hume Clean Days are held quarterly on the first weekend of March, June, September and December.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both centres are open 8am to 4pm, Monday to Sunday, subject to weather and operational changes.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Our Resource Recovery Centres in Campbellfield and Sunbury are open 8am until 4pm, Monday to Sunday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both centres are closed on Anzac Day, Good Friday, Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "We're closed on ANZAC Day, Good Friday, Christmas Day and New Year's Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "On New Year's Eve, 31 December, the hours are 7am to 1pm.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "31 December – New Year's Eve, 7am – 1pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "sunbury-rrc",
+    "sunbury-recycled-goods-store"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Sunbury Recycled Goods Store is open Wednesday to Saturday, 8am to 3.30pm.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Wednesday – Saturday 8am – 3.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "bolinda-road-resale-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Bolinda Road resale shop is temporarily closed.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Bolinda rd Resource Recovery Centre (Resale Shop) is temporarily closed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "bolinda-road-resale-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The listed hours for the Bolinda Road Recycled Goods Store are Monday to Sunday, 8am to 3.30pm, but a notice on the same page says it is temporarily closed.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Bolinda Rd Recycled Goods Store (Bolinda Road Resource Recovery Centre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Payment is by EFTPOS only and cash is not accepted.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Payment is by EFTPOS only. We are not currently accepting any cash transactions.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Asbestos will not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil and clean fill",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil and clean fill are no longer accepted.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Clean fill is no longer accepted at our resource recovery centres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household chemicals such as cleaning, garden and pool chemicals are not accepted.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Household chemicals (such as cleaning chemicals, garden and pool chemicals, garage chemicals) will not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "helium, nitrous oxide and oxy-acetylene bottles",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Helium, nitrous oxide and oxy-acetylene gas bottles are not accepted.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Helium, nitrous oxide and oxy-acetylene gas bottles will not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fuel, diesel and cooking oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fuel, diesel and cooking oil are not accepted.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Fuel, diesel and cooking oil will not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x6",
+   "kind": "refused",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Food waste is not accepted.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "Food waste will not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x7",
+   "kind": "refused",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "truck",
+   "item": "tipping trailers and trucks",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tipping trailers and trucks are not allowed, and all loads must be unloaded by hand.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "All vehicles must be unloaded by hand, no tipping trailers or trucks allowed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste exclusions",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Palms, cacti, vines, roses, timber and branches or stumps over 15cm in diameter are charged as mixed waste, not green waste.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+   "quote": "branches or stumps with a diameter of more than 15cm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "bolinda-road-rrc",
+    "sunbury-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "load sizes",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Low level means 0 to 30cm of waste, heaped means 30cm to 1m, and high-sided or caged means over 1m.",
+   "sourceUrl": "https://www.hume.vic.gov.au/files/sharedassets/public/v/1/residents/health-waste-and-environment/waste/load-sizes-guide.pdf",
+   "quote": "LOW LEVEL 0 - 30cm HEAPED 30cm - 1m HIGH SIDES/CAGED over 1m",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All Hume residents, including renters, can use waste vouchers to book free hard waste collections.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Hard-waste-collections",
+   "quote": "All Hume residents, including renters, can use their waste vouchers to book free hard waste collections",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A hard waste booking can use up to two vouchers, which is 4 cubic metres.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Hard-waste-collections",
+   "quote": "A maximum of two vouchers (up to 4 cubic metres of waste) can be used at once.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put hard waste out the weekend before your collection week, no later than 6am Monday.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Hard-waste-collections",
+   "quote": "Place items out the weekend prior (no later than 6am Monday) to your collection week.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste collection does not take bricks, concrete, plaster, asbestos, batteries, garden waste, or items over 30kg other than household appliances.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Hard-waste-collections",
+   "quote": "Items or bundles weighing more than 30kg each (excluding household appliances)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "bundled branch collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents, including renters, can use waste vouchers to book free bundled branch collections.",
+   "sourceUrl": "https://www.hume.vic.gov.au/Residents/Waste/Bundled-branch-collections",
+   "quote": "All Hume residents, including renters, can use their waste vouchers to book free bundled branch collections.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b1",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-campbellfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "BINGO's Victorian gate price list from 1 July 2026 covers only Braeside and West Melbourne and does not list Campbellfield.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/1ea397ea-8de5-48a2-a7d8-73ba40f2d08d/Gate-Rates-VIC-1-July-26.pdf",
+   "quote": "Gate rates as from 1st July 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b2",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-campbellfield"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "BINGO's Christmas 2026 hours for Victoria list only West Melbourne and Braeside, not Campbellfield.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "VIC B&D Recycling Christmas 2026 Site Opening Hours",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Motor oil charge",
+   "details": "The same council page lists engine oil at $3 per 10 litres in the fee table, but says motor oil is free up to 10 litres and then $2 per litre in the free items list. The proposed 2026/27 budget shows engine oil rising from $2 to $3.",
+   "urls": [
+    "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+    "https://hdp-au-prod-app-hcc-participate-files.s3.ap-southeast-2.amazonaws.com/6117/7810/9696/Proposed_Annual_Budget_2026-27.pdf"
+   ]
+  },
+  {
+   "what": "Bolinda Road Recycled Goods Store",
+   "details": "The notice at the top of the page says the resale shop is temporarily closed, while the hours section still lists Monday to Sunday, 8am to 3.30pm.",
+   "urls": [
+    "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres"
+   ]
+  },
+  {
+   "what": "Clean fill",
+   "details": "The council web page says clean fill is no longer accepted at either centre, but the proposed 2026/27 budget still lists clean fill prices ($400 per cubic metre, $520 single trailer, $864 double trailer). The web page is the current operating rule.",
+   "urls": [
+    "https://www.hume.vic.gov.au/Residents/Waste/Visit-our-resource-recovery-centres",
+    "https://hdp-au-prod-app-hcc-participate-files.s3.ap-southeast-2.amazonaws.com/6117/7810/9696/Proposed_Annual_Budget_2026-27.pdf"
+   ]
+  },
+  {
+   "what": "BINGO Campbellfield status",
+   "details": "BINGO's compliance documents page still carries a Campbellfield safety map, but its July 2026 Victorian price list and Christmas 2026 Victorian hours leave Campbellfield out. The July 2025 price list and Christmas 2025 hours did include it.",
+   "urls": [
+    "https://www.bingoindustries.com.au/who-we-are/regulations-compliance/site-compliance-documents",
+    "https://www.bingoindustries.com.au/getmedia/1ea397ea-8de5-48a2-a7d8-73ba40f2d08d/Gate-Rates-VIC-1-July-26.pdf",
+    "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+    "https://www.bingoindustries.com.au/getmedia/56f604ce-2248-48b8-b6de-ae9bd10ea50e/VIC-Gate-Rates-from-1-July-25-VIC-inc-GST.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "campbellfield-recycling-centre was matched to BINGO's Campbellfield Recycling Centre by name and by a search result giving 201-203 Northbourne Road. No operator page opened in this session stated that street address, so the match is likely but not confirmed.",
+  "BINGO Campbellfield is probably closed: a search result summary of BINGO's own page said Permanently Closed, but that URL now redirects to the general recycling centres page, so the wording could not be verified. Status is recorded as unclear.",
+  "No current prices or hours were found for BINGO Campbellfield. The July 2025 price list that included it is superseded and was not recorded as a price.",
+  "The existing listing says Melbourne, but postcode 3061 is Campbellfield, which is in the Hume council area.",
+  "The adopted 2026-27 budget or fee schedule PDF was not found. Only the proposed 2026-27 budget was opened. Its legible lines match the web page's prices. The web page says charges are effective as of 1 August 2026 and does not use the words 2026-27.",
+  "Boxing Day is not on the council's list of closed days and no hours are stated for it. The page does not explicitly say the centres are open on 26 December.",
+  "The council's Christmas notice does not state a year.",
+  "No minimum charge is stated for the council centres. The web page prices by vehicle, not by weight. The proposed budget also lists per cubic metre rates, not recorded because the budget is only proposed.",
+  "No specific price was found for solar panels, e-scooters or e-bikes, or for plasterboard, timber or furniture.",
+  "Hume Clean Day dates for 2027 were not found. All listed 2026 dates have passed.",
+  "It is not stated whether the Bolinda Road resale shop has a reopening date."
+ ]
+}

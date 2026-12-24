@@ -1,0 +1,993 @@
+{
+ "key": "vic-kingston",
+ "name": "City of Kingston",
+ "state": "vic",
+ "slug": "kingston",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "bingo-clayton-south",
+   "existingSlug": "clayton-south-recycling-centre",
+   "name": "Clayton South Recycling Centre (BINGO)",
+   "address": "90 Fairbank Rd, Clayton South VIC 3169",
+   "operator": "BINGO Industries (per an undated-current safety map, Revision 00 January 2018); current operator not confirmed",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/recycling-centres",
+   "sourceUrl": "https://bingoindustries.com.au/getattachment/40725485-735d-4d9a-9842-ed70e0a0904b/Clayton-Recycling-Centre-Safety-Map.pdf",
+   "quote": "CLAYTON SOUTH RECYCLING CENTRE 90 FAIRBANK RD, CLAYTON SOUTH VIC 3169",
+   "checked": "2026-12-24",
+   "path": "/melbourne/clayton-south-recycling-centre/",
+   "lat": -37.943191,
+   "lng": 145.128348
+  },
+  {
+   "id": "bingo-braeside",
+   "existingSlug": "braeside-recycling-centre",
+   "name": "Braeside Recycling Centre (BINGO)",
+   "address": "47-49 Malcolm Rd, Braeside VIC 3195",
+   "operator": "BINGO Industries",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/braeside",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/braeside",
+   "quote": "47-49 Malcolm Rd, Braeside VIC 3195",
+   "checked": "2026-12-24",
+   "path": "/melbourne/braeside-recycling-centre/",
+   "lat": -38.000986,
+   "lng": 145.112637
+  },
+  {
+   "id": "cleanaway-clayton-south",
+   "existingSlug": "",
+   "name": "Cleanaway Clayton South Resource Recovery Centre",
+   "address": "Cnr Fraser Rd & Deals Rd, Clayton South VIC 3169",
+   "operator": "Cleanaway",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/clayton-resource-recovery-centre",
+   "sourceUrl": "https://www.cleanaway.com.au/location/clayton-resource-recovery-centre",
+   "quote": "Cleanaway Clayton South is a drop off and disposal site, accepting waste from the public and businesses.",
+   "checked": "2026-12-24",
+   "path": "/vic/kingston/cleanaway-clayton-south/"
+  },
+  {
+   "id": "a-tech-recyclers-mordialloc",
+   "existingSlug": "",
+   "name": "A Tech Recyclers (e-waste drop-off)",
+   "address": "16-20 Spray Avenue, Mordialloc",
+   "operator": "A Tech Recyclers",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://atechrecyclers.com.au/",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/e-waste",
+   "quote": "16-20 Spray Avenue, Mordialloc",
+   "checked": "2026-12-24",
+   "path": "/vic/kingston/a-tech-recyclers-mordialloc/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste or timber",
+   "customer": "not-stated",
+   "load": "Car boot",
+   "amount": 79,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car boot of general waste or timber costs $79 plus a $1.58 fuel levy.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$79 + $1.58 fuel levy",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste or timber",
+   "customer": "not-stated",
+   "load": "Station wagon",
+   "amount": 115,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A station wagon of general waste or timber costs $115 plus a $1.97 fuel levy.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$115 + $1.97 fuel levy",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste or timber",
+   "customer": "not-stated",
+   "load": "Ute, Van, Small trailer, Large trailer, Truck, up to 300kg",
+   "amount": 155,
+   "unit": "for up to 300kg",
+   "feeYear": "unknown",
+   "text": "General waste or timber in a ute, van, small trailer, large trailer or truck costs $155 for up to 300 kg plus a $2.96 fuel levy.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$155 for up to 300kg + $2.96 fuel levy",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste or timber",
+   "customer": "not-stated",
+   "load": "Ute, Van, Small trailer, Large trailer, Truck",
+   "amount": 455,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "The vehicle table lists general waste or timber at $455 per tonne plus a $9.87 per tonne fuel levy.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$455 + fuel levy $9.87 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste (weighed)",
+   "customer": "not-stated",
+   "load": "weighed",
+   "amount": 449,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "A separate box on the same price list gives weighed general waste as $449 per tonne, with a fuel levy of $9.87 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "General waste (weighed) $449 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Car boot",
+   "amount": 53,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A car boot of green waste costs $53 plus a $0.79 fuel levy.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$53 + $0.79 fuel levy",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Station wagon",
+   "amount": 53,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "A station wagon of green waste costs $53 plus a $0.99 fuel levy.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$53 + $0.99 fuel levy",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Ute, Van, Small trailer, Large trailer, Truck, up to 300kg",
+   "amount": 99,
+   "unit": "for up to 300kg",
+   "feeYear": "unknown",
+   "text": "Green waste in a ute, van, small trailer, large trailer or truck costs $99 for up to 300 kg plus a $1.48 fuel levy.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$99 for up to 300kg + $1.48 fuel levy",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Ute, Van, Small trailer, Large trailer, Truck",
+   "amount": 282,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste by weight costs $282 per tonne plus a $4.93 per tonne fuel levy.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$282 per tonne + fuel levy $4.93 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete, bricks, masonry, rubble, paddock rock",
+   "customer": "not-stated",
+   "load": "up to 300kg",
+   "amount": 47,
+   "unit": "for up to 300kg",
+   "feeYear": "unknown",
+   "text": "Clean concrete, bricks and rubble cost $47 for up to 300 kg.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$47 for up to 300kg or $157 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete, bricks, masonry, rubble, paddock rock",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 157,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Clean concrete, bricks and rubble cost $157 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$47 for up to 300kg or $157 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Each mattress or base costs $63.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "Mattresses/Base $63 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 46,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre off the rim costs $46.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "Car tyre off rim: $46 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 49,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A car tyre on the rim costs $49.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "Car tyre on rim: $49 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 103,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A light truck or 4WD tyre costs $103.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "Light truck/4WD: $103 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "e-waste under 5 kg",
+   "customer": "not-stated",
+   "load": "Under 5kg",
+   "amount": 19.85,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste under 5 kg costs $19.85.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "Under 5kg: $19.85",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "e-waste 5 to 10 kg",
+   "customer": "not-stated",
+   "load": "5-10kg",
+   "amount": 32.9,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste of 5 to 10 kg costs $32.90, with a per tonne rate of $982 also listed.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "5-10kg: $32.90 or $982 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "battery",
+   "loadKey": "each",
+   "item": "car battery",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 9.65,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Each car battery costs $9.65.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "Car batteries $9.65 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle or fire extinguisher, domestic under 9 kg",
+   "customer": "not-stated",
+   "load": "domestic under 9kg",
+   "amount": 31,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A domestic gas bottle or fire extinguisher under 9 kg costs $31.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$31 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle 9 to 20 kg",
+   "customer": "not-stated",
+   "load": "9-20kg",
+   "amount": 96,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A gas bottle of 9 to 20 kg costs $96.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "9-20kg: $96 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas bottle over 20 kg",
+   "customer": "not-stated",
+   "load": "Over 20kg",
+   "amount": 132,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A gas bottle over 20 kg costs $132.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "Over 20kg: $132 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "each",
+   "item": "used motor oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 4.15,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Used motor oil is listed at $4.15 each. The container size is not stated.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "Used motor oil $4.15 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "other",
+   "loadKey": "bag-or-bin",
+   "item": "low density waste such as polystyrene, insulation and plastic wrap",
+   "customer": "not-stated",
+   "load": "per bag",
+   "amount": 63,
+   "unit": "per bag",
+   "feeYear": "unknown",
+   "text": "Low density waste such as polystyrene, insulation and plastic wrap has a handling fee of $63 per bag.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "$63 per bag",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "other",
+   "item": "paper and cardboard",
+   "customer": "not-stated",
+   "load": "cars & small trailers",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paper and cardboard are free to recycle for cars and small trailers. Commercial loads are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "PAPER, CARDBOARD AND METAL FOR CARS & SMALL TRAILERS",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "other",
+   "item": "metal",
+   "customer": "not-stated",
+   "load": "cars & small trailers",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Metal is free to drop off for cars and small trailers. Commercial loads are not accepted.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/clayton-resource-recovery-centre",
+   "quote": "We offer free drop off for paper, cardboard and metal.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "a-tech-recyclers-mordialloc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council lists A Tech Recyclers in Mordialloc as a free e-waste drop-off open 24 hours, 7 days.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/e-waste",
+   "quote": "Free drop off 24/7.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7:00 am to 4:00 pm, Saturday 7:00 am to 2:00 pm and Sunday 8:00 am to 12:00 pm.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/clayton-resource-recovery-centre",
+   "quote": "Saturday 7:00 am - 2:00 pm Sunday 8:00 am - 12:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "bingo-braeside"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 6:00 am to 5:00 pm and Saturday 7:00 am to 12:00 pm. Closed Sunday.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/braeside",
+   "quote": "Monday-Friday 6:00am-5:00pm Saturday 7:00am-12:00pm Sunday & Public Holidays Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-braeside"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/braeside",
+   "quote": "Sunday & Public Holidays Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-braeside"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Christmas 2026: open 6:00 to 14:00 on Thursday 24 December, then closed from Friday 25 December 2026 to Sunday 3 January 2027.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "VIC B&D Recycling Christmas 2026 Site Opening Hours",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-braeside"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "January 2027: open 6:00 to 14:00 Monday 4 to Friday 8 January, 7:00 to 12:00 Saturday 9 January, closed Sunday 10 January, and 6:00 to 16:00 Monday 11 January.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "VIC B&D Recycling Christmas 2026 Site Opening Hours",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "general waste, timber, green waste, mattresses, e-waste, tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General waste, timber, green waste, mattresses, e-waste and tyres are accepted and charged on entry.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/clayton-resource-recovery-centre",
+   "quote": "Other waste types such as general waste, timber, green waste, mattresses, e-waste, and tyres are rated and charged on entry.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "bingo-braeside"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "building waste, clean brick, concrete, timber, vegetation, mattresses",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The accepted list includes concrete, clean brick, mixed building waste, timber, stumps, vegetation and mattresses.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/braeside",
+   "quote": "Mixed building waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-clayton-south"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "liquid, asbestos and hazardous waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Liquid, asbestos and hazardous waste are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf",
+   "quote": "NO LIQUID, ASBESTOS OR HAZARDOUS WASTE ACCEPTED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "bingo-braeside"
+   ],
+   "itemKey": "other",
+   "loadKey": "ute-van",
+   "item": "loads that need hand unloading",
+   "customer": "everyone",
+   "load": "transit vans, box trailers and utes",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Loads that must be unloaded by hand are not accepted, including those from transit vans, box trailers and utes.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/braeside",
+   "quote": "BINGO does not accept loads required to be unloaded by hand, this includes loads from transit vans, box trailers and utes.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "bingo-braeside"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "general waste, asbestos, fibro, batteries, liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The prohibited list includes general waste, asbestos, fibro, batteries and liquid waste.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/braeside",
+   "quote": "Asbestos waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-braeside"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Every vehicle entering needs a UHF radio, which can be bought at the weighbridge at cost price.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/braeside",
+   "quote": "All vehicles entering our recycling centres require a UHF radio to communicate on-site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residential properties using the council's kerbside bins get two free booked hard waste collections per financial year.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/hard-waste",
+   "quote": "kerbside bins receive two free on-call collections per financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "price",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "extra hard waste collection",
+   "customer": "resident",
+   "load": "single collection",
+   "amount": 95,
+   "unit": "per collection",
+   "feeYear": "unknown",
+   "text": "Additional hard waste bookings cost $95 per collection.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/hard-waste",
+   "quote": "Additional bookings can be made at $95.00 per collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A single hard waste collection can be up to 2 m long, 1 m wide and 1 m high. A double collection can be up to 4 m long.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/hard-waste",
+   "quote": "Please ensure your single collection is no larger than 2m long x 1m wide x 1m high.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste bookings can include up to two mattresses of any size.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/hard-waste",
+   "quote": "Mattress (all sizes accepted - maximum of 2 per booking)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Book by 3 pm on the business day before your bin day, which is also your hard waste collection day, and put items out by 5 am.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/hard-waste",
+   "quote": "To have your items collected on your next bin day, please make your booking before 3pm on the business day prior.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items refused in hard waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste does not take asbestos, batteries, building materials, car tyres, chemicals, garden waste, gas cylinders, paint, oil, soil or solar panels, among other items.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/hard-waste",
+   "quote": "Car tyres Chemicals and liquid Commercial or business waste (including wooden pallets)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste collections are paused after Friday 18 December 2026 and resume Monday 4 January 2027.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/hard-waste",
+   "quote": "Last collection: Friday 18 December 2026. Collections resume: Monday 4 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "tree prunings",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents with a household waste service can book a free tree prunings collection at any time of year, with limits of 20 tied bundles and 2 cubic metres.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/tree-prunings-collection",
+   "quote": "Residents with a household waste service can book a free tree pruning collection at any time of the year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k9",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "Christmas tree",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free Christmas tree collection can be booked from 21 December 2026 to 3 pm on 22 January 2027 by residents with Kingston household bins.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/christmas-tree-collection",
+   "quote": "Bookings will be available from Monday 21 December 2026 to 3pm on Friday 22 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "small e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Small e-waste can go in council collection bins at Westall Library, the Kingston Council office in Cheltenham and Patterson Lakes Library.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/e-waste",
+   "quote": "You can dispose of small items by dropping them into our e-waste wheelie bins at one of our collection points:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household chemicals can be dropped off at free Detox Your Home events. The council lists one in Parkdale on Saturday 13 February.",
+   "sourceUrl": "https://www.kingston.vic.gov.au/services/rubbish-and-recycling/household-chemicals",
+   "quote": "Parkdale Saturday 13 February",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Cleanaway Clayton South general waste rate per tonne",
+   "details": "The same Cleanaway price list shows $455 per tonne plus fuel levy in the vehicle table and $449 per tonne in the weighed general waste box. The list does not explain the difference.",
+   "urls": [
+    "https://cleanaway.bynder.com/asset/94a38b67-f2c6-46c6-aa23-731218346cf8/CW_Web_Asset_Clayton-Pricing-11Nov.pdf"
+   ]
+  },
+  {
+   "what": "Whether BINGO still runs Clayton South (90 Fairbank Rd)",
+   "details": "A January 2018 BINGO safety map still online names the site as its Clayton South Recycling Centre. BINGO's current centre finder lists only Braeside and West Melbourne in Victoria, and the Christmas 2026 Victorian hours sheet covers only those two. No page was found stating that the site closed or changed hands.",
+   "urls": [
+    "https://bingoindustries.com.au/getattachment/40725485-735d-4d9a-9842-ed70e0a0904b/Clayton-Recycling-Centre-Safety-Map.pdf",
+    "https://www.bingoindustries.com.au/our-services/tip-your-waste/recycling-centres",
+    "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "The council's own transfer stations page could not be read, so the full list of sites it sends residents to is not confirmed. No council-run tip was seen on the council pages that were opened, but none of them states that the council runs none.",
+  "Cleanaway Clayton South was not matched to a Kingston council referral. It was found through Cleanaway's own site and is also listed by neighbouring Glen Eira council.",
+  "The Cleanaway price list has no date or fee year on it. The file name ends in 11Nov with no year. It is the list linked from the site's page on 2026-12-24, but it is not confirmed as 2026-27.",
+  "The Cleanaway list also shows flat charges of $397 per trailer load and $1,359 per truck load under the low density waste line. It is not clear whether they apply to low density waste or all general waste, so they were not recorded as prices.",
+  "The 2026-27 council budget and fees schedule could not be opened, so the $95 extra hard waste fee comes from the web page only, which does not state a fee year.",
+  "BINGO Braeside publishes no gate prices. Its price list is sent on request through a form, which was not submitted.",
+  "Clayton South at 90 Fairbank Rd: current operator, status and hours not confirmed. The 2018 safety map shows hours, but they were left out as too old to rely on.",
+  "Cleanaway Clayton South: no public holiday hours, fridge or whitegoods price, soil price, separate minimum charge, payment methods or tip shop found.",
+  "No resident vouchers or resident versus non-resident gate prices found on the pages opened.",
+  "A Tech Recyclers details come from the council's e-waste page. The operator's own site was not opened.",
+  "The BINGO Christmas hours are read from a table. The Victorian table has two rows, West Melbourne then Braeside. They differ only on Saturday 9 January.",
+  "The site addresses on our pages say Melbourne. The official suburbs are Clayton South and Braeside."
+ ]
+}

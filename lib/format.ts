@@ -1,0 +1,6 @@
+import type { Fact } from './data';
+export const money = (n: number) => n === 0 ? 'Free' : `$${n.toLocaleString('en-AU', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })}`;
+export const ITEMS: [string, string][] = [['general-waste', 'General waste'], ['green-waste', 'Green waste'], ['mattress', 'Mattresses'], ['furniture', 'Furniture'], ['tyre-car', 'Tyres'], ['tyre-other', 'Other tyres'], ['fridge', 'Fridges and air conditioners'], ['whitegoods', 'Whitegoods'], ['tv', 'TVs'], ['e-waste', 'E-waste'], ['concrete-bricks', 'Concrete and bricks'], ['soil', 'Soil'], ['timber', 'Timber'], ['plasterboard', 'Plasterboard'], ['asbestos', 'Asbestos'], ['gas-bottle', 'Gas bottles'], ['battery', 'Batteries'], ['motor-oil', 'Motor oil'], ['paint-chemicals', 'Paint and chemicals'], ['scrap-metal', 'Scrap metal'], ['cardboard-recycling', 'Cardboard and recycling'], ['other', 'Other charges'], ['none', 'Other charges']];
+export const itemLabel = (k: string) => (ITEMS.find(i => i[0] === k) || ['', 'Other charges'])[1];
+export const isHousehold = (f: Fact) => f.customer !== 'commercial';
+export const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };

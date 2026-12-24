@@ -1,0 +1,1018 @@
+{
+ "key": "nsw-penrith",
+ "name": "Penrith City Council",
+ "state": "nsw",
+ "slug": "penrith",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "erskine-park-transfer-station",
+   "existingSlug": "cleanaway-erskine-park-transfer-station",
+   "name": "Cleanaway Erskine Park Transfer Station",
+   "address": "85-87 Quarry Road, Erskine Park, NSW, 2759",
+   "operator": "Cleanaway",
+   "type": "transfer-station",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/erskine-park-transfer-station",
+   "sourceUrl": "https://www.cleanaway.com.au/location/erskine-park-transfer-station",
+   "quote": "Closed to public",
+   "checked": "2026-12-24",
+   "path": "/sydney/cleanaway-erskine-park-transfer-station/",
+   "lat": -33.818321,
+   "lng": 150.783714
+  },
+  {
+   "id": "penrith-crc",
+   "existingSlug": "",
+   "name": "Penrith Community Recycling Centre",
+   "address": "Gate 3, 96 Dunheved Circuit, St Marys",
+   "operator": "Cleanaway",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "The CRC opened in July 2017 and is owned and operated by Cleanaway waste management company.",
+   "checked": "2026-12-24",
+   "path": "/nsw/penrith/penrith-crc/"
+  },
+  {
+   "id": "kemps-creek-landfill",
+   "existingSlug": "",
+   "name": "Cleanaway Kemps Creek Resource Recovery Park (Elizabeth Drive Landfill)",
+   "address": "1725 Elizabeth Drive, Kemps Creek NSW 2178",
+   "operator": "Cleanaway",
+   "type": "landfill",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "Closed to public",
+   "checked": "2026-12-24",
+   "path": "/nsw/penrith/kemps-creek-landfill/"
+  },
+  {
+   "id": "erskine-park-landfill",
+   "existingSlug": "",
+   "name": "Cleanaway Erskine Park Landfill",
+   "address": "85-87 Quarry Road, Erskine Park NSW 2759",
+   "operator": "Cleanaway",
+   "type": "landfill",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/erskine-park-landfill",
+   "sourceUrl": "https://www.cleanaway.com.au/location/erskine-park-landfill",
+   "quote": "Cleanaway Erskine Park Landfill is currently closed to the public.",
+   "checked": "2026-12-24",
+   "path": "/nsw/penrith/erskine-park-landfill/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "erskine-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Erskine Park Transfer Station is marked closed to the public. It serves commercial partners, waste collection businesses and municipal clients.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/erskine-park-transfer-station",
+   "quote": "The site is available to all our commercial partners ranging from demolition companies to commercial & industrial collections businesses, as well as municipal clients.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "erskine-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Listed business hours are Monday to Thursday 3:00 am to 5:00 pm, Friday 3:00 am to 5:00 am as printed, Saturday 6:00 am to 1:00 pm, closed Sunday. The site is marked closed to the public.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/erskine-park-transfer-station",
+   "quote": "Friday 3:00 am - 5:00 am Saturday 6:00 am - 1:00 pm Sunday Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "erskine-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/2027 holiday period",
+   "text": "Erskine Park Transfer Station lists 5:30am to 3:30pm on Christmas Day 2026, normal hours on 24, 26, 28 and 29 to 31 December, and closed Sunday 27 December.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Erskine Park Normal 5:30am–3:30pm Normal Normal (Sun closed) Normal Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "erskine-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/2027 holiday period",
+   "text": "Erskine Park Transfer Station lists normal hours on New Year's Day, Friday 1 January 2027, and Saturday 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Erskine Park Normal Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "erskine-park-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2027",
+   "text": "Erskine Park Transfer Station lists normal operations on Australia Day, Tuesday 26 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf",
+   "quote": "Erskine Park Normal Operations Normal Operations Normal Operations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "erskine-park-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cleanaway Erskine Park Landfill is currently closed to the public.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/erskine-park-landfill",
+   "quote": "Cleanaway Erskine Park Landfill is currently closed to the public.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Penrith Community Recycling Centre opens Monday to Friday, 8.30am to 2pm, and is closed Saturdays and Sundays.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Monday-Friday: 8.30am-2pm The CRC is closed on Saturdays, Sundays and public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27 holiday period",
+   "text": "Penrith Community Recycling Centre is closed over the holiday period from 23 December 2026 to 4 January 2027.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Penrith Community Recycling Centre will be closed over the holiday period from 23 December 2026 to 4 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Penrith Community Recycling Centre is closed on public holidays.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "The CRC is closed on Saturdays, Sundays and public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint",
+   "customer": "household",
+   "load": "up to 100L, maximum 20L tin size",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household oil and water based paint is free, up to 100L in tins no larger than 20L.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Limits apply. Maximum 20L tin size, up to 100L paint.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household computers, printers, small appliances, mobile phones and other electronic waste are accepted free.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Household quantities of the following waste items are accepted for free at the CRC.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "television",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All types of televisions and TV-related products are accepted free from households.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "All types of televisions and TV-related products including TV streaming devices",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic gas bottles of all types and sizes, including butane canisters, are accepted free.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "All domestic gas bottle types and sizes, including butane gas canisters.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "household",
+   "load": "household quantities (20L or 20kg)",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household quantities of motor oil, up to 20L, can be dropped off free.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/chemical-waste",
+   "quote": "accepts household quantities (20L or 20kg) of light globes, batteries, gas bottles, fire extinguishers, smoke detectors, motor oil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car and other lead-acid batteries and common household batteries are accepted free. Tape household battery terminals first.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Auto and other lead-acid batteries accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "light globes, smoke detectors, fire extinguishers, CDs and DVDs",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Light globes and tubes, smoke detectors, fire extinguishers, and loose CDs and DVDs without cases are accepted free from households.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "All types of light bulbs, globes and tubes, including LED.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, furniture, mattresses, whitegoods, garden organics, building waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre does not take general household rubbish, furniture, mattresses, whitegoods, garden organics, cardboard boxes, soft plastics, textiles, or construction and demolition waste.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Bulky waste items, such as furniture, mattresses, whitegoods or garden organics",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre does not take pool, garden or household chemicals, fuels or poisons.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/images/documents/waste-environment/waste/crc_items_not_accepted_a3_poster_edit_with_pcc_logo.pdf",
+   "quote": "Pool chemicals Garden chemicals Household chemicals Fuels Poisons",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Polystyrene is no longer accepted at Penrith Community Recycling Centre.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Due to operational changes, polystyrene is no longer accepted at Penrith CRC.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "embedded batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Products with batteries that cannot be easily removed, such as e-scooters, vapes and electric toothbrushes, are not accepted.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Embedded batteries not accepted, which are batteries contained within a product, that can not be easily removed by consumers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "penrith-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Businesses cannot use the Community Recycling Centre. Only household quantities are accepted.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/community-recycling-centre",
+   "quote": "Businesses are not eligible to use Community Recycling Centres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Listed business hours are Monday to Friday 6:00 am to 5:00 pm and Saturday 7:00 am to 2:00 pm, closed Sunday. The site is marked closed to the public.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "Friday 6:00 am - 5:00 pm Saturday 7:00 am - 2:00 pm Sunday Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/2027 holiday period",
+   "text": "Kemps Creek Landfill lists 6am to 5pm on 24 December, closed on Christmas Day, 8am to 2pm on Boxing Day, closed on 27 December, and 8am to 2pm on Monday 28 December 2026.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "6am–5pm Closed 8am–2pm Closed 8am-2pm Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/2027 holiday period",
+   "text": "Kemps Creek Landfill is closed on New Year's Day 2027 and lists 7am to 2pm on Saturday 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Kemps Creek Landfill Closed 7am-2pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh8",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2027",
+   "text": "Kemps Creek Landfill lists 8:00am to 2:00pm on Australia Day, Tuesday 26 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf",
+   "quote": "Kemps Creek Landfill Normal Operations 8:00am - 2:00pm Normal Operations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general mixed waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 604.02,
+   "unit": "per tonne",
+   "feeYear": "Effective from 1st July 2026",
+   "text": "General mixed waste costs $604.02 per tonne. Food waste is not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "General mixed wastes $604.02 per tonne (Putrescible and food waste not accepted)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos (fibro sheeting)",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 635,
+   "unit": "per tonne",
+   "feeYear": "Effective from 1st July 2026",
+   "text": "Asbestos fibro sheeting costs $635.00 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Asbestos $635.00 per tonne (Fibro sheeting)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress surcharge",
+   "customer": "not-stated",
+   "load": "Any size / any type",
+   "amount": 120.27,
+   "unit": "each",
+   "feeYear": "Effective from 1st July 2026",
+   "text": "A mattress surcharge of $120.27 each applies to any size or type.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Mattress (surcharge) (Any size / any type) $120.27 each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "construction and demolition waste contaminated with asbestos",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 608.9,
+   "unit": "per tonne",
+   "feeYear": "Effective from 1st July 2026",
+   "text": "Construction and demolition waste contaminated with asbestos costs $608.90 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Contaminated Waste $608.90 per tonne (C & D contaminated asbestos)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "minimum",
+   "item": "minimum charge",
+   "customer": "not-stated",
+   "load": "One tonne for all transactions",
+   "amount": null,
+   "unit": "one tonne",
+   "feeYear": "Effective from 1st July 2026",
+   "text": "The minimum charge is one tonne for every transaction.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Minimum charge One tonne for all transactions",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective from 1st July 2026",
+   "text": "Only tipper vehicles can unload at the Elizabeth Drive landfill. Hand unloading is not permitted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Hand Unloading is not permitted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A completed site induction is mandatory before entering Kemps Creek.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/kemps-creek-resource-recovery",
+   "quote": "completed site induction is a mandatory condition of entry",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective from 1st July 2026",
+   "text": "Asbestos must be double wrapped in plastic 200 micron (0.2mm) thick or sealed in containers.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Asbestos loads must be doubled wrapped in 200micron (or 0.2mm) thick plastic or sealed in containers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "refused",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food waste, gate rate soil and liquids",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective from 1st July 2026",
+   "text": "Kemps Creek does not accept food waste, gate rate soil, or loads with any liquid, including rainwater.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Kemps Creek does not accept Food waste or `Gate Rate' soil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "kemps-creek-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective from 1st July 2026",
+   "text": "Payment is by Mastercard, Visa or Eftpos only. Cash, cheques and phone card payments are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf",
+   "quote": "Only Mastercard, Visa card, and Eftpos accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "bulky waste collection",
+   "customer": "household",
+   "load": "two (2) cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households with a domestic waste service get four free booked bulky waste collections a year, each up to two cubic metres. Allocations reset on 1 January.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/bulky-waste-collection",
+   "quote": "four (4) bulky waste collections per year . Allocations reset on 1 January each year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "price",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "extra bulky waste collection",
+   "customer": "household",
+   "load": "2 cubic meter",
+   "amount": 104,
+   "unit": "per 2 cubic metre collection",
+   "feeYear": "2026-27",
+   "text": "After the four free collections are used, an extra 2 cubic metre bulky household waste collection costs $104.00.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/images/documents/rates/2026-27_fees_and_charges_-_penrith_city_council.pdf",
+   "quote": "2 cubic meter Bulky Household Waste collection $100.00 $104.00 N For residential households",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "price",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress collection",
+   "customer": "household",
+   "load": "fee per mattress",
+   "amount": 72,
+   "unit": "per mattress",
+   "feeYear": "2026-27",
+   "text": "A paid kerbside mattress collection costs $72.00 per mattress once a household has used its four included bulky waste collections.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/images/documents/rates/2026-27_fees_and_charges_-_penrith_city_council.pdf",
+   "quote": "Mattress collection (fee per mattress) $72.00 $72.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "price",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "commercial mattress collection",
+   "customer": "commercial",
+   "load": "fee per mattress",
+   "amount": 77,
+   "unit": "per mattress",
+   "feeYear": "2026-27",
+   "text": "Commercial mattress collection by council costs $77.00 per mattress.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/images/documents/rates/2026-27_fees_and_charges_-_penrith_city_council.pdf",
+   "quote": "Commercial Mattress Collection (fee per mattress) $0.00 $77.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to four mattresses can go in each bulky waste collection. Keep them separate from other items.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/bulky-waste-collection",
+   "quote": "Maximum of four per collection. Please ensure these are kept separate to other items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "bulky waste booking",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Book online through The Waste Spot. Put items out no earlier than the evening before the booked date.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/bulky-waste-collection",
+   "quote": "no earlier than the evening before your confirmed booking date",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge, washing machine and other whitegoods",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges, freezers, air conditioners, washing machines and dryers are accepted in bulky collections if two people can reasonably lift them.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/bulky-waste-collection",
+   "quote": "Each individual item must be able to be reasonably lifted by two people.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k8",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Garden organics are accepted in bulky collections if bundled or boxed. Branches can be up to 1.2m long and 10cm in diameter.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/bulky-waste-collection",
+   "quote": "Individual branches must be no larger than 1.2m long and 10cm in diameter.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k9",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "items refused in bulky waste collections",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulky collections do not take tyres, car parts, batteries, asbestos, bricks, concrete, soil, glass, mirrors, chemicals, gas bottles, solar panels, tree stumps or materials over 1.5m long.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/bulky-waste-collection",
+   "quote": "Tree stumps Tree roots Car parts Tyres Materials over 1.5m long",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k10",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "bulky waste cancellation",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cancel at least two business days before the collection, or it still counts towards the annual allocation.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/bulky-waste-collection",
+   "quote": "contact Council at least two business days before your collection date. Late cancellations will still count towards your annual collection allocation.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k11",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "unbooked bulky waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Putting bulky waste on the kerb without a booking is illegal and fines of up to $8,000 may apply.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/bulky-waste-collection",
+   "quote": "Fines of up to $8,000 may apply for illegal dumping.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k12",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "unbooked bulky waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026 guide",
+   "text": "The council's 2026 bin guide says individuals can face up to $2,000 in fines for putting bulky waste out without a booking.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/images/waste-environment/waste/3-bin_guide_2026.pdf",
+   "quote": "without booking a bulky waste collection is illegal and individuals can face up to $2,000 in illegal dumping fines.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n5",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "household",
+   "load": "maximum 20 litres or 20kg of a single item",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Council hosts a free Chemical CleanOut event in Penrith every year. The next is in 2027, with the date and location to be confirmed.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/chemical-waste",
+   "quote": "Council's next Chemical CleanOut event will be held in 2027. The date and location will be confirmed closer to the event.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n6",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Council's next E-waste Drop-off event is in March 2027, with the date and location to be confirmed.",
+   "sourceUrl": "https://www.penrithcity.nsw.gov.au/waste-environment/waste/right-waste-right-place",
+   "quote": "next E-waste Drop-off event will be held in March 2027. The date and location will be confirmed closer to the event.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Erskine Park Transfer Station Friday closing time",
+   "details": "The operator page lists Friday as 3:00 am to 5:00 am, but Monday to Thursday as 3:00 am to 5:00 pm. This may be a typing error, but no official page opened confirms the correct Friday time.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/erskine-park-transfer-station"
+   ]
+  },
+  {
+   "what": "Kemps Creek landfill price lists",
+   "details": "Two Cleanaway price lists are online. One is effective 1 May 2026 (general mixed waste $580.32 per tonne, asbestos $610.00, mattress $115.20). The other is effective 1 July 2026 (general mixed waste $604.02, asbestos $635.00, mattress $120.27). The July list is newer and is the one linked from the facility page, so only its prices are recorded as facts.",
+   "urls": [
+    "https://cleanaway.bynder.com/m/3401388bfec9e23a/original/Elizabeth-Drive-Kemps-Creek-Landfill_price-list-15-1-2026.pdf",
+    "https://cleanaway.bynder.com/asset/dc9b6031-3e95-4368-91e6-691642fe8cdb/Elizabeth-Drive-Kemps-Creek-Landfill-Final.pdf"
+   ]
+  },
+  {
+   "what": "Kemps Creek public holiday opening",
+   "details": "Cleanaway's charges brochure effective 1 May 2026 says Kemps Creek is closed on all public holidays. The 2026/27 holiday schedule lists the landfill open 8am to 2pm on 26 and 28 December 2026, and the Australia Day schedule lists 8am to 2pm on 26 January 2027.",
+   "urls": [
+    "https://cleanaway.bynder.com/m/1ab902619b128cd4/original/CW_Web_Asset_Waste-charges-and-services_brochure.pdf",
+    "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+    "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf"
+   ]
+  },
+  {
+   "what": "Fine for putting bulky waste out without a booking",
+   "details": "The council bulky waste page says fines of up to $8,000. The council 3-bin guide 2026 says up to $2,000 for individuals.",
+   "urls": [
+    "https://www.penrithcity.nsw.gov.au/waste-environment/waste/bulky-waste-collection",
+    "https://www.penrithcity.nsw.gov.au/images/waste-environment/waste/3-bin_guide_2026.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "The existing Erskine Park page should give the full address, 85-87 Quarry Road, Erskine Park NSW 2759, and say clearly that the site is closed to the public. The current page address says only Quarry Road, Sydney.",
+  "No gate prices were found for Erskine Park Transfer Station. The Cleanaway charges brochures opened (effective 1 May and 1 July 2026) do not list the site.",
+  "No council-run general waste tip, transfer station or tip shop was found on the council waste pages opened or in the 2026-27 fees and charges schedule, which has no tip gate fees.",
+  "No official public gate prices were found in the Penrith area for general waste by car, ute or trailer, green waste, tyres, fridges, concrete or soil. The council pages opened do not name a site for residents to take general waste.",
+  "Possible extra site, not recorded as a facility: Penrith Landfill / Penrith Waste Management Centre, 842 Mulgoa Road, Mulgoa. It appeared only in search summaries of Wollondilly Shire Council documents, and both PDFs returned 404. Its operator, status, hours and prices are unverified. Check it before publishing.",
+  "The Kemps Creek page is headed closed to public, although it lists business hours and a price list. Whether residents can ever use it is not explained. Its prices are mainly relevant to tipper vehicle loads.",
+  "No Good Friday or Anzac Day hours for 2027 were found for the Cleanaway sites. The Community Recycling Centre is closed on all public holidays.",
+  "No tip vouchers were found on the council pages opened. The free allowance found is four bulky waste collections a year.",
+  "The council sends residents with vapes and other embedded battery products to Blaxland Waste Management Facility (28-30 Attunga Road, Blaxland) and Hawkesbury City Waste Management Facility (1 The Driftway, South Windsor). Both are run by neighbouring councils and were not researched here.",
+  "Private recyclers and scrap metal yards in the Penrith area were not surveyed in full. A single search for private public-access sites returned none."
+ ]
+}

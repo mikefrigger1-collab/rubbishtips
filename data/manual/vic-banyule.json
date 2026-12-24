@@ -1,0 +1,1319 @@
+{
+ "key": "vic-banyule",
+ "council": "Banyule City Council",
+ "facilities": [
+  {
+   "id": "banyule-waste-recovery-centre",
+   "existingSlug": "",
+   "name": "Banyule Waste Recovery Centre",
+   "address": "307-325 Waterdale Rd, Bellfield VIC 3081",
+   "operator": "Banyule City Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "307-325 Waterdale Rd, Bellfield VIC 3081"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Car boot, rear compartment only",
+   "amount": 65,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a car boot costs $65, rear compartment only.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Car boot, rear compartment only | $65 | $35",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Station wagon, rear compartment only",
+   "amount": 85,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a station wagon costs $85, rear compartment only.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Station wagon, rear compartment only | $85 | $55",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "4WD, rear compartment only",
+   "amount": 100,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a 4WD costs $100, rear compartment only.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "4WD, rear compartment only | $100 | $65",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Tray ute, level",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a level tray ute costs $145.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Tray ute, level | $145 | $70",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Bucket or heaped ute, excluding pick-up trucks",
+   "amount": 185,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a bucket or heaped ute costs $185, excluding pick-up trucks.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Bucket or heaped ute, excluding pick-up trucks | $185 | $85",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Small level trailer, up to 6x4",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a small level trailer up to 6x4 costs $145.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Small level trailer, up to 6x4 | $145 | $70",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Small trailer, up to 8x5",
+   "amount": 200,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a small trailer up to 8x5 costs $200.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Small trailer, up to 8x5 | $200 | $85",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "High sided trailer, up to 6x4 to 600mm",
+   "amount": 230,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a high sided trailer up to 6x4, filled to 600mm, costs $230.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "High sided trailer, up to 6x4 to 600mm | $230 | $110",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Level tandem trailer, up to 8x5",
+   "amount": 305,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a level tandem trailer up to 8x5 costs $305.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Level tandem trailer, up to 8x5 | $305 | $110",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp10",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "High sided or heaped tandem trailer, up to 8x5 to 600mm",
+   "amount": 385,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a high sided or heaped tandem trailer up to 8x5, filled to 600mm, costs $385.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "High sided or heaped tandem trailer, up to 8x5 to 600mm | $385 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp11",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Other / larger vehicles or volume, per tonne or m3 as estimated",
+   "amount": 473.8,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "General waste in larger vehicles or volumes costs $473.80 per tonne.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Other / larger vehicles or volume, per tonne or m3 as estimated | $473.80 tonne",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp12",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Other / larger vehicles or volume, per tonne or m3 as estimated",
+   "amount": 190,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "General waste in larger vehicles or volumes can instead be charged at $190 per cubic metre, as estimated.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "$473.80 tonne or $190m3",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp13",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Car boot, rear compartment only",
+   "amount": 35,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a car boot costs $35, rear compartment only, when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Car boot, rear compartment only | $65 | $35",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp14",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Station wagon, rear compartment only",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a station wagon costs $55, rear compartment only, when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Station wagon, rear compartment only | $85 | $55",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp15",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "4WD, rear compartment only",
+   "amount": 65,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a 4WD costs $65, rear compartment only, when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "4WD, rear compartment only | $100 | $65",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp16",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Tray ute, level",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a level tray ute costs $70 when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Tray ute, level | $145 | $70",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp17",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Bucket or heaped ute, excluding pick-up trucks",
+   "amount": 85,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a bucket or heaped ute, excluding pick-up trucks, costs $85 when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Bucket or heaped ute, excluding pick-up trucks | $185 | $85",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp18",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Small level trailer, up to 6x4",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a small level trailer up to 6x4 costs $70 when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Small level trailer, up to 6x4 | $145 | $70",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp19",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Small trailer, up to 8x5",
+   "amount": 85,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a small trailer up to 8x5 costs $85 when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Small trailer, up to 8x5 | $200 | $85",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp20",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "High sided trailer, up to 6x4 to 600mm",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a high sided trailer up to 6x4, filled to 600mm, costs $110 when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "High sided trailer, up to 6x4 to 600mm | $230 | $110",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp21",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Level tandem trailer, up to 8x5",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a level tandem trailer up to 8x5 costs $110 when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Level tandem trailer, up to 8x5 | $305 | $110",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp22",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "High sided or heaped tandem trailer, up to 8x5 to 600mm",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a high sided or heaped tandem trailer up to 8x5, filled to 600mm, costs $145 when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "High sided or heaped tandem trailer, up to 8x5 to 600mm | $385 | $145",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp23",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Other / larger vehicles or volume, per tonne or m3 as estimated",
+   "amount": 265,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste in larger vehicles or volumes costs $265 per tonne when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "$265 tonne or $105m3",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp24",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Other / larger vehicles or volume, per tonne or m3 as estimated",
+   "amount": 105,
+   "unit": "per cubic metre",
+   "feeYear": "unknown",
+   "text": "Green waste in larger vehicles or volumes can instead be charged at $105 per cubic metre, as estimated, when green waste drop-off is open.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "$265 tonne or $105m3",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp25",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas cylinder up to 9kg",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 15,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "BBQ gas cylinders up to 9kg cost $15. Welding cylinders are not accepted.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Gas cylinder up to 9kg | [img Open, dropoff available] | $15",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp26",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "gas cylinder over 9kg",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "BBQ gas cylinders over 9kg cost $20. Welding cylinders are not accepted.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Gas cylinder over 9kg | [img Open, dropoff available] | $20",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp27",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fire extinguisher",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Fire extinguishers cost $25 each, water and carbon dioxide types only.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Price per unit, water and carbon dioxide only",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp28",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or air conditioner",
+   "customer": "household",
+   "load": "",
+   "amount": 49,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Domestic fridges, air conditioners and heat pump hot water systems cost $49.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Fridges, air-conditioners and heat pump hot water systems: domestic | [img Open, dropoff available] | $49",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp29",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "hot water service",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 25,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A gas or electric hot water service costs $25.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "$25, heat pump $55",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp30",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "each",
+   "item": "commercial appliance and degassing",
+   "customer": "commercial",
+   "load": "",
+   "amount": 125,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Commercial appliances and degassing cost $125.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Appliances and degassing: commercial | [img Open, dropoff available] | $125",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp31",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 19,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Motorcycle tyres cost $19, with or without the rim.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Tyres: motorcycle | [img Open, dropoff available] | $19",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp32",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "small tyre",
+   "customer": "not-stated",
+   "load": "wheel rim under 18 inches",
+   "amount": null,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Small tyres with a wheel rim under 18 inches cost $18 to $23. The detail beside that price gives $17 with no rim or $22 with a rim.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Tyres: small (wheel rim under 18 inches) | [img Open, dropoff available] | $18 to $23",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp33",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "large or 4WD tyre",
+   "customer": "not-stated",
+   "load": "wheel rim 18 inches and over",
+   "amount": null,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Large and 4WD tyres with a wheel rim of 18 inches and over cost $24 to $29. The detail beside that price gives $23 with no rim or $28 with a rim.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Tyres: large and 4WD (wheel rim 18 inches and over) | [img Open, dropoff available] | $24 to $29",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp34",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "small tractor tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 75,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Small tractor tyres cost $75.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "$75 small or $90 large",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp35",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "large tractor tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 90,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Large tractor tyres cost $90.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "$75 small or $90 large",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp36",
+   "kind": "price",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fluorescent light",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 1,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Fluorescent lights cost $1 each.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "$1.00 each",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper and cardboard",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household paper and cardboard is free, up to a car boot per visit. It is not accepted in trailers or vans.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Household quantities only, no more than a car boot per visit, not accepted in trailers or vans.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "NTCRS e-waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste covered by the National Television and Computer Recycling Scheme is free.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "E-waste, National Television and Computer Recycling Scheme (NTCRS) | [img Open, dropoff available] | Free",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint is free, up to 100 litres per customer or vehicle per day.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "100 litres per customer/per vehicle per day",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car batteries are free, lead-acid starting, lighting or ignition types only.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Starting, lighting or ignition type batteries. Lead-acid only",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and power tool batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household batteries are free, including A, B, C, D, 9V, button and lithium batteries from phones, toys, handheld devices and power tools.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "A, B, C, D, 9V, button and lithium batteries from phones, handheld devices, toys and power tools",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "real Christmas tree",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Banyule residents can drop off one real Christmas tree free from Boxing Day to the end of February, on Saturdays, Sundays and public holidays. Remove all decorations.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "For Banyule residents, one tree limit from Boxing Day to end-of-February.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "glass bottles, cans and hard plastic containers",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Glass bottles and jars, steel and aluminium cans, and hard plastic containers are free.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Glass bottles and jars | [img Open, dropoff available] | Free",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf8",
+   "kind": "free-item",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "X-ray film",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "X-ray film is free.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "X-ray film | [img Open, dropoff available] | Free",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open weekdays 7:30am to 3:30pm, weekends 7:30am to 12pm.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "weekdays: 7:30am to 3.30pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed Christmas Day, New Year's Day, Anzac Day and Good Friday. Other public holidays are 7:30am to 12pm.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "The centre is closed Christmas Day, New Years Day, ANZAC Day and Good Friday.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Garden organics drop-off is marked closed for two months. Check with the council before bringing green waste.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Closed, dropoff unavailable for two months. Watch this space.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "used motor oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Used motor oil drop-off is temporarily closed.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Closed, dropoff unavailable. Watch this space.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn3",
+   "kind": "notice",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Safety and infrastructure upgrades are under way, so some waste is no longer accepted and the hours for some waste have changed.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "We are currently undergoing safety and infrastructure upgrades to the Waste Recovery Centre.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn4",
+   "kind": "notice",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mixed loads are charged at the most expensive rate, so sort your load into groups before you arrive.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Mixed loads are charged at most expensive rate. All fees include GST.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn5",
+   "kind": "notice",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Do not bring waste on a bicycle or motorcycle, or in a removalist van.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Please do not bring waste to the centre on bicycles, motorcycles or in a removalist van.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn6",
+   "kind": "notice",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Space for cardboard, e-waste and paint can fill up, and you may need to return later.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Cardboard, e-waste and the Paintback scheme are in high demand and may exceed capacity.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "other e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste outside the National Television and Computer Recycling Scheme is accepted at general waste prices.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "E-waste, non-NTCRS",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "When garden organics drop-off is open, it is limited to household quantities on Saturdays, Sundays and public holidays.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Household quantities only",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx1",
+   "kind": "refused",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mattresses are not accepted. Book a mattress collection with the council instead.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Book a mattress collection",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx2",
+   "kind": "refused",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "rubble",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Rubble is not accepted. That covers concrete, soil, rock, sleepers, loads of building products, plaster and other very dusty waste.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Rubble is considered to be product containing concrete, soil, rock, sleepers, loads of building products and waste with high dust content.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx3",
+   "kind": "refused",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is not accepted because it is classed as rubble.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Rubble is considered to be product containing concrete, soil, rock, sleepers, loads of building products and waste with high dust content.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx4",
+   "kind": "refused",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items that cannot be crushed",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Items the compactor cannot crush are refused as rubble, such as pianos, long wooden poles and ironbark sleepers.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "It also includes any item that cannot be crushed in the compactor waste pits",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx5",
+   "kind": "refused",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "We do not accept asbestos.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx6",
+   "kind": "refused",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pesticides, cleaning and pool chemicals, cosmetics, fuel, motor vehicle fluids, gas canisters, glues and cooking oil are not accepted. Take them to a Detox Your Home event.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "These items can be taken to a Detox Your Home event.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx7",
+   "kind": "refused",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "EV, e-bike and solar batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "EV, hybrid and e-bike batteries, and commercial or household solar batteries, are not accepted.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Batteries: EV, hybrid, e-bike batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx8",
+   "kind": "refused",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "LPG tanks and welding tanks",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "LPG and fuel tanks, large gas cylinders and welding tanks are not accepted.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "large gas cylinders and welding tanks",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx9",
+   "kind": "refused",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "plate glass and window panels",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Plate glass, large window panels and glass sliding door panels are not accepted.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "plate glass/large window panels/glass sliding door panels and glass IGUs",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "my1",
+   "kind": "payment",
+   "facilityIds": [
+    "banyule-waste-recovery-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pay by credit card or EFT. Cash is not accepted.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Payment is by credit cards or EFT transfer only. We do not accept cash.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mk1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Banyule residents can book a hard waste collection, subject to availability.",
+   "sourceUrl": "https://www.banyule.vic.gov.au/Waste-environment/Waste-Recovery-Centre",
+   "quote": "Banyule residents can book a hard waste collection (subject to availability).",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": []
+}

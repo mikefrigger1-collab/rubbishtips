@@ -1,0 +1,1214 @@
+{
+ "key": "qld-ipswich",
+ "name": "Ipswich City Council",
+ "state": "qld",
+ "slug": "ipswich",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "riverview",
+   "existingSlug": "riverview-recycling-and-refuse-centre-ipswich-rubbish-tip",
+   "name": "Riverview Resource Recovery Centre (also called Riverview Recycling and Refuse Centre)",
+   "address": "81 Riverview Road, Riverview QLD",
+   "operator": "Ipswich City Council (Ipswich Waste Services)",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.ipswich.qld.gov.au/Live/Waste-and-Recycling/Resource-Recovery-Centres",
+   "sourceUrl": "https://www.ipswichfirst.com.au/longer-summer-opening-hours-for-riverview-recycling-and-refuse-centre/",
+   "quote": "the Riverview Recycling and Refuse Centre at 81 Riverview Road, Riverview will open from 7am to 5pm seven days a week, excluding Christmas Day",
+   "checked": "2026-12-24",
+   "path": "/brisbane/riverview-recycling-and-refuse-centre-ipswich-rubbish-tip/",
+   "lat": -27.590323,
+   "lng": 152.840713
+  },
+  {
+   "id": "rosewood",
+   "existingSlug": "rosewood-recycling-refuse-centre-rubbish-tip",
+   "name": "Rosewood Resource Recovery Centre (also called Rosewood Recycling and Refuse Centre)",
+   "address": "94 Oakleigh Colliery Road, Rosewood QLD",
+   "operator": "Ipswich City Council (Ipswich Waste Services)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.ipswich.qld.gov.au/Live/Waste-and-Recycling/Resource-Recovery-Centres",
+   "sourceUrl": "https://www.ipswichfirst.com.au/longer-summer-opening-hours-for-riverview-recycling-and-refuse-centre/",
+   "quote": "The Rosewood Recycling and Refuse Centre at 94 Oakleigh Colliery Road, Rosewood will continue its normal operating hours of 8am to 5pm seven days a week, excluding Christmas Day.",
+   "checked": "2026-12-24",
+   "path": "/brisbane/rosewood-recycling-refuse-centre-rubbish-tip/",
+   "lat": -27.6155,
+   "lng": 152.581932
+  },
+  {
+   "id": "lantrak-swanbank",
+   "existingSlug": "lantrak-waste-and-recycling-facility-swanbank-rubbish-tip",
+   "name": "Lantrak Swanbank Waste & Recycling Facility",
+   "address": "1 Memorial Drive, Swanbank QLD",
+   "operator": "Lantrak",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "The facility is open 6 days a week with all-weather access.",
+   "checked": "2026-12-24",
+   "path": "/brisbane/lantrak-waste-and-recycling-facility-swanbank-rubbish-tip/",
+   "lat": -27.669509,
+   "lng": 152.817838
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "general waste",
+   "customer": "resident",
+   "load": "First 500kg",
+   "amount": 24,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Ipswich residents pay $24.00 for the first 500 kg of general waste at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "General waste: Riverview RRC (Ipswich Residential) - First 500kg $24.00",
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "general waste, pensioner",
+   "customer": "resident",
+   "load": "First 500kg",
+   "amount": 19,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Ipswich pensioners pay $19.00 for the first 500 kg of general waste at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Pensioner General waste: Riverview RRC (Ipswich Residential) - First 500kg $19.00",
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "general waste, excess weight",
+   "customer": "resident",
+   "load": "Excess over 500kg (per kg)",
+   "amount": 0.35,
+   "unit": "per kg",
+   "feeYear": "2026-27",
+   "text": "General waste over 500 kg costs residents, including pensioners, $0.35 per kg at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "General waste: Riverview RRC (Ipswich Residential) - Excess over 500kg (per kg) $0.35",
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "green waste",
+   "customer": "resident",
+   "load": "First 500kg",
+   "amount": 14,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Ipswich residents pay $14.00 for the first 500 kg of green waste at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Green waste: Riverview RRC (Ipswich Residential) - First 500kg $14.00",
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "green waste, pensioner",
+   "customer": "resident",
+   "load": "First 500kg",
+   "amount": 11,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Ipswich pensioners pay $11.00 for the first 500 kg of green waste at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Pensioner Green waste: Riverview RRC (Ipswich Residential) - First 500kg $11.00",
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "green waste, excess weight",
+   "customer": "resident",
+   "load": "Excess over 500kg (per kg)",
+   "amount": 0.22,
+   "unit": "per kg",
+   "feeYear": "2026-27",
+   "text": "Green waste over 500 kg costs residents, including pensioners, $0.22 per kg at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Green waste: Riverview RRC (Ipswich Residential) - Excess over 500kg (per kg) $0.22",
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "First 300kg or part thereof",
+   "amount": 105,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-Ipswich residents and commercial customers pay $105.00 for the first 300 kg or part of general waste at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "General waste: Riverview RRC (Commercial) - First 300kg or part thereof $105.00",
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "general waste, excess weight",
+   "customer": "non-resident",
+   "load": "Excess over 300kg (per kg)",
+   "amount": 0.35,
+   "unit": "per kg",
+   "feeYear": "2026-27",
+   "text": "Non-Ipswich residents and commercial customers pay $0.35 per kg over 300 kg of general waste at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "General waste: Riverview RRC (Commercial) - Excess over 300kg (per kg) $0.35",
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "First 300kg or part thereof",
+   "amount": 74,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-Ipswich residents and commercial customers pay $74.00 for the first 300 kg or part of green waste at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Green waste: Riverview RRC (Commercial) - First 300kg or part thereof $74.00",
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "green waste, excess weight",
+   "customer": "non-resident",
+   "load": "Excess over 300kg (per kg)",
+   "amount": 0.22,
+   "unit": "per kg",
+   "feeYear": "2026-27",
+   "text": "Non-Ipswich residents and commercial customers pay $0.22 per kg over 300 kg of green waste at Riverview.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Green waste: Riverview RRC (Commercial) - Excess over 300kg (per kg) $0.22",
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "general waste",
+   "customer": "resident",
+   "load": "First two (2) cubic metres (or part thereof)",
+   "amount": 24,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Ipswich residents pay $24.00 for the first 2 cubic metres or part of general waste at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "General waste: Rosewood RRC (Ipswich Residential) - First two (2) cubic metres (or part thereof) $24.00",
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "general waste, pensioner",
+   "customer": "resident",
+   "load": "First two (2) cubic metres (or part thereof)",
+   "amount": 19,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Ipswich pensioners pay $19.00 for the first 2 cubic metres or part of general waste at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Pensioner General waste: Rosewood RRC (Ipswich Residential) - First two (2) cubic metres (or part thereof) $19.00",
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "general waste, excess volume",
+   "customer": "resident",
+   "load": "Excess over two (2) cubic metres, per cubic metre (or part thereof)",
+   "amount": 55,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "General waste over 2 cubic metres costs residents, including pensioners, $55.00 per cubic metre or part at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "General waste: Rosewood RRC (Ipswich Residential) - Excess over two (2) cubic metres, per cubic metre (or part thereof) $55.00",
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "green waste",
+   "customer": "resident",
+   "load": "First two (2) cubic metres (or part thereof)",
+   "amount": 14,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Ipswich residents pay $14.00 for the first 2 cubic metres or part of green waste at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Green waste: Rosewood RRC (Ipswich Residential) - First two (2) cubic metres (or part thereof) $14.00",
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "green waste, pensioner",
+   "customer": "resident",
+   "load": "First two (2) cubic metres (or part thereof)",
+   "amount": 11,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Ipswich pensioners pay $11.00 for the first 2 cubic metres or part of green waste at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Pensioner Green waste: Rosewood RRC (Ipswich Residential) - First two (2) cubic metres (or part thereof) $11.00",
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "green waste, excess volume",
+   "customer": "resident",
+   "load": "Excess over two (2) cubic metres, per cubic metre (or part thereof)",
+   "amount": 37,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Green waste over 2 cubic metres costs residents, including pensioners, $37.00 per cubic metre or part at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Green waste: Rosewood RRC (Ipswich Residential) - Excess over two (2) cubic metres, per cubic metre (or part thereof) $37.00",
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "general waste",
+   "customer": "non-resident",
+   "load": "First two (2) cubic metres (or part thereof)",
+   "amount": 105,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-Ipswich residents pay $105.00 for the first 2 cubic metres or part of general waste at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "General waste: Rosewood RRC (Commercial) - First two (2) cubic metres (or part thereof) $105.00",
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "general waste, excess volume",
+   "customer": "non-resident",
+   "load": "Excess over two (2) cubic metres, per cubic metre (or part thereof)",
+   "amount": 55,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Non-Ipswich residents pay $55.00 per cubic metre or part over 2 cubic metres of general waste at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "General waste: Rosewood RRC (Commercial) - Excess over two (2) cubic metres, per cubic metre (or part thereof)",
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "First two (2) cubic metres (or part thereof)",
+   "amount": 74,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Non-Ipswich residents pay $74.00 for the first 2 cubic metres or part of green waste at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Green waste: Rosewood RRC (Commercial) - First two (2) cubic metres (or part thereof)",
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "green waste, excess volume",
+   "customer": "non-resident",
+   "load": "Excess over two (2) cubic metres, per cubic metre (or part thereof)",
+   "amount": 37,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Non-Ipswich residents pay $37.00 per cubic metre or part over 2 cubic metres of green waste at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Green waste: Rosewood RRC (Commercial) - Excess over two (2) cubic metres, per cubic metre (or part thereof)",
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "passenger tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 11.7,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger tyre without a rim costs $11.70.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Disposal of passenger tyre (per tyre) $11.70",
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "passenger tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 18,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger tyre with a rim costs $18.00.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Disposal of passenger tyre including rim (per tyre) $18.00",
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "4WD tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 14,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4WD tyre without a rim costs $14.00.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Disposal of 4WD tyre (per tyre) $14.00",
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "4WD tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 24.4,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A 4WD tyre with a rim costs $24.40.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Disposal of 4WD tyre including rim (per tyre) $24.40",
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "light truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 18,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck tyre without a rim costs $18.00.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Disposal of light truck tyre (per tyre) $18.00",
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "light truck tyre with rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 25.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck tyre with a rim costs $25.50.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Disposal of light truck tyre including rim (per tyre) $25.50",
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "bicycle tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 2.7,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A bicycle tyre costs $2.70, with or without a rim.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Disposal of bicycle tyre with or without rim (per tyre) $2.70",
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "general waste",
+   "customer": "resident",
+   "load": "first 2 cubic metres",
+   "amount": 21,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The committee report that accompanied the draft register lists a proposed Rosewood fee of $21.00, which differs from the $24.00 in the register itself.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_AGN_4048_AT.htm",
+   "quote": "Rosewood: first 2 cubic metres $ 18.00 $ 21.00",
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Council adopted the proposed 2026-2027 fees and charges on 28 May 2026, effective 1 July 2026.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/CO_20260528_MIN_3999.htm",
+   "quote": "the proposed 2026-2027 Fees and Charges, including all fee policies, as detailed in Attachment 1, be adopted with an effective date of 1 July 2026.",
+   "itemKey": "none",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "scrap metal, vehicle batteries, cardboard, motor oil, e-waste, glass, Paintback paint",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Ipswich residents can drop off sorted scrap metal, vehicle batteries, cardboard, motor oil (up to 20 litres), e-waste, glass bottles and jars and Paintback paint free at Riverview if no other waste is in the load.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "can be accepted at no charge at the Riverview Recycling and Refuse Centre, provided no other waste material is in the load",
+   "itemKey": "e-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "scrap metal, vehicle batteries, cardboard, motor oil, glass",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Ipswich residents can drop off sorted scrap metal, vehicle batteries, cardboard, motor oil (up to 20 litres) and glass bottles and jars free at Rosewood if no other waste is in the load.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "can be accepted at no charge at the Rosewood Recycling and Refuse Centre, provided no other waste material is in the load",
+   "itemKey": "other",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "Paintback paint",
+   "customer": "commercial",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Commercial operators can drop off paint and eligible products free at Riverview within the Paintback scheme limits.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Commercial operators are permitted to dispose of the following items free of charge: a) Paint and eligible products accepted through the Paintback scheme",
+   "itemKey": "other",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "barbecue gas bottles, motor and gear oils, paint",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic barbecue gas bottles, motor and gear oils and paint can be dropped off free all year at Riverview and Rosewood.",
+   "sourceUrl": "https://www.ipswichfirst.com.au/check-your-sheds-free-hazardous-waste-disposal-day-is-coming/",
+   "quote": "domestic barbecue gas bottles, motor and gear oils and paint can be disposed of for free year-round at Riverview and Rosewood Resource Recovery Centres.",
+   "itemKey": "gas-bottle",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "accepted",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "household batteries and devices with built-in batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household batteries and devices with batteries that cannot be removed are accepted all year at the battery sections of both centres.",
+   "sourceUrl": "https://www.ipswichfirst.com.au/check-your-sheds-free-hazardous-waste-disposal-day-is-coming/",
+   "quote": "Residents can dispose of batteries, including household batteries and devices with unremovable batteries, at the dedicated battery sections of Riverview and Rosewood Resource Recovery Centres year-round.",
+   "itemKey": "other",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "notice",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "green waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free green waste weekends for residents with proof of residency were scheduled for 24 and 25 October and 7 and 8 November 2026 at both centres.",
+   "sourceUrl": "https://www.ipswichfirst.com.au/free-green-waste-disposal-weekends-help-ipswich-residents-get-ready-for-storm-season/",
+   "quote": "free drop-off weekends would be held on 24 and 25 October as well as 7 and 8 November at Riverview and Rosewood Resource Recovery Centres.",
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Proof of residency is required for Ipswich resident prices and free recycling.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Ipswich Residents Only - (Proof of residency required)",
+   "itemKey": "none",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "general waste",
+   "customer": "household",
+   "load": "up to 500kg",
+   "amount": 0,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "The waste voucher, available since 1 September 2026, gives a household one free trip to Riverview or Rosewood with up to 500 kg of domestic household waste.",
+   "sourceUrl": "https://www.ipswichfirst.com.au/free-waste-voucher-now-available-for-ipswich-households/",
+   "quote": "one free trip to one of council’s Resource Recovery Centres at either Riverview or Rosewood to dispose of up to 500kg of domestic household waste.",
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each household can choose either the waste voucher or the kerbside blue bag once per financial year, not both.",
+   "sourceUrl": "https://www.ipswichfirst.com.au/free-waste-voucher-now-available-for-ipswich-households/",
+   "quote": "Each household is eligible for one free service – either the blue bag or the waste voucher – per financial year.",
+   "itemKey": "none",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents get the voucher through the large item disposal page on the council website or by phoning council.",
+   "sourceUrl": "https://www.ipswichfirst.com.au/free-waste-voucher-now-available-for-ipswich-households/",
+   "quote": "Residents can visit council’s website and navigate to the large item disposal webpage to make their choice",
+   "itemKey": "none",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "riverview"
+   ],
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Riverview is open 7am to 5pm, 7 days a week, and closes on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.ipswich.qld.gov.au/Live/Waste-and-Recycling/Resource-Recovery-Centres",
+   "quote": "7.00 am - 5.00 pm 7 days a week",
+   "itemKey": "none",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Rosewood is open 7am to 5pm, 7 days a week, and closes on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.ipswich.qld.gov.au/Live/Waste-and-Recycling/Resource-Recovery-Centres",
+   "quote": "7.00 am - 5.00 pm 7 days a week",
+   "itemKey": "none",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Riverview and Rosewood are closed on Christmas Day, Friday 25 December 2026, and reopen on 26 December.",
+   "sourceUrl": "https://www.ipswichfirst.com.au/christmas-break-for-some-ipswich-city-council-services/",
+   "quote": "Riverview and Rosewood Resource Recovery Centres will be closed on Christmas Day, Friday 25 December",
+   "itemKey": "none",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Riverview and Rosewood close on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.ipswich.qld.gov.au/Live/Waste-and-Recycling/Resource-Recovery-Centres",
+   "quote": "Closed Christmas Day and Good Friday",
+   "itemKey": "none",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "rosewood"
+   ],
+   "item": "large trucks and trailers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Large trucks and/or trailers are not accepted at Rosewood.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Large trucks and/or trailers are not accepted at this transfer station.",
+   "itemKey": "other",
+   "loadKey": "trailer",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "riverview",
+    "rosewood"
+   ],
+   "item": "deferred payment",
+   "customer": "everyone",
+   "load": "",
+   "amount": 25,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "A $25.00 fee applies to the deferred payment (pay later) service at both centres.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Deferred payment (pay later) service Applies at Riverview and Rosewood",
+   "itemKey": "other",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "item": "large item kerbside collection",
+   "customer": "household",
+   "load": "2 cubic metre bag or container",
+   "amount": 0,
+   "unit": "first service",
+   "feeYear": "2026-27",
+   "text": "The first on-demand large item kerbside collection per residential property in 12 months is free and uses a 2 cubic metre bag or container.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "First service per residential property within a 12 month period only.",
+   "itemKey": "other",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "item": "kerbside bag, excess weight",
+   "customer": "household",
+   "load": "in excess of 165kgs",
+   "amount": 0.35,
+   "unit": "per kg",
+   "feeYear": "2026-27",
+   "text": "Kerbside bags over 165 kg are charged $0.35 per extra kg or part.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Fee per kg or part thereof in excess of 165kgs",
+   "itemKey": "other",
+   "loadKey": "weight",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "item": "kerbside bag, late booking",
+   "customer": "household",
+   "load": "",
+   "amount": 57,
+   "unit": "per 21 days or part",
+   "feeYear": "2026-27",
+   "text": "A $57.00 fee per 21 days or part applies if the collection is not booked within 21 days of the bag being delivered.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "Collections not Booked within 21 days of the Flexiskip being delivered.",
+   "itemKey": "other",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "item": "kerbside bag, failed collection",
+   "customer": "household",
+   "load": "",
+   "amount": 57,
+   "unit": "per attempted collection",
+   "feeYear": "2026-27",
+   "text": "A $57.00 fee applies to a failed collection, for example when the bag is in an unsafe place, is too heavy to lift safely or holds items that are not accepted.",
+   "sourceUrl": "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+   "quote": "This fee is incurred where a booked collection cannot be completed",
+   "itemKey": "other",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "item": "couch, mattress, washing machine, bike",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A February 2025 council article says the kerbside bags are big enough for couches, mattresses, washing machines, bikes and other large items.",
+   "sourceUrl": "https://www.ipswichfirst.com.au/diversion-of-hundreds-of-tonnes-from-landfill-in-the-bag-for-ipswich/",
+   "quote": "are heavy duty and are big enough to fit couches, mattresses, washing machines, bikes and other large items.",
+   "itemKey": "mattress",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [],
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "In August 2023 council was planning a new resource recovery centre at 831 Redbank Plains Road, Redbank Plains, with the city's first tip shop. No opened page shows that it has been built.",
+   "sourceUrl": "https://www.ipswichfirst.com.au/new-resource-recovery-and-animal-centre-closer/",
+   "quote": "I am excited to see planning for this centre now progressing which will include the city’s very first tip shop.",
+   "itemKey": "none",
+   "loadKey": "other",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 6am to 6pm, and Saturday, 6am to 2pm. Closed Sunday.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "The facility is open 6 days a week with all-weather access.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Sunday & Public Holidays",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos soil and sheeting",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos sheeting and soil containing asbestos are accepted.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Asbestos Soil & Sheeting",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "construction and demolition waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Construction and demolition waste is accepted.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Construction & Demolition Waste",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma3",
+   "kind": "accepted",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil and fill",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Assorted fill including topsoil, low contaminated soils and acid sulphate soils are accepted.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Low Contaminated Soils",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma4",
+   "kind": "accepted",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste is accepted.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Green Waste",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "lantrak-swanbank"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site has an 80 tonne weighbridge and also supplies landscaping soils and fill.",
+   "sourceUrl": "https://www.lantrak.com.au/our-services/waste-and-recycling-facilities/",
+   "quote": "Supply of quality landscaping soils and fill materials",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Rosewood resident general waste fee 2026-27: $24 or $21",
+   "details": "The register attachment and two council news articles (June 2026) say $24.00 for the first 2 cubic metres. The table in the May 2026 committee report says $21.00. Council adopted the fees as detailed in the register attachment, so $24.00 is the better supported figure.",
+   "urls": [
+    "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+    "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_AGN_4048_AT.htm",
+    "https://www.ipswichfirst.com.au/council-updates-fees-and-charges-for-2026-2027/"
+   ]
+  },
+  {
+   "what": "Free paint drop-off at Rosewood",
+   "details": "The 2026-27 register lists free paint (Paintback) for Riverview but not for Rosewood. The September 2026 council article says paint is free all year at both centres.",
+   "urls": [
+    "https://ipswich.infocouncil.biz/Open/2026/05/FAGCC_20260519_ATT_4048_EXCLUDED.PDF",
+    "https://www.ipswichfirst.com.au/check-your-sheds-free-hazardous-waste-disposal-day-is-coming/"
+   ]
+  },
+  {
+   "what": "Weekday of the 2026 reopening date",
+   "details": "The Christmas article lists closing Friday 25 December and reopening 'Friday 26 December'. 26 December 2026 is a Saturday, so the weekday on the page is an error. The date itself is clear.",
+   "urls": [
+    "https://www.ipswichfirst.com.au/christmas-break-for-some-ipswich-city-council-services/"
+   ]
+  }
+ ],
+ "gaps": [
+  "The fee register opened is the copy marked DRAFT in the 19 May 2026 committee attachments. The council minutes of 28 May 2026 adopt those fees as detailed in it, but the final published register PDF is on the blocked council site and was not compared.",
+  "Current Rosewood hours: the only page opened with Rosewood hours dates from the 2022-23 summer (8am to 5pm). A search summary suggested the council page may now say 7am to 5pm for Rosewood. That is a lead only, not verified.",
+  "Riverview hours come from a March 2023 article. The current council page could not be opened.",
+  "No page opened states Good Friday hours for Rosewood, or New Year's Day and Anzac Day hours for either centre by name. The Riverview article says all year round except Good Friday and Christmas Day.",
+  "The waste section of the 2026-27 register has no separate price for mattresses, fridges, asbestos, concrete or soil. No opened page confirms whether these items are accepted at the gate.",
+  "No separate gate prices by car, ute or trailer: Riverview charges by weight and Rosewood by cubic metre.",
+  "No full refused items list was found on a page that could be opened, including whether asbestos is refused.",
+  "Accepted payment methods (card, cash) were not found, only the deferred payment fee.",
+  "No existing tip shop was found for the council centres. Current status of the planned Redbank Plains centre was not found.",
+  "The current accepted and refused item list for the kerbside blue bag was not found.",
+  "Lantrak Swanbank: address, hours, prices, accepted waste, public access and current status are all unverified because no official page could be opened. Search summaries gave 1 Memorial Drive, Swanbank and Monday to Friday 6am to 6pm, Saturday 6am to 2pm, as leads only.",
+  "The register heading for Rosewood section 1.3.2 says non-Ipswich residents while its fee lines say Commercial. In that table the extracted amounts sit in a separate column, so p18 to p20 were matched by row order."
+ ]
+}

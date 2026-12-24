@@ -1,0 +1,73 @@
+{
+ "key": "wa-swan",
+ "council": "City of Swan",
+ "facilities": [
+  {
+   "id": "brajkovich-bullsbrook",
+   "existingSlug": "brajkovich-demolition-and-salvage-bullsbrook-rubbish-tip",
+   "name": "Brajkovich Landfill North",
+   "address": "91 Walyunga Road, Bullsbrook WA 6084",
+   "operator": "",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.brajkovichdemolition.com.au/landfill/",
+   "sourceUrl": "https://www.dpird.wa.gov.au/siteassets/documents/biosecurity/incidents/pshb/approved-waste-sites---09.2025.pdf",
+   "quote": "Bullsbrook Brajkovic Landfill North 91 Walyunga Road"
+  },
+  {
+   "id": "brajkovich-upper-swan",
+   "existingSlug": "brajkovich-demolition-and-salvage-upper-swan-rubbish-tip",
+   "name": "Brajkovich Demolition & Salvage, salvage yard",
+   "address": "1686 Great Northern Highway, Upper Swan WA 6059",
+   "operator": "Brajkovich Demolition & Salvage",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://www.brajkovichdemolition.com.au/",
+   "sourceUrl": "https://www.brajkovichdemolition.com.au/",
+   "quote": "Salvage Yard: 1686 Great Northern Hwy, Upper Swan, WA 6059"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "brajkovich-upper-swan"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Upper Swan site is a demolition company's salvage yard, with salvaged items for DIY projects and collectors.",
+   "sourceUrl": "https://www.brajkovichdemolition.com.au/",
+   "quote": "we have collected a wide assortment of salvage items. This is ideal for DIY projects and collectors.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "brajkovich-bullsbrook"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Brajkovich Demolition & Salvage lists 91 Walyunga Road, Bullsbrook among its landfill and recycling facilities.",
+   "sourceUrl": "https://www.brajkovichdemolition.com.au/",
+   "quote": "Address: 91 Walyunga Rd Bullsbrook WA 6084",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": []
+}

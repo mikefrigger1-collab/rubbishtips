@@ -1,0 +1,1401 @@
+{
+ "key": "nsw-fairfield",
+ "name": "Fairfield City Council",
+ "state": "nsw",
+ "slug": "fairfield",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "veolia-wetherill",
+   "existingSlug": "veolia-wetherill-resource-recovery-facility-transfer-station",
+   "name": "Veolia Wetherill Resource Recovery Facility",
+   "address": "20 Davis Road, Wetherill Park NSW 2164",
+   "operator": "Veolia",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Wetherill Park Resource Recovery Facility accepts self-tipping vehicles only. Hand-unloading customers are not accepted.",
+   "checked": "2026-12-24",
+   "path": "/sydney/veolia-wetherill-resource-recovery-facility-transfer-station/",
+   "lat": -33.836345,
+   "lng": 150.896853
+  },
+  {
+   "id": "fairfield-drop-off",
+   "existingSlug": "",
+   "name": "Fairfield City Council Recycling Drop Off Centre",
+   "address": "Corner of Davis Road and Widemere Road, Wetherill Park NSW (entry via the Sustainable Resource Centre)",
+   "operator": "Fairfield City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "Corner of Davis and Widemere Roads, Wetherill Park.",
+   "checked": "2026-12-24",
+   "path": "/nsw/fairfield/fairfield-drop-off/"
+  },
+  {
+   "id": "fairfield-src",
+   "existingSlug": "",
+   "name": "Sustainable Resource Centre (SRC)",
+   "address": "Corner of Hassall Street and Widemere Road, Wetherill Park NSW 2164",
+   "operator": "Fairfield City Council",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "quote": "Corner of Hassall Street and Widemere Road, Wetherill Park.",
+   "checked": "2026-12-24",
+   "path": "/nsw/fairfield/fairfield-src/"
+  },
+  {
+   "id": "liverpool-crc",
+   "existingSlug": "",
+   "name": "Liverpool Community Recycling Centre",
+   "address": "99 Rose Street, Liverpool NSW 2170",
+   "operator": "Liverpool City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.liverpool.nsw.gov.au/services/waste-and-recycling/community-recycling-centre",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Community-Recycling-Centres",
+   "quote": "The closest CRC to Fairfield City is the: Liverpool Community Recycling Centre, 99 Rose Street, Liverpool, NSW 2170",
+   "checked": "2026-12-24",
+   "path": "/nsw/fairfield/liverpool-crc/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "CAR",
+   "amount": 20,
+   "unit": "per car, minimum charge",
+   "feeYear": "2026-27",
+   "text": "Green waste costs at least $20 per car, with the final price set at the weighbridge.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "CAR: $20 per car (minimum charge)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "UTE",
+   "amount": 35,
+   "unit": "per ute, minimum charge",
+   "feeYear": "2026-27",
+   "text": "Green waste costs at least $35 per ute, with the final price set at the weighbridge.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "UTE: $35 (minimum charge)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "VAN OR STANDARD TRAILER 1.8 x 1.2",
+   "amount": 50,
+   "unit": "per van or trailer, minimum charge",
+   "feeYear": "2026-27",
+   "text": "Green waste costs at least $50 for a van or a standard 1.8 x 1.2 trailer, with the final price set at the weighbridge.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "VAN OR STANDARD TRAILER 1.8 x 1.2: $50 (minimum charge)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Per Car (full load)",
+   "amount": 20,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "The council fees schedule lists green waste at $20 per car for a full load.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Per Car (full load) N $18.18 $1.82 $20.00 Per Vehicle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Per Ute (full load)",
+   "amount": 35,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "The council fees schedule lists green waste at $35 per ute for a full load.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Per Ute (full load) N $31.82 $3.18 $35.00 Per Vehicle",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Per Van or Standard Trailer (1.8 x 1.2m with 1m height, full load)",
+   "amount": 50,
+   "unit": "per vehicle",
+   "feeYear": "2026-27",
+   "text": "The council fees schedule lists green waste at $50 for a van or standard trailer, full load up to 1 m high.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "N $45.45 $4.55 $50.00 Per",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete, no steel",
+   "customer": "everyone",
+   "load": "",
+   "amount": 8,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean concrete with no steel costs $8 per tonne, with a $10 minimum charge.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/6/documents/services/src/qmi-src-013-src-customer-price-list.pdf",
+   "quote": "Clean Concrete (No Steel) - Min $10 charge $ 8.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete, light steel",
+   "customer": "everyone",
+   "load": "",
+   "amount": 10.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean concrete with light steel, up to 1200 mm x 450 mm, costs $10.50 per tonne.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Clean Concrete (Light Steel Max Size 1200mm X 450mm) P $9.55 $0.95 $10.50 TONNE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete, heavy steel",
+   "customer": "everyone",
+   "load": "",
+   "amount": 13,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean concrete with heavy steel costs $13 per tonne.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Clean Concrete (Heavy Steel Maximum Size) P $11.82 $1.18 $13.00 TONNE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete, hand unloaded",
+   "customer": "everyone",
+   "load": "Hand Unloading",
+   "amount": 35,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Hand unloaded clean concrete costs $35 per tonne.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Clean Concrete (Hand Unloading) P $31.82 $3.18 $35.00 TONNE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clay bricks and terracotta",
+   "customer": "everyone",
+   "load": "",
+   "amount": 15.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clay bricks and terracotta cost $15.50 per tonne.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Clay Bricks/Terracotta P $14.09 $1.41 $15.50 TONNE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clay bricks and terracotta, hand unloaded",
+   "customer": "everyone",
+   "load": "Hand Unloading",
+   "amount": 35,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Hand unloaded clay bricks and terracotta cost $35 per tonne.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Clay Bricks/Terracotta (Hand Unloading) P $31.82 $3.18 $35.00 TONNE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "asphalt, ripped or profiled",
+   "customer": "everyone",
+   "load": "",
+   "amount": 10.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Ripped or profiled asphalt costs $10.50 per tonne.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Asphalt (Ripped) P $9.55 $0.95 $10.50 TONNE",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "minimum charge, not hand unloaded",
+   "customer": "everyone",
+   "load": "incoming materials below 1 tonne",
+   "amount": 10,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "A $10 minimum applies to incoming loads under 1 tonne that are not hand unloaded.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Minimum $10.00 per tonne for any incoming materials below 1 tonne.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "minimum charge, hand unloaded",
+   "customer": "everyone",
+   "load": "incoming materials below 1 tonne",
+   "amount": 30,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The council fees schedule and SRC price list set a $30 minimum for hand unloaded concrete, bricks and terracotta.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Minimum $30.00 per tonne for any incoming materials below 1 tonne.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "minimum charge, hand unloaded",
+   "customer": "everyone",
+   "load": "Hand unload",
+   "amount": 35,
+   "unit": "minimum charge",
+   "feeYear": "unknown",
+   "text": "The SRC web page says hand unload fees are $35 a tonne with a $35 minimum charge.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "quote": "Hand unload fees are $35.00 a tonne with minimum charge of $35.00.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "dry general waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 552.05,
+   "unit": "per tonne",
+   "feeYear": "2024-25 (effective 1 July 2024)",
+   "text": "Dry general waste was $552.05 per tonne at Wetherill Park from 1 July 2024. This is an old price list.",
+   "sourceUrl": "https://camden.nsw.gov.au/assets/pdfs/Waste-Services/Problem-Waste/Veolia-NSW-Waste-Charges-Services-Brochure-8.06.24.pdf",
+   "quote": "Dry material $551.20 $547.25 $548.02 $557.39 $552.05",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste containing food",
+   "customer": "everyone",
+   "load": "",
+   "amount": 572.59,
+   "unit": "per tonne",
+   "feeYear": "2024-25 (effective 1 July 2024)",
+   "text": "Mixed putrescible waste was $572.59 per tonne at Wetherill Park from 1 July 2024. This is an old price list.",
+   "sourceUrl": "https://camden.nsw.gov.au/assets/pdfs/Waste-Services/Problem-Waste/Veolia-NSW-Waste-Charges-Services-Brochure-8.06.24.pdf",
+   "quote": "Mixed Putrescible material $572.59 $571.43 $572.59 $528.11 $493.46",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum charge, putrescible and dry waste",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 100,
+   "unit": "minimum charge",
+   "feeYear": "2024-25 (effective 1 July 2024)",
+   "text": "The minimum charge for general waste at Wetherill Park was $100 from 1 July 2024. This is an old price list.",
+   "sourceUrl": "https://camden.nsw.gov.au/assets/pdfs/Waste-Services/Problem-Waste/Veolia-NSW-Waste-Charges-Services-Brochure-8.06.24.pdf",
+   "quote": "Putrescible and dry material $100.00 $109.00 $110.50 $100.00 $100.00 $528.11 $493.46",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": 613.5,
+   "unit": "per tonne",
+   "feeYear": "2024-25 (effective 1 July 2024)",
+   "text": "Asbestos was $613.50 per tonne from 1 July 2024. This is an old price list.",
+   "sourceUrl": "https://camden.nsw.gov.au/assets/pdfs/Waste-Services/Problem-Waste/Veolia-NSW-Waste-Charges-Services-Brochure-8.06.24.pdf",
+   "quote": "Asbestos is charged at $613.50 per tonne and minimum charge of $159.50 applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos minimum charge",
+   "customer": "everyone",
+   "load": "minimum charge",
+   "amount": 159.5,
+   "unit": "minimum charge",
+   "feeYear": "2024-25 (effective 1 July 2024)",
+   "text": "The minimum charge for asbestos was $159.50 from 1 July 2024. This is an old price list.",
+   "sourceUrl": "https://camden.nsw.gov.au/assets/pdfs/Waste-Services/Problem-Waste/Veolia-NSW-Waste-Charges-Services-Brochure-8.06.24.pdf",
+   "quote": "Asbestos is charged at $613.50 per tonne and minimum charge of $159.50 applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car battery",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off household quantities of car batteries for free.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Car batteries (domestic quantity) N Free of Charge Each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste including TVs and computers",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off electronic waste for free, including TVs, computers, printers, mobile phones and power tools.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "Electronic waste including televisions, computers, printers, hi-fi equipment, mobile phones, electrical cables, power tools, kitchen and bathroom appliances",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "resident",
+   "load": "maximum 9kg bottles",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off gas bottles up to 9 kg for free.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "Gas cylinders (maximum 9kg bottles)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge and freezer",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off fridges, freezers, washing machines, dryers and other metal items for free.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "Metal items including washing machines, dryers, fridges, freezers, car parts and pipes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "metals and whitegoods",
+   "customer": "resident",
+   "load": "domestic quantity",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household quantities of metals and whitegoods are free for residents.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+   "quote": "Metals/Whitegoods (domestic quantity) N Recycling : Free-Of-charge EACH",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "resident",
+   "load": "up to 20 litres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off up to 20 litres of motor oil for free.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "Motor oil (up to 20 litres)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper, cardboard, bottles and cans",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off paper, cardboard, glass and plastic bottles, and steel and aluminium cans for free.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "Recycling including plastic bottles and containers, glass bottles and jars, steel cans, aluminium cans, paper and cardboard",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household problem waste including paint, oil, batteries and gas cylinders",
+   "customer": "household",
+   "load": "maximum container of 20 litres or 20 kilograms for each waste type",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "NSW householders can drop off household quantities of paint, oils, batteries, gas cylinders, smoke detectors, fire extinguishers and fluoro globes for free at a Community Recycling Centre.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Community-Recycling-Centres",
+   "quote": "NSW householders can drop off problem wastes at any of these centres year round, free of charge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste voucher",
+   "customer": "household",
+   "load": "one box trailer load per voucher",
+   "amount": 0,
+   "unit": "one per household per year",
+   "feeYear": "unknown",
+   "text": "Each household gets one green waste voucher a year for one free garden waste drop off of up to one box trailer load.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "With your green voucher you get one free garden waste drop off (limit of one box trailer load per voucher).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "how to get the green waste voucher",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The voucher comes with the annual rates notice, usually mailed in August, and proof of residency must match the voucher.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "This is attached to your annual rates notice (usually mailed out in August).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Only Fairfield City Council residents can use the Drop Off Centre, and proof of residency is required on entry.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "This centre is for Fairfield City Council residents only. Proof of residency is required upon entry",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The SRC is open to the public, from small customers with box trailers to large construction companies.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "quote": "We are open to the public and accept small customers with box trailers (with hand unloads only occurring Saturdays due to safety considerations)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Drop Off Centre opens only on Saturdays from 8am to 3:30pm and is closed on public holidays.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "ONLY Saturdays from 8am to 3:30pm, excluding public holidays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The SRC opens Monday to Friday 7am to 3:45pm, with no hand unloading on weekdays.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "quote": "No Hand Unloads Accepted 7am to 3:45pm Last Truck in: 3:45pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The SRC web page says it opens Saturday 6am to 11:30am, when hand unloading is accepted.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "quote": "Saturday - Hand Unloads Accepted 6am to 11:30am Last vehicle in: 11:30am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The July 2026 SRC price list gives hours of Monday to Friday 7am to 3.45pm and Saturday 6am to 11.45am.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/6/documents/services/src/qmi-src-013-src-customer-price-list.pdf",
+   "quote": "Monday - Friday 7am to 3.45pm and Saturday 6am to 11.45am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council contact page gives SRC hours of Monday to Friday 6am to 3.45pm and Saturday 6am to 12 noon.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Contact-Us",
+   "quote": "Monday - Friday 6am - 3.45pm Saturday 6am - 12noon",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h8",
+   "kind": "hours",
+   "facilityIds": [
+    "liverpool-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fairfield council's page says the Liverpool Community Recycling Centre opens Monday to Saturday, 7am to 3pm.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Community-Recycling-Centres",
+   "quote": "Opening Hours: Monday - Saturday, 7am to 3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Drop Off Centre is closed on Saturday 26 December and Saturday 2 January.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "Closed : Saturday 26th of December Saturday 2nd of January",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The SRC closed at 3.45pm on Monday 21 December 2026 for the festive period and reopens at 7am on Monday 4 January 2027.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "quote": "Last day of trade Monday December 21 2026 closing at 3.45pm Reopening 7am Monday January 4 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2024-25 (effective 1 July 2024)",
+   "text": "Veolia's 2024 brochure says hours may be restricted on public holidays, Good Friday and Christmas Day.",
+   "sourceUrl": "https://camden.nsw.gov.au/assets/pdfs/Waste-Services/Problem-Waste/Veolia-NSW-Waste-Charges-Services-Brochure-8.06.24.pdf",
+   "quote": "Restricted opening hours may apply on Public Holidays, Good Friday and Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "garbage, building materials, chemicals, paint, business waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Drop Off Centre refuses garbage, building materials, chemicals, paint, and commercial or business waste.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "NO garbage NO building materials NO chemicals NO paint NO commercial or business waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "none",
+   "loadKey": "truck",
+   "item": "trucks and tilt tray utes",
+   "customer": "everyone",
+   "load": "trucks or tilt tray utes",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Trucks and tilt tray utes are not allowed at the Drop Off Centre, which is hand unload only.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "No trucks or tilt tray utes are permitted. This is a hand unload only centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos and household waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The SRC does not accept asbestos, household rubbish or chemicals.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/6/documents/services/src/qmi-src-013-src-customer-price-list.pdf",
+   "quote": "This facility does not accept asbestos or household rubbish and chemicals.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "green waste, fibro, tiles, stone, clay, soil, paper, wood and glass",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The SRC does not accept green waste, fibro, ceramic tiles, marble, stone, clay, soil, paper, wood or glass.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "quote": "Ceramic Tiles Marble Stone Clay and Soil Paper, Wood and Glass",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "concrete, bricks, terracotta roof tiles and asphalt",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The SRC accepts clean concrete with or without steel, clay bricks, terracotta roof tiles and asphalt.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "quote": "Terracotta roof tiles Clay bricks Clean concrete (with or without steel), and Asphalt - ripped and profiled",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "Spring Clean Drop-Off Day",
+   "customer": "resident",
+   "load": "car or trailer",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Council holds a free yearly drop-off day at Fairfield Showground for bulky items such as mattresses, furniture, fridges and garden waste, with the next one in 2027.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Waste-Events/Spring-Clean-Drop-Off-Day",
+   "quote": "Council holds a free Spring Clean Drop-Off Day for residents each year to dispose of bulky household items.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "fairfield-drop-off"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Drop Off Centre takes EFTPOS and credit card only, not cash.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+   "quote": "NO CASH is accepted on site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay2",
+   "kind": "payment",
+   "facilityIds": [
+    "fairfield-src"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The SRC takes EFTPOS and credit card only, not cash.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+   "quote": "NO CASH accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "kerbside clean-up",
+   "customer": "household",
+   "load": "maximum of two cubic metres per collection",
+   "amount": 0,
+   "unit": "up to four per year",
+   "feeYear": "unknown",
+   "text": "Each household can book up to four free kerbside clean-ups a year.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Kerbside-Clean-up",
+   "quote": "Each household is eligible for up to four free kerbside clean-up collections per year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "kerbside clean-up size limit",
+   "customer": "household",
+   "load": "equivalent to one box trailer load",
+   "amount": null,
+   "unit": "per collection",
+   "feeYear": "unknown",
+   "text": "Each kerbside collection is limited to 2 cubic metres, about one box trailer load.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Kerbside-Clean-up",
+   "quote": "(equivalent to one box trailer load) of materials per collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "kerbside clean-up booking",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kerbside clean-ups must be booked at least 2 weeks ahead.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Kerbside-Clean-up",
+   "quote": "Bookings must be made at least 2 weeks in advance",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "two per collection",
+   "feeYear": "unknown",
+   "text": "Up to two mattresses can go out in each free kerbside clean-up.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Kerbside-Clean-up",
+   "quote": "Two mattress per collection",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "items refused at kerbside",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Kerbside clean-ups do not take tyres, car parts, batteries, glass, timber, building waste, asbestos, paint, chemicals or gas bottles.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Kerbside-Clean-up",
+   "quote": "Car parts, car bodies, engine blocks or tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "kerbside clean-up in unit blocks",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents in complexes of 12 or more units, or in CBD buildings, must arrange a collection through their managing body.",
+   "sourceUrl": "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Kerbside-Clean-up",
+   "quote": "will need to contact their managing body to organise a collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mrr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "self-tipping vehicles only",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Only self-tipping vehicles are accepted. If you need to unload a car, ute or trailer by hand, you cannot use this site.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Wetherill Park Resource Recovery Facility accepts self-tipping vehicles only. Hand-unloading customers are not accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mrr2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The drop-off area is open to householders, small businesses and councils, as long as the vehicle is self-tipping.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Householders",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 24 hours Monday to Friday and until 4pm Saturday. Closed Sunday until 10pm.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Monday to Friday: 24-hour operation",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Payment is by credit card, debit card (EFTPOS) or an approved customer account. Cash and cheques are not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Payment is accepted via card ONLY. Cash and cheques are not accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay2",
+   "kind": "payment",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Customers spending at least $500 a month may be able to open an account.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Customers with minimum transactions of $500 per month may be eligible to open an account.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, food waste and building materials",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General solid waste, food waste, building materials, rubble, metal, polystyrene and SMF insulation are accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "General Solid Waste",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses and white goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mattresses and white goods are accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Mattresses",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma3",
+   "kind": "accepted",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is accepted, but hand unloading is not.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Asbestos",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "refused",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste is not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Green waste",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "refused",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Soil",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "refused",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals, hazardous waste and lead acid batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals, hazardous waste, lead acid batteries, clinical waste and radioactive waste are not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Lead acid batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Enclosed footwear must be worn at all times on site.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "including wearing enclosed footwear at all times.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Sustainable Resource Centre opening hours",
+   "details": "The SRC page says Mon-Fri 7am to 3:45pm and Sat 6am to 11:30am. The July 2026 price list says Sat 6am to 11.45am. The Contact Us page says Mon-Fri 6am to 3.45pm and Sat 6am to 12 noon.",
+   "urls": [
+    "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+    "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/6/documents/services/src/qmi-src-013-src-customer-price-list.pdf",
+    "https://www.fairfieldcity.nsw.gov.au/Contact-Us"
+   ]
+  },
+  {
+   "what": "SRC hand unload minimum charge",
+   "details": "The SRC page says a $35 minimum. The 2026-27 fees schedule and the July 2026 price list say $30. The schedule words it as 'Minimum $30.00 per tonne for any incoming materials below 1 tonne'.",
+   "urls": [
+    "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Sustainable-Resource-Centre-SRC",
+    "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf",
+    "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/6/documents/services/src/qmi-src-013-src-customer-price-list.pdf"
+   ]
+  },
+  {
+   "what": "Drop Off Centre green waste fees: minimum or full load price",
+   "details": "The amounts match ($20 car, $35 ute, $50 van or trailer), but the web page calls them minimum charges with the final price set at the weighbridge, while the 2026-27 fees schedule lists them as the price for a full load.",
+   "urls": [
+    "https://www.fairfieldcity.nsw.gov.au/Services/Waste-Services/Recycling-Facilities/Recycling-Drop-Off-Centre",
+    "https://www.fairfieldcity.nsw.gov.au/files/assets/public/v/1/documents/your-council/ipr/2026-2027-pricing-policy-fees-and-charges-final_1.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "Veolia Wetherill Park: no 2025-26 or 2026-27 prices found. The only operator source opened is a brochure effective 1 July 2024, hosted by Camden Council. Do not show its prices or hours as current.",
+  "Veolia Wetherill Park: status is set to unclear because the operator's page could not be opened. The council's A-Z guide still links to that page as its Waste Management Centre.",
+  "Veolia Wetherill Park: the 2024 brochure does not name it among the sites that accept hand unloading, but does say small hand unloaded asbestos loads are accepted there. Whether residents can take ordinary car or trailer loads now is not confirmed.",
+  "Veolia Wetherill Park: the garden organics price cell has no figure in the extracted table, and its symbol could not be read, so it is unknown whether garden organics are refused or charged as mixed waste. The brochure's $89 mattress charge does not name sites, so it was not recorded. No tyre, fridge, concrete or soil prices found.",
+  "The area is correct: the Veolia site is in Wetherill Park, in the council's area by its own listings. The existing page's address lacks the street number and suburb. The brochure gives 20 Davis Road, Wetherill Park.",
+  "No council-run site in the pages opened takes general household waste, mattresses, tyres or asbestos. Mattresses go through the kerbside clean-up or the yearly Spring Clean day.",
+  "No tip shop was found on the council pages opened.",
+  "Good Friday and Anzac Day: the Drop Off Centre page only says it is closed on public holidays. No statement found for the SRC. Liverpool CRC public holiday hours not found on a page that could be opened.",
+  "Liverpool CRC is outside Fairfield. Its details come from Fairfield council's page, not from Liverpool council.",
+  "The council A-Z guide mentions a Household Asbestos Removal Program, but its page was not opened, so no details were recorded.",
+  "The 2026-27 fees schedule says SRC construction waste fees may vary from time to time and are a general guide, not fixed rates.",
+  "Process note: a script was briefly saved as t.py in the shared scratchpad councils folder and may have overwritten a parallel agent's file of the same name. That agent's version was back in place moments later."
+ ]
+}

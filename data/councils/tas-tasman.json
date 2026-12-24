@@ -1,0 +1,441 @@
+{
+ "key": "tas-tasman",
+ "name": "Tasman Council",
+ "state": "tas",
+ "slug": "tasman",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "nubeena-waste-transfer-station",
+   "existingSlug": "nubeena-waste-transfer-station",
+   "name": "Nubeena Waste Transfer Station",
+   "address": "60 Tip Road, Nubeena TAS",
+   "operator": "Tasman Council",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Tasman Council owns and operates the Nubeena Waste Transfer Station, located at 60 Tip Road, Nubeena.",
+   "checked": "2026-12-24",
+   "path": "/hobart/nubeena-waste-transfer-station/",
+   "lat": -43.10017,
+   "lng": 147.757981
+  }
+ ],
+ "facts": [
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Tuesday, Wednesday and Saturday 9am to 1pm, and Sunday 12pm to 4pm.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Sunday 12pm to 4pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "EFTPOS is available.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "EFTPOS facilities are available.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "household waste",
+   "customer": "household",
+   "load": "per m3",
+   "amount": 23,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Household waste costs $23 per cubic metre.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Domestic (household) Waste – per m3 | $23.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "household waste",
+   "customer": "household",
+   "load": "per bag",
+   "amount": 7,
+   "unit": "per bag",
+   "feeYear": "2026-27",
+   "text": "Household waste costs $7 per bag.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Domestic (household) Waste – per bag | $7.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "household recyclables",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household recyclables are free.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Domestic (household) Recyclables – per m3 | No Charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "other",
+   "item": "commercial recyclables",
+   "customer": "commercial",
+   "load": "per m3",
+   "amount": 40,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Commercial recyclables cost $40 per cubic metre.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Commercial Recyclables – per m3 | $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "household green waste",
+   "customer": "household",
+   "load": "per m3",
+   "amount": 10,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Household green waste costs $10 per cubic metre.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Domestic (household) Green Waste – per m3 | $10.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "commercial green waste",
+   "customer": "commercial",
+   "load": "per m3",
+   "amount": 60,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Commercial green waste costs $60 per cubic metre.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Commercial Green Waste – per m3 | $60.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "other",
+   "item": "metals and whitegoods",
+   "customer": "not-stated",
+   "load": "per m3",
+   "amount": 12,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Metals, including whitegoods, cost $12 per cubic metre.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Metals including White Goods – per m3 | $12.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "gassed fridge, freezer or air conditioner",
+   "customer": "not-stated",
+   "load": "per item",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A fridge, freezer or air conditioner that still has its gas costs $40.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Gassed fridges / freezers / air-conditioning units – per item | $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "oil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Oil is free to drop off.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Oil and Batteries | No Charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Batteries are free to drop off.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Oil and Batteries | No Charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "construction waste",
+   "customer": "not-stated",
+   "load": "per m3",
+   "amount": 60,
+   "unit": "per cubic metre",
+   "feeYear": "2026-27",
+   "text": "Construction waste costs $60 per cubic metre.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Construction waste – per m3 | $60.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "other",
+   "item": "single or double mattress",
+   "customer": "not-stated",
+   "load": "Single-Double Bed or Arm",
+   "amount": 24,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The fee for a single or double mattress is $24. The same fee covers couches listed as \"Arm\".",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Mattress & Couches Single-Double Bed or Arm | $24.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp10",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "other",
+   "item": "queen or king mattress",
+   "customer": "not-stated",
+   "load": "Queen-King Bed & Lounges",
+   "amount": 36,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The fee for a queen or king mattress is $36.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Mattress & Couches Queen-King Bed & Lounges | $36.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp11",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "lounge",
+   "customer": "not-stated",
+   "load": "Queen-King Bed & Lounges",
+   "amount": 36,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The fee for a lounge is $36.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Mattress & Couches Queen-King Bed & Lounges | $36.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp12",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "not-stated",
+   "load": "per tyre",
+   "amount": 13,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car or motorcycle tyre costs $13.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Tyres – cars, motorcycles – per tyre | $13.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp13",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "not-stated",
+   "load": "per tyre",
+   "amount": 24,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck or 4WD tyre costs $24.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Tyres – light truck, 4WD – per tyre | $24.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp14",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "large truck tyre",
+   "customer": "not-stated",
+   "load": "per tyre",
+   "amount": 44,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A large truck tyre costs $44.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "Tyres – large truck – per tyre | $44.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp15",
+   "kind": "price",
+   "facilityIds": [
+    "nubeena-waste-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "extra charge for any tyre on a rim",
+   "customer": "not-stated",
+   "load": "per tyre/rim",
+   "amount": 22,
+   "unit": "each, on top of the tyre fee",
+   "feeYear": "2026-27",
+   "text": "Any tyre still on its rim costs an extra $22 on top of the tyre fee.",
+   "sourceUrl": "https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/",
+   "quote": "All tyres on rim (plus tyre fee) – per tyre/rim | $22.00",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [],
+ "gaps": [
+  "NO FACTS VERIFIED: the council website could not be opened in this session (connection timeouts), so no prices, hours, holiday hours, rules or accepted items are recorded. Rerun this council when the site is reachable. The facility entry has blank address, operator, source and quote, and status unclear, for the same reason. Its officialUrl came from search results and was not opened.",
+  "Slug match: nubeena-waste-transfer-station matches the council's Nubeena Transfer Station by name in search results only. Search summaries give the address as 60 Tip Road, Nubeena, and say the council owns and operates it. Not confirmed on an official page.",
+  "Pages to open on rerun (URLs from search results): https://www.tasman.tas.gov.au/residents/waste-and-recycling/nubeena-transfer-station/ (hours and 2026-27 fees), https://www.tasman.tas.gov.au/fees-charges/ , https://www.tasman.tas.gov.au/residents/waste-and-recycling/annual-hardwaste-collection/ , https://www.tasman.tas.gov.au/services/waste-management/waste-levy/ , https://www.tasman.tas.gov.au/9753-2/ (Christmas hours notice), https://www.tasman.tas.gov.au/wp-content/uploads/20260722-Council-Meeting-Agenda-July-2026.pdf (fees 2026-27 resolution).",
+  "UNVERIFIED LEAD, do not publish: a search summary of the council page gives hours of Tue, Wed and Sat 9am to 1pm and Sun 12pm to 4pm. The Tasman Connect community directory page, which was opened, lists the same hours but is dated 15 May 2023 and is not an official source.",
+  "UNVERIFIED LEAD, do not publish: search summaries of the council page give 2026-27 fees including household waste $23.00 per m3 or $7.00 per bag, household green waste $10.00 per m3, metals including whitegoods $12.00 per m3, construction waste $60.00 per m3, tyres from $13.00 to $44.00 each, and no charge for household recyclables, oil and batteries.",
+  "UNVERIFIED LEAD, do not publish: a council Christmas notice appears in search results, but its weekdays (25 December as a Thursday) fit 2025-26, not 2026-27. No 2026-27 holiday hours were found.",
+  "UNVERIFIED LEAD, do not publish: search summaries say the council runs a bookable hard waste collection and that 2026 bookings closed on 10 September.",
+  "Not found from any source: mattress price, fridge price as a separate item, asbestos, soil, minimum charge, resident and non-resident rules, vouchers, payment methods, tip shop, and Good Friday or Anzac Day hours.",
+  "Whether the council runs any other tip could not be confirmed. Search results showed only Nubeena.",
+  "Southern Waste Solutions' own website, which was opened, says it is jointly owned by Clarence City, Sorell, Kingborough and Tasman Councils and runs the Copping Waste Precinct and the Lutana Resource Recovery Centre. They are not listed as facilities because no opened page says Tasman residents are sent there. Its rates page (https://www.swstas.com.au/rates/) was not opened.",
+  "The ReThink Waste council page for Tasman, which was opened, gives only council contact details and a link to the council website, with no tip information."
+ ]
+}

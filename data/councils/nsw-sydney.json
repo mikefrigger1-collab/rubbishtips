@@ -1,0 +1,733 @@
+{
+ "key": "nsw-sydney",
+ "name": "City of Sydney",
+ "state": "nsw",
+ "slug": "sydney",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "bingo-alexandria",
+   "existingSlug": "alexandria-recycling-centre",
+   "name": "BINGO Alexandria Recycling Centre",
+   "address": "76-82 Burrows Rd, Alexandria NSW 2015",
+   "operator": "BINGO Industries",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "quote": "operates six days a week, accepting building and demolition waste",
+   "checked": "2026-12-24",
+   "path": "/sydney/alexandria-recycling-centre/",
+   "lat": -33.911582,
+   "lng": 151.189774
+  },
+  {
+   "id": "ultimo-recycling-pop-up",
+   "existingSlug": "",
+   "name": "Ultimo recycling pop-up",
+   "address": "10-16 Bay Street, Ultimo",
+   "operator": "City of Sydney",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.cityofsydney.nsw.gov.au/environmental-support-funding/ultimo-recycling-pop-up",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/doorstep-recycling-ultimo-pop-up",
+   "quote": "open from 2pm to 7pm every Tuesday (except public holidays) at 10-16 Bay Street, Ultimo",
+   "checked": "2026-12-24",
+   "path": "/nsw/sydney/ultimo-recycling-pop-up/"
+  },
+  {
+   "id": "alexandra-canal-depot-events",
+   "existingSlug": "",
+   "name": "Recycle It Saturday and Household Chemical CleanOut events, Alexandra Canal Depot (event days only)",
+   "address": "67c Bourke Road, Alexandria",
+   "operator": "City of Sydney",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.cityofsydney.nsw.gov.au/environmental-support-funding/recycle-it-saturday",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/donate-quality-furniture-recycle-it-saturday",
+   "quote": "Drop it off at Recycle It Saturday on 20 February, 9am to 3pm, at Alexandra Canal Depot.",
+   "checked": "2026-12-24",
+   "path": "/nsw/sydney/alexandra-canal-depot-events/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site opens Monday to Friday 6am to 9pm and Saturday 7am to 1pm. It is closed on Sundays and public holidays.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "quote": "Monday - Friday 6:00am - 09:00pm Saturday 7:00am-1:00pm Sunday & Public Holidays Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "On Thursday 24 December 2026 the site opens 6am to 5pm. It is closed from Friday 25 December to Monday 28 December 2026, which covers Christmas Day and Boxing Day.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "ALEXANDRIA 6:00 - 21:00 6:00 - 21:00 6:00 - 21:00 6:00 - 17:00 CLOSED CLOSED CLOSED CLOSED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "From Tuesday 29 to Thursday 31 December 2026 the site opens 6am to 2pm.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "6:00 - 14:00 6:00 - 14:00 6:00 - 14:00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The site is closed from New Year's Day, Friday 1 January, to Sunday 3 January 2027. It opens 6am to 2pm from Monday 4 to Friday 8 January and 7am to 12pm on Saturday 9 January.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "CLOSED CLOSED CLOSED 6:00 - 6:00 - 6:00 - 6:00 - 6:00 - 7:00 - CLOSED 6:00 -",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste, no food or liquid",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 510,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Mixed waste with no food or liquid is $510.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MIXED WASTE (per tonne) No food or liquid $510.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean heavies: brick, concrete, asphalt, sand, soil and fines, no clay",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 235,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean heavies, meaning only brick, concrete, asphalt, sand, soil and fines with no clay, are $235.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "Only contain brick, concrete, asphalt, sand, soil and fines. No Clay $235.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean brick",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 80,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean brick with no fines is $80.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "CLEAN BRICK (per tonne)",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete less than 500mm",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 80,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean concrete in pieces under 500mm is $80.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "CONCRETE less than 500mm (per tonne)",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete over 500mm",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 120,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean concrete in pieces over 500mm is $120.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "CONCRETE over 500mm (per tonne)",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "per unit",
+   "amount": 100,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Car tyres are $100.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "CAR TYRES (per unit) $100.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre or rubber track",
+   "customer": "everyone",
+   "load": "per unit",
+   "amount": 200,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Truck tyres and rubber tracks are $200.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "TRUCK TYRES & RUBBER TRACKS (per unit) $200.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "per unit",
+   "amount": 125,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Mattresses are $125.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MATTRESSES (per unit) $125.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "other",
+   "loadKey": "minimum",
+   "item": "minimum charge",
+   "customer": "everyone",
+   "load": "MINIMUM CHARGE",
+   "amount": 100,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge is $100.00 excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MINIMUM CHARGE $100.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "tree stump",
+   "customer": "everyone",
+   "load": "per unit",
+   "amount": 125,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Stumps are $125.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "STUMPS (per unit) $125.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "reload fee",
+   "customer": "everyone",
+   "load": "RELOAD FEE",
+   "amount": 300,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "The reload fee is $300.00 excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "RELOAD FEE $300.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "building waste, brick, concrete, timber, vegetation, mattresses, stumps",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site accepts mixed building waste, clean brick, concrete, timber, vegetation, mattresses and stumps. It also takes insulation, polystyrene, styrofoam and coolroom panels with a 500kg minimum.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "quote": "\"type\":\"Accepted\",\"text\":\"Mattresses\"",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos and fibro",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos waste and fibro, compressed or not, are prohibited.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "quote": "\"type\":\"Prohibited\",\"text\":\"Asbestos waste\"",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, batteries, liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General waste, batteries and liquid waste are on the site's prohibited list.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "quote": "\"type\":\"Prohibited\",\"text\":\"General Waste\"",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Every vehicle needs a UHF radio to enter. Radios can be bought at the weighbridge at cost price.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "quote": "All vehicles entering our recycling centres require a UHF radio to communicate on-site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Visitors must wear protective gear, including hi-vis, at all times on site.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "quote": "Ensure you are wearing appropriate PP&E including hi-vis at all times while on-site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "ultimo-recycling-pop-up"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Ultimo recycling pop-up opens every Tuesday from 2pm to 7pm, except public holidays.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/doorstep-recycling-ultimo-pop-up",
+   "quote": "open from 2pm to 7pm every Tuesday (except public holidays) at 10-16 Bay Street, Ultimo",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "ultimo-recycling-pop-up"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "small electronics, clothes, polystyrene, x-rays and more",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Ultimo pop-up and the doorstep recycling service take clothes, toys, bed linen, towels, mobile phones, vapes, small electronics, kitchen appliances, polystyrene, coffee pods, printer cartridges and x-rays.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/doorstep-recycling-ultimo-pop-up",
+   "quote": "clothes, toys, bed linen, towels, mobile phones, vapes, CDs, DVDs, small electronics, kitchen appliances, polystyrene, aluminium coffee pods, printer cartridges and x-rays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "ultimo-recycling-pop-up",
+    "alexandra-canal-depot-events"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household recycling",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycle It Saturday, the doorstep recycling service and the Ultimo recycling pop-up are free council services.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/8-things-to-know-if-youve-just-moved-to-the-city-of-sydney-area",
+   "quote": "recycle them through our free services, like Recycle It Saturday , the doorstep recycling service and our Ultimo recycling pop-up",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "alexandra-canal-depot-events"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The next Recycle It Saturday listed is 20 February, 9am to 3pm, at Alexandra Canal Depot. The page was updated on 14 December 2026.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/donate-quality-furniture-recycle-it-saturday",
+   "quote": "Drop it off at Recycle It Saturday on 20 February, 9am to 3pm, at Alexandra Canal Depot.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "alexandra-canal-depot-events"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "reusable furniture",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycle It Saturday takes assembled furniture in great condition that 2 people can lift safely. Furniture containing glass is not taken. No booking is needed.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/donate-quality-furniture-recycle-it-saturday",
+   "quote": "We only take assembled furniture (except bed bases) in great condition that can be safely lifted by 2 people. No furniture containing glass.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "alexandra-canal-depot-events"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals, paint, motor oil, gas bottles, batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household Chemical CleanOut events are free for all NSW residents. They take up to 100L of paint in 20L containers and up to 20L or 20kg of each other waste type.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/sites/default/files/2026-06/26j1516-hcc-jul-dec-2026-sydney.pdf",
+   "quote": "HCC events are a free drive-through service for all NSW residents.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "alexandra-canal-depot-events"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The last chemical CleanOut listed for the City of Sydney was Saturday 17 October 2026, 9am to 3:30pm, at Alexandra Canal Depot. That date has passed.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/how-to-keep-household-chemicals-out-of-landfill",
+   "quote": "Saturday 17 October , 9am to 3:30pm at Alexandra Canal depot",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "alexandra-canal-depot-events"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "commercial chemicals",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemical CleanOut events do not accept business or commercial quantities of chemicals.",
+   "sourceUrl": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/household-chemical-cleanout",
+   "quote": "Business-related and commercial quantities of chemicals are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulky items",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City of Sydney offers residents a free pick-up for bulky items, booked online.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/8-things-to-know-if-youve-just-moved-to-the-city-of-sydney-area",
+   "quote": "We offer a free pick-up service for bulky items you can?t rehome. You can book a bulk pick-up online",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "bulky items, metals, whitegoods, electronics",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Booked residential clean-up collections cover bulky items, metals, whitegoods and electronics.",
+   "sourceUrl": "https://meetings.cityofsydney.nsw.gov.au/documents/s106386/Service%20Review%20Domestic%20Waste%20Collections.pdf",
+   "quote": "Booked residential clean-up collection services for bulky items, metals, white goods and electronics",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Putting items on the street without booking a collection is illegal, with fines of up to $7500. This page was last updated in August 2022.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/why-you-might-be-seeing-discarded-furniture-on-your-street",
+   "quote": "illegal to put items out on the street without booking a collection and offenders could be fined up to $7500",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "Christmas tree",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can book a free pick-up for a real Christmas tree, which is mulched. Trees too big for the green lid bin can also go beside it for collection.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/what-christmas-left-behind-a-guide-to-what-you-can-and-cant-recycle",
+   "quote": "Alternatively, you can book a free pick-up for your real tree.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "doorstep recycling of tricky items",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can book a free doorstep recycling pick-up online for unlimited amounts of tricky items that do not belong in household bins.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/doorstep-recycling-ultimo-pop-up",
+   "quote": "The doorstep recycling service is a free and easy way to recycle unlimited amounts of tricky items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries, light bulbs, blister packs, small electronics",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free recycling stations at council libraries and community centres take household batteries, light bulbs, empty blister packs and electronics under 10cm wide. The Alexandria stations are at Cliff Noble Community Centre and Perry Park Recreation Centre.",
+   "sourceUrl": "https://news.cityofsydney.nsw.gov.au/articles/city-sydney-free-recycling-stations-have-expanded",
+   "quote": "They now accept empty medication blister packs, household batteries, light bulbs and small electronics.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "General waste at BINGO Alexandria",
+   "details": "The site page lists General Waste as prohibited, while the gate price list has a Mixed Waste rate of $510.00 per tonne ex GST (no food or liquid). The site page accepts 'Mixed building waste', so the mixed rate probably should not be shown as a household rubbish price.",
+   "urls": [
+    "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+    "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf"
+   ]
+  },
+  {
+   "what": "Tyres at BINGO Alexandria",
+   "details": "The price list gives car and truck tyre rates for Alexandria, but tyres are on neither the accepted nor the prohibited list on the site page.",
+   "urls": [
+    "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+    "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "All BINGO prices are published excluding GST. They were not converted, so amount is null and the ex GST figure is in the text of each price fact.",
+  "The BINGO price list says 'Gate rates as from 1st July 2026' and does not use the words 2026-27.",
+  "BINGO Alexandria: no price found for vegetation, timber, fridges or whitegoods, no price by car, ute or trailer, and no statement on whether household customers are treated differently.",
+  "BINGO Alexandria: gate payment methods are not stated. The website footer links Afterpay and Zip under 'Payments we accept' but does not say this applies at the weighbridge.",
+  "BINGO Alexandria: no separate Good Friday or Anzac Day 2027 notice was opened. The site page only says it is closed on public holidays.",
+  "No council-run landfill, transfer station or tip shop was found in the official pages that could be opened. The main council website was blocked, so this could not be confirmed there, nor could any site the council sends residents to.",
+  "The council's 2026/27 fees schedule was read in the Operational Plan attached to the council meeting papers, not in the final adopted PDF on the main website, which could not be downloaded.",
+  "That schedule has 'Tipping Fees - General Waste' and 'Comingled Recycling' lines, but the 2026/27 column says only 'Fee'. The figures 434.00 and 123.60 per tonne are in the 2025/26 column. The lines name no site or public access, so they were not recorded as gate prices.",
+  "Bulky pick-up details not found: number of bookings, size limits, refused items, mattress rules, put-out times, public holiday changes.",
+  "Tip vouchers or free tipping allowances: none found.",
+  "Recycle It Saturday: full accepted and refused lists, resident rules and later 2027 dates could not be opened on an official page. No 2027 chemical CleanOut date was found.",
+  "The Ultimo page used for the address and item list was last updated in February 2025. A council article from February 2026 repeats the Tuesday 2pm to 7pm hours."
+ ]
+}

@@ -1,0 +1,1413 @@
+{
+ "key": "wa-stirling",
+ "name": "City of Stirling",
+ "state": "wa",
+ "slug": "stirling",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "recycling-centre-balcatta",
+   "existingSlug": "balcatta-recycling-centre",
+   "name": "Recycling Centre Balcatta (RCB)",
+   "address": "238 Balcatta Road, Balcatta WA 6021",
+   "operator": "City of Stirling",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "The centre continues to operate during the redevelopment, although access to some areas and services may change at different stages of the work.",
+   "checked": "2026-12-24",
+   "path": "/perth/balcatta-recycling-centre/",
+   "lat": -31.864536,
+   "lng": 115.820982
+  },
+  {
+   "id": "balcatta-recycling-shop",
+   "existingSlug": "",
+   "name": "Balcatta Recycling Shop",
+   "address": "238 Balcatta Road, Balcatta WA 6021",
+   "operator": "Workpower, in partnership with the City of Stirling",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.workpower.com.au/balcatta-recycling-shop",
+   "sourceUrl": "https://www.workpower.com.au/balcatta-recycling-shop",
+   "quote": "Since August 2016, we have run the Balcatta Recycling Shop (BRS) in partnership with the City of Stirling.",
+   "checked": "2026-12-24",
+   "path": "/wa/stirling/balcatta-recycling-shop/"
+  },
+  {
+   "id": "tamala-park",
+   "existingSlug": "",
+   "name": "Tamala Park Waste Management Facility",
+   "address": "1700K Marmion Avenue, Tamala Park WA 6030",
+   "operator": "Mindarie Regional Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.mrc.wa.gov.au/tamala-park",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "Tamala Park is open daily from 8AM to 4:45PM, seven days a week",
+   "checked": "2026-12-24",
+   "path": "/wa/stirling/tamala-park/"
+  },
+  {
+   "id": "red-hill",
+   "existingSlug": "",
+   "name": "Red Hill Waste Management Facility",
+   "address": "1094 Toodyay Rd, Red Hill WA 6056",
+   "operator": "Eastern Metropolitan Regional Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.emrc.org.au/about-us/what-we-do/our-facilities/red-hill-waste-management-facility.aspx",
+   "sourceUrl": "https://www.emrc.org.au/about-us/what-we-do/our-facilities/red-hill-waste-management-facility.aspx",
+   "quote": "Monday to Saturday 8:00am - 4:00pm, Sunday 10:00am - 4:00pm",
+   "checked": "2026-12-24",
+   "path": "/wa/stirling/red-hill/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed general waste",
+   "customer": "not-stated",
+   "load": "up to 300kg",
+   "amount": 51,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Mixed general waste costs $51.00 for a load up to 300kg.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Mixed general waste $51.00 $315.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed general waste",
+   "customer": "not-stated",
+   "load": "over 300kg",
+   "amount": 315,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed general waste over 300kg is charged pro rata at $315.00 per tonne.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Tipping fees over 300kg charged on a pro-rata basis of one tonne rate",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "clean sand, bricks, roof tiles and concrete",
+   "customer": "not-stated",
+   "load": "up to 300kg",
+   "amount": 40,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Construction waste (sand, bricks, roof tiles and concrete only) costs $40.00 for a load up to 300kg.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Construction waste (sand, bricks, roof tiles and concrete only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean sand, bricks, roof tiles and concrete",
+   "customer": "not-stated",
+   "load": "over 300kg",
+   "amount": 133,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Construction waste (sand, bricks, roof tiles and concrete only) over 300kg is charged pro rata at $133.00 per tonne.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "$133.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green garden waste (tree prunings only)",
+   "customer": "not-stated",
+   "load": "up to 300kg",
+   "amount": 28.3,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green garden waste (tree prunings only) costs $28.30 for a load up to 300kg.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Green garden waste (tree prunings only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green garden waste (tree prunings only)",
+   "customer": "not-stated",
+   "load": "over 300kg",
+   "amount": 90,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green garden waste (tree prunings only) over 300kg is charged pro rata at $90.00 per tonne.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "$90.00 per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses and bases cost $50.00 per item.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Mattresses and bases $50.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "max four",
+   "amount": 23,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car tyres cost $23.00 each, with a maximum of four.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Car tyres (max four) $23.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 35,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Air conditioners, fridges and freezers are listed at $35.00 per item.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Air conditioners, fridges and freezers $35.00 per item",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "vehicle weighing only (caravan, boat, trailer)",
+   "customer": "not-stated",
+   "load": "Vehicle weight only",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Weighing a vehicle only, such as a caravan, boat or trailer, costs $30.00.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Vehicle weight only (caravan, boat, trailer etc. only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Loads with fees are weighed in and out, and the charge is based on the difference in weight.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Vehicles are required to drive across the Weighbridge on entry and exit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "dry cardboard and paper",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Dry cardboard and paper can be dropped off free, but not shredded paper or magazines.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "The following items can be dropped off at the recycling centre free of charge:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, televisions, computers, printers and small appliances",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Electronic waste such as televisions, computers and printers, and small household appliances, can be dropped off free.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Electronic waste i.e. televisions, computers, printers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal and aluminium and steel cans can be dropped off free.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Scrap metal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods, excluding fridges and freezers",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "White goods can be dropped off free, except fridges and freezers.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "White goods (excluding fridges and freezers)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "household furniture in good condition",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household furniture in good condition can be dropped off free, at the discretion of the contractor.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Household furniture in good condition (at the discretion of the contractor)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene, glass bottles, bicycles and landscaping items",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Polystyrene, glass bottles, bicycles and landscaping items can be dropped off free.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "The following items can be dropped off at the recycling centre free of charge:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil, coolants and filters",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor oil, coolants and filters can be dropped off free as household hazardous waste.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Motor oil, coolants and filters",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "LPG gas cylinder",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "LPG gas cylinders that hold less than 9kg of gas can be dropped off free.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "LPG gas cylinders (that hold less than 9kgs of gas)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and car batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household and car batteries can be dropped off free.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Household and car batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint can be dropped off free, with a limit of 100 litres per day according to the web page.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Paint (a limit of 100 litres per day will be accepted, commercial painters waste paint also accepted).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Household hazardous waste drop-off is free, up to 20L or 20kg per day, with no commercial quantities.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/getContentAsset/aac4f3ec-d19a-4b83-b369-8d62be34ac0d/3ca954ad-3848-47c6-8f97-68cebe0b47a2/WST_DigitalWasteGuide26-27_MAY-1.pdf?language=en",
+   "quote": "Maximum of 20L or 20kg per day. No commercial quantities accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge or air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges and air conditioners can be dropped in the recyclables area without going through the weighbridge. The page does not say whether the fee still applies.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "Fridges and air conditioners can also be dropped in the recyclables area without needing to go through the weighbridge",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "household bulk junk tip pass",
+   "customer": "resident",
+   "load": "Up to one tonne",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ratepayer tip passes cover up to one tonne of household bulk junk.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "City of Stirling ratepayers can use their tip passes to dispose of certain items for free at the weighbridge.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "clean garden waste tip pass",
+   "customer": "resident",
+   "load": "Up to one tonne",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ratepayer tip passes cover up to one tonne of clean garden waste.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Clean garden waste Up to one tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean sand, bricks, roof tiles and concrete tip pass",
+   "customer": "resident",
+   "load": "Up to one tonne",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ratepayer tip passes cover up to one tonne of clean sand, bricks, roof tiles and concrete.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Clean sand, bricks, roof tiles and concrete",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress and fridge tip passes",
+   "customer": "resident",
+   "load": "Two of each item",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ratepayer tip passes cover two mattresses and two fridges.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Two mattresses and two fridge disposals",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "tip pass use per visit",
+   "customer": "resident",
+   "load": "up to 250kg",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each visit uses at least one tip pass allocation of up to 250kg, and several allocations can be used in one visit.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "If your total weight exceeds 250kg, you can use multiple allocations in a single visit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "how to get and use tip passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tip passes come with the rates notice. Bring the passes with the barcode, photo ID and a utility bill that confirms your address.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "bring your rates notice with tip passes attached, photo ID, and a utility bill that confirms your address to the RCB",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v7",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip passes for renters",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Renters in the City of Stirling can use tip passes given to them by the owner or managing agent.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "the property owner or managing agent can give you their tip passes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v8",
+   "kind": "voucher",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "tip pass expiry",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The sample 2026/27 tip passes in the City's waste guide expire on 31 July 2027, and expired passes are not accepted.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/getContentAsset/aac4f3ec-d19a-4b83-b369-8d62be34ac0d/3ca954ad-3848-47c6-8f97-68cebe0b47a2/WST_DigitalWasteGuide26-27_MAY-1.pdf?language=en",
+   "quote": "Valid 2026/27. Expires 31 July 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Visitors from outside the City of Stirling need no documents, but other councils' tip passes are not accepted and standard fees apply.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "Visitors from outside the City of Stirling do not need to provide documentation.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "tamala-park",
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Stirling tip passes are not accepted at Tamala Park or Red Hill.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "Please note City of Stirling tip passes are not accepted at these facilities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycling Centre Balcatta is open Monday to Friday 7.00am to 4.00pm, Saturday 7.30am to 4.00pm and Sunday 8.00am to 4.00pm.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/news/city-of-stirling-christmas-and-new-years-opening-hours-2026",
+   "quote": "7.00am - 4.00pm Monday, Tuesday, Wednesday, Thursday and Friday",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City's main recycling page still lists Monday to Saturday 7.30am to 4.00pm and Sunday 8.00am to 4.00pm.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Monday - Saturday 7.30am to 4.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "free recyclables area",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Most of the free recyclables area opens at 7.30am, but cardboard and metal drop-offs are available from 7.00am.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "continue to open at 7.30am, except for cardboard and metal drop-offs, which are available from 7.00am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tamala Park is open daily from 8am to 4.45pm.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "Tamala Park is open daily from 8AM to 4:45PM, seven days a week",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Red Hill is open Monday to Saturday 8.00am to 4.00pm and Sunday 10.00am to 4.00pm.",
+   "sourceUrl": "https://www.emrc.org.au/about-us/what-we-do/our-facilities/red-hill-waste-management-facility.aspx",
+   "quote": "Monday to Saturday 8:00am - 4:00pm, Sunday 10:00am - 4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycling Centre Balcatta is closed on Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Christmas Day, New Year's Day, Good Friday Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycling Centre Balcatta closes early at 12.00 noon on Thursday 24 December 2026.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/news/city-of-stirling-christmas-and-new-years-opening-hours-2026",
+   "quote": "closing early at 12.00 noon on Friday 18 December and Thursday 24 December 2026, and will be closed on Christmas Day and New Year's Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Recycling Centre Balcatta reopens at 7.30am on Boxing Day, Saturday 26 December 2026.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "the Recycling Centre Balcatta will be closed from 12.00noon on Thursday 24 December, reopening at 7.30am on Saturday 26 December.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tamala Park is closed on Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/facilities/opening-hours.aspx",
+   "quote": "with the exception of Christmas Day, New Year's Day and Good Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted at Balcatta. The City directs people to Tamala Park, Red Hill or the Western Metropolitan Regional Council.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Asbestos is not accepted at the Recycling Centre Balcatta",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "explosives, ammunition, radioactive materials and medicine",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Explosives, ammunition, radioactive materials (except smoke alarms), medicine and soda stream canisters are not accepted.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Explosives or ammunition (contact your local police station)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "commercial hazardous waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial quantities of hazardous waste are not accepted.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Please note that commercial quantities will not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "insulation and super six sheeting",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Super six sheeting, buckets of dried cement and bagged insulation are accepted only as mixed waste.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Insulation is also classified as mixed waste and must be bagged for disposal.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tip passes can be combined with cash or EFTPOS payment if the load weighs more than the pass covers.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+   "quote": "Passes can be combined with cash or EFTPOS payments if the delivered weight of the item/s exceeds the tip pass value.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "balcatta-recycling-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Balcatta Recycling Shop is open Monday to Saturday 7.30am to 4.00pm and Sunday 8.00am to 4.00pm, and gates close at 4pm.",
+   "sourceUrl": "https://www.workpower.com.au/balcatta-recycling-shop",
+   "quote": "Please remember to leave enough time to park and shop as gates close at 4pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "balcatta-recycling-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The shop operator says the centre is closed on Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.workpower.com.au/balcatta-recycling-shop",
+   "quote": "The centre is closed Christmas Day, New Year's Day and Good Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "kind": "payment",
+   "facilityIds": [
+    "balcatta-recycling-shop"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The recycling shop accepts EFTPOS and cash.",
+   "sourceUrl": "https://www.workpower.com.au/balcatta-recycling-shop",
+   "quote": "as well as cash payments!",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site is being redeveloped until about the end of 2027, so expect delays, reduced access and periodic closures of the general waste shed.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "major works and periodic closures will affect the general waste drop-off shed, along with changes to other areas of the site",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City suggests visiting on weekdays before 11.00am, which is typically quieter.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "You may wish to visit during quieter weekday periods, typically before 11.00am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n5",
+   "kind": "notice",
+   "facilityIds": [
+    "recycling-centre-balcatta"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "During the works, commercial tipping is limited to over-the-wall access and entry to the shed is not permitted.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+   "quote": "commercial tipping is restricted to over-the-wall access only. Entry into the shed is not permitted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "free skip bin or lounge collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each eligible residential property gets one free 3 cubic metre skip bin or one lounge collection (up to three items) per financial year.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/on-demand-waste-collections",
+   "quote": "Residents are entitled to a one-time skip OR lounge collection per financial year per property.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "additional skip bin or lounge collection",
+   "customer": "resident",
+   "load": "",
+   "amount": 115,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "An additional skip bin or lounge collection costs $115.00.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/on-demand-waste-collections",
+   "quote": "Additional services may be purchased, if required, at a cost of $115.00 per collection (financial year 2026/27)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each property gets one mattress collection per financial year, up to six items. A mattress and base count as two items.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/on-demand-waste-collections",
+   "quote": "six mattress items can be collected as part of this service",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each property gets one white goods collection per financial year, up to four items, including fridges and freezers.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/on-demand-waste-collections",
+   "quote": "four white goods items can be collected as part of this service",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each property gets one free e-waste collection per financial year, up to six items.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/on-demand-waste-collections",
+   "quote": "one free e-waste collection service per financial year per property",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "bulk green waste verge collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bulk green waste is collected from verges every nine months. Put it out no more than nine days before the collection date.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/bulk-green-waste-verge-collections",
+   "quote": "The City of Stirling conducts a bulk green waste verge collection for residents every nine months.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "set-out time",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mattresses, white goods and lounges must go on the verge no earlier than 24 hours before the collection date.",
+   "sourceUrl": "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/on-demand-waste-collections",
+   "quote": "Residents are required to place items on the verge no earlier than 24 hours before the collection date",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum entry fee",
+   "customer": "not-stated",
+   "load": "up to 100 kilos of waste",
+   "amount": 29.15,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Tamala Park has a minimum entry fee of $29.15 for up to 100kg of waste.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Minimum entry fee (up to 100 kilos of waste) $29.15",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 291.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "General waste at Tamala Park costs $291.50 per tonne, charged pro rata.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "General waste (per tonne) $291.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 450,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos at Tamala Park costs $450.00 per tonne.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Asbestos (per tonne) $450.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t4",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": 291.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste at Tamala Park costs $291.50 per tonne.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Green waste (per tonne) $291.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t5",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 43.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses at Tamala Park cost $43.50 per item.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Mattresses (per item) $43.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t6",
+   "kind": "price",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car, 4WD or motorbike tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 30.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car, 4WD and motorbike tyres at Tamala Park cost $30.50 each. Truck tyres are not accepted.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Tyres (per item - car/4WD/motorbike tyres only - no truck tyres) $30.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t7",
+   "kind": "payment",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tamala Park accepts cash or EFTPOS only.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/fees-charges.aspx",
+   "quote": "Payment is accepted by cash or EFTPOS only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t8",
+   "kind": "accepted",
+   "facilityIds": [
+    "tamala-park"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos at Tamala Park must be double wrapped in 200 micron plastic, taped and labelled, and unloaded by hand.",
+   "sourceUrl": "https://www.mrc.wa.gov.au/tamala-park/disposal/disposal-guides/asbestos.aspx",
+   "quote": "Asbestos must be unloaded by hand. You must not tip asbestos directly from a vehicle.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "e1",
+   "kind": "accepted",
+   "facilityIds": [
+    "red-hill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Red Hill is licensed to accept both non-friable and friable asbestos. Council tip passes cannot be used for asbestos.",
+   "sourceUrl": "https://www.emrc.org.au/our-services-and-products/our-services/waste/asbestos-and-asbestos-cement.aspx",
+   "quote": "Please note that Council issued tip passes are not valid for the disposal of asbestos.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Weekday opening time at Recycling Centre Balcatta",
+   "details": "The 30 November 2026 Christmas notice, the redevelopment page (updated 19 November 2026) and the 30 June 2026 news item say 7.00am on weekdays. The main recycling page and the 2026-27 waste guide still say 7.30am Monday to Saturday. The 7.00am time is the more recent.",
+   "urls": [
+    "https://www.stirling.wa.gov.au/city-and-council/news/city-of-stirling-christmas-and-new-years-opening-hours-2026",
+    "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+    "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal"
+   ]
+  },
+  {
+   "what": "Fridges and air conditioners: weighbridge fee or not",
+   "details": "The main page lists fridges, freezers and air conditioners as weighbridge items at $35.00 each in 2026/27. The redevelopment page and the 30 June 2026 news item say fridges and air conditioners can be left in the recyclables area without going over the weighbridge from 1 July. Neither says whether that is free, and freezers are not mentioned.",
+   "urls": [
+    "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+    "https://www.stirling.wa.gov.au/city-and-council/shaping-our-city/search-all-projects/recycling-centre-balcatta-redevelopment",
+    "https://www.stirling.wa.gov.au/city-and-council/news/community-advised-to-expect-delays-as-recycling-centre-balcatta-renewal-ramps-up"
+   ]
+  },
+  {
+   "what": "Daily limit for paint and household hazardous waste",
+   "details": "The web page allows 100 litres of paint per day and accepts commercial painters' waste paint. The 2026-27 waste guide sets a maximum of 20L or 20kg per day for household hazardous waste with no commercial quantities.",
+   "urls": [
+    "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal",
+    "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/waste-and-recycling-guide"
+   ]
+  },
+  {
+   "what": "Syringes",
+   "details": "The same page lists syringes as free to drop off if in sealed yellow syringe containers, and also lists syringes among hazardous items not accepted.",
+   "urls": [
+    "https://www.stirling.wa.gov.au/waste-and-environment/waste-and-recycling/recycling-and-hazardous-waste-disposal"
+   ]
+  }
+ ],
+ "gaps": [
+  "The City of Stirling 2026/27 schedule of fees and charges PDF was not found. Prices come from the City's own web page, headed Fees 2026/27 financial year.",
+  "No separate commercial per-tonne rates for Balcatta were found.",
+  "Balcatta charges by weight. No car, ute or trailer load prices were found. The price table does not state whether GST is included.",
+  "No tyre price other than car tyres was found for Balcatta.",
+  "Anzac Day hours are not stated for Balcatta or the other sites. Boxing Day 2026 opening comes from the site-wide alert on the City's pages.",
+  "No separate Christmas Eve or Boxing Day hours for the Recycling Shop were found.",
+  "Tamala Park and Red Hill are included because the City sends residents there for asbestos. They are outside the council's control and were not fully researched: the Red Hill fees page, the Tamala Park full schedule PDF and the MRC Christmas 2026/27 notice were not opened. A full Tamala Park street address was not found.",
+  "The City's redevelopment page also names Wangara Recycling Facility (green waste and selected recyclables only), Recycling Centre Malaga, EMRC Bayswater Transfer Station and Recycling Centre, and West Metro Recycling Centre as alternatives. These were not researched and are not listed as facilities.",
+  "The existing page's area is correct: Balcatta is in the City of Stirling. The full street address is 238 Balcatta Road."
+ ]
+}

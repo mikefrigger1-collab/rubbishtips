@@ -1,0 +1,1329 @@
+{
+ "key": "nsw-parramatta-cumberland",
+ "name": "City of Parramatta and Cumberland City Council",
+ "state": "nsw",
+ "slug": "parramatta-cumberland",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "cleanaway-auburn",
+   "existingSlug": "cleanaway-auburn-resource-recovery-centre-sydney-olympic-park-transfer-station",
+   "name": "Cleanaway Auburn Resource Recovery Centre",
+   "address": "Old Hill Link, Sydney Olympic Park, NSW",
+   "operator": "Cleanaway",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/auburn-resource-recovery-centre",
+   "sourceUrl": "https://www.cleanaway.com.au/location/auburn-resource-recovery-centre",
+   "quote": "Cleanaway Auburn is a disposal site that accepts a large range of solid waste items.",
+   "checked": "2026-12-24",
+   "path": "/sydney/cleanaway-auburn-resource-recovery-centre-sydney-olympic-park-transfer-station/",
+   "lat": -33.843226,
+   "lng": 151.058884
+  },
+  {
+   "id": "bingo-auburn",
+   "existingSlug": "auburn-recycling-centre",
+   "name": "BINGO Auburn Recycling Centre",
+   "address": "3/5 Duck St, Auburn NSW 2144",
+   "operator": "BINGO Industries",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/auburn",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/auburn",
+   "quote": "Our Auburn facility is conveniently located 15 minutes from Sydney’s CBD and is open 6 days a week.",
+   "checked": "2026-12-24",
+   "path": "/sydney/auburn-recycling-centre/",
+   "lat": -33.835834,
+   "lng": 151.02777
+  },
+  {
+   "id": "cumberland-drop-stations",
+   "existingSlug": "",
+   "name": "Cumberland Problem Waste Drop-Off Stations (eight small indoor collection points, not a tip)",
+   "address": "Merrylands Service Centre, 16 Memorial Avenue, Merrylands, plus seven other libraries and community centres",
+   "operator": "Cumberland City Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.cumberland.nsw.gov.au/problem-waste-drop-stations",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/problem-waste-drop-stations",
+   "quote": "Cumberland City Council has installed new Problem Waste Drop-Off Stations at eight different locations across Cumberland City",
+   "checked": "2026-12-24",
+   "path": "/nsw/parramatta-cumberland/cumberland-drop-stations/"
+  },
+  {
+   "id": "parramatta-crc",
+   "existingSlug": "",
+   "name": "Parramatta Community Recycling Centre",
+   "address": "104 Grose Street, North Parramatta NSW 2151",
+   "operator": "City of Parramatta",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "104 Grose Street, North Parramatta 2151",
+   "checked": "2026-12-24",
+   "path": "/nsw/parramatta-cumberland/parramatta-crc/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "dry general waste (no food)",
+   "customer": "everyone",
+   "load": "loads over or equal to 500kg, and loads under 500kg",
+   "amount": 562.22,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Dry general waste with no food costs $562.22 per tonne at Auburn, for loads both under and over 500 kg.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $604.02 $562.22 $598.27 $604.02 $604.02 $604.02",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "dry general waste minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 120.87,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for a load of dry general waste at Auburn is $120.87.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $129.86 $120.87 $128.62 $129.86 $129.86 $129.86",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste containing food (putrescible)",
+   "customer": "everyone",
+   "load": "loads over or equal to 500kg, and loads under 500kg",
+   "amount": 630.77,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed general waste that may include food costs $630.77 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $630.77 $630.77 $630.77 $630.77 $630.77 $630.77",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste containing food, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 129.93,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for a load of general waste containing food is $129.93.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $129.93 $129.93 $129.93 $129.93 $129.93 $129.93",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Auburn has no separate green waste rate: garden organics are marked as charged at the putrescible or dry material rates.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible / dry material charges apply",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 120.27,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses cost $120.27 each, an ensemble counts as two, and the limit is one ensemble or two mattresses per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Mattresses are charged at $120.27 each.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre without rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 73.63,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Whole car tyres without metal rims cost $73.63 each, with up to 5 accepted per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Up to 5 whole car tyres without the metal rims are accepted per visit, and charged at $73.63 each.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": 62.04,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Fridges, freezers and air conditioners cost $62.04 per unit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Refrigerators, freezers and air conditioners are charged at $62.04/unit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "e-waste (televisions, computers and computer peripherals)",
+   "customer": "everyone",
+   "load": "",
+   "amount": 486.36,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "E-waste, limited to televisions, computers and computer peripherals from residents and small businesses, costs $486.36 per tonne and a minimum charge applies.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "E-waste is charged at $486.36/t, minimum charge applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "weight",
+   "item": "gas bottle or fire extinguisher up to 9 kg",
+   "customer": "everyone",
+   "load": "",
+   "amount": 4.69,
+   "unit": "per kg of container capacity",
+   "feeYear": "2026-27",
+   "text": "LPG cylinders and fire extinguishers up to 9 kg cost $4.69 per kg of container capacity, with a limit of 2 a day, and LPG car cylinders are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "accepted, at a charge of $4.69 per 1kg of total container capacity. A limit of 2 cylinders per day applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "polystyrene and expanded plastics (over 25% of load by volume)",
+   "customer": "everyone",
+   "load": "when load has >25% by volume",
+   "amount": 3766.35,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Loads with more than 25% expanded plastics such as polystyrene by volume cost $3,766.35 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "polystyrene) when $3,766.35 $3,766.35 $3,766.35 $3,766.35 $3,766.35 $3,532.18",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper and cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cleanaway Auburn says it provides free paper and cardboard recycling, and lists steel, scrap metal, sump oil and vehicle batteries alongside it.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/auburn-resource-recovery-centre",
+   "quote": "We provide free paper and cardboard recycling, steel waste, scrap metals, sump oil and vehicle batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "sump oil",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Sump oil is listed under free materials in household quantities, though conditions apply at some centres.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Accepted in household quantities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "vehicle battery",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Vehicle batteries are listed under free materials and accepted at all Cleanaway centres in the brochure.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Vehicle batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "aluminium and steel cans, metal in non-commercial quantities",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Aluminium and steel cans are listed under free materials, and metal is accepted only in non-commercial quantities.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Metal is only accepted in non-commercial quantities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The brochure lists asbestos as accepted at Elizabeth Drive and Lucas Heights, not Auburn, and dry waste loads must not contain asbestos.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Asbestos is accepted at Elizabeth Drive and Lucas Heights.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "tree trunks and large branches",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Tree trunks and large branches are marked as not accepted at Auburn.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Not accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "radioactive, clinical, biosecurity and dangerous goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Radioactive, clinical and biosecurity wastes and goods labelled dangerous are excluded.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "This includes radioactive, clinical and biosecurity wastes and goods labelled as dangerous.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "EFTPOS, Visa and Mastercard are accepted and cheques are not.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "EFTPOS and credit cards (Visa and Mastercard only) are accepted. Cheques are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 24 hours Monday to Friday, until 4 pm Saturday, and Sunday 7 am to 4 pm, then again Sunday 9 pm to midnight.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/auburn-resource-recovery-centre",
+   "quote": "Saturday 12:00 am - 4:00 pm Sunday 7:00 am - 4:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "On Christmas Day, Friday 25 December 2026, Auburn closes at 2 pm and reopens at 10 pm.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Auburn Normal Close 2pm; reopen 10pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Auburn runs normal hours on 24 December, from 26 to 31 December 2026 including the Boxing Day holidays, and on 1 and 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Auburn Normal Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026 calendar year",
+   "text": "Auburn runs normal hours over the Australia Day holiday period, 25 to 27 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/m/3005eba7e1ed0e04/original/CW_Web_Asset_Easter-and-Anzac-Hoursa.pdf",
+   "quote": "Auburn Normal Operations Normal Operations Normal Operations Normal Operations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b1",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste (no food or liquid)",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": null,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "BINGO Auburn lists mixed waste with no food or liquid at $480.00 per tonne excluding GST from 1 July 2026.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/3662c3fc-dcdb-4216-a38a-b14897beae4e/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MIXED WASTE (per tonne) $510.00 $510.00 $480.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b2",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum charge",
+   "customer": "not-stated",
+   "load": "MINIMUM CHARGE",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "BINGO Auburn lists a minimum charge of $100.00 excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/3662c3fc-dcdb-4216-a38a-b14897beae4e/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MINIMUM CHARGE $100.00 $100.00 $100.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b3",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "per unit",
+   "amount": null,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "BINGO Auburn lists mattresses at $125.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/3662c3fc-dcdb-4216-a38a-b14897beae4e/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MATTRESSES (per unit) $125.00 $125.00 $125.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b4",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "per unit",
+   "amount": null,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "BINGO Auburn lists car tyres at $100.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/3662c3fc-dcdb-4216-a38a-b14897beae4e/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "CAR TYRES (per unit) $100.00 $100.00 $100.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b5",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre or rubber track",
+   "customer": "not-stated",
+   "load": "per unit",
+   "amount": null,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "BINGO Auburn lists truck tyres and rubber tracks at $200.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/3662c3fc-dcdb-4216-a38a-b14897beae4e/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "TRUCK TYRES & RUBBER TRACKS (per unit) $200.00 $200.00 $200.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b6",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean brick, or clean concrete under 500 mm",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": null,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "BINGO Auburn lists clean brick and clean concrete under 500 mm at $80.00 per tonne excluding GST, and concrete over 500 mm at $120.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/3662c3fc-dcdb-4216-a38a-b14897beae4e/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "CONCRETE less than 500mm (per tonne) $80.00 $100.00 $80.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b7",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean heavies (brick, concrete, asphalt, sand, soil and fines, no clay)",
+   "customer": "not-stated",
+   "load": "per tonne",
+   "amount": null,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "BINGO Auburn lists clean heavies, meaning only brick, concrete, asphalt, sand, soil and fines with no clay, at $235.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/3662c3fc-dcdb-4216-a38a-b14897beae4e/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "Only contain brick, concrete, asphalt, sand, soil and fines.",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b8",
+   "kind": "refused",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food or liquid in mixed waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Mixed waste loads must not contain food or liquid.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/3662c3fc-dcdb-4216-a38a-b14897beae4e/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "No food or liquid",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b9",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Every vehicle needs a UHF radio, which can be bought at the weighbridge at cost price.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/auburn",
+   "quote": "All vehicles entering our recycling centres require a UHF radio to communicate on-site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b10",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Visitors must wear protective gear including hi-vis at all times on site.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/auburn",
+   "quote": "Ensure you are wearing appropriate PP&E including hi-vis at all times while on-site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday 6 am to 3 am, Tuesday to Friday 5 am to 3 am, Saturday 6 am to 1 pm, and closed Sundays and public holidays.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/auburn",
+   "quote": "Monday 6:00am-3:00am Tuesday-Friday 5:00am-3:00am Saturday 6:00am-1:00pm Sunday & Public Holidays Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "BINGO Auburn is open 5 am to 5 pm on 24 December 2026, then closed from 25 December 2026 to 3 January 2027.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "NSW B&D Recycling Christmas 2026 Site Opening Hours",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-auburn"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "BINGO Auburn opens 6 am to 2 pm from 4 to 8 January 2027 and 6 am to 1 pm on 9 January, and opens from 6 am to 3 am again on 11 January.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "NSW B&D Recycling Christmas 2026 Site Opening Hours",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "cumberland-drop-stations"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household batteries, mobile phones and x-rays",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cumberland residents can drop household batteries, mobile phones and x-rays at eight council sites in Merrylands, Granville, Auburn, Guildford, Berala and Wentworthville.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/problem-waste-drop-stations",
+   "quote": "household problem wastes items such as batteries, mobile phones and x-rays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cumberland-drop-stations"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Merrylands Service Centre, one of the drop-off sites, is open until 1 pm on 24 December 2026, closed 25 December to 3 January, and back to normal on 4 January 2027.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/operating-hours-over-festive-season",
+   "quote": "Closed Friday 25 December to Sunday 3 January 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulky household clean up (Cumberland)",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cumberland residents can book 4 free clean ups each calendar year, up to 2 cubic metres each, with two weeks' notice.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/bookacleanup",
+   "quote": "Our residents are entitled to book a free clean up 4 times each calendar year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "items taken in Cumberland clean ups",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cumberland clean ups take furniture, white goods, mattresses, rolled carpet and bundled tree clippings under 2 metres long.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/bookacleanup",
+   "quote": "Bundled tree and plant clippings under 2 metres in length",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "items refused in Cumberland clean ups",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cumberland clean ups do not take building waste, asbestos, e-waste, paint, gas bottles, large glass sheets, car parts, tyres, fencing or items too heavy for two people.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/bookacleanup",
+   "quote": "Motor vehicle parts, engines, car batteries or tyres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "extra clean up (Cumberland)",
+   "customer": "resident",
+   "load": "2 cubic metres per residence per collection",
+   "amount": 108,
+   "unit": "per collection",
+   "feeYear": "2026-27",
+   "text": "An extra Cumberland clean up beyond the 4 free ones costs $108.00 for 2 cubic metres in 2026-27.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/fees-charges-2026-27.pdf",
+   "quote": "Clean-up Services (For residences paying full domestic $108.00 $0.00 $108.00 2 cubic metres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "extra clean up (Cumberland)",
+   "customer": "resident",
+   "load": "per collection",
+   "amount": 103,
+   "unit": "per collection",
+   "feeYear": "2025-26",
+   "text": "Cumberland's booking page still shows the 2025-26 price of $103 for an extra clean up.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/bookacleanup",
+   "quote": "Extra Council cleanups can be booked for $103 per collection (Price current for 2025-2026 and is subject to change)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "problem waste pick up (Cumberland)",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cumberland's bookable Mobile Community Recycling Service picks up e-waste, paint, oils, batteries, gas bottles, fire extinguishers, fluoro lights and smoke detectors, up to 5 e-waste items and 45 kg in total.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/mobile-community-recycling-service",
+   "quote": "Please keep e-waste items to a maximum of 5 items per pick up. Altogether, the items must NOT exceed 45kg.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos collection (Cumberland)",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cumberland offers a free booked collection of up to 10 square metres of loose, non-friable asbestos from homes, but not if it came from a recent renovation.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/asbestos-awareness",
+   "quote": "Council offers a free Asbestos Removal Service for small quantities of loose, non-friable asbestos from residential properties.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene (Cumberland)",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cumberland sends residents with polystyrene to the Liverpool Community Recycling Centre at 99 Rose Street, Liverpool, for free recycling.",
+   "sourceUrl": "https://www.cumberland.nsw.gov.au/bookacleanup",
+   "quote": "We recommend taking it to the Liverpool Community Recycling Centre at 99 Rose Street, Liverpool for free disposal and recycling.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Tuesday to Friday 8am to 4pm and Saturday 8am to 12pm. Closed Sunday, Monday and public holidays.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Tuesday to Friday | 8am to 4pm | Saturday | 8am to 12pm | Sunday to Monday | Closed",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "Closed Friday 25 December to Monday 28 December 2026, Friday 1 January, Sunday 3 January and Monday 4 January 2027. Normal hours resume Tuesday 5 January.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Closed: Friday 25 December to Monday 28 December, Friday 1 January, Sunday 3 January and Monday 4 January",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "Temporary traffic arrangements apply from 18 December 2026 to 27 January 2027. Entry from Grose Street may be left turn only, via Buller Street, and 22 December to 9 January is expected to be busiest.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "From 18 December 2026 to 27 January 2027, temporary traffic arrangements will be in place",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mrr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents and non-residents can drop off paint, oils, batteries, gas bottles, aerosols, fluoro lights, fire extinguishers, smoke detectors and vapes. Commercial use is not allowed.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Residents of the City of Parramatta and non-residents can drop the following EPA items to the CRC:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mrr2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Only City of Parramatta residents can drop off e-waste, polystyrene, textiles and cardboard.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Only residents of the City of Parramatta can drop the following items to the CRC:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "quantity limit",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "per EPA waste type, per day",
+   "feeYear": "unknown",
+   "text": "Only small household quantities are accepted, up to 20 litres or 20 kilograms per EPA waste type, per day.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Only small, household quantities are accepted, with a limit of 20 litres or 20 kilograms per EPA waste type, per day.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Water based and oil based paint is free to drop off in household quantities. Other chemicals are not accepted.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Bring your problem waste to our free, permanent drop-off spot in North Parramatta.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car batteries and household batteries are free to drop off.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Car batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles and fire extinguishers",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles and fire extinguishers are free to drop off.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Got old batteries, paint or gas bottles that you can’t put in your household bin?",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil and other oils",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor oils and other oils are free to drop off in household quantities.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Motor oils",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, including televisions and computers",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "up to 5 items per day",
+   "feeYear": "unknown",
+   "text": "City of Parramatta residents can drop off up to 5 electronic items a day free, such as televisions, monitors, PCs, laptops, gaming consoles, stereos and mobile phones.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Up to 5 electronic items per day.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "up to 8 pieces per day",
+   "feeYear": "unknown",
+   "text": "City of Parramatta residents can drop off up to 8 pieces a day of clean, white, rigid polystyrene packaging stamped #6. Coloured or flexible foam, meat trays and takeaway containers are refused.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Up to 8 pieces per day of clean, white rigid polystyrene used for packaging.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "bag-or-bin",
+   "item": "worn-out clothing and textiles",
+   "customer": "resident",
+   "load": "1 shopping bag",
+   "amount": 0,
+   "unit": "per day",
+   "feeYear": "unknown",
+   "text": "City of Parramatta residents can drop off up to 1 shopping bag a day of washed and dried clothing at the end of its life. Shoes, sheets, towels, bedding, underwear and good reusable clothing are refused.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Up to 1 shopping bag per day of washed and dried clothing or textiles that are at the end of their life.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf8",
+   "kind": "free-item",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Parramatta residents can drop off household quantities of clean, dry cardboard, flattened to around 1 metre x 1 metre.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Flatten cardboard to around 1 metre x 1 metre in size.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "refused",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car tyres are not accepted.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "See EPA responsible tyre disposal instructions",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "refused",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "chemicals, building waste, plastics and flares",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals, building waste, soft plastics, hard plastics, plastic plant pots and flares are not accepted.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Common items that are not accepted in the Parramatta CRC are:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "refused",
+   "facilityIds": [
+    "parramatta-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "products with embedded batteries and medical devices",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Medical devices and products with built-in batteries, such as electric toothbrushes, powerpacks, light-up toys and smart watches, are not accepted as e-waste. Vapes are accepted.",
+   "sourceUrl": "https://www.cityofparramatta.nsw.gov.au/residents/bins-waste-and-recycling/other-waste-services/community-recycling-centre",
+   "quote": "Not accepted: Medical devices and products with in-built batteries known as ‘embedded batteries’.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Cleanaway Auburn weekend and public holiday hours",
+   "details": "Cleanaway's own page says Saturday until 4 pm (from midnight) and Sunday 7 am to 4 pm plus 9 pm to midnight, and its Christmas sheet shows it open on public holidays, with a 2 pm to 10 pm closure on Christmas Day. City of Ryde's page says 9 am to 4 pm on both weekend days and closed on public holidays. Cleanaway is the operator.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/auburn-resource-recovery-centre",
+    "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+    "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre"
+   ]
+  },
+  {
+   "what": "Cumberland extra clean up price",
+   "details": "The 2026-27 fees schedule says $108.00. The booking page and the downloadable form still show $103, labelled 2025-26.",
+   "urls": [
+    "https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/fees-charges-2026-27.pdf",
+    "https://www.cumberland.nsw.gov.au/bookacleanup",
+    "https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/additional-clean-up-service.pdf"
+   ]
+  },
+  {
+   "what": "Length of tree clippings in Cumberland clean ups",
+   "details": "The booking page says bundles under 2 metres, the Waste Services Guide says no longer than 1.5 metres, and the 2025-26 extra clean up form says no more than 1 metre.",
+   "urls": [
+    "https://www.cumberland.nsw.gov.au/bookacleanup",
+    "https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/waste-services-guide.pdf",
+    "https://www.cumberland.nsw.gov.au/sites/default/files/inline-files/additional-clean-up-service.pdf"
+   ]
+  },
+  {
+   "what": "Cleanaway Auburn address",
+   "details": "Cleanaway's page says Sydney Olympic Park NSW 2217, its brochure says Homebush Bay, and City of Ryde says Homebush NSW 2144. Our page uses 2127. The street, Old Hill Link, is the same in all.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/auburn-resource-recovery-centre",
+    "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+    "https://www.ryde.nsw.gov.au/Environment-and-Waste/Waste-and-Recycling/Other-Services/Cleanaway-Ryde-Resource-Recovery-Centre"
+   ]
+  }
+ ],
+ "gaps": [
+  "BINGO's 2026-27 prices are published excluding GST only, so amount is null and the ex-GST figure is in the text (facts b1 to b7). No GST conversion was made.",
+  "auburn-recycling-centre was matched to BINGO Auburn on the Duck St address and the name. It is a private recycling centre. No page opened says outright whether households without an account can tip there, and its accepted waste list did not load in the page text.",
+  "Parramatta Community Recycling Centre details come from Blacktown City Council's page, because Parramatta's own site was blocked. Search summaries of Parramatta's site mentioned a festive closure, e-waste, polystyrene and textiles, but these were not recorded because the page could not be opened.",
+  "No City of Parramatta clean up rules, fees schedule, tip vouchers or list of recommended tips could be opened.",
+  "No council-run landfill, transfer station or tip shop was found for either council. Cumberland's pages opened do not name a general waste tip for residents.",
+  "No tip vouchers or free tipping allowance were found on the Cumberland pages opened.",
+  "Cleanaway Auburn publishes no price by vehicle type (car, ute, trailer), only by weight with a minimum charge. No resident or non-resident price difference is stated.",
+  "Cleanaway's general brochure covers several centres and says conditions vary, so per-item acceptance at Auburn (paint, gas bottles, free materials) should be confirmed. It gives no Auburn price for concrete, brick, soil or plasterboard; bricks and concrete are only described for Lucas Heights.",
+  "The minimum charge for e-waste at Cleanaway Auburn is not given as an amount.",
+  "Good Friday and Anzac Day 2027 hours are not published for Cleanaway Auburn. BINGO Auburn says only that it closes on public holidays.",
+  "BINGO Auburn payment methods are shown on the page without text, so they were not recorded. Its asbestos rule was not found.",
+  "Usual opening hours of Cumberland's eight drop-off stations are not on the page listing them. Only Merrylands Service Centre's festive hours were recorded.",
+  "The Cumberland household chemical clean out page address tried returned a 404, so event dates were not found."
+ ]
+}

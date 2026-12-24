@@ -1,0 +1,1614 @@
+{
+ "key": "wa-canning",
+ "name": "City of Canning",
+ "state": "wa",
+ "slug": "canning",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "ranford-road",
+   "existingSlug": "city-of-canning-waste-transfrer-canning-vale-recycling-centre",
+   "name": "Ranford Road Resource Recovery and Waste Transfer Station",
+   "address": "81 Ranford Road, Canning Vale WA",
+   "operator": "City of Canning",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "The Transfer Station is located at 81 Ranford Rd, Canning Vale.",
+   "checked": "2026-12-24",
+   "path": "/perth/city-of-canning-waste-transfrer-canning-vale-recycling-centre/",
+   "lat": -32.077447,
+   "lng": 115.900066
+  },
+  {
+   "id": "veolia-welshpool",
+   "existingSlug": "veolia-welshpool-resource-recovery-centre-recycling-centre",
+   "name": "Veolia Welshpool",
+   "address": "116 Kurnall Road, Welshpool WA 6106",
+   "operator": "Veolia",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Site not open to public - commercial account customers only",
+   "checked": "2026-12-24",
+   "path": "/perth/veolia-welshpool-resource-recovery-centre-recycling-centre/",
+   "lat": -31.988507,
+   "lng": 115.961951
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste, single item",
+   "customer": "resident",
+   "load": "Single item, maximum weight 20kg",
+   "amount": 28,
+   "unit": "per item",
+   "feeYear": "2026-27",
+   "text": "A single mixed waste item up to 20kg costs City of Canning residents $28.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Single item, maximum weight 20kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Loads to a maximum of 200kg (car or station wagon)",
+   "amount": 61,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A mixed waste load up to 200kg (car or station wagon) costs residents $61.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads to a maximum of 200kg (car or station wagon)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Loads between 201kg to 400kg (utes/ vans/ small trailer load - 6x4)",
+   "amount": 122,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A mixed waste load of 201kg to 400kg (ute, van or small 6x4 trailer) costs residents $122.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads between 201kg to 400kg (utes/ vans/ small trailer load - 6x4)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste, Pensioner Entitlement Card discount",
+   "customer": "resident",
+   "load": "Loads between 201kg and 400kg (Pensioner Entitlement Card discount)",
+   "amount": 111,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Residents with a Pensioner Entitlement Card pay $111.00 for a mixed waste load of 201kg to 400kg.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "(Pensioner Entitlement Card discount)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "resident",
+   "load": "Loads exceeding 400 kg",
+   "amount": 277,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed waste loads over 400kg cost residents $277.00 per tonne.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads exceeding 400 kg will be charged per tonne (minimum charge $120.00)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste over 400kg, minimum charge",
+   "customer": "everyone",
+   "load": "Loads exceeding 400 kg",
+   "amount": 120,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for mixed waste loads over 400kg is $120.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads exceeding 400 kg will be charged per tonne (minimum charge $120.00)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "mixed waste, single item",
+   "customer": "non-resident",
+   "load": "Single item, maximum weight 20kg",
+   "amount": 32,
+   "unit": "per item",
+   "feeYear": "2026-27",
+   "text": "A single mixed waste item up to 20kg costs non-residents and commercial customers $32.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Commercial & Non City of Canning Residents",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Loads to a maximum of 200kg (car or station wagon)",
+   "amount": 79,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A mixed waste load up to 200kg costs non-residents and commercial customers $79.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads to a maximum of 200kg (car or station wagon)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Loads between 201kg to 400kg (utes/ vans/ small trailer load - 6x4)",
+   "amount": 136,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A mixed waste load of 201kg to 400kg costs non-residents and commercial customers $136.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads between 201kg to 400kg (utes/ vans/ small trailer load - 6x4)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste",
+   "customer": "non-resident",
+   "load": "Loads exceeding 400 kg",
+   "amount": 315,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed waste loads over 400kg cost non-residents and commercial customers $315.00 per tonne.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads exceeding 400 kg will be charged per tonne (minimum charge $120.00)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Loads up to a maximum of 300kg",
+   "amount": 28,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A green waste load up to 300kg costs residents $28.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads up to a maximum of 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "Loads exceeding 300kg",
+   "amount": 63,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste loads over 300kg cost residents $63.00 per tonne.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads exceeding 300kg will be charged at a rate per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Loads up to a maximum of 300kg",
+   "amount": 70,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A green waste load up to 300kg costs non-residents and commercial customers $70.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads up to a maximum of 300kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "non-resident",
+   "load": "Loads exceeding 300kg",
+   "amount": 122,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste loads over 300kg cost non-residents and commercial customers $122.00 per tonne.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads exceeding 300kg will be charged at a rate per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress, coil spring or foam, costs $63.00 for residents, non-residents and commercial customers.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Mattress - Both Coil spring and/or foam",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "ensemble or mattress base",
+   "customer": "everyone",
+   "load": "",
+   "amount": 57,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "An ensemble or mattress base costs $57.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Ensemble or Mattress Base",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger car tyre under 18 inch",
+   "customer": "everyone",
+   "load": "",
+   "amount": 14,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger car tyre under 18 inches costs $14.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Passenger Car Tyre, less than 18\"",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "passenger car tyre on rim under 18 inch",
+   "customer": "everyone",
+   "load": "",
+   "amount": 27,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger car tyre on its rim, under 18 inches, costs $27.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Passenger Car Tyre on Rim, less than 18\"",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4x4 tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 38,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck, 4x4 (18 to 21 inch) or Bobcat tyre costs $38.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Light Truck Tyre - 4x4, 18\" - 21\" or Bobcat",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4x4 tyre on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 70,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A light truck, 4x4 (18 to 21 inch) or Bobcat tyre on its rim costs $70.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Light Truck Tyre on Rim - 4x4, 18\" - 21\" or Bobcat",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 54,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre costs $54.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Truck Tyre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre on rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 70,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre on its rim costs $70.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Truck Tyre on Rim",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "each",
+   "item": "asbestos sheet",
+   "customer": "everyone",
+   "load": "",
+   "amount": 17,
+   "unit": "per sheet",
+   "feeYear": "2026-27",
+   "text": "Wrapped asbestos costs $17.00 per sheet of super six or equivalent, with a maximum of 8 sheets.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Per sheet of super six or the equivalent thereof. Must be wrapped as per statutory requirements - Maximum eight (8) sheets",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean sand, bricks, concrete and rubble",
+   "customer": "resident",
+   "load": "Loads to a maximum of 200kg",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean sand, brick, concrete or rubble loads up to 200kg cost residents $30.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Clean Inert Waste (Sand, bricks, concrete etc.)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean sand, bricks, concrete and rubble",
+   "customer": "resident",
+   "load": "Loads between 201 kg to 400kg",
+   "amount": 53,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean sand, brick, concrete or rubble loads of 201kg to 400kg cost residents $53.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads between 201 kg to 400kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean sand, bricks, concrete and rubble, Pensioner Entitlement Card discount",
+   "customer": "resident",
+   "load": "Loads between 201kg and 400kg (Pensioner Entitlement Card discount)",
+   "amount": 48,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Residents with a Pensioner Entitlement Card pay $48.00 for a clean construction waste load of 201kg to 400kg.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "(Pensioner Entitlement Card discount)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean sand, bricks, concrete and rubble",
+   "customer": "resident",
+   "load": "Loads exceeding 400kg",
+   "amount": 102,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean sand, brick, concrete or rubble loads over 400kg cost residents $102.00 per tonne.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads exceeding 400kg - per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean sand, bricks, concrete and rubble",
+   "customer": "non-resident",
+   "load": "Loads to a maximum of 200kg",
+   "amount": 34,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean construction waste loads up to 200kg cost non-residents and commercial customers $34.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads to a maximum of 200kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean sand, bricks, concrete and rubble",
+   "customer": "non-resident",
+   "load": "Loads between 201 kg to 400kg",
+   "amount": 63,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean construction waste loads of 201kg to 400kg cost non-residents and commercial customers $63.00.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads between 201 kg to 400kg",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean sand, bricks, concrete and rubble",
+   "customer": "non-resident",
+   "load": "Loads exceeding 400kg",
+   "amount": 135,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean construction waste loads over 400kg cost non-residents and commercial customers $135.00 per tonne.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "Loads exceeding 400kg - per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "TV, computer, laptop, printer, mobile phone or peripheral",
+   "customer": "non-resident",
+   "load": "1-2 items",
+   "amount": 11,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Non-residents and commercial customers pay $11 each for one or two TVs, computers, printers, phones or peripherals.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "1-2 items is $11 for each item.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p32",
+   "kind": "price",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "other",
+   "item": "TV, computer, laptop, printer, mobile phone or peripheral",
+   "customer": "non-resident",
+   "load": "3-4 items",
+   "amount": 32,
+   "unit": "single charge for 3-4 items",
+   "feeYear": "unknown",
+   "text": "Non-residents and commercial customers pay a single charge of $32 for three or four of these e-waste items, and more than four is charged as general waste.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "3-4 items is $32 (single item charge).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge or freezer",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fridges and freezers need a certificate showing they are degassed to go in as scrap steel, otherwise a degassing fee applies.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Without a certificate a degassing fee will apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "other electronic waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Electronic waste other than TVs, computers, printers, phones and peripherals is charged at the mixed waste rates.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "All other electronic waste (classified as mixed waste):",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Loads with recyclable items that have not been sorted are charged at the higher mixed waste rate.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Loads containing recyclable items that have not been sorted will be charged at the more expensive mixed waste rate.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Flattened cardboard is free for residents, non-residents and commercial customers.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Cardboard must be flattened with all other materials including polystyrene removed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "steel and scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Steel and scrap metal is free for residents, non-residents and commercial customers.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Free for residents, commercial, and non-residents.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "everyone",
+   "load": "up to 20 litres",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor oil is free up to 20 litres per household or business per day.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Maximum of 20 litres per household or business per day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "TV",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "TVs are free for residents who show they live in the City of Canning.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Free when showing you are a City of Canning resident.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "computers, laptops, printers, phones and peripherals",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Computers, laptops, printers, mobile phones and peripherals are free for residents who show they live in the City of Canning.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Free when showing you are a City of Canning resident.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household hazardous waste, including paint, pesticides and pool chemicals",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household hazardous waste is free to drop off, including for non-residents.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "The public can drop off their unwanted household hazardous waste for free, even if they are not a resident.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household and car batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household and automotive batteries are taken free as household hazardous waste.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "batteries (household and automotive)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "small household gas cylinder, 9kg",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Small household gas cylinders (9kg) are taken free as household hazardous waste.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "gas cylinders (small household 9kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "White polystyrene packaging blocks are free in household quantities.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "White packaging blocks only. Household quantities only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "hazardous waste limits",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household hazardous waste is limited to 20kg or 20L per material type, per vehicle per day.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "no larger than 20kg or 20L per material type, per vehicle per day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint limit",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 100L of paint per vehicle per day is accepted.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "for paint, 100L per vehicle per day is accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "tyre limit",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "No more than 5 tyres are accepted per entry.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Maximum of 5 tyres per entry.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos wrapping",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be cement-bonded, wetted down and double-wrapped in 200 micron plastic, with one sheet per package.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Only 1 sheet of asbestos per package.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "car gas cylinder",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car gas cylinders are only accepted if degassed and punctured twice.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Car gas cylinders are only accepted if they have been degassed and punctured twice to depressurise them.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "loose fibrous asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Loose fibrous asbestos is not accepted.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Fibrous loose asbestos is not accepted and must only be handled by a licensed asbestos contractor.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The transfer station cannot accept liquid waste.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/2oporhvn/transfer-station-pass-faqs-26-27.pdf",
+   "quote": "Transfer Station cannot accept liquid waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "helium, nitrous oxide and SodaStream-type cylinders",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Helium, nitrous oxide and SodaStream-type cylinders are not accepted.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Helium, nitrous oxide gas (N2O) and SodaStream-type cylinders and canisters are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "cooking oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cooking oil is not accepted at the transfer station.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/bins-and-collection-days/frequently-asked-waste-questions/",
+   "quote": "Ranford Road Resource Recovery and Waste Transfer Station. If you have a large amount of cooking oil to dispose of, you will need to source a commercial contractor.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "corrugated fibreglass roof sheets over 500mm",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Corrugated fibreglass roof sheets longer than 500mm are not accepted.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "we are unable to accept corrugated fibreglass roof sheets longer than 500mm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Resident prices are only for City of Canning residents and proof of residence is required.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+   "quote": "City of Canning Residents only (Proof of residence required)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The transfer station takes waste from both residents and the commercial sector.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "The Transfer Station can take waste from both residents and the commercial sector.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "mixed waste and recycling passes",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Each ratepayer gets two mixed waste passes and one unlimited recycling pass with their rates notice.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/2oporhvn/transfer-station-pass-faqs-26-27.pdf",
+   "quote": "Each ratepayer will receive two mixed waste passes and one unlimited recycling pass within",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste pass limit",
+   "customer": "resident",
+   "load": "200kg of mixed waste",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "One pass covers up to 200kg of mixed waste, and anything over that attracts a fee.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/2oporhvn/transfer-station-pass-faqs-26-27.pdf",
+   "quote": "Yes, a limit of 200kg of mixed waste can be dropped off using one of your Waste Transfer",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "To use a pass, show it with photo ID as proof of address; passes are non-transferable and valid until 1 July 2027.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/2oporhvn/transfer-station-pass-faqs-26-27.pdf",
+   "quote": "These passes are non-transferable and are valid until 1 July 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Passes cannot be used for asbestos, tyres, mattresses or e-waste outside the national TV and computer recycling scheme.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/2oporhvn/transfer-station-pass-faqs-26-27.pdf",
+   "quote": "Asbestos, tyres, electronic waste excluded from the NTCRS, and mattresses are all accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "If you lose your passes, show photo ID and proof of address at the weighbridge and staff will record your details.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/2oporhvn/transfer-station-pass-faqs-26-27.pdf",
+   "quote": "If you lose or misplace your Waste Transfer Station Passes, please present a copy of your",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7.30am to 4.30pm, 7 days a week.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "7 days a week.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Light vehicle entry closes at 4.15pm, and entry for vehicles over 4,500kg closes at 4pm.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Light vehicle entry closes at 4.15pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2027 calendar year waste guide",
+   "text": "The 2027 Waste Guide lists the hours as 8am to 4:15pm, seven days a week.",
+   "sourceUrl": "https://cdn.canning.wa.gov.au/media/4clhrbwy/waste-guide-2027.pdf",
+   "quote": "4:15pm, seven days a week",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+   "quote": "Closed Christmas Day, New Year's Day, and Good Friday.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "On Thursday 24 December 2026 the transfer station is open 7.30am to 3pm.",
+   "sourceUrl": "https://www.canning.wa.gov.au/news/20262027-festive-opening-hours/",
+   "quote": "Thursday 24 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The transfer station is closed on Friday 25 December 2026 (Christmas Day).",
+   "sourceUrl": "https://www.canning.wa.gov.au/news/20262027-festive-opening-hours/",
+   "quote": "Friday 25 December 2026 (Christmas Day)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "From Saturday 26 December (Boxing Day) to Thursday 31 December 2026 it is open 7.30am to 4.30pm.",
+   "sourceUrl": "https://www.canning.wa.gov.au/news/20262027-festive-opening-hours/",
+   "quote": "Saturday 26 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "ranford-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "It is closed on Friday 1 January 2027 (New Year's Day), and normal hours resume on Saturday 2 January 2027.",
+   "sourceUrl": "https://www.canning.wa.gov.au/news/20262027-festive-opening-hours/",
+   "quote": "Normal hours resume",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "bulk household waste skip bin",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each residential address can book two free skip bins for bulk household waste per financial year.",
+   "sourceUrl": "https://www.canning.wa.gov.au/request-or-report/waste-and-recycling/on-demand-bulk-household-waste-collection/",
+   "quote": "Residential addresses are entitled to two (2) free skip bins per financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress collection",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each residential address gets two free collections of one mattress per financial year.",
+   "sourceUrl": "https://www.canning.wa.gov.au/request-or-report/waste-and-recycling/mattress-collection/",
+   "quote": "All residential addresses are entitled to two (2) free collections of one (1) mattress per financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods collection",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each residential address gets two free white goods collections per financial year, with up to two items per collection.",
+   "sourceUrl": "https://www.canning.wa.gov.au/request-or-report/waste-and-recycling/white-goods-collection/",
+   "quote": "All residential addresses are entitled to two (2) free collections per financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "oversized item collection",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each residential address can book one free collection of one oversized item each financial year, up to 50kg and 2.5m in any direction.",
+   "sourceUrl": "https://www.canning.wa.gov.au/request-or-report/waste-and-recycling/on-demand-oversized-item-collection/",
+   "quote": "The oversized item collection does not accept items over 50kg or over 2.5m in any direction.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "bulk garden organics verge collection",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All residential addresses have two scheduled bulk garden organics verge collections each year.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/verge-collections/",
+   "quote": "All residential addresses have two bulk garden organics collections each year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics pile limits",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Garden organics piles can be up to 6 cubic metres and go on the verge no more than seven days before the collection date.",
+   "sourceUrl": "https://www.canning.wa.gov.au/residents/waste-and-recycling/verge-collections/",
+   "quote": "Please do not place bulk garden organics material on the verge more than seven days before your collection date.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Veolia Welshpool is not open to the public. It takes commercial account customers only.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Site not open to public - commercial account customers only",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday, 6am to 5pm, for commercial account customers. Closed Saturday and Sunday.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Monday: 6:00am - 5:00pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hours may be shorter on some public holidays.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Restricted hours may apply on some public holidays.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Payment is by customer account, and customers must meet criteria to get one.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Customer accounts (criteria of eligibility)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, bulk waste, mattresses and white goods",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial account customers can bring general waste, bulk waste, packaged food and drink waste, clear LDPE film, mattresses and white goods.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "General waste (mixed putrescible and non-putrescible)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-welshpool"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "protective clothing",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "From 1 January 2026, visitors must wear safety glasses, long sleeves and pants, a high-vis jacket or vest, and protective footwear.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/sorting-recycling-facilities/welshpool-resource-recovery-park",
+   "quote": "Please ensure you are wearing safety glasses, long sleeves and pants, a high-vis jacket or vest, and protective footwear",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Ranford Road opening hours",
+   "details": "The transfer station web page and the festive hours notice give 7.30am opening, with the web page listing 7.30am to 4.30pm and last light vehicle entry at 4.15pm. The 2027 Waste Guide PDF lists 8am to 4:15pm.",
+   "urls": [
+    "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/",
+    "https://www.canning.wa.gov.au/news/20262027-festive-opening-hours/",
+    "https://cdn.canning.wa.gov.au/media/4clhrbwy/waste-guide-2027.pdf"
+   ]
+  },
+  {
+   "what": "Minimum charge for mixed waste over 400kg",
+   "details": "The 2026/27 fee schedule states a $120.00 minimum charge for mixed waste loads over 400kg. The web page lists the same per tonne rates but does not mention a minimum.",
+   "urls": [
+    "https://cdn.canning.wa.gov.au/media/wsklskqd/fees-and-charges-schedule-2026-2027.pdf",
+    "https://www.canning.wa.gov.au/residents/waste-and-recycling/ranford-road-resource-recovery-and-waste-transfer-station/"
+   ]
+  },
+  {
+   "what": "Weight covered by a mixed waste pass",
+   "details": "The 2026/27 pass FAQ says a pass covers up to 200kg of mixed waste. The on-demand skip bin page, when discussing the passes, says items heavier than 400kg attract a fee.",
+   "urls": [
+    "https://cdn.canning.wa.gov.au/media/2oporhvn/transfer-station-pass-faqs-26-27.pdf",
+    "https://www.canning.wa.gov.au/request-or-report/waste-and-recycling/on-demand-bulk-household-waste-collection/"
+   ]
+  }
+ ],
+ "gaps": [
+  "Veolia Welshpool: current operator, public access, hours, prices and accepted waste are not confirmed, because the operator's page could not be opened. Search result summaries (leads only, not verified) suggest it is for commercial account customers and not open to the public. Check this before keeping the page as a public tip.",
+  "Veolia Welshpool: the only address source opened is an expired state contract page that lists the site under SUEZ. Which council area the site sits in was not confirmed from an opened page.",
+  "Amount of the fridge and freezer degassing fee is not stated on the web page, and no such line was found in the fee schedule.",
+  "Payment methods at Ranford Road were not found.",
+  "Anzac Day hours are not stated. The site lists closures only for Christmas Day, New Year's Day and Good Friday.",
+  "No tip shop was found on the pages opened. The transfer station has Good Sammy donation points and a Sam's Spares e-waste collection point.",
+  "No separate price for soil was found (clean sand is in the clean inert waste rate), nor for plasterboard or timber. The web page says gyprock and timber are excluded from the clean construction waste rate.",
+  "The web page does not state a fee year. Its general, green, mattress, tyre, asbestos and inert waste prices match the 2026/27 schedule, but the non-resident TV and computer prices were found only on the web page.",
+  "No other tip run by the council was found on the pages opened. The council also has small Recycling Hubs at libraries and community buildings for batteries, printer cartridges and small e-waste."
+ ]
+}

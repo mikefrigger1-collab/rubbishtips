@@ -1,0 +1,2337 @@
+{
+ "key": "vic-casey",
+ "council": "City of Casey",
+ "facilities": [
+  {
+   "id": "hampton-park-outlook",
+   "existingSlug": "hampton-park-resource-recovery-park-transfer-station",
+   "name": "Hampton Park Outlook Transfer Station",
+   "address": "274 Hallam Road, Hampton Park VIC 3976",
+   "operator": "Outlook (Aust) Ltd, in partnership with Veolia",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Our public drop-off and sorting facility is managed by the social enterprise Outlook (Aust) Ltd."
+  },
+  {
+   "id": "pakenham-future-recycling",
+   "existingSlug": "",
+   "name": "Pakenham Waste Transfer Station (Future Recycling)",
+   "address": "30-32 Exchange Drive, Pakenham VIC 3810",
+   "operator": "Future Recycling",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Liquid paint is only accepted at our Bayside Waste & Recycling Centre and Pakenham Waste Transfer Station"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Saturday, 8am to 4pm, and Sunday, 9am to 4pm.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Monday to Saturday: 8:00am - 4:00pm Sunday: 9:00am - 4:00pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Open 9am to 4pm on public holidays.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Sunday and Public holidays 9am - 4pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Restricted hours may apply on some public holidays.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Restricted hours may apply on some public holidays.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mt1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "Outlook Recycled Goods Store",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Outlook Recycled Goods Store is open Monday to Saturday, 8.30am to 3.30pm, and Sunday and public holidays, 9.30am to 3.30pm. It closes on Christmas Day, Boxing Day, Anzac Day and Good Friday.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Closed on Christmas Day, Boxing Day, ANZAC Day and Good Friday.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mt2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "reusable goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "You can drop off reusable items such as toys, sporting goods and corrugated iron for sale in the Outlook Recycled Goods Store.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Reusable items such as toys, sporting goods, and corrugated iron are also collected and sold in the Recycled Goods Shop.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Pay by EFTPOS or card only. Cash is not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "EFTPOS/card payments only - no cash",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "½ car boot",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "Half a car boot of general waste, green waste, rubble or soil costs $45.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "car boot $45",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp2",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "Sedan boot",
+   "amount": 75,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A sedan boot of general waste, green waste, rubble or soil costs $75.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Sedan boot $75",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp3",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "Station wagon (or boot & back seats)",
+   "amount": 100,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A station wagon, or a boot and back seats, of general waste, green waste, rubble or soil costs $100.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Station wagon (or boot & back seats) $100",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp4",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "Van",
+   "amount": 174,
+   "unit": "per cubic metre",
+   "feeYear": "August 2026",
+   "text": "A van load of general waste, green waste, rubble or soil costs $174 per cubic metre.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Van $174 per m3",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp5",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "6x4 trailer, waterline",
+   "amount": 134,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A 6x4 trailer filled to the waterline costs $134.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "6x4 $134 $192 $306",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp6",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "6x4 trailer, heaped",
+   "amount": 192,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A heaped 6x4 trailer costs $192.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "6x4 $134 $192 $306",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp7",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "6x4 trailer, high side",
+   "amount": 306,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A high-sided 6x4 trailer costs $306.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "6x4 $134 $192 $306",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp8",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "7x5 trailer, waterline",
+   "amount": 195,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A 7x5 trailer filled to the waterline costs $195.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "7x5 $195 $279 $445",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp9",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "7x5 trailer, heaped",
+   "amount": 279,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A heaped 7x5 trailer costs $279.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "7x5 $195 $279 $445",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp10",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "7x5 trailer, high side",
+   "amount": 445,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A high-sided 7x5 trailer costs $445.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "7x5 $195 $279 $445",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp11",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "8x5 trailer, waterline",
+   "amount": 222,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "An 8x5 trailer filled to the waterline costs $222.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "8x5 $222 $319 $508",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp12",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "8x5 trailer, heaped",
+   "amount": 319,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A heaped 8x5 trailer costs $319.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "8x5 $222 $319 $508",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp13",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "8x5 trailer, high side",
+   "amount": 508,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A high-sided 8x5 trailer costs $508.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "8x5 $222 $319 $508",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp14",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "10x6 trailer, waterline",
+   "amount": 333,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A 10x6 trailer filled to the waterline costs $333.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "10x6 $333 $477 $762",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp15",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "10x6 trailer, heaped",
+   "amount": 477,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A heaped 10x6 trailer costs $477.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "10x6 $333 $477 $762",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp16",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste, green waste, rubble or soil",
+   "customer": "everyone",
+   "load": "10x6 trailer, high side",
+   "amount": 762,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A high-sided 10x6 trailer costs $762.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "10x6 $333 $477 $762",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp17",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Sedan boot",
+   "amount": 75,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A sedan boot of green waste costs $75, the same as general waste.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Sedan boot $75",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp18",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "6x4 trailer, waterline",
+   "amount": 134,
+   "unit": "per load",
+   "feeYear": "August 2026",
+   "text": "A 6x4 trailer of green waste filled to the waterline costs $134, the same as general waste.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "6x4 $134 $192 $306",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "one rate for mixed loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "General waste, green waste, rubble and soil are all charged at the same vehicle and trailer rates.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Waste Fees (including general waste, green waste, rubble and soil)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp19",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "timber",
+   "loadKey": "other",
+   "item": "timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Timber costs the general waste rate plus 50%.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "General waste rate plus 50%",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp20",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "single mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 67,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "A single mattress costs $67.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Mattresses $67 single $79 double",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp21",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "double mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 79,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "A double mattress costs $79.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Mattresses $67 single $79 double",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp22",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge or air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": 36,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "A fridge or air conditioner costs $36.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Fridge and aircon E-waste $36",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp23",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "tv",
+   "loadKey": "each",
+   "item": "CRT TV or monitor",
+   "customer": "everyone",
+   "load": "",
+   "amount": 61,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "An old tube (CRT) TV or monitor costs $61. Flat screens are free.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "CRT TVs and Monitors $61",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp24",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre off the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 36,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "A car or motorcycle tyre off the rim costs $36.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "$36 off rim",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp25",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre on the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "A car or motorcycle tyre on the rim costs $50.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "$50 on rim",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp26",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or light truck tyre off the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 56,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "A 4WD or light truck tyre off the rim costs $56.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "4WD and light truck tyres $56 off rim $67 on rim",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp27",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4WD or light truck tyre on the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 67,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "A 4WD or light truck tyre on the rim costs $67.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "4WD and light truck tyres $56 off rim $67 on rim",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp28",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "heavy truck tyre off the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 122,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "A heavy truck tyre off the rim costs $122.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Heavy truck tyres $122 off rim $185 on rim",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp29",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "heavy truck tyre on the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 185,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "A heavy truck tyre on the rim costs $185.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Heavy truck tyres $122 off rim $185 on rim",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp30",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "LPG gas bottle",
+   "customer": "everyone",
+   "load": "",
+   "amount": 24,
+   "unit": "each",
+   "feeYear": "August 2026",
+   "text": "An LPG gas bottle costs $24.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "LPG Gas Bottle $24",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp31",
+   "kind": "price",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": 2.8,
+   "unit": "per litre",
+   "feeYear": "August 2026",
+   "text": "Motor oil costs $2.80 per litre.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "$2.80 per litre",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and soft plastics",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Cardboard and soft plastics are free to drop off. Limits may apply.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Cardboard Soft plastics Metals",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "metals and metal products",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Metals are free, including water heaters, microwaves, hair dryers and grills. Limits may apply.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Products with steel, aluminium & copper, e.g. water heaters, microwaves, hair dryers, grills, speakers, etc.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "water and oil based paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Water based and oil based paint is free to drop off. Limits may apply.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "water & oil based",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car, truck and lithium batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Car, truck and lithium batteries are free to drop off. Limits may apply.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Car, truck & lithium batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "flat screen TVs, computers, printers and vapes",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Flat screen TVs, computers, printers, keyboards, modems, copiers and vapes are free. Limits may apply.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "E-waste e.g. flat screen TVs, computers, printers, keyboards, modems, switches, printers, copiers, vapes etc.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "resalable second-hand goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Preloved items good enough to resell are free to drop off. Limits may apply.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Preloved resalable items",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "refused",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "What can't be accepted? Food waste Asbestos Chemicals",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "refused",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "food waste, chemicals and other refused items",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Food waste, chemicals, weapons, ammunition, flares, drugs, X-rays, car bodies, non-LPG gas tanks and fire extinguishers are refused.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Weapons or ammunition Flares Drugs X-Rays Car bodies Non-LPG gas tanks Fire extinguishers",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "refused",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "none",
+   "loadKey": "truck",
+   "item": "commercial trucks",
+   "customer": "commercial",
+   "load": "Commercial truck",
+   "amount": null,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Commercial trucks are not accepted at the public drop-off.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Commercial truck Not accepted",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr4",
+   "kind": "refused",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "tractor tyres",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "August 2026",
+   "text": "Tractor tyres are not accepted, on or off the rim.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Tractor tyres Not accepted Not accepted",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "who can use the site",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The drop-off is open to households and small businesses.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "Households Small businesses",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "hampton-park-outlook"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The site may close at short notice in strong winds or other bad weather.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/hampton-park-outlook-transfer-station",
+   "quote": "for safety reasons the site may be closed at short notice, due to adverse weather conditions such as strong winds or other significant events.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq1",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Wheelie Bin (small)",
+   "amount": 39,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small wheelie bin of general waste costs $39.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (small) | $39.00 | $24.00 | $16.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq2",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "bag-or-bin",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Wheelie Bin (large)",
+   "amount": 48,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large wheelie bin of general waste costs $48.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (large) | $48.00 | $30.00 | $19.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq3",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 81,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A car boot of general waste costs $81.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Boot | $81.00 | $53.00 | $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq4",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 118,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A station wagon of general waste costs $118.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Station Wagon | $118.00 | $68.00 | $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq5",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute (small)",
+   "amount": 234,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small ute of general waste costs $234.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (small) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq6",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute (medium)",
+   "amount": 270,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A medium ute of general waste costs $270.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (medium) | $270.00 | $162.00 | $104.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq7",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute (large)",
+   "amount": 360,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large ute of general waste costs $360.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (large) | $360.00 | $205.00 | $137.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq8",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (level)",
+   "amount": 146,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 6x4 trailer of general waste costs $146.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (level) | $146.00 | $90.00 | $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq9",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (heaped)",
+   "amount": 197,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 6x4 trailer of general waste costs $197.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (heaped) | $197.00 | $119.00 | $81.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq10",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (caged)",
+   "amount": 276,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 6x4 trailer of general waste costs $276.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (caged) | $276.00 | $154.00 | $106.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq11",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (level)",
+   "amount": 168,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 7x4 trailer of general waste costs $168.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (level) | $168.00 | $102.00 | $64.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq12",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (heaped)",
+   "amount": 220,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 7x4 trailer of general waste costs $220.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (heaped) | $220.00 | $133.00 | $89.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq13",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (caged)",
+   "amount": 306,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 7x4 trailer of general waste costs $306.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (caged) | $306.00 | $172.00 | $118.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq14",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (level)",
+   "amount": 234,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 8x5 trailer of general waste costs $234.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (level) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq15",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (heaped)",
+   "amount": 291,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 8x5 trailer of general waste costs $291.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (heaped) | $291.00 | $177.00 | $111.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq16",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (caged)",
+   "amount": 393,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 8x5 trailer of general waste costs $393.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (caged) | $393.00 | $225.00 | $151.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq17",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (level)",
+   "amount": 259,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 10x5 trailer of general waste costs $259.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (level) | $259.00 | $154.00 | $102.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq18",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (heaped)",
+   "amount": 363,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 10x5 trailer of general waste costs $363.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (heaped) | $363.00 | $211.00 | $140.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq19",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 10x5 (caged)",
+   "amount": 486,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 10x5 trailer of general waste costs $486.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 10x5 (caged) | $486.00 | $281.00 | $186.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq20",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (level)",
+   "amount": 284,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 12x7 trailer of general waste costs $284.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (level) | $284.00 | $171.00 | $111.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq21",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (heaped)",
+   "amount": 437,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 12x7 trailer of general waste costs $437.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (heaped) | $437.00 | $244.00 | $171.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq22",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Trailer 12x7 (caged)",
+   "amount": 577,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 12x7 trailer of general waste costs $577.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 12x7 (caged) | $577.00 | $335.00 | $224.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq23",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Misc. (truck, van, float per cubic metre)",
+   "amount": 234,
+   "unit": "per cubic metre",
+   "feeYear": "from 1 December 2026",
+   "text": "General waste in a van, float or other vehicle costs $234 per cubic metre.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Misc. (truck, van, float per cubic metre) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mq24",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Per Tonne (min 0.5 t for General / 0.3 t for Green Waste)",
+   "amount": 470,
+   "unit": "per tonne",
+   "feeYear": "from 1 December 2026",
+   "text": "General waste charged by weight costs $470 per tonne, with a 0.5 tonne minimum.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Per Tonne (min 0.5 t for General / 0.3 t for Green Waste) | $470.00 | $279.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg1",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "bag-or-bin",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Wheelie Bin (small)",
+   "amount": 24,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small wheelie bin of green waste costs $24.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (small) | $39.00 | $24.00 | $16.50",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg2",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "bag-or-bin",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Wheelie Bin (large)",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large wheelie bin of green waste costs $30.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Wheelie Bin (large) | $48.00 | $30.00 | $19.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg3",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 53,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A car boot of green waste costs $53.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Boot | $81.00 | $53.00 | $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg4",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 68,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A station wagon of green waste costs $68.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Station Wagon | $118.00 | $68.00 | $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg5",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute (small)",
+   "amount": 134,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small ute of green waste costs $134.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (small) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg6",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute (medium)",
+   "amount": 162,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A medium ute of green waste costs $162.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (medium) | $270.00 | $162.00 | $104.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg7",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Ute (large)",
+   "amount": 205,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A large ute of green waste costs $205.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (large) | $360.00 | $205.00 | $137.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg8",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (level)",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 6x4 trailer of green waste costs $90.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (level) | $146.00 | $90.00 | $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg9",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (heaped)",
+   "amount": 119,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 6x4 trailer of green waste costs $119.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (heaped) | $197.00 | $119.00 | $81.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg10",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (caged)",
+   "amount": 154,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 6x4 trailer of green waste costs $154.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (caged) | $276.00 | $154.00 | $106.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg11",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (level)",
+   "amount": 102,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 7x4 trailer of green waste costs $102.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (level) | $168.00 | $102.00 | $64.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg12",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (heaped)",
+   "amount": 133,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 7x4 trailer of green waste costs $133.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (heaped) | $220.00 | $133.00 | $89.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg13",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 7x4 (caged)",
+   "amount": 172,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 7x4 trailer of green waste costs $172.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 7x4 (caged) | $306.00 | $172.00 | $118.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg14",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (level)",
+   "amount": 134,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 8x5 trailer of green waste costs $134.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (level) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg15",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (heaped)",
+   "amount": 177,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A heaped 8x5 trailer of green waste costs $177.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (heaped) | $291.00 | $177.00 | $111.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg16",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Trailer 8x5 (caged)",
+   "amount": 225,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A caged 8x5 trailer of green waste costs $225.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 8x5 (caged) | $393.00 | $225.00 | $151.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mg17",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "Per Tonne (min 0.5 t for General / 0.3 t for Green Waste)",
+   "amount": 279,
+   "unit": "per tonne",
+   "feeYear": "from 1 December 2026",
+   "text": "Green waste charged by weight costs $279 per tonne, with a 0.3 tonne minimum.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Per Tonne (min 0.5 t for General / 0.3 t for Green Waste) | $470.00 | $279.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc1",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "car",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Car Boot",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A car boot of cardboard costs $30.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Boot | $81.00 | $53.00 | $30.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc2",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "car",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Station Wagon",
+   "amount": 45,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A station wagon of cardboard costs $45.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Station Wagon | $118.00 | $68.00 | $45.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc3",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "ute-van",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Ute (small)",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A small ute of cardboard costs $90.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Ute (small) | $234.00 | $134.00 | $90.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mc4",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "trailer",
+   "item": "cardboard",
+   "customer": "everyone",
+   "load": "Trailer 6x4 (level)",
+   "amount": 55,
+   "unit": "per load",
+   "feeYear": "from 1 December 2026",
+   "text": "A level 6x4 trailer of cardboard costs $55.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Trailer 6x4 (level) | $146.00 | $90.00 | $55.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi1",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress or base with springs",
+   "customer": "everyone",
+   "load": "",
+   "amount": 93,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A mattress or base with springs costs $93.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Mattress / Base (inc. springs) | $93.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi2",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": 29,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A fridge costs $29.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Fridges | $29.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi3",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A car tyre off the rim costs $40.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Tyre (off rim) | $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi4",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 62,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A car tyre on the rim costs $62.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Car Tyre (on rim) | $62.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi5",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 tyre off the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 59,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A 4x4 tyre off the rim costs $59.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "4x4 Tyre (off rim) | $59.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi6",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "4x4 tyre on the rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 94,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A 4x4 tyre on the rim costs $94.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "4x4 Tyre (on rim) | $94.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi7",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "small LPG gas bottle, up to 9 kg",
+   "customer": "everyone",
+   "load": "",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A small LPG gas bottle of up to 9 kg costs $40.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Gas Bottle (small LPG ≤9kg) | $40.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi8",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "each",
+   "item": "large LPG gas bottle",
+   "customer": "everyone",
+   "load": "",
+   "amount": 52,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "A large LPG gas bottle costs $52.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Gas Bottle (large LPG) | $52.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi9",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": 3,
+   "unit": "per litre",
+   "feeYear": "from 1 December 2026",
+   "text": "Oil costs $3 per litre.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Oil (per Litre) | $3.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi10",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "soil",
+   "loadKey": "other",
+   "item": "clean fill",
+   "customer": "everyone",
+   "load": "max 0.5 cubic metre",
+   "amount": 218,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Clean fill is charged at $218, with a limit of 0.5 cubic metres.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Clean Fill (max 0.5 cubic metre) | $218.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi11",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "other",
+   "item": "clean concrete",
+   "customer": "everyone",
+   "load": "",
+   "amount": 205,
+   "unit": "per cubic metre",
+   "feeYear": "from 1 December 2026",
+   "text": "Clean concrete costs $205 per cubic metre.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Clean Concrete (per cubic metre) | $205.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi12",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "battery",
+   "loadKey": "each",
+   "item": "lithium battery",
+   "customer": "everyone",
+   "load": "",
+   "amount": 6,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "Lithium batteries cost $6 each.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Lithium batteries (per item) | $6.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mi13",
+   "kind": "price",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "non-scheme e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": 2,
+   "unit": "each",
+   "feeYear": "from 1 December 2026",
+   "text": "E-waste outside the free recycling scheme costs $2 per item.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Non scheme E-waste (per item) | $2.00",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "computers, televisions and peripherals",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Computers, televisions and their peripherals are free to drop off.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "FREE OF CHARGE (COMPUTERS, TELEVISIONS + PERIPHERALS)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf8",
+   "kind": "free-item",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Scrap metal is free to drop off.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Scrap Metal | FREE",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf9",
+   "kind": "free-item",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car batteries and non-lithium batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Car batteries and other non-lithium batteries are free to drop off.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "FREE OF CHARGE (CAR BATTERIES + NON-LITHIUM BATTERIES ONLY)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf10",
+   "kind": "free-item",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "liquid paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "Liquid paint is free to drop off at Pakenham.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "FREE OF CHARGE (*PAKENHAM & BAYSIDE ONLY)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr5",
+   "kind": "refused",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "Asbestos is not accepted at our Waste Transfer Stations.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr6",
+   "kind": "refused",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "fire extinguishers and pressurised cylinders",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fire extinguishers, nitrous oxide cylinders and other pressurised cylinders are refused. Only household LPG bottles and vehicle LPG tanks are taken.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "fire extinguishers, nitrous oxide cylinders and any other pressurised cylinders are no longer accepted at Future Recycling sites.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn3",
+   "kind": "notice",
+   "facilityIds": [
+    "pakenham-future-recycling"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "heavy loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 December 2026",
+   "text": "All trucks are weighed and charged per tonne. Trailers with heavy materials or building and renovation waste may be weighed too.",
+   "sourceUrl": "https://futurerecycling.com.au/waste-transfer/price-list/",
+   "quote": "All trucks will be weighed and charged at the applicable per tonne rate.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": [
+  "h1",
+  "hh2",
+  "ts1"
+ ]
+}

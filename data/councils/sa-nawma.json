@@ -1,0 +1,2018 @@
+{
+ "key": "sa-nawma",
+ "name": "NAWMA (Cities of Playford and Salisbury, Town of Gawler)",
+ "state": "sa",
+ "slug": "nawma",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "edinburgh-north",
+   "existingSlug": "edinburgh-north-resource-recovery-centre-transfer-station",
+   "name": "Edinburgh North Resource Recovery Centre",
+   "address": "5A Bellchambers Road, Edinburgh North SA 5113",
+   "operator": "Northern Adelaide Waste Management Authority (NAWMA)",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.nawma.sa.gov.au/resource-recovery/rrc-locations/",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/rrc-locations/",
+   "quote": "5A Bellchambers Road",
+   "checked": "2026-12-24",
+   "path": "/adelaide/edinburgh-north-resource-recovery-centre-transfer-station/",
+   "lat": -34.710074,
+   "lng": 138.65919
+  },
+  {
+   "id": "pooraka",
+   "existingSlug": "pooraka-resource-recovery-centre-transfer-station",
+   "name": "Pooraka Resource Recovery Centre",
+   "address": "63-75 Research Road, Pooraka SA 5095",
+   "operator": "Northern Adelaide Waste Management Authority (NAWMA)",
+   "type": "resource-recovery-centre",
+   "status": "open",
+   "officialUrl": "https://www.nawma.sa.gov.au/resource-recovery/rrc-locations/",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/rrc-locations/",
+   "quote": "63 – 75 Research Road",
+   "checked": "2026-12-24",
+   "path": "/adelaide/pooraka-resource-recovery-centre-transfer-station/",
+   "lat": -34.816099,
+   "lng": 138.634368
+  },
+  {
+   "id": "uleybury-landfill",
+   "existingSlug": "uleybury-landfill-rubbish-tip",
+   "name": "Uleybury Landfill",
+   "address": "",
+   "operator": "Northern Adelaide Waste Management Authority (NAWMA)",
+   "type": "landfill",
+   "status": "closed",
+   "officialUrl": "https://www.nawma.sa.gov.au/resource-recovery/waste-to-uleybury-landfill/",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/waste-to-uleybury-landfill/",
+   "quote": "the landfill operated from 2005 until its closure in June 2025",
+   "checked": "2026-12-24",
+   "path": "/adelaide/uleybury-landfill-rubbish-tip/",
+   "lat": -34.680604,
+   "lng": 138.748943
+  },
+  {
+   "id": "salvage-and-save-elizabeth",
+   "existingSlug": "",
+   "name": "Salvage & Save Elizabeth",
+   "address": "5 Bellchambers Road, Edinburgh North 5113",
+   "operator": "mobo group",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://mobo.org.au/salvage-and-save/",
+   "sourceUrl": "https://mobo.org.au/salvage-and-save/",
+   "quote": "5 Bellchambers Road, Edinburgh North 5113",
+   "checked": "2026-12-24",
+   "path": "/sa/nawma/salvage-and-save-elizabeth/"
+  },
+  {
+   "id": "scout-recycling-elizabeth",
+   "existingSlug": "",
+   "name": "Scout Recycling Centre Elizabeth",
+   "address": "5 Bellchambers Road, Edinburgh SA 5113",
+   "operator": "Scouts SA",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.scoutrecycling.com.au/elizabeth/",
+   "sourceUrl": "https://www.scoutrecycling.com.au/elizabeth/",
+   "quote": "Convert your cans, bottles, and Scrap Metal to cash at the Scout Recycling Centre Elizabeth",
+   "checked": "2026-12-24",
+   "path": "/sa/nawma/scout-recycling-elizabeth/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "g1",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Minimum charge",
+   "amount": 29,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "The minimum charge for general waste is $29.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Minimum charge $29",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g2",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Car Boot/240L Bin",
+   "amount": 51,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A car boot or 240 litre bin of general waste costs $51.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Car Boot/240L Bin $51 $20",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g3",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Station Wagon Boot",
+   "amount": 67,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A station wagon boot of general waste costs $67.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Station Wagon Boot $67 $35",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g4",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Utes/Tubbed (Level)",
+   "amount": 121,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level tub ute load of general waste costs $121.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Utes/Tubbed (Level) $121 $50 $71 $71",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g5",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Utes/Tubbed (Raised) & Vans",
+   "amount": 135,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised tub ute load or van load of general waste costs $135.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Utes/Tubbed (Raised) & Vans $135 $72",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g6",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer/Tray Utes (Level) 6 x 4",
+   "amount": 122,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 6 x 4 trailer or tray ute load of general waste costs $122.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Tray Utes (Level) 6 x 4 $122 $56 $76 $76",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g7",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) 6 x 4",
+   "amount": 143,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged 6 x 4 trailer load of general waste costs $143.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) 6 x 4 $143 $76",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g8",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) 7 x 5",
+   "amount": 148,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 7 x 5 trailer load of general waste costs $148.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) 7 x 5 $148 $77 $90 $90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g9",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) 7 x 5",
+   "amount": 171,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged 7 x 5 trailer load of general waste costs $171.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) 7 x 5 $171 $87",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g10",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) 8 x 5",
+   "amount": 182,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 8 x 5 trailer load of general waste costs $182.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) 8 x 5 $182 $85 $97 $97",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g11",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) 8 x 5",
+   "amount": 208,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged 8 x 5 trailer load of general waste costs $208.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) 8 x 5 $208 $95",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g12",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) larger than 8 x 5 to 10 x 5",
+   "amount": 244,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level trailer load of general waste larger than 8 x 5 and up to 10 x 5 costs $244.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) larger than 8 x 5 to 10 x 5 $244 $100 $124 $124",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g13",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) larger than 8 x 5 to 10 x 5",
+   "amount": 322,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged trailer load of general waste larger than 8 x 5 and up to 10 x 5 costs $322.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) larger than 8 x 5 to 10 x 5 $322 $133 $145",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g14",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "truck",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) larger than 10 x 5 or Light Trucks",
+   "amount": 382,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A light truck, or a raised or caged trailer larger than 10 x 5, costs $382 for general waste.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) larger than 10 x 5 or Light Trucks $382 $157",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w1",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Minimum charge",
+   "amount": 18,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "The minimum charge for green waste is $18.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "$18 $30 $30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w2",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Car Boot/240L Bin",
+   "amount": 20,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A car boot or 240 litre bin of green waste costs $20.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Car Boot/240L Bin $51 $20",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w3",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Station Wagon Boot",
+   "amount": 35,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A station wagon boot of green waste costs $35.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Station Wagon Boot $67 $35",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w4",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Utes/Tubbed (Level)",
+   "amount": 50,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level tub ute load of green waste costs $50.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Utes/Tubbed (Level) $121 $50 $71 $71",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w5",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Utes/Tubbed (Raised) & Vans",
+   "amount": 72,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised tub ute load or van load of green waste costs $72.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Utes/Tubbed (Raised) & Vans $135 $72",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w6",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer/Tray Utes (Level) 6 x 4",
+   "amount": 56,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 6 x 4 trailer or tray ute load of green waste costs $56.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Tray Utes (Level) 6 x 4 $122 $56 $76 $76",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w7",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) 6 x 4",
+   "amount": 76,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged 6 x 4 trailer load of green waste costs $76.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) 6 x 4 $143 $76",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w8",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) 7 x 5",
+   "amount": 77,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 7 x 5 trailer load of green waste costs $77.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) 7 x 5 $148 $77 $90 $90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w9",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) 7 x 5",
+   "amount": 87,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged 7 x 5 trailer load of green waste costs $87.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) 7 x 5 $171 $87",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w10",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) 8 x 5",
+   "amount": 85,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 8 x 5 trailer load of green waste costs $85.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) 8 x 5 $182 $85 $97 $97",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w11",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) 8 x 5",
+   "amount": 95,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged 8 x 5 trailer load of green waste costs $95.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) 8 x 5 $208 $95",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w12",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) larger than 8 x 5 to 10 x 5",
+   "amount": 100,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level trailer load of green waste larger than 8 x 5 and up to 10 x 5 costs $100.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) larger than 8 x 5 to 10 x 5 $244 $100 $124 $124",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w13",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) larger than 8 x 5 to 10 x 5",
+   "amount": 133,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged trailer load of green waste larger than 8 x 5 and up to 10 x 5 costs $133.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) larger than 8 x 5 to 10 x 5 $322 $133 $145",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "w14",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "truck",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) larger than 10 x 5 or Light Trucks",
+   "amount": 157,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A light truck, or a raised or caged trailer larger than 10 x 5, costs $157 for green waste.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) larger than 10 x 5 or Light Trucks $382 $157",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "concrete",
+   "customer": "not-stated",
+   "load": "Minimum charge",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "The minimum charge for concrete is $30.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "$18 $30 $30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "ute-van",
+   "item": "concrete",
+   "customer": "not-stated",
+   "load": "Utes/Tubbed (Level)",
+   "amount": 71,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level tub ute load of concrete costs $71.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Utes/Tubbed (Level) $121 $50 $71 $71",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "concrete",
+   "customer": "not-stated",
+   "load": "Trailer/Tray Utes (Level) 6 x 4",
+   "amount": 76,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 6 x 4 trailer or tray ute load of concrete costs $76.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Tray Utes (Level) 6 x 4 $122 $56 $76 $76",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) 7 x 5",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 7 x 5 trailer load of concrete costs $90.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) 7 x 5 $148 $77 $90 $90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c5",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) 8 x 5",
+   "amount": 97,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 8 x 5 trailer load of concrete costs $97.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) 8 x 5 $182 $85 $97 $97",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c6",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) larger than 8 x 5 to 10 x 5",
+   "amount": 124,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level trailer load of concrete larger than 8 x 5 and up to 10 x 5 costs $124.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) larger than 8 x 5 to 10 x 5 $244 $100 $124 $124",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c7",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "concrete",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) larger than 8 x 5 to 10 x 5",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged trailer load of concrete larger than 8 x 5 and up to 10 x 5 costs $145.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) larger than 8 x 5 to 10 x 5 $322 $133 $145",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c8",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "truck",
+   "item": "concrete",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) larger than 10 x 5 or Light Trucks",
+   "amount": 179,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A light truck, or a raised or caged trailer larger than 10 x 5, costs $179 for concrete.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "$179 $179",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s1",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "soil",
+   "loadKey": "minimum",
+   "item": "cleanfill",
+   "customer": "not-stated",
+   "load": "Minimum charge",
+   "amount": 30,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "The minimum charge for cleanfill is $30.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "$18 $30 $30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "soil",
+   "loadKey": "ute-van",
+   "item": "cleanfill",
+   "customer": "not-stated",
+   "load": "Utes/Tubbed (Level)",
+   "amount": 71,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level tub ute load of cleanfill costs $71.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Utes/Tubbed (Level) $121 $50 $71 $71",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "soil",
+   "loadKey": "trailer",
+   "item": "cleanfill",
+   "customer": "not-stated",
+   "load": "Trailer/Tray Utes (Level) 6 x 4",
+   "amount": 76,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 6 x 4 trailer or tray ute load of cleanfill costs $76.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Tray Utes (Level) 6 x 4 $122 $56 $76 $76",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "cleanfill",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) 7 x 5",
+   "amount": 90,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 7 x 5 trailer load of cleanfill costs $90.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) 7 x 5 $148 $77 $90 $90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "cleanfill",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) 8 x 5",
+   "amount": 97,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level 8 x 5 trailer load of cleanfill costs $97.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) 8 x 5 $182 $85 $97 $97",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "cleanfill",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Level) larger than 8 x 5 to 10 x 5",
+   "amount": 124,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A level trailer load of cleanfill larger than 8 x 5 and up to 10 x 5 costs $124.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Level) larger than 8 x 5 to 10 x 5 $244 $100 $124 $124",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s7",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "soil",
+   "loadKey": "large-trailer",
+   "item": "cleanfill",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) larger than 8 x 5 to 10 x 5",
+   "amount": 145,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A raised or caged trailer load of cleanfill larger than 8 x 5 and up to 10 x 5 costs $145.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Trailer/Utes/Vans (Raised or caged) larger than 8 x 5 to 10 x 5 $322 $133 $145",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "s8",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "soil",
+   "loadKey": "truck",
+   "item": "cleanfill",
+   "customer": "not-stated",
+   "load": "Trailer/Utes/Vans (Raised or caged) larger than 10 x 5 or Light Trucks",
+   "amount": 179,
+   "unit": "per load",
+   "feeYear": "July 2026",
+   "text": "A light truck, or a raised or caged trailer larger than 10 x 5, costs $179 for cleanfill.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "$179 $179",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i1",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "July 2026",
+   "text": "Any mattress costs $63.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "All Mattresses $63",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i2",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "each",
+   "item": "ensemble base",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 63,
+   "unit": "each",
+   "feeYear": "July 2026",
+   "text": "Any ensemble base costs $63.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "All Ensemble Bases $63",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i3",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre off rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 21,
+   "unit": "each",
+   "feeYear": "July 2026",
+   "text": "A car tyre off the rim costs $21.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Car Tyres off-rim $21",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i4",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 30,
+   "unit": "each",
+   "feeYear": "July 2026",
+   "text": "A car tyre on the rim costs $30.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Car Tyres on-rim $30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i5",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 45,
+   "unit": "each",
+   "feeYear": "July 2026",
+   "text": "A light truck or 4WD tyre costs $45.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Light truck/4WD: $45",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i6",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 78,
+   "unit": "each",
+   "feeYear": "July 2026",
+   "text": "A truck tyre costs $78.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Truck: $78",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "i7",
+   "kind": "price",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "large truck or tractor tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 214,
+   "unit": "each",
+   "feeYear": "July 2026",
+   "text": "A large truck or tractor tyre costs $214.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Large truck/tractor: $214",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n0",
+   "kind": "notice",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Listed prices include GST and are indicative only. The gatehouse attendant inspects the load and advises the actual price.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Upon arrival at the gatehouse the attendant will inspect your load and advise the actual price.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "metal",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Metal is free to drop off.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Metal Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Car batteries are free to drop off.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Car Batteries Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Household batteries are free to drop off.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Household Batteries Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste including TVs and computers",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "E-waste, including TVs and computers, is free to drop off.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "E-Waste – TVs, Computers Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Cardboard is free to drop off.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Cardboard Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Paint is free to drop off.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Paint Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas cylinder up to 9kg",
+   "customer": "not-stated",
+   "load": "Up to 9kg max",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Gas cylinders up to 9kg are free to drop off.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Gas Cylinders - Up to 9kg max Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "fluorescent tubes and light globes",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Fluorescent tubes and light globes are free to drop off.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Fluorescent Tubes/Light Globes Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "x-rays",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "X-rays are free to drop off.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "X-rays Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "accepted",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "waste oil",
+   "customer": "not-stated",
+   "load": "Max 20 litres per person",
+   "amount": null,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Waste oil is limited to 20 litres per person and only the vessel is charged for.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Waste Oil – Max 20 litres per person",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Polystyrene is free to drop off at Edinburgh North.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Edinburgh North: Free",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "accepted",
+   "facilityIds": [
+    "pooraka"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "Polystyrene is charged at general waste rates at Pooraka.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Pooraka: General waste fees apply",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f13",
+   "kind": "free-item",
+   "facilityIds": [
+    "edinburgh-north"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals and paint",
+   "customer": "household",
+   "load": "household quantities only",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The household chemical and paint drop-off is free, open seven days a week, and takes household quantities only, including up to 100 litres of paint. No commercial customers.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/hazardous-waste/",
+   "quote": "the facility is equipped to accept household quantities only (this includes up to 100 litres of paint).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "bricks, concrete, timber and soil",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both centres take bricks, concrete up to 300mm, bundled timber, furniture and cleanfill soil for a fee.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2026/12/NAWMA-Resource-Recovery-DL-Brochure.pdf",
+   "quote": "Concrete (up to 300mm)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "garden organics",
+   "customer": "resident",
+   "load": "one 6×4 caged trailer load or equivalent",
+   "amount": 0,
+   "unit": "one per household",
+   "feeYear": "1 September to 30 November 2026",
+   "text": "City of Salisbury households could request one free garden organics drop-off voucher between 1 September and 30 November 2026. That period has ended.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/voucher-terms-and-conditions/",
+   "quote": "The initiative period runs from 1 September – 30 November 2026.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "1 September to 30 November 2026",
+   "text": "The Salisbury garden voucher had to be used within 14 days of issue, with photo ID or a council rates notice shown at the gatehouse.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/voucher-terms-and-conditions/",
+   "quote": "Drop-off voucher must be redeemed within 14 days of the issue date.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "trailer",
+   "item": "hard waste",
+   "customer": "resident",
+   "load": "6×4 single-axle (caged) trailer load, or equivalent",
+   "amount": 0,
+   "unit": "two services per household per financial year",
+   "feeYear": "each financial year (July – June)",
+   "text": "City of Salisbury households get two free hard waste services each financial year, as a verge collection or a drop-off with a booked code.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/bookings-and-requests/hard-waste-service-city-of-salisbury",
+   "quote": "NAWMA provides each household with two, free hard-waste services each financial year (July – June).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "trailer",
+   "item": "hard waste",
+   "customer": "resident",
+   "load": "6×4 single-axle (caged) trailer load, or equivalent",
+   "amount": 0,
+   "unit": "two services per household per financial year",
+   "feeYear": "each financial year (July – June)",
+   "text": "City of Playford households get two free hard waste services each financial year, as a verge collection or a drop-off with a booked code.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/bookings-and-requests/hard-waste-service-city-of-playford/",
+   "quote": "NAWMA provides each household with two, free hard-waste services each financial year (July – June).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "edinburgh-north"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "trailer",
+   "item": "hard waste",
+   "customer": "resident",
+   "load": "6×4 single-axle (caged) trailer load, or equivalent",
+   "amount": 0,
+   "unit": "one service per household per financial year",
+   "feeYear": "each financial year (July – June)",
+   "text": "Town of Gawler households get one free hard waste service each financial year, as a verge collection or a drop-off at Edinburgh North or Eco Waste Solutions at Willaston.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/bookings-and-requests/hard-waste-service-town-of-gawler/",
+   "quote": "NAWMA provides each household with one free hard-waste service each financial year (July – June).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste drop-off code",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "To use a hard waste drop-off code, show photo ID with the same address the code is booked under.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/hardwaste-list",
+   "quote": "Photographic ID with the same address the drop-off code is booked under must be presented at the Gatehouse when using a drop-off code.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v7",
+   "kind": "voucher",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste drop-off code",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste drop-off codes expire six weeks after issue and third party contractors cannot use them.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/hardwaste-list",
+   "quote": "6-week expiry date from the date of issue on all drop-off codes.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v8",
+   "kind": "voucher",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge and other whitegoods",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Salisbury, Playford and Gawler residents can drop off furniture and whitegoods for free with a booked hard waste drop-off code.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2026/12/NAWMA-Resource-Recovery-DL-Brochure.pdf",
+   "quote": "Large household items like furniture and whitegoods can be dropped off for free at either Resource Recovery Centre using a hard waste drop-off code.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v9",
+   "kind": "voucher",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "maximum of 2 per service",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A free hard waste service can include up to two mattresses.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/hardwaste-list",
+   "quote": "mattresses (maximum of 2 per service)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v10",
+   "kind": "voucher",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "trailer hire",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free trailer hire is available for hard waste drop-off, with a booking and a refundable deposit paid by card.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/hardwaste",
+   "quote": "Free trailer hire is available for hard waste drop-off. Booking and refundable deposit required (payable by card only).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "NAWMA describes both centres as places where residents of the Salisbury, Playford and Gawler councils can donate, recycle and dispose of items.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/resource-recovery-centres/",
+   "quote": "where residents of the Salisbury, Playford and Gawler Councils can donate, recycle and dispose of a range of items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "edinburgh-north"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Edinburgh North is open Monday to Friday 8am to 4pm and weekends 9am to 3pm.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/rrc-locations/",
+   "quote": "Monday to Friday 8am to 4pm Weekends 9am to 3pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pooraka is open seven days a week, 8am to 4pm.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/rrc-locations/",
+   "quote": "7 days a week 8am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "edinburgh-north"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The garden voucher terms give Edinburgh North weekend hours as 8am to 4pm, which differs from the locations page.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/voucher-terms-and-conditions/",
+   "quote": "Edinburgh North Resource Recovery Centre – Monday-Friday – 8am to 4pm, Weekends – 8am to 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "salvage-and-save-elizabeth",
+    "edinburgh-north"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Salvage & Save shop at Edinburgh North is open Monday to Friday 8:30am to 4pm and Saturday 9am to 2:30pm. It is closed Sundays and public holidays.",
+   "sourceUrl": "https://mobo.org.au/salvage-and-save/",
+   "quote": "8:30am – 4pm Monday to Friday, 9am – 2:30pm Saturday (Closed Sundays & Public Holidays)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "scout-recycling-elizabeth"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "NAWMA lists the Scouts recycling depot as open weekdays 8am to 4pm and weekends 9am to 1pm, closed public holidays.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+   "quote": "Weekdays 8am – 4pm Weekends 9am – 1pm Public holidays Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ph1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Both centres close on New Year's Day, Good Friday, Anzac Day and Christmas Day.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/public-holiday",
+   "quote": "are closed on the following days: New Year’s Day, Good Friday, Anzac Day and Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ph2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "For Christmas 2026 both centres are open as normal except from 12pm on Wednesday 23 December, Friday 25 December and Friday 1 January 2027. Boxing Day is not listed as a closure.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/nawmas-festive-season-closures",
+   "quote": "NAWMA’s RRCs at Pooraka and Edinburgh North will be open as per normal except for the following: Wednesday 23 December – closed from 12pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Neither centre accepts asbestos.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/asbestos",
+   "quote": "NAWMA’s Resource Recovery Centres at Edinburgh North and Pooraka DO NOT accept asbestos waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "liquid waste, medical waste, solar panels, engineered stone and others",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Also refused are medical waste, empty chemical drums, engineered stone, solar panels, radioactive materials, flares, explosives, ammunition, and liquid waste other than waste oil and unused paint.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/resource-recovery-centres/",
+   "quote": "Medical waste, empty chemical drums, asbestos, engineered stone, solar panels, radioactive materials, flares, explosives and ammunition will also not be accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "truck",
+   "item": "vehicles over 3 tonne tare",
+   "customer": "everyone",
+   "load": "All other vehicle combinations with greater than 3 tonne tare",
+   "amount": null,
+   "unit": "",
+   "feeYear": "July 2026",
+   "text": "The price list says other vehicle combinations over 3 tonne tare are not accepted. NAWMA's web page says to contact Edinburgh North about exceptions for heavier vehicles.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/resource-recovery-centres/",
+   "quote": "Trucks up to 3 tonne tare are welcome to access both facilities (contact Edinburgh North RRC for exceptions with heavier vehicles).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pay by EFTPOS or payWave only. Cash is not accepted.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/resource-recovery-centres/",
+   "quote": "payments via EFTPOS or payWave only",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "edinburgh-north",
+    "pooraka"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed shoes must be worn at all times in both centres.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/resource-recovery-centres/",
+   "quote": "closed shoes must be worn at all times while in the Resource Recovery Centres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "uleybury-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Uleybury Landfill closed in June 2025 and the site is being revegetated.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/resource-recovery/waste-to-uleybury-landfill/",
+   "quote": "the landfill operated from 2005 until its closure in June 2025",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "resident",
+   "load": "2 cubic metres (2m x 1m x 1m)",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A verge hard waste collection is limited to 2 cubic metres, and items must be light enough for two people to pick up.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/hardwaste-list",
+   "quote": "The amount of material must not exceed 2 cubic metres (2m x 1m x 1m).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put hard waste on the verge by 7am on collection day and no earlier than the night before. Putting it out earlier may incur a fine.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/hardwaste-list",
+   "quote": "Items should be placed out on the council verge by 7am on the day of collection, but no earlier than the night before.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "September 2026 brochure",
+   "text": "Salisbury and Playford residents must book a hard waste collection at least four weeks ahead.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_Hardwaste_Brochure_Salisbury_Playford_8LR.pdf",
+   "quote": "You must book your hard waste collection at least four weeks ahead.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste service",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste services do not take general household waste, clothing, green waste, asbestos, chemicals, batteries, gas cylinders, tyres, car parts, glass, wet paint, building materials or polystyrene.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/hardwaste-list",
+   "quote": "Hazardous waste (e.g. asbestos, chemicals, batteries, ammunition, explosives and gas cylinders).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste service",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "January 2025 brochure",
+   "text": "Gawler residents must book the free hard waste service at least four weeks ahead, and about 1500 services are available.",
+   "sourceUrl": "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_Hardwaste_Brochure_Gawler_8LR.pdf",
+   "quote": "You must book your free service at least four weeks ahead.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Edinburgh North weekend hours",
+   "details": "The locations page, price list, hard waste pages and voucher FAQ say weekends 9am to 3pm. The garden voucher terms page says weekends 8am to 4pm. The 9am to 3pm hours appear on far more pages, including the December 2026 leaflet.",
+   "urls": [
+    "https://www.nawma.sa.gov.au/resource-recovery/rrc-locations/",
+    "https://www.nawma.sa.gov.au/voucher-terms-and-conditions/"
+   ]
+  },
+  {
+   "what": "Edinburgh North address",
+   "details": "The locations page, July 2026 price list and December 2026 leaflet say 5A Bellchambers Road. The council hard waste booking pages say Gate 3 Bellchambers Road. Our existing page address, 'Gate, 3 Bellchambers Rd', looks like a misreading of Gate 3.",
+   "urls": [
+    "https://www.nawma.sa.gov.au/resource-recovery/rrc-locations/",
+    "https://www.nawma.sa.gov.au/bookings-and-requests/hard-waste-service-city-of-salisbury"
+   ]
+  },
+  {
+   "what": "Pooraka street number",
+   "details": "The locations page and price list say 63-75 Research Road. The hard waste page and December 2026 leaflet say 63 Research Road.",
+   "urls": [
+    "https://www.nawma.sa.gov.au/resource-recovery/rrc-locations/",
+    "https://www.nawma.sa.gov.au/hardwaste"
+   ]
+  },
+  {
+   "what": "Where Gawler residents can use a free hard waste drop-off",
+   "details": "The Gawler booking page and brochure name Edinburgh North or Eco Waste Solutions at Willaston. The December 2026 leaflet says Salisbury, Playford and Gawler residents can use either Resource Recovery Centre, which would include Pooraka.",
+   "urls": [
+    "https://www.nawma.sa.gov.au/bookings-and-requests/hard-waste-service-town-of-gawler/",
+    "https://www.nawma.sa.gov.au/wp-content/uploads/2026/12/NAWMA-Resource-Recovery-DL-Brochure.pdf"
+   ]
+  },
+  {
+   "what": "Vehicles over 3 tonne tare",
+   "details": "The July 2026 price list says NOT ACCEPTED. The Resource Recovery Centres page says to contact Edinburgh North about exceptions for heavier vehicles.",
+   "urls": [
+    "https://www.nawma.sa.gov.au/wp-content/uploads/2023/01/NAWMA_RRC_Brochure_July_2026.pdf",
+    "https://www.nawma.sa.gov.au/resource-recovery/resource-recovery-centres/"
+   ]
+  }
+ ],
+ "gaps": [
+  "The price list says 'current as of July 2026' and does not use the words 2026-27, so feeYear is recorded as July 2026. Prices are described as indicative only.",
+  "Price list quotes give the row label and figures in column order (general waste, green waste, concrete, cleanfill). The PDF text layer splits some rows, so the figures were checked against the rendered page image.",
+  "No fridge or whitegoods gate price is listed for visits without a hard waste code. Metal is listed as free, but the source does not say this covers fridges.",
+  "No price per tonne or separate commercial rate was found.",
+  "No price was found for raised utes, vans or raised or caged trailers up to 8 x 5 carrying concrete or cleanfill, or for cars. Those cells are blank on the price list.",
+  "No separate non-resident price, or rule on whether non-residents may use the centres, was found.",
+  "The trailer hire deposit amount was not found.",
+  "The 23 December, 25 December and 1 January dates come from the festive notice posted 1 December 2026. Boxing Day (Saturday 26 December 2026) is not named as an exception, so normal hours are implied, not stated directly.",
+  "Uleybury Landfill: the operator page gives no street address. The site is closed. Kerbside general waste now goes to the Integrated Waste Services landfill at Dublin, which NAWMA does not present as a public drop-off, so it is not listed as a facility.",
+  "Eco Waste Solutions, Willaston: no operator website was found, so prices are missing. Its hours come only from a NAWMA brochure dated January 2025.",
+  "The Gawler, Playford and Salisbury council websites could not be read, so their own waste pages were not checked for other sites or offers."
+ ]
+}

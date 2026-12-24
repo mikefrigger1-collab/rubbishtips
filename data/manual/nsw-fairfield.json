@@ -1,0 +1,268 @@
+{
+ "key": "nsw-fairfield",
+ "council": "Fairfield City Council",
+ "facilities": [
+  {
+   "id": "veolia-wetherill",
+   "existingSlug": "veolia-wetherill-resource-recovery-facility-transfer-station",
+   "name": "Veolia Wetherill Resource Recovery Facility",
+   "address": "20 Davis Road, Wetherill Park NSW 2164",
+   "operator": "Veolia",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Wetherill Park Resource Recovery Facility accepts self-tipping vehicles only. Hand-unloading customers are not accepted."
+  }
+ ],
+ "facts": [
+  {
+   "id": "mrr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "self-tipping vehicles only",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Only self-tipping vehicles are accepted. If you need to unload a car, ute or trailer by hand, you cannot use this site.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Wetherill Park Resource Recovery Facility accepts self-tipping vehicles only. Hand-unloading customers are not accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mrr2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The drop-off area is open to householders, small businesses and councils, as long as the vehicle is self-tipping.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Householders",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 24 hours Monday to Friday and until 4pm Saturday. Closed Sunday until 10pm.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Monday to Friday: 24-hour operation",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Payment is by credit card, debit card (EFTPOS) or an approved customer account. Cash and cheques are not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Payment is accepted via card ONLY. Cash and cheques are not accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay2",
+   "kind": "payment",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Customers spending at least $500 a month may be able to open an account.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Customers with minimum transactions of $500 per month may be eligible to open an account.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, food waste and building materials",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General solid waste, food waste, building materials, rubble, metal, polystyrene and SMF insulation are accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "General Solid Waste",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses and white goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mattresses and white goods are accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Mattresses",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma3",
+   "kind": "accepted",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is accepted, but hand unloading is not.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Asbestos",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "refused",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste is not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Green waste",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "refused",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Soil",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "refused",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "chemicals, hazardous waste and lead acid batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Chemicals, hazardous waste, lead acid batteries, clinical waste and radioactive waste are not accepted.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "Lead acid batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "veolia-wetherill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Enclosed footwear must be worn at all times on site.",
+   "sourceUrl": "https://www.anz.veolia.com/en-au/our-facilities/transfer-stations/wetherill-resource-recovery-facility",
+   "quote": "including wearing enclosed footwear at all times.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "supersedes": [
+  "r3",
+  "h6",
+  "h7",
+  "pay3",
+  "n2",
+  "n1"
+ ]
+}

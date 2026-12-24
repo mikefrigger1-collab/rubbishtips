@@ -1,0 +1,727 @@
+{
+ "key": "nsw-hawkesbury",
+ "name": "Hawkesbury City Council",
+ "state": "nsw",
+ "slug": "hawkesbury",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "hawkesbury-wmf",
+   "existingSlug": "",
+   "name": "Hawkesbury City Waste Management Facility and Community Recycling Centre",
+   "address": "1 The Driftway, South Windsor NSW",
+   "operator": "Hawkesbury City Council",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "located at 1 The Driftway, South Windsor",
+   "checked": "2026-12-24",
+   "path": "/nsw/hawkesbury/hawkesbury-wmf/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7 days, 8am to 4pm. Last entry is at 3.45pm.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "with the last entry at 3:45pm. It is however closed on all public holidays.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on all public holidays.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "It is however closed on all public holidays.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mhh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Opening hours change over the festive season, so check the council's festive season hours before you go.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "The operating hours of the Waste Management Facility vary during the Festive Season.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mpay1",
+   "kind": "payment",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cash is not accepted. Pay by EFTPOS, debit card or credit card, but not American Express. There is no merchant fee.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "cashless payments only. We accept EFTPOS, debit, and credit cards (excluding AMEX). Customers are not charged any merchant fees",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "proof of residency",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bring proof of residency. A current driver licence is enough for household materials from your home address.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Your current drivers licence is acceptable for domestic materials from your home address.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "rates notice",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial customers, and anyone bringing materials from a property other than their own address, need a current Hawkesbury Council rates notice.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "persons bringing materials from properties other than their own address will need a current Hawkesbury Council Rates Notice",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "neighbouring councils, accepted items",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Customers from Blacktown, Penrith, The Hills and Blue Mountains can drop off recyclable items such as timber, green waste, fridges, tyres, scrap metal, brick and concrete, and cardboard.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Timber, Green Waste, Fridges, Tyres, Scrap Metal, Brick and Concrete, and Cardboard",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr4",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "neighbouring councils, refused items",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Customers from outside the Hawkesbury council area cannot drop off general waste, building waste or mixed loads.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Outside the LGA customers cannot drop off any general waste, building waste or mixed loads.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr5",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "non-resident fees",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Customers from outside the Hawkesbury council area pay their own set of fees.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Specific fees and charges apply for customers coming from outside the LGA.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr6",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "neighbouring commercial customers",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial customers from neighbouring areas need a current council rates notice from Blacktown, Penrith, The Hills or Blue Mountains.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "a current Council Rates Notice from Blacktown, Penrith, The Hills, or Blue Mountains is required",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mp1",
+   "kind": "price",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 49,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "Fridges, freezers and air conditioning units cost $49 each.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Fridges, Freezers and Air Conditioning Units ($49 each)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma1",
+   "kind": "accepted",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "general waste, building waste, bricks and concrete, garden organics, mattresses and tyres",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General household waste, building and demolition waste without asbestos, bricks and concrete, garden organics, mattresses and tyres are accepted for a fee. Customers from outside the Hawkesbury council area cannot bring general waste, building waste or mixed loads.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "The following materials can be dropped off at a cost:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "ma2",
+   "kind": "accepted",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "tyres, limit per load",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motorbike and passenger car tyres or smaller are accepted for a fee, up to 5 tyres per load.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "(maximum of five (5) tyres per load)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper and unwaxed cardboard, up to 20kg",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 20kg of paper and unwaxed cardboard is free, including books. Fees apply above 20kg.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "ONLY up to 20kg of paper and cardboard can be accepted for free. Fees apply for amounts over 20kg.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "household kerbside recyclables",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household recyclables such as plastic bottles and containers, steel and aluminium cans, and glass bottles and jars are free.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Domestic kerbside recyclable materials",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap steel",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap steel is free, except fridges, freezers and air conditioning units.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Scrap steel (excludes Fridges, Freezers and Air Conditioning Units)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "sump oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Sump oil is free. Pour it into the marked holding tank.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Sump oil (to be poured into designated holding tank)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lead acid car batteries and household batteries are free.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Car batteries (lead acid) and household batteries",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "computers, televisions, gas bottles, fire extinguishers, fluorescent globes, smoke detectors, oils and plastic plant pots",
+   "customer": "household",
+   "load": "household quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Households can leave computers, televisions, gas bottles, fire extinguishers, fluorescent globes and tubes, smoke detectors, motor and other oils, and plastic plant pots free at the Community Recycling Centre.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "You can drop-off the following materials for free:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint, up to 100 litres",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 100 litres of paint is free at the Community Recycling Centre, in containers no larger than 20 litres.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "up to 100 litres of paint can be dropped off, in containers no larger than 20 litres",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf8",
+   "kind": "free-item",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "bicycles",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Old bikes are free to drop off and go to Revolve ReCYCLING, which refurbishes or recycles them.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Drop off your old bikes free of charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "free items must be sorted",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free items are only free in sorted and separated loads. If they are mixed with other waste, you pay.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "only sorted and separated loads will be accepted for free",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn2",
+   "kind": "notice",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "mixed loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Sort and separate everything before you arrive. Mixed loads may be refused or charged at a higher rate.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Mixed loads may be refused or charged at a higher rate.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn3",
+   "kind": "notice",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "enclosed shoes",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wear fully enclosed shoes. Entry is refused in thongs, foam clogs, sandals or open footwear.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "entry will be refused for thongs, foam clogs, sandals or open footwear",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx1",
+   "kind": "refused",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos, fibro, fibre cement sheeting and blue board",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos, any kind of fibro, fibre cement products, compressed fibre sheeting and blue board are not accepted.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Asbestos and products containing asbestos",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx2",
+   "kind": "refused",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is not accepted in any quantity.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Soil (of any quantity)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx3",
+   "kind": "refused",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "palms, bamboo, noxious weeds and root balls",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Garden organics loads cannot include palm trees or fronds, bamboo, noxious weeds, root balls or other material that cannot be mulched.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "excludes palm trees and fronds, bamboo, noxious weeds, root balls and other non-mulchable garden organics",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx4",
+   "kind": "refused",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Liquids and chemicals are prohibited. Take herbicides, pesticides, poisons, and pool and hobby chemicals to a Household Chemical CleanOut event.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "such as herbicides and pesticides, poisons and pool and hobby chemicals",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx5",
+   "kind": "refused",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "loads with prohibited materials",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A load that contains, or is suspected of containing, prohibited materials cannot be unloaded and will be turned away.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Any load containing or suspected of containing prohibited materials, will not be permitted to unload",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr7",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "Community Recycling Centre, businesses",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Businesses cannot use the Community Recycling Centre, except to drop off paint.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Businesses are not eligible to use Community Recycling Centres (except for Paint disposal)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mt1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "books",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Good quality books can be donated to the Re-use Shed.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "good quality books can be donated to the Re-use Shed",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn4",
+   "kind": "notice",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "help with unloading",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Older customers and customers with a disability can get help unloading. Call the weighbridge before you arrive to arrange it.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Council can provide assistance for elderly customers or customers with a disability who need help unloading their vehicles.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn5",
+   "kind": "notice",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "skip bins and hook lift bins",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Skip bins and hook lift bins need approval in advance from the council's Manager Resource Recovery.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Hook Lift and Skip Bins can ONLY be authorised in advance by Manager Resource Recovery.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn6",
+   "kind": "notice",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "deceased animals",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Animals needing special burial must arrive by 12pm, Monday to Friday, wrapped in plastic where possible. Tell customer service one hour before you come.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "Animals requiring special burial arrive by 12pm Monday to Friday",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn7",
+   "kind": "notice",
+   "facilityIds": [
+    "hawkesbury-wmf"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "closures without notice",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The tip may close without notice in extreme weather or because of technical issues. Updates go on the council's website and social media.",
+   "sourceUrl": "https://www.hawkesbury.nsw.gov.au/for-residents/waste-and-recycling/waste-management-facility",
+   "quote": "the facility may close without notice during extreme weather or technical issues",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [],
+ "gaps": []
+}

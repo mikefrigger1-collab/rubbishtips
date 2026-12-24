@@ -1,0 +1,1776 @@
+{
+ "key": "nsw-georges-river-bayside",
+ "name": "Georges River Council and Bayside Council",
+ "state": "nsw",
+ "slug": "georges-river-bayside",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "bingo-mortdale",
+   "existingSlug": "mortdale-recycling-centre",
+   "name": "BINGO Mortdale Recycling Centre",
+   "address": "20 Hearne St, Mortdale NSW 2223",
+   "operator": "BINGO Industries (BINGO Waste Services Pty Ltd)",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+   "quote": "It provides a hassle-free solution for the disposal of building and demolition waste with quick turnaround times",
+   "checked": "2026-12-24",
+   "path": "/sydney/mortdale-recycling-centre/",
+   "lat": -33.965621,
+   "lng": 151.065763
+  },
+  {
+   "id": "cleanaway-rockdale",
+   "existingSlug": "cleanaway-rockdale-resource-recovery-centre-transfer-station",
+   "name": "Cleanaway Rockdale Resource Recovery Centre",
+   "address": "5 Lindsay Street, Rockdale NSW 2216",
+   "operator": "Cleanaway",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/rockdale-resource-recovery-centre",
+   "sourceUrl": "https://www.cleanaway.com.au/location/rockdale-resource-recovery-centre",
+   "quote": "Open to public",
+   "checked": "2026-12-24",
+   "path": "/sydney/cleanaway-rockdale-resource-recovery-centre-transfer-station/",
+   "lat": -33.958338,
+   "lng": 151.143779
+  },
+  {
+   "id": "bingo-alexandria",
+   "existingSlug": "",
+   "name": "BINGO Alexandria Recycling Centre",
+   "address": "76-82 Burrows Rd, Alexandria NSW 2015",
+   "operator": "BINGO Industries (BINGO Waste Services Pty Ltd)",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "quote": "76-82 Burrows Rd, Alexandria NSW 2015",
+   "checked": "2026-12-24",
+   "path": "/nsw/georges-river-bayside/bingo-alexandria/"
+  },
+  {
+   "id": "bexley-depot",
+   "existingSlug": "",
+   "name": "Bexley Depot Recycling Drop Off (monthly event)",
+   "address": "10-14 Rye Avenue, Bexley NSW",
+   "operator": "Bayside Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Held on the first Saturday of each month (excluding January)",
+   "checked": "2026-12-24",
+   "path": "/nsw/georges-river-bayside/bexley-depot/"
+  },
+  {
+   "id": "botany-depot",
+   "existingSlug": "",
+   "name": "Botany Depot Recycling Drop Off (monthly event)",
+   "address": "Corner of Clevedon Street and Pemberton Street, Botany NSW",
+   "operator": "Bayside Council",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Held on the third Saturday of each month (excluding January)",
+   "checked": "2026-12-24",
+   "path": "/nsw/georges-river-bayside/botany-depot/"
+  },
+  {
+   "id": "mortdale-depot",
+   "existingSlug": "",
+   "name": "Mortdale Depot (Georges River Council drop-off events only)",
+   "address": "100 Roberts Avenue, Mortdale NSW (entry via Depot Road)",
+   "operator": "Georges River Council",
+   "type": "recycling-centre",
+   "status": "not-public",
+   "officialUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/E-Waste-Extras-Drop-Off",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/E-Waste-Extras-Drop-Off",
+   "quote": "No items will be accepted at the depot prior to these dates",
+   "checked": "2026-12-24",
+   "path": "/nsw/georges-river-bayside/mortdale-depot/"
+  },
+  {
+   "id": "cleanaway-peakhurst",
+   "existingSlug": "",
+   "name": "Cleanaway Peakhurst Solid Waste Depot",
+   "address": "8-10 Depot Road, Mortdale NSW 2210",
+   "operator": "Cleanaway",
+   "type": "private",
+   "status": "not-public",
+   "officialUrl": "https://www.cleanaway.com.au/location/peakhurst",
+   "sourceUrl": "https://www.cleanaway.com.au/location/peakhurst",
+   "quote": "Closed to public",
+   "checked": "2026-12-24",
+   "path": "/nsw/georges-river-bayside/cleanaway-peakhurst/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste, dry (no food)",
+   "customer": "everyone",
+   "load": "loads over or equal to 500kg, and loads under 500kg",
+   "amount": 604.02,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Dry general waste such as household junk, furniture and timber costs $604.02 per tonne including GST, for loads both under and over 500kg.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $604.02 $562.22 $598.27 $604.02 $604.02 $604.02",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste, dry, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 129.86,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for dry general waste is $129.86 including GST.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $129.86 $120.87 $128.62 $129.86 $129.86 $129.86",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste containing food (putrescible)",
+   "customer": "everyone",
+   "load": "loads over or equal to 500kg, and loads under 500kg",
+   "amount": 630.77,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "General waste that contains food is charged at $630.77 per tonne including GST.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $630.77 $630.77 $630.77 $630.77 $630.77 $630.77",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste containing food, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 129.93,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for general waste containing food is $129.93 including GST.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $129.93 $129.93 $129.93 $129.93 $129.93 $129.93",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "loads over or equal to 500kg, and loads under 500kg",
+   "amount": 376.46,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Pre-sorted garden organics cost $376.46 per tonne including GST.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$437.72 $376.46 $370.21 $376.46",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "garden organics, minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 97.87,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge for garden organics is $97.87 including GST.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$113.80 $97.87 $96.25 $97.87",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 120.27,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Mattresses cost $120.27 each, an ensemble counts as two, and the limit is one ensemble or two mattresses per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Mattresses are charged at $120.27 each.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre without rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 73.63,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Whole car tyres without metal rims cost $73.63 each, with a limit of 5 per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Up to 5 whole car tyres without the metal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": 62.04,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Fridges, freezers and air conditioners cost $62.04 per unit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "air conditioners are charged at",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "weight",
+   "item": "e-waste (televisions, computers and computer peripherals)",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 486.36,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "E-waste limited to televisions, computers and computer peripherals is accepted from residents and small businesses at $486.36 per tonne, and a minimum charge applies.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "at $486.36/t, minimum charge applies.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "household paint",
+   "customer": "household",
+   "load": "per litre of container capacity",
+   "amount": 8.38,
+   "unit": "per litre of container capacity",
+   "feeYear": "from 1 July 2026",
+   "text": "Household water or oil based paint costs $8.38 per litre of container size with a $10.00 minimum charge, and thinners and solvents are not taken.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "is charged at $8.38 per litre of container",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "other",
+   "item": "LPG gas bottle or fire extinguisher up to 9kg",
+   "customer": "everyone",
+   "load": "per 1kg of total container capacity",
+   "amount": 4.69,
+   "unit": "per kg of container capacity",
+   "feeYear": "from 1 July 2026",
+   "text": "LPG bottles and fire extinguishers up to 9kg cost $4.69 per kg of container capacity, limit 2 per day, and LPG car cylinders are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "accepted, at a charge of $4.69 per 1kg of total",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "polystyrene and expanded plastics",
+   "customer": "everyone",
+   "load": "load has >25% by volume",
+   "amount": 3766.35,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Loads with more than 25% polystyrene or other expanded plastic by volume cost $3,766.35 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "$3,766.35 $3,766.35 $3,766.35 $3,766.35 $3,766.35 $3,532.18",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "paper and cardboard, pre-sorted",
+   "customer": "not-stated",
+   "load": "pre-sorted loads",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pre-sorted paper and cardboard is recycled free.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/rockdale-resource-recovery-centre",
+   "quote": "We also offer free recycling for pre-sorted loads of paper and cardboard, steel and aluminium cans, scrap metals, sump oil and vehicle batteries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal and cans, pre-sorted",
+   "customer": "not-stated",
+   "load": "pre-sorted loads",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pre-sorted scrap metal and steel and aluminium cans are recycled free, and the price brochure limits metal to non-commercial quantities.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/rockdale-resource-recovery-centre",
+   "quote": "We also offer free recycling for pre-sorted loads of paper and cardboard, steel and aluminium cans, scrap metals, sump oil and vehicle batteries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "sump oil",
+   "customer": "household",
+   "load": "household quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Sump oil is free in household quantities.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Accepted in household",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "vehicle batteries",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vehicle batteries are recycled free.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/rockdale-resource-recovery-centre",
+   "quote": "We also offer free recycling for pre-sorted loads of paper and cardboard, steel and aluminium cans, scrap metals, sump oil and vehicle batteries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Cleanaway lists asbestos as accepted at its Elizabeth Drive and Lucas Heights sites, not Rockdale, and dry loads must not contain it.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Asbestos is accepted at Elizabeth Drive and",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "radioactive, clinical, biosecurity and dangerous goods",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Radioactive, clinical and biosecurity wastes and goods labelled as dangerous are not accepted.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "This includes radioactive, clinical and",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Garden organics must be pre-sorted, with branches under 1 metre long and 15 centimetres in diameter, and palm trees, bamboo or mixed rubbish are charged as dry waste.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "of soil. Tree branches must be less than",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "EFTPOS, Visa and Mastercard are accepted, and cheques are not.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "EFTPOS and credit cards (Visa and Mastercard only) are accepted. Cheques are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Vehicles are weighed in and out, weight is rounded to the nearest 20kg, and a minimum charge applies to all chargeable loads.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "All vehicles are weighed in and out to calculate the net weight disposed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 6:00am to 5:00pm, Saturday 8:00am to 5:00pm and Sunday 8:00am to 1:00pm.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/rockdale-resource-recovery-centre",
+   "quote": "Saturday 8:00 am - 5:00 pm Sunday 8:00 am - 1:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas and New Year 2026/2027",
+   "text": "Open 6am to 1pm on Christmas Day 2026 and 8am to 1pm on Boxing Day, with normal hours on 24 December and from 27 to 31 December, including the Monday 28 December public holiday.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Rockdale Normal 6am–1pm 8am–1pm Normal Normal Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas and New Year 2026/2027",
+   "text": "Open 6am to 2pm on New Year's Day 2027 and normal hours on 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Rockdale 6am–2pm Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-rockdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Australia Day 2027",
+   "text": "Normal hours apply on Australia Day, Tuesday 26 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf",
+   "quote": "Rockdale                   Normal Operations             Normal Operations           Normal Operations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b1",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste (no food or liquid)",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 480,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Mixed waste with no food or liquid is $480.00 per tonne excluding GST at Mortdale.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "$510.00 $510.00 $480.00 $440.00 $480.00 $480.00 $480.00 $480.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b2",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed waste (no food or liquid)",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 510,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Mixed waste with no food or liquid is $510.00 per tonne excluding GST at Alexandria.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/dc3ef9d4-e656-42ab-957d-306f35bd3d06/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "$510.00 $510.00 $480.00 $440.00 $480.00 $480.00 $480.00 $480.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b3",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "minimum charge",
+   "customer": "not-stated",
+   "load": "MINIMUM CHARGE",
+   "amount": 100,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "The minimum charge is $100.00 excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MINIMUM CHARGE $100.00 $100.00 $100.00 $100.00 $100.00 $100.00 $100.00 $100.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b4",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 125,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Mattresses are $125.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "MATTRESSES (per unit) $125.00 $125.00 $125.00 $125.00 $125.00 $125.00 $125.00 $125.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b5",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 100,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Car tyres are $100.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "CAR TYRES (per unit) $100.00 $100.00 $100.00 $100.00 $100.00 $100.00 $100.00 $100.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b6",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre or rubber track",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 200,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Truck tyres and rubber tracks are $200.00 each excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "TRUCK TYRES & RUBBER TRACKS (per unit) $200.00 $200.00 $200.00 $200.00 $200.00 $200.00 $200.00 $200.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b7",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete under 500mm",
+   "customer": "not-stated",
+   "load": "CONCRETE less than 500mm",
+   "amount": 80,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean concrete pieces under 500mm are $80.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "$80.00 $100.00 $80.00 $30.00 $80.00 $60.00 $80.00 $80.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b8",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete over 500mm",
+   "customer": "not-stated",
+   "load": "CONCRETE over 500mm",
+   "amount": 120,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean concrete pieces over 500mm are $120.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "$120.00 $200.00 $120.00 $60.00 $120.00 $80.00 $120.00 $120.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b9",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean brick",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 80,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean brick with no fines is $80.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "$80.00 $100.00 $80.00 $40.00 $80.00 $60.00 $80.00 $80.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b10",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean heavies (brick, concrete, asphalt, sand, soil and fines, no clay)",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 235,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Clean heavy loads of only brick, concrete, asphalt, sand, soil and fines with no clay are $235.00 per tonne excluding GST.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "Only contain brick, concrete, asphalt, sand, soil and fines.",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b11",
+   "kind": "price",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "insulation, polystyrene, coolroom panels and styrofoam",
+   "customer": "not-stated",
+   "load": "min. 500kg",
+   "amount": 3500,
+   "unit": "per tonne",
+   "feeYear": "from 1 July 2026",
+   "text": "Insulation, polystyrene, coolroom panels and styrofoam are $3,500.00 per tonne excluding GST with a 500kg minimum.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+   "quote": "$3,500.00 $3,500.00 $3,500.00 $3,000.00 $3,500.00 $3,500.00 $3,500.00 $3,500.00",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b12",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general household waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026 guide",
+   "text": "Bayside residents can drop off specific general household waste at BINGO Alexandria and Mortdale at a reduced rate under a council contract.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/sites/default/files/2026-08/2026%20Waste%20Guide_DIGITAL.pdf",
+   "quote": "Waste Services, allowing residents to drop off specific general",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b13",
+   "kind": "voucher",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026 guide",
+   "text": "To get the Bayside resident rate at BINGO you must bring photo ID and a copy of proof of residency.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/sites/default/files/2026-08/2026%20Waste%20Guide_DIGITAL.pdf",
+   "quote": "A photo ID and copy of residency is mandatory.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b14",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Every vehicle entering a BINGO recycling centre needs a UHF radio, which can be bought at the weighbridge at cost price.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+   "quote": "All vehicles entering our recycling centres require a UHF radio to communicate on-site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b15",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-mortdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Protective gear including hi-vis must be worn at all times on site.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+   "quote": "Ensure you are wearing appropriate PP&E including hi-vis at all times while on-site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b16",
+   "kind": "accepted",
+   "facilityIds": [
+    "bingo-mortdale"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "building waste, timber, vegetation, stumps, concrete, brick and mattresses",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mortdale accepts mixed building waste, timber, vegetation, stumps, clean brick, concrete and mattresses.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+   "quote": "Mixed building waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b17",
+   "kind": "refused",
+   "facilityIds": [
+    "bingo-mortdale"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos and fibro",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mortdale does not accept asbestos waste or any fibro.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+   "quote": "Fibro (compressed or not)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b18",
+   "kind": "refused",
+   "facilityIds": [
+    "bingo-mortdale"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, batteries and liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "BINGO's Mortdale page lists general waste, batteries and liquid waste as prohibited.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+   "quote": "\"type\":\"Prohibited\",\"text\":\"General Waste\"",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "bingo-mortdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 6:30am to 4:00pm and Saturday 7:30am to 12:00pm, closed Sundays.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+   "quote": "6:30am-4:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 6:00am to 9:00pm and Saturday 7:00am to 1:00pm, closed Sundays.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+   "quote": "6:00am - 09:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-mortdale",
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on public holidays.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+   "quote": "Sunday & Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-mortdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "Mortdale is closed every day from Thursday 24 December 2026 to Sunday 3 January 2027.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "16:00 CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED CLOSED",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-mortdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "Mortdale opens 6:30am to 2pm from 4 to 8 January 2027 and 7am to 12pm on Saturday 9 January, then 6:30am to 4pm from Monday 11 January.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "MORTDALE CLOSED CLOSED CLOSED 6:30 -",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "Alexandria is open 6am to 5pm on 24 December 2026, closed 25 to 28 December, open 6am to 2pm from 29 to 31 December, and closed 1 to 3 January 2027.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "17:00 CLOSED CLOSED CLOSED CLOSED 6:00 -14:00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh8",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-alexandria"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "Alexandria opens 6am to 2pm from 4 to 8 January 2027 and 7am to 12pm on Saturday 9 January, then 6am to 9pm from Monday 11 January.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "ALEXANDRIA CLOSED CLOSED CLOSED 6:00 -",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "bexley-depot"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Bexley Depot drop off runs 8am to 3pm on the first Saturday of each month, except January.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Held on the first Saturday of each month (excluding January)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "botany-depot"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Botany Depot drop off runs 8am to 3pm on the third Saturday of each month, except January.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Held on the third Saturday of each month (excluding January)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "3 cubic metres per household, per event",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bayside residents only, with proof of residency, up to 3 cubic metres per household per event, and no commercial waste.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "bring proof of Bayside residency",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to two mattresses per residence are accepted.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Mattresses: Maximum two mattresses per residence",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyre",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to two car tyres per residence are accepted.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Car tyres: Maximum two per residence",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "scrap metal, whitegoods, fridges and freezers",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household scrap metal and metal whitegoods including fridges, freezers, washing machines and dryers are accepted.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Household metal scraps and metal whitegoods including washing machines, clothes dryers, fridges and freezers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "resident",
+   "load": "one ute or small box trailer load per residence",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "One ute or small box trailer load of garden organics per residence is accepted, bundled, bagged, boxed or tied, with branches up to 30cm thick and 1.2m long.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Garden organics: Maximum one ute or small box trailer load per residence.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Any battery operated or electronic item and anything with a power cable is accepted.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "E-waste: Any battery operated and electronic items, and anything with a power cable",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The council web page says up to 20 litres of paint per residence is accepted.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Paint: Maximum 20 litres per residence",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and fuel",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026 guide",
+   "text": "The 2026 waste guide lists chemical and hazardous waste including paint and fuel as not accepted at the drop off events.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/sites/default/files/2026-08/2026%20Waste%20Guide_DIGITAL.pdf",
+   "quote": "Chemical and hazardous",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a8",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 10 litres of motor oil per residence is accepted.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Motor oil: Maximum 10 litres per residence",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a9",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "LP gas bottle",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to two empty LP gas bottles per residence are accepted.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "LP gas bottles: Maximum two per residence and must be empty",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a10",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All batteries are accepted, including up to two car batteries per residence.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Batteries: All batteries, including up to two car batteries per residence",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a11",
+   "kind": "accepted",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Flattened, unwaxed cardboard free of stickers and tape is accepted.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Cardboard: Must be unwaxed, flattened, free of stickers and sticky tape, and separated from polystyrene",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "bexley-depot",
+    "botany-depot"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "furniture, general waste, asbestos, chemicals, concrete, tiles, glass, BBQs and smoke detectors",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Furniture, general or food waste, chemicals, asbestos, tiles, concrete, petrol, glass, toys, BBQs and smoke detectors are refused.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+   "quote": "Furniture (including sofas, tables, chairs, cupboards and bed frames)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bayside households get four free scheduled clean-up collections a year, each up to 3 cubic metres or about one box trailer.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/clean-waste-recycling-drop-offs-calendar",
+   "quote": "Bayside Council schedules four (4) free clean-up collections every year",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "In Bayside, put items out no earlier than the Saturday and no later than the Sunday before your scheduled collection week.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/clean-services",
+   "quote": "Place items out for collection no earlier than the Saturday before your scheduled collection week and no later than the Sunday before collection begins.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Bayside clean-ups take up to 2 mattresses, but not glass, asbestos, gas bottles, paint, batteries, tyres, soil or building materials.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/clean-services",
+   "quote": "Vehicle parts, tyres and car batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "extra paid clean-up, Bayside",
+   "customer": "resident",
+   "load": "Up to 1m³",
+   "amount": 99.9,
+   "unit": "per collection",
+   "feeYear": "2026-27",
+   "text": "An extra paid Bayside clean-up of up to 1 cubic metre costs $99.90.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/clean-services",
+   "quote": "Up to 1m³: $99.90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "extra paid clean-up, Bayside",
+   "customer": "resident",
+   "load": "Up to 3m³",
+   "amount": 199.9,
+   "unit": "per collection",
+   "feeYear": "2026-27",
+   "text": "An extra paid Bayside clean-up of up to 3 cubic metres costs $199.90.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/clean-services",
+   "quote": "Up to 3m³: $199.90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "other",
+   "item": "extra paid clean-up, Bayside",
+   "customer": "resident",
+   "load": "Up to 6m³",
+   "amount": 299.9,
+   "unit": "per collection",
+   "feeYear": "2026-27",
+   "text": "An extra paid Bayside clean-up of up to 6 cubic metres costs $299.90.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/clean-services",
+   "quote": "Up to 6m³: $299.90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k7",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Extra paid Bayside clean-ups must be booked and paid by 12 noon Thursday for collection the following Friday, subject to availability.",
+   "sourceUrl": "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/clean-services",
+   "quote": "Bookings must be made and paid for by 12 noon on Thursday for collection on the following Friday, subject to availability.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Georges River residential properties can book up to two bulky waste collections of 3 cubic metres each calendar year, or combine them into one of 6 cubic metres.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/Bulky-Waste-Collection",
+   "quote": "Residents are entitled to book and receive up to two (2) x Bulky Waste Collections of 3 cubic metres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Georges River bulky waste must be booked, unused collections expire on 31 December, and items go out only the night before.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/Bulky-Waste-Collection",
+   "quote": "Unused bulky waste collections, bookings and allocations cannot be carried over to the next calendar year and will expire on 31 December each year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026",
+   "text": "Georges River bulky waste collections are closed from Thursday 24 December 2026 to Wednesday 6 January 2027.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/Bulky-Waste-Collection",
+   "quote": "Bulky Waste Collections will be closed from Thursday 24 December 2026 to Wednesday 6 January 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Georges River bulky collections take up to 2 mattresses per booking and fridges with doors off if declared when booking, but not e-waste, building waste, asbestos, car parts, tyres, glass or chemicals.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/Bulky-Waste-Collection",
+   "quote": "Maximum of 2 per household per booking of 3 cubic metres",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g5",
+   "kind": "free-item",
+   "facilityIds": [
+    "mortdale-depot"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, cardboard, polystyrene, fabrics, bicycles, child car seats and hard plastics",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Georges River residents can drop off e-waste and selected extras free at council's E-Waste & Extras Drop Off event.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/E-Waste-Extras-Drop-Off",
+   "quote": "Selected non e-waste items are now also accepted for specialised recycling at these events.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g6",
+   "kind": "hours",
+   "facilityIds": [
+    "mortdale-depot"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The next E-Waste & Extras Drop Off is Sunday 7 February 2027, 9.00am to 3.30pm, and nothing is accepted at the depot before then.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/E-Waste-Extras-Drop-Off",
+   "quote": "Sunday 7 February 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g7",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "mortdale-depot"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The E-Waste & Extras event is for Georges River residents only and proof of address may be requested on entry.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/E-Waste-Extras-Drop-Off",
+   "quote": "Unfortunately, this event is only available to Georges River Council residents",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g8",
+   "kind": "refused",
+   "facilityIds": [
+    "mortdale-depot"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "large appliances and white goods",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The E-Waste & Extras event does not take white goods that need two people to lift, furniture, garden organics, building material, glass or car parts.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/E-Waste-Extras-Drop-Off",
+   "quote": "Large appliances and white goods that require two people to lift (fridge, freezer, oven, stove, dishwasher, washing machine, dryers).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g9",
+   "kind": "free-item",
+   "facilityIds": [
+    "mortdale-depot"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals, paint, oil, gas bottles and batteries",
+   "customer": "household",
+   "load": "up to 20kg or 20L of each item, paint up to 100L",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The free Household Chemical CleanOut at Mortdale Depot is open to all NSW households. It takes household quantities, up to 20kg or 20L of each item and up to 100L of paint. The next date is to be advised.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/Household-Chemical-CleanOut",
+   "quote": "Council will provide an update on the next event once a date is confirmed with the NSW EPA.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "g10",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-rockdale",
+    "bingo-mortdale"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "large glass panels",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Georges River Council's A-Z guide points residents with large glass panels to a local tip and names Cleanaway and BINGO recycling centres as examples, without naming individual sites.",
+   "sourceUrl": "https://www.georgesriver.nsw.gov.au/Services/Waste/A-Z-Recycling-Guide",
+   "quote": "Please arrange private removalist or drop off at a local 'tip' or recycling centre (Charges may apply).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-peakhurst"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cleanaway's Peakhurst depot on Depot Road, Mortdale is closed to the public.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/peakhurst",
+   "quote": "Closed to public",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Paint at Bayside recycling drop off events",
+   "details": "The council Recycling Services web page accepts up to 20 litres of paint per residence. The 2026 Waste Guide PDF lists chemical and hazardous waste including paint and fuel as not accepted.",
+   "urls": [
+    "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+    "https://www.bayside.nsw.gov.au/sites/default/files/2026-08/2026%20Waste%20Guide_DIGITAL.pdf"
+   ]
+  },
+  {
+   "what": "Maximum branch length at Bayside recycling drop off events",
+   "details": "The web page says no longer than 1.2m. The 2026 Waste Guide PDF says no longer than 1m.",
+   "urls": [
+    "https://www.bayside.nsw.gov.au/services/waste-and-recycling/waste-services/recycling-services",
+    "https://www.bayside.nsw.gov.au/sites/default/files/2026-08/2026%20Waste%20Guide_DIGITAL.pdf"
+   ]
+  },
+  {
+   "what": "General waste at BINGO Mortdale",
+   "details": "BINGO's Mortdale page lists General Waste as prohibited, while its price list has a mixed waste rate (no food or liquid) and the Bayside guide says residents can drop off specific general household waste there.",
+   "urls": [
+    "https://www.bingoindustries.com.au/our-services/tip-your-waste/mortdale",
+    "https://www.bingoindustries.com.au/getattachment/8e1d12b6-72e1-4d68-a87d-2751745f0bef/NSW-Gate-Rates-from-1-July-26-ex-GST.pdf",
+    "https://www.bayside.nsw.gov.au/sites/default/files/2026-08/2026%20Waste%20Guide_DIGITAL.pdf"
+   ]
+  },
+  {
+   "what": "Street number of BINGO Alexandria",
+   "details": "BINGO's page gives 76-82 Burrows Rd. The Bayside guide gives 76 Burrows Road.",
+   "urls": [
+    "https://www.bingoindustries.com.au/our-services/tip-your-waste/alexandria",
+    "https://www.bayside.nsw.gov.au/sites/default/files/2026-08/2026%20Waste%20Guide_DIGITAL.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "I found no council-run landfill, transfer station or tip shop for either council on the council pages opened. Bexley, Botany and Mortdale depots only take waste on event days, so they are not everyday tips.",
+  "BINGO prices are published excluding GST. They were not converted: amount is null and the ex GST figure is in the text of each fact.",
+  "The reduced BINGO rate for Bayside residents is confirmed by the 2026 Waste Guide, but no dollar amount was found, nor whether Georges River residents get any discount.",
+  "Neither operator publishes flat prices by car, ute or trailer in the documents opened. Both charge by weight with a minimum charge.",
+  "Cleanaway Rockdale: no specific concrete, brick, soil or plasterboard price or acceptance rule found. The brochure only describes bricks and concrete for Lucas Heights.",
+  "The Cleanaway Rockdale brochure does not list paper and cardboard under free materials, though the Rockdale web page does. The free cardboard fact relies on the web page only.",
+  "Good Friday and Anzac Day 2027 hours for Cleanaway Rockdale were not found. BINGO only states it is closed on public holidays.",
+  "BINGO payment methods are shown only as images on its page and were not recorded. No fridge or whitegoods price for BINGO was found.",
+  "The recycling-services page opened for Bayside does not say in words that the drop off events are free, so items there are recorded as accepted, not free.",
+  "2027 dates for the Bexley and Botany drop offs were not found as a published list, only the first and third Saturday rule. January has no event.",
+  "Bayside's adopted 2026-27 fees and charges PDF was not found. Only the public exhibition draft was opened, and a text search of it found no tip or kerbside clean-up fee. The clean-up prices come from the council web page.",
+  "Georges River's adopted 2026-27 fees PDF was opened. A search of it found bin service charges but no tip gate fees.",
+  "The existing page addresses use Sydney as the suburb. Official addresses are 20 Hearne St, Mortdale NSW 2223 and 5 Lindsay Street, Rockdale NSW 2216. BINGO Alexandria is not in the suburbs of either council's own depots and is listed because Bayside sends residents there.",
+  "Cleanaway Lucas Heights was not researched as a facility here. Cleanaway names it as a site that accepts asbestos."
+ ]
+}

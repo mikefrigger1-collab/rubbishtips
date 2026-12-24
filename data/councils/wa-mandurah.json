@@ -1,0 +1,1422 @@
+{
+ "key": "wa-mandurah",
+ "name": "City of Mandurah",
+ "state": "wa",
+ "slug": "mandurah",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "mandurah-wmc",
+   "existingSlug": "mandurah-tip-transfer-station-parklands",
+   "name": "Waste Management Centre (Mandurah Transfer Station)",
+   "address": "80 Corsican Place, Parklands WA 6180",
+   "operator": "Cleanaway, as alliance partner of the City of Mandurah",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "sourceUrl": "https://www.cleanaway.com.au/location/mandurah",
+   "quote": "Cleanaway operates Mandurah’s transfer station. As alliance partner of the City of Mandurah, Cleanaway provides residential and business waste management services throughout Mandurah.",
+   "checked": "2026-12-24",
+   "path": "/perth/mandurah-tip-transfer-station-parklands/",
+   "lat": -32.511046,
+   "lng": 115.75631
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Car Sedan (Boot) – up to 0.3m3",
+   "amount": 22,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a sedan boot, up to 0.3 cubic metres, costs $22.00 or one valid voucher.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Car Sedan (Boot) – up to 0.3m3 1 Valid voucher or $22.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "household",
+   "load": "SUV/Wagon (Boot) – up to 0.6m3",
+   "amount": 44,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in an SUV or wagon boot, up to 0.6 cubic metres, costs $44.00 or one valid voucher.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "SUV/Wagon (Boot) – up to 0.6m3 1 Valid voucher or $44.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Trailer/Utility Up to 1 m3",
+   "amount": 63.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a trailer or ute, up to 1 cubic metre, costs $63.50 or one valid voucher.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Up to 1 m3 1 Valid voucher or $63.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Trailer/Utility 1.0 – 2 m3",
+   "amount": 98,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a trailer or ute, 1 to 2 cubic metres, costs $98.00.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "1.0 – 2 m3 $98.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "household",
+   "load": "Trailer/Utility >2 m3",
+   "amount": 149.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a trailer or ute, over 2 cubic metres, costs $149.50. Loads over 3 cubic metres are weighed and charged by the tonne.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": ">2 m3* $149.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Cars Sedan (Boot) – up to 0.5m3",
+   "amount": 14,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a sedan boot costs $14.00 or one valid voucher.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Cars Sedan (Boot) – up to 0.5m3 1 Valid voucher or $14.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "household",
+   "load": "SUV/Wagon (Boot) – up to 0.6m3",
+   "amount": 18,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in an SUV or wagon boot, up to 0.6 cubic metres, costs $18.00 or one valid voucher.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "SUV/Wagon (Boot) – up to 0.6m3 1 Valid voucher or $18.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Trailer/Utility Up to 1 m3",
+   "amount": 22,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a trailer or ute, up to 1 cubic metre, costs $22.00 or one valid voucher.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Up to 1 m3 1 Valid voucher or $22.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Trailer/Utility 1.0 – 2 m3",
+   "amount": 46,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a trailer or ute, 1 to 2 cubic metres, costs $46.00.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "1.0 – 2 m3 $46.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "household",
+   "load": "Trailer/Utility >2 m3",
+   "amount": 68.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Clean green waste in a trailer or ute, over 2 cubic metres, costs $68.50. Loads over 3 cubic metres are weighed and charged by the tonne.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": ">2 m3* $68.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "bricks, sand and concrete",
+   "customer": "household",
+   "load": "Car Sedan (Boot) – up to 0.3m3",
+   "amount": 16.75,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks, sand or concrete in a sedan boot, up to 0.3 cubic metres, costs $16.75 or one valid voucher.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Car Sedan (Boot) – up to 0.3m3 1 Valid voucher or $16.75",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "car",
+   "item": "bricks, sand and concrete",
+   "customer": "household",
+   "load": "SUV Boot – up to 0.6m3",
+   "amount": 25,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks, sand or concrete in an SUV boot, up to 0.6 cubic metres, costs $25.00 or one valid voucher.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "SUV Boot – up to 0.6m3 1 Valid voucher or $25.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "bricks, sand and concrete",
+   "customer": "household",
+   "load": "Trailer/Utility Up to 1 m3",
+   "amount": 34,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks, sand or concrete in a trailer or ute, up to 1 cubic metre, costs $34.00 or one valid voucher.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Up to 1 m3 1 Valid Voucher or $34.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "trailer",
+   "item": "bricks, sand and concrete",
+   "customer": "household",
+   "load": "Trailer/Utility 1.0 – 2 m3",
+   "amount": 76.7,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks, sand or concrete in a trailer or ute, 1 to 2 cubic metres, costs $76.70.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "1.0 – 2 m3 $76.70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "large-trailer",
+   "item": "bricks, sand and concrete",
+   "customer": "household",
+   "load": "Trailer/Utility >2 m3",
+   "amount": 119.2,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Bricks, sand or concrete in a trailer or ute, over 2 cubic metres, costs $119.20. Loads over 3 cubic metres are weighed and charged by the tonne.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": ">2 m3* $119.20",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 43.6,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A mattress costs $43.60 each.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Mattresses (each) $43.60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 8,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger tyre costs $8.00 each.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Passenger Tyres (each) $8.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 15,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A passenger tyre with the rim attached costs $15.00 each.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Passenger Tyres (each) with rim attached $15.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 19.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre costs $19.50 each.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Truck Tyres (each) $19.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre with rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 22.75,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre with the rim attached costs $22.75 each.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Truck Tyres (each) with rim attached $22.75",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "each",
+   "item": "asbestos sheet",
+   "customer": "everyone",
+   "load": "per sheet or part thereof",
+   "amount": 21,
+   "unit": "per sheet or part sheet",
+   "feeYear": "2026-27",
+   "text": "Asbestos costs $21.00 per sheet or part of a sheet.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Asbestos – per sheet or part thereof $21.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "per tonne (maximum 2 tonne)",
+   "amount": 221.5,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos by weight costs $221.50 per tonne, with a maximum of 2 tonnes.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Asbestos per tonne (maximum 2 tonne) $221.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "car body",
+   "customer": "everyone",
+   "load": "per car",
+   "amount": 17,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car body costs $17.00, with no tyres or rubbish left in the car.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Car Bodies – per car (no tyres or rubbish left in car) $17.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "truck",
+   "item": "general waste",
+   "customer": "commercial",
+   "load": "Trucks (non-metropolitan area)",
+   "amount": 236,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial trucks with general waste from outside the metropolitan area pay $236.00 per tonne.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en",
+   "quote": "General Waste (non-metropolitan) per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "truck",
+   "item": "general waste from the metropolitan area",
+   "customer": "commercial",
+   "load": "Trucks (metropolitan area)",
+   "amount": 236,
+   "unit": "per tonne plus waste levy",
+   "feeYear": "2026-27",
+   "text": "Commercial trucks with general waste from the metropolitan area pay $236.00 per tonne plus the state waste levy, listed as currently $90.00 per tonne.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/ca9a1f4b-db7d-4fb0-83bd-047aecef991d/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Commercial%20Fees.pdf?language=en",
+   "quote": "$236.00 plus waste levy",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "truck",
+   "item": "green waste",
+   "customer": "commercial",
+   "load": "Truck - per tonne",
+   "amount": 126,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial trucks with clean green waste pay $126.00 per tonne.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en",
+   "quote": "Green Waste (No weeds, grass or soil)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "truck",
+   "item": "bricks, concrete and sand",
+   "customer": "commercial",
+   "load": "Trucks",
+   "amount": 90.8,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial trucks with inert construction and demolition waste pay $90.80 per tonne.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en",
+   "quote": "Inert (Construction & Demolition) Waste - per tonne",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste minimum charge",
+   "customer": "commercial",
+   "load": "MINIMUM CHARGE ON WEIGHBRIDGE- COMMERCIAL VEHICLES",
+   "amount": 63,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum weighbridge charge for commercial general waste is $63.00.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/ca9a1f4b-db7d-4fb0-83bd-047aecef991d/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Commercial%20Fees.pdf?language=en",
+   "quote": "General Waste $63.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p29",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste minimum charge",
+   "customer": "commercial",
+   "load": "MINIMUM CHARGE ON WEIGHBRIDGE- COMMERCIAL VEHICLES",
+   "amount": 45.9,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum weighbridge charge for commercial green waste is $45.90.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/ca9a1f4b-db7d-4fb0-83bd-047aecef991d/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Commercial%20Fees.pdf?language=en",
+   "quote": "Green Waste $45.90",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p30",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "minimum",
+   "item": "inert waste minimum charge",
+   "customer": "commercial",
+   "load": "MINIMUM CHARGE ON WEIGHBRIDGE- COMMERCIAL VEHICLES",
+   "amount": 38.6,
+   "unit": "minimum charge",
+   "feeYear": "2026-27",
+   "text": "The minimum weighbridge charge for commercial inert waste is $38.60.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/ca9a1f4b-db7d-4fb0-83bd-047aecef991d/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Commercial%20Fees.pdf?language=en",
+   "quote": "Inert Waste $38.60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p31",
+   "kind": "price",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "public weighbridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": 41,
+   "unit": "per transaction",
+   "feeYear": "2026-27",
+   "text": "Using the public weighbridge costs $41.00 per transaction.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "A $41 fee applies per weighbridge transaction.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "none",
+   "item": "fridge",
+   "customer": "resident",
+   "load": "Cars, utility, van or trailer",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residential customers can drop off fridges free as scrap metal.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "All scrap metal, including fridges, washing machines and microwaves",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off white goods free.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "White goods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "everyone",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is free for residents and also for commercial businesses.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "Scrap metal is also accepted free of charge from commercial businesses.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and general recyclables",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off bulk cardboard and general recyclables free.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "Bulk cardboard and general recyclables",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off e-waste such as computers and cables free.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "E-waste (electrical and electronic waste such as TV's, computers, and cables)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "tv",
+   "loadKey": "none",
+   "item": "TV",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off TVs free as e-waste.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "E-waste (electrical and electronic waste such as TV's, computers, and cables)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint and household chemicals",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off paint and household hazardous waste free, up to 20 litres or 20 kg per item.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Household hazardous waste (maximum of 20 litres or 20 kgs per item)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off up to 20 litres of engine oil free.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Engine oil (maximum of 20 litres)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Residents can drop off gas bottles of 9 kg or less free.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Gas bottles (less than or equal to 9kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "free-item",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can drop off household, car and lithium ion batteries free, but not electric vehicle batteries or batteries that cannot be removed from the device.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "Batteries - car batteries and lithium ion (does not include any embedded batteries which cannot be removed from the device, or electric vehicle batteries)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Waste Management Centre opens Monday to Friday from 7am to 4pm.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "Monday to Friday – 7am–4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Waste Management Centre opens on weekends from 8am to 5pm.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "Weekends – 8am–5pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre opens 8am to 5pm on public holidays and closes on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "8am–5pm (closed Christmas Day and Good Friday)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre is closed on Christmas Day, Friday 25 December 2026.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/festive%20season%20opening%20hours%20and%20bin%20collections%202026%E2%80%9327",
+   "quote": "Christmas Day (Friday, 25 December 2026): Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "On all other days of the 2026-27 Christmas and New Year period the centre keeps regular hours, with 8am to 5pm on weekends and public holidays.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/festive%20season%20opening%20hours%20and%20bin%20collections%202026%E2%80%9327",
+   "quote": "All other days (including public holidays): Open regular hours (Monday to Friday 7am–4pm; weekends and public holidays 8am–5pm.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h6",
+   "kind": "hours",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "public weighbridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The public weighbridge is available Monday to Friday from 7am to 11am except public holidays, on Saturday by appointment, and not on Sunday.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "Monday - Friday (7am–11am excluding public holidays)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ratepayers get four waste vouchers a year, two green waste and two general waste, attached to the annual rates notice. They expire on 31 August.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "The City provides ratepayers with four waste vouchers per year. These are attached to your annual rates notice and expire on 31 August each year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Renters need to ask their property manager or owner for the vouchers.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "If you are renting, please contact your property manager/owner for your waste vouchers.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste",
+   "customer": "resident",
+   "load": "up to 1 m3",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Each general waste voucher covers up to 1 cubic metre of green, general or inert waste from a car, ute, van or trailer.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en",
+   "quote": "Each individual general waste voucher can be used to dispose of up to 1 m3 of green, general or inert waste from a car, utility, van or trailer.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "car tyre",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "One general waste voucher covers up to 4 passenger tyres. Extra tyres are charged at the gate fee.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en",
+   "quote": "Up to 4 passenger tyres can be disposed of using a valid general waste voucher.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "One general waste voucher covers up to 1 mattress. Extra mattresses are charged at the gate fee.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en",
+   "quote": "Up to 1 mattress may be disposed of using a valid general waste voucher.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Waste vouchers cannot be used for asbestos.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en",
+   "quote": "Waste vouchers cannot be used for the disposal of asbestos.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v7",
+   "kind": "voucher",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers cannot be used for waste brought in by large trucks or removalist vans.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "Vouchers cannot be used for waste brought in by large trucks or removalist vans",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v8",
+   "kind": "voucher",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The property owner can replace lost, unused vouchers at the City administration building, 3 Peel Street, after completing a statutory declaration.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "Only vouchers that have not been used can be replaced, and they will be issued after a statutory declaration is completed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v9",
+   "kind": "voucher",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "one cubic metre",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each green waste voucher covers one cubic metre of clean green waste, with no sand, soil or timber.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "Exclusions: Cannot contain sand, soil, or timber",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The free drop-off list is for residential customers only.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "For Cars, utility, van or trailer (Residential customers only)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "",
+   "customer": "everyone",
+   "load": "Loads in excess of 3 cubic metres",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Loads over 3 cubic metres count as commercial and are weighed and charged by the tonne.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Loads in excess of 3 cubic metres will be deemed to be commercial and will be weighed and charged by weight and the applicable tonnage rate will apply.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre accepts asbestos in non-bulk quantities. You must call before you go to check it is prepared correctly.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/Rubbish-and-Recycling/Asbestos-hazardous-and-special-waste",
+   "quote": "You must call the Centre before disposal to ensure it has been prepared correctly",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "solar panels",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Solar panels can be taken to the Waste Management Centre.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/Rubbish-and-Recycling/Asbestos-hazardous-and-special-waste",
+   "quote": "To dispose of solar panels in Mandurah, please take to the",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All mattress sizes are charged the same. Bed bases and frames are not included and must be disposed of separately.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/Rubbish-and-Recycling/Asbestos-hazardous-and-special-waste",
+   "quote": "A mattress is charged per unit, regardless of size; single, double, queen, and king mattresses are all treated as one unit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "electric vehicle batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The free battery drop-off does not cover electric vehicle batteries or embedded batteries that cannot be removed from the device.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "does not include any embedded batteries which cannot be removed from the device, or electric vehicle batteries",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Payment is by cash or EFTPOS, in full, on entry.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+   "quote": "Payment in full, strictly by cash or EFTPOS upon entry",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m2",
+   "kind": "payment",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The adopted fees schedule says payment is by cash, business cheque or credit card at entry.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en",
+   "quote": "Payment of all charges is required in full by Cash, Business Cheque or credit",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each residential property gets two green waste and one junk and metals verge collection a year. Commercial properties and vacant land do not.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling",
+   "quote": "The City of Mandurah provides two green waste and one junk and metals verge collection to each residential property every year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "junk and metals",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The junk and metals verge collection runs from February to May and takes up to 3 cubic metres, with no item wider than 1.5 metres or higher than 1.2 metres.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/Rubbish-and-Recycling/verge-collections",
+   "quote": "Collection limits: Maximum 3 cubic metres, with no items wider than 1.5 metres or higher than 1.2 metres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each green waste verge collection takes up to 2 cubic metres, with no item longer than 1.5 metres.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/Rubbish-and-Recycling/verge-collections",
+   "quote": "Collection limits: Maximum 2 cubic metres, with no items longer than 1.5 metres.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Verge waste must be out by 6am on the scheduled Monday and no more than 7 days before.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/Rubbish-and-Recycling/verge-collections",
+   "quote": "All waste must be placed on your front verge by 6am on the scheduled Monday and no more than 7 days in advance",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to two mattresses per property can go out for the junk and metals verge collection.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/Rubbish-and-Recycling/Asbestos-hazardous-and-special-waste",
+   "quote": "Up to two mattresses per property can be placed out during a scheduled junk and metals verge collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The junk and metals verge collection does not take tyres, car bodies, solar panels, e-waste, building waste, asbestos or household hazardous waste.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/Rubbish-and-Recycling/verge-collections",
+   "quote": "Building waste (bricks, sand, asbestos, fibre cement)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The City gave notice of an extra fee of $50 plus GST per approved non-conforming commercial load, proposed to apply from 1 October 2026.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/imposition%20of%20fees%20and%20charges",
+   "quote": "Commercial Waste Additional Non Conforming Waste Handling and Disposal Fee of $50 plus GST per approved nonconforming commercial load (non-refundable)",
+   "exGst": true,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "mandurah-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scavenging is not allowed on site.",
+   "sourceUrl": "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+   "quote": "No scavenging: Scavenging on site is strictly prohibited.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Payment methods",
+   "details": "The Waste Management Centre residential and commercial fee sheets say strictly cash or EFTPOS on entry. The adopted 2026/27 schedule says cash, business cheque or credit card.",
+   "urls": [
+    "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+    "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en"
+   ]
+  },
+  {
+   "what": "Green waste sedan boot volume",
+   "details": "The price is $14.00 in both, but the residential fee sheet says up to 0.5 m3 and the adopted schedule says up to 0.3 m3.",
+   "urls": [
+    "https://www.mandurah.wa.gov.au/getContentAsset/c3023946-f1c7-4be2-b5de-cc972e1de14c/8c05e2a8-714e-41ec-a13c-ec89cb576508/Waste%20Management%20Centre%20Residential%20Fees.pdf?language=en",
+    "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en"
+   ]
+  },
+  {
+   "what": "Public weighbridge fee",
+   "details": "The web page, both fee sheets and one line of the adopted schedule say $41.00. Another line on page 39 of the adopted schedule says $41.10.",
+   "urls": [
+    "https://www.mandurah.wa.gov.au/my-home-property-and-rates/rubbish-and-recycling/waste-management-centre",
+    "https://www.mandurah.wa.gov.au/getContentAsset/e76264b6-2ce7-4ec3-909d-4be7532c073a/8c05e2a8-714e-41ec-a13c-ec89cb576508/2026-2027%20Adopted%20Fees%20and%20Charges.pdf?language=en"
+   ]
+  }
+ ],
+ "gaps": [
+  "The existing page gives the address as 100 Gordon Rd, Parklands. The City and Cleanaway both give 80 Corsican Place, Parklands. No official page opened mentions 100 Gordon Rd, so the match rests on the name, suburb and Cleanaway calling its site the Mandurah Transfer Station.",
+  "The City fee sheets print postcode 6210 for the centre, while its web page and Cleanaway print 6180.",
+  "No separate price or access rule for non-residents was found. The sources only separate residential and commercial customers.",
+  "No tip shop or reuse shop was found on any official page opened.",
+  "No general list of refused items at the centre was found.",
+  "No separate price was found for soil, treated timber, plasterboard or solar panels. The fee sheets price sand with bricks and concrete as inert waste.",
+  "Tims Thicket, Dawesville: the City proposed a small residents-only transfer station at 180 Tims Thicket Road in 2014, on a state EPA page. No official page opened shows it was built or is open, so it is not listed as a facility. The City's March 2026 quarterly report covers planning to decommission the Tims Thicket Septage Facility.",
+  "The adopted 2026/27 schedule has separate per-tonne inert fill prices and an inert landfill after hours callout fee, but does not name the landfill or say whether the public can use it. These prices were not recorded as facts.",
+  "The $50 plus GST non-conforming commercial load fee comes from a notice of intention. No later page confirming it took effect was checked.",
+  "Anzac Day, Boxing Day and New Year's Day are not named individually for the centre. The City says it opens on all public holidays except Christmas Day and Good Friday."
+ ]
+}

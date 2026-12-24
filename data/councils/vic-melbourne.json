@@ -1,0 +1,921 @@
+{
+ "key": "vic-melbourne",
+ "name": "City of Melbourne",
+ "state": "vic",
+ "slug": "melbourne",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "dynon-road",
+   "existingSlug": "west-melbourne-recycling-centre",
+   "name": "Dynon Road (Citywide Transfer Station)",
+   "address": "437 Dynon Road, West Melbourne, VIC",
+   "operator": "Cleanaway (site owned by Melbourne City Council)",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "Open to public 437 Dynon Road West Melbourne, VIC",
+   "checked": "2026-12-24",
+   "path": "/melbourne/west-melbourne-recycling-centre/",
+   "lat": -37.801623,
+   "lng": 144.918798
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Car boot",
+   "amount": 95.1,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a car boot costs $95.10 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Car boot Green waste - Car boot per load $95.10 $52.25",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Car boot",
+   "amount": 52.25,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a car boot is listed at $52.25 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Car boot Green waste - Car boot per load $95.10 $52.25",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Station wagon / car",
+   "amount": 151.53,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a station wagon or car costs $151.53 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Station wagon / car Green waste - Station wagon / car per load $151.53 $67.93",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Station wagon / car",
+   "amount": 67.93,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a station wagon or car is listed at $67.93 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Station wagon / car Green waste - Station wagon / car per load $151.53 $67.93",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Utility – level",
+   "amount": 224.4,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a level ute load costs $224.40 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Utility – level Green waste - Utility – level per load $224.40 $85.70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Utility – level",
+   "amount": 85.7,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a level ute load is listed at $85.70 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Utility – level Green waste - Utility – level per load $224.40 $85.70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Utility – heaped/caged",
+   "amount": 297.57,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "General waste in a heaped or caged ute is listed at $297.57 per tonne.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Utility – heaped/caged Green waste - Utility – heaped/caged per tonne $297.57 $281.88",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Utility – heaped/caged",
+   "amount": 281.88,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste in a heaped or caged ute is listed at $281.88 per tonne.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Utility – heaped/caged Green waste - Utility – heaped/caged per tonne $297.57 $281.88",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Van",
+   "amount": 193.33,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a van costs $193.33 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Van Green waste - Van per load $193.33 $85.70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "ute-van",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Van",
+   "amount": 85.7,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a van is listed at $85.70 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Van Green waste - Van per load $193.33 $85.70",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer (6x4) – level",
+   "amount": 297.57,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a level 6x4 trailer costs $297.57 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Trailer (6x4) – level Green waste - Trailer (6x4) – level per load $297.57 $130.63",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer (6x4) – level",
+   "amount": 130.63,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a level 6x4 trailer is listed at $130.63 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Trailer (6x4) – level Green waste - Trailer (6x4) – level per load $297.57 $130.63",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Trailer (6x4) – heaped/caged",
+   "amount": 381.17,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "General waste in a heaped or caged 6x4 trailer is listed at $381.17 per tonne.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Trailer (6x4) – heaped/caged Green waste - Trailer (6x4) – heaped/caged per tonne $381.17 $153.60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Trailer (6x4) – heaped/caged",
+   "amount": 153.6,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste in a heaped or caged 6x4 trailer is listed at $153.60 per tonne.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Trailer (6x4) – heaped/caged Green waste - Trailer (6x4) – heaped/caged per tonne $381.17 $153.60",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Single axle trailer (8x5) – level",
+   "amount": 328.92,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a level 8x5 single axle trailer costs $328.92 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Single axle trailer (8x5) – level Green waste - Single axle trailer (8x5) – level per load $328.92 $198.30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Single axle trailer (8x5) – level",
+   "amount": 198.3,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a level 8x5 single axle trailer is listed at $198.30 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Single axle trailer (8x5) – level Green waste - Single axle trailer (8x5) – level per load $328.92 $198.30",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Single axle trailer (8x5) – heaped/caged",
+   "amount": 459.55,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "General waste in a heaped or caged 8x5 single axle trailer costs $459.55 per tonne.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Single axle trailer (8x5) – heaped/caged per tonne $459.55",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Tandem trailer – up to 10x5 – level",
+   "amount": 459.55,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "General waste in a level tandem trailer up to 10x5 costs $459.55 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste- Tandem trailer – up to 10x5 – level Green waste - Tandem trailer – up to 10x5 – level per load $459.55 $281.88",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Tandem trailer – up to 10x5 – level",
+   "amount": 281.88,
+   "unit": "per load",
+   "feeYear": "unknown",
+   "text": "Green waste in a level tandem trailer up to 10x5 is listed at $281.88 per load.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste- Tandem trailer – up to 10x5 – level Green waste - Tandem trailer – up to 10x5 – level per load $459.55 $281.88",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Tandem trailer – up to 10x5 – heaped/caged; Tandem trailer – greater than 10x5",
+   "amount": 459.55,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "General waste in a heaped or caged tandem trailer up to 10x5, or any tandem trailer over 10x5, costs $459.55 per tonne.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Tandem trailer – greater than 10x5 Green waste - Tandem trailer – greater than 10x5",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Tandem trailer – up to 10x5 – heaped/caged; Tandem trailer – greater than 10x5",
+   "amount": 281.88,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Green waste in a heaped or caged tandem trailer up to 10x5, or any tandem trailer over 10x5, is listed at $281.88 per tonne.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Tandem trailer – greater than 10x5 Green waste - Tandem trailer – greater than 10x5",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Gate fee",
+   "amount": 459.55,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "The general waste gate fee is $459.55 per tonne.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Gate fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Gate fee",
+   "amount": 281.88,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "The green waste gate fee is $281.88 per tonne.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "Green waste - Gate fee",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "not-stated",
+   "load": "",
+   "amount": 91.96,
+   "unit": "per mattress",
+   "feeYear": "unknown",
+   "text": "Mattresses cost $91.96 each.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/dynon-road",
+   "quote": "General waste - Mattress",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cleanaway proposes to rebuild the transfer station, with construction anticipated to start in 2027 if approved.",
+   "sourceUrl": "https://www.cleanaway.com.au/communities/dynon-road-upgrade",
+   "quote": "Subject to planning and environmental approvals, construction is currently anticipated to commence in 2027.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The rebuild is proposed in stages so the facility can keep operating throughout construction.",
+   "sourceUrl": "https://edge.sitecorecloud.io/cleanawaywa0508-cwyproject25c0-prod700b-1ef5/media/project/cleanaway/cleanaway/articles-media-release/cleanaway_dynon__frequently-asked-questions_v30.pdf",
+   "quote": "The project is proposed to be delivered in stages so the facility can continue operating throughout construction.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "mp1",
+   "kind": "notice",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Car boot",
+   "amount": null,
+   "unit": "per load",
+   "feeYear": "as of 5 May 2026",
+   "text": "The council's own price list, correct as of 5 May 2026, is lower than the operator's: $91 for a car boot, $280 for a level 6x4 trailer and $88 for a mattress. Confirm the price before you go.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "$91 per load",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "kerbside recycling",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Melbourne residents can drop off kerbside recycling free with proof of residency.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Residents can drop off kerbside recycling, green waste or e-waste free of charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Melbourne residents can drop off green waste free with proof of residency.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Residents can drop off kerbside recycling, green waste or e-waste free of charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Melbourne residents can drop off e-waste free with proof of residency.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Residents can drop off kerbside recycling, green waste or e-waste free of charge",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "metal and steel for recycling",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "as of 5 May 2026",
+   "text": "Non-residential metal and steel for recycling is free.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Metal (non-residential) steel for recycling | Free",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "To drop off for free, show a current City of Melbourne rates notice, driver's licence or utility bill.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "by producing a current City of Melbourne rates notice, driver's licence or utility bill.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The drop-off service is for City of Melbourne residents only and is not intended for commercial quantities.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "This service is not intended for commercial quantities and is provided for City of Melbourne residents only.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mr3",
+   "kind": "notice",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Keep general waste separate from recycling.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "It is vital that general waste is separated from recycling so the service is sustainable.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh1",
+   "kind": "hours",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open to residents 7 days, 9am to 3pm.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "For residents: 9am to 3pm, 7 days a week (including Christmas and Good Friday)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open to residents 9am to 3pm on Christmas and Good Friday too.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "For residents: 9am to 3pm, 7 days a week (including Christmas and Good Friday)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx1",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paints and solvents",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paints and solvents are not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "paints and solvents",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx2",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "bricks, concrete and asphalt",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Building materials including bricks, concrete and asphalt are not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "building materials including bricks, concrete, asphalt and soil",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx3",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "soil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Soil is not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "building materials including bricks, concrete, asphalt and soil",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx4",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "none",
+   "item": "tyres and car bodies",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tyres and car bodies are not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "tyres and car bodies",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx5",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas cylinders, chemicals and hazardous waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hazardous or dangerous waste, including chemicals and gas cylinders, is not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "hazardous or dangerous waste including chemicals and gas cylinders",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mx6",
+   "kind": "refused",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "industrial waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Industrial waste is not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "industrial waste.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "my1",
+   "kind": "payment",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The main gate takes EFTPOS, Visa and MasterCard only. Cash is not accepted.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Only EFTPOS, Visa, MasterCard are accepted at the main gate of the waste and recycling centre. Cash is not accepted.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "mn1",
+   "kind": "notice",
+   "facilityIds": [
+    "dynon-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fees apply to non-recyclable items, household waste and commercial waste.",
+   "sourceUrl": "https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre",
+   "quote": "Fees apply for non-recyclable items, household waste and commercial waste.",
+   "checked": "2026-12-24",
+   "saved": true
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Green waste free or charged",
+   "details": "The Cleanaway page says City of Melbourne residents drop off green waste free with proof of residency, but its price table also lists green waste prices without saying who pays them.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/dynon-road"
+   ]
+  },
+  {
+   "what": "Street address",
+   "details": "Cleanaway's location page and Moonee Valley City Council give 437 Dynon Road. Cleanaway's upgrade page gives 391-395 Dynon Road for the transfer station.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/dynon-road",
+    "https://www.cleanaway.com.au/communities/dynon-road-upgrade",
+    "https://mvcc.vic.gov.au/live/my-house/waste-and-recycling/transfer-station/"
+   ]
+  },
+  {
+   "what": "Operating hours",
+   "details": "The location page lists business hours of 9:00 am to 3:00 pm every day. The upgrade FAQ says the facility operates 24 hours a day, seven days a week, without saying whether that covers public drop-off.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/dynon-road",
+    "https://edge.sitecorecloud.io/cleanawaywa0508-cwyproject25c0-prod700b-1ef5/media/project/cleanaway/cleanaway/articles-media-release/cleanaway_dynon__frequently-asked-questions_v30.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "City of Melbourne's own pages could not be opened, so nothing here is confirmed by the council. This includes its Dynon Road page (https://www.melbourne.vic.gov.au/dynon-road-waste-and-recycling-centre), which needs a manual check in a browser.",
+  "Unverified lead only: a search summary said the council's Dynon Road page lists a $440 per tonne gate fee, which differs from Cleanaway's $459.55. The page was not opened, so it is not recorded as a fact or conflict.",
+  "Fee year: the Cleanaway price table has no date or fee year. No 2026-27 fee schedule PDF was found.",
+  "Price table layout: each row lists general waste then green waste, with two prices in one cell. Prices were matched in that order, which is a reading of the layout, not something the page states.",
+  "The heaped/caged ute ($297.57) and heaped/caged 6x4 trailer ($381.17) general waste rows are marked per tonne but are lower than the $459.55 per tonne gate fee. The unit may be an error on the source page, so check before publishing.",
+  "Public holiday hours: Cleanaway's page gives none for Christmas Day, Boxing Day, New Year's Day, Good Friday or Anzac Day. An unverified search summary of an older council guide mentioned closure on Good Friday and Christmas Day.",
+  "Minimum charge: the column exists in the Cleanaway table but is blank.",
+  "No information found for fridges, whitegoods, asbestos, plasterboard, timber, motor oil, or batteries. Whether general waste is accepted from non-residents is not clearly stated.",
+  "Vouchers, free tip allowances and kerbside hard waste collection rules: not found, because the council site was blocked.",
+  "Tip shop: none is mentioned on the pages opened.",
+  "Whether the council runs or recommends any other tip could not be checked on the council site. Only the Dynon Road site was found.",
+  "The existing page's name and address match Dynon Road by street and suburb. The operator's name for the site is Dynon Road (Citywide Transfer Station), at 437 Dynon Road, West Melbourne."
+ ]
+}

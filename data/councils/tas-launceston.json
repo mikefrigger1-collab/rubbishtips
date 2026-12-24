@@ -1,0 +1,1406 @@
+{
+ "key": "tas-launceston",
+ "name": "City of Launceston",
+ "state": "tas",
+ "slug": "launceston",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "launceston-waste-centre",
+   "existingSlug": "launceston-waste-centre-and-transfer-station",
+   "name": "Launceston Waste Centre and Transfer Station",
+   "address": "Cavalry Road, Mowbray",
+   "operator": "City of Launceston",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "The Launceston Waste Centre (LWC) houses a recycling shed, transfer station and green waste collection area available to the public",
+   "checked": "2026-12-24",
+   "path": "/hobart/launceston-waste-centre-and-transfer-station/",
+   "lat": -41.392958,
+   "lng": 147.152402
+  },
+  {
+   "id": "lilydale-transfer-station",
+   "existingSlug": "lilydale-transfer-station",
+   "name": "Lilydale Transfer Station",
+   "address": "Second River Road, Lilydale",
+   "operator": "City of Launceston",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Address: Second River Road, Lilydale",
+   "checked": "2026-12-24",
+   "path": "/hobart/lilydale-transfer-station/",
+   "lat": -41.236905,
+   "lng": 147.184782
+  },
+  {
+   "id": "nunamara-transfer-station",
+   "existingSlug": "",
+   "name": "Nunamara Transfer Station",
+   "address": "Binghams Road, Nunamara",
+   "operator": "City of Launceston",
+   "type": "transfer-station",
+   "status": "closed",
+   "officialUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "The City of Launceston has made the decision to close the Nunamara Transfer station, with the last day of operation on the Saturday 27 June 2026.",
+   "checked": "2026-12-24",
+   "path": "/tas/launceston/nunamara-transfer-station/"
+  },
+  {
+   "id": "uptipity",
+   "existingSlug": "",
+   "name": "Uptipity",
+   "address": "Launceston Waste Centre, Cavalry Road, Mowbray",
+   "operator": "not stated on the pages opened",
+   "type": "tip-shop",
+   "status": "open",
+   "officialUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Next to the Recycling Centre is Uptipity, a second-hand shop",
+   "checked": "2026-12-24",
+   "path": "/tas/launceston/uptipity/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed general waste, domestic or commercial, costs $240.00 per tonne.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Domestic/commercial waste $240.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charge (0.07 t)",
+   "amount": 18,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for general waste is $18.00, which covers up to 0.07 tonnes.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Minimum charge (0.07 t) $18.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste (web page)",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "The council web page lists green waste, excluding FOGO, at $240.00 per tonne.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Green waste (excluding FOGO) $240.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "minimum",
+   "item": "green waste minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charge (0.07 t)",
+   "amount": 18,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge listed for green waste is $18.00, up to 0.07 tonnes.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Minimum charge (0.07 t) $18.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "mixed green waste load",
+   "customer": "household",
+   "load": "Green waste mixed load per tonne",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "A mixed green waste load costs $240.00 per tonne, with an $18.00 minimum charge, in the fees schedule.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/files/assets/public/v/4/council/rates-amp-charges/fees-and-charges-2026-2027v7-includes-amendment-2026-11-18.pdf",
+   "quote": "Green waste mixed load per tonne (does not include FOGO)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "clean green waste only, no mixed loads",
+   "customer": "household",
+   "load": "Clean Green Waste Only (no mixed loads)",
+   "amount": 147,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The fees schedule lists clean green waste with no mixed load at $147.00. The line does not state a unit.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/files/assets/public/v/4/council/rates-amp-charges/fees-and-charges-2026-2027v7-includes-amendment-2026-11-18.pdf",
+   "quote": "Clean Green Waste Only (no mixed loads)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "weight",
+   "item": "refrigerator or air conditioner",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Refrigerators and air conditioners are charged at $240.00 per tonne because of degassing requirements.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Refrigerators/air conditioners $240.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "minimum",
+   "item": "refrigerator or air conditioner minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charge (0.07 t)",
+   "amount": 18,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for refrigerators and air conditioners is $18.00, up to 0.07 tonnes.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Minimum charge (0.07 t) $18.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "concrete and rubble",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill including concrete, rubble and asphalt costs $240.00 per tonne, with an $18.00 minimum charge.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Domestic and commercial mixed/clean loads $240.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "soil and rock",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean fill including soil and rock costs $240.00 per tonne, with an $18.00 minimum charge.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Clean fill including but not limited to asphalt, concrete, rubble, sawdust, soil, and rock.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "weight",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 274,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Asbestos and quarantine waste costs $274.00 per tonne and needs prior approval.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Asbestos and quarantine (Landfill Levy Exempt) $274.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "minimum",
+   "item": "asbestos minimum charge",
+   "customer": "everyone",
+   "load": "Minimum charge (0.50 t)",
+   "amount": 137,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "The minimum charge for asbestos is $137.00, which covers up to 0.50 tonnes.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Minimum charge (0.50 t) $137.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "spring mattress, any size",
+   "customer": "everyone",
+   "load": "",
+   "amount": 16,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Spring mattresses of any size cost $16.00 each.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Spring mattresses (all sizes) $16.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car or motorcycle tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 14.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Car and motorcycle tyres cost $14.50 each.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Car/motorcycle $14.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "light truck or 4WD tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 26,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Light truck and 4WD tyres cost $26.00 each.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Light truck/4WD $26.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "bicycle tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 2,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Bicycle tyres cost $2.00 each.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Bicycle $2.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Car / wagon",
+   "amount": 19.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car or wagon load costs $19.50 at Lilydale.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Car / wagon $19.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Ute / van / single axle trailer",
+   "amount": 34,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A ute, van or single axle trailer load costs $34.00 at Lilydale.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Ute / van / single axle trailer $34.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "Tandem axle trailer",
+   "amount": 52.5,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A tandem axle trailer load costs $52.50 at Lilydale.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Tandem axle trailer $52.50",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "commercial waste",
+   "customer": "commercial",
+   "load": "Commercial waste per tonne",
+   "amount": 240,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Commercial general waste costs $240.00 per tonne, with an $18.00 minimum charge.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/files/assets/public/v/4/council/rates-amp-charges/fees-and-charges-2026-2027v7-includes-amendment-2026-11-18.pdf",
+   "quote": "Commercial waste per tonne ($18.00 minimum charge / 0.070 tonnes)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "medical and low-level contaminated material",
+   "customer": "everyone",
+   "load": "per tonne",
+   "amount": 345,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Medical and low-level contaminated material costs $345.00 per tonne, with a $172.50 minimum charge, and needs prior approval.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Medical and low-level contaminated material $345.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "public weighbridge",
+   "customer": "everyone",
+   "load": "",
+   "amount": 28,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Use of the public weighbridge costs $28.00.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Public weighbridge $28.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "Truck Tyres - each",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "The fees schedule lists truck tyres at $50.00 each. The web page says tyres must be no larger than a small truck tyre.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/files/assets/public/v/4/council/rates-amp-charges/fees-and-charges-2026-2027v7-includes-amendment-2026-11-18.pdf",
+   "quote": "Truck Tyres - each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "notice",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Prices took effect on 1 July 2026 and include GST and the State Government Landfill Levy unless otherwise stated.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "All prices include GST and the State Government Landfill Levy, unless otherwise stated.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "domestic recyclables",
+   "customer": "household",
+   "load": "Domestic quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Domestic quantities of permitted recyclable items can be dropped at the Recycling Centre free of charge.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Domestic quantities of permitted recyclable items can be disposed of free of charge at the facility's Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste including TVs, computers and mobile phones",
+   "customer": "household",
+   "load": "Domestic quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste such as TVs, computers and mobile phones is on the list of recyclable items accepted free in domestic quantities.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "E-waste (TVs, computers, mobile phones, etc)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "engine oil up to 10 litres",
+   "customer": "household",
+   "load": "maximum of 10L",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Engine oil is accepted as a recyclable item up to 10 litres, in 5 litre containers.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Engine Oil (maximum of 10L applies and must be in 5L containers for safe handling)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "household appliances such as washing machines and microwaves",
+   "customer": "household",
+   "load": "Domestic quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household appliances such as microwaves, vacuums and washing machines are on the free recyclables list. Gassed fridges and air conditioners are charged.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Household appliances (microwaves, vacuums, washing machines, etc)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "car and household batteries",
+   "customer": "household",
+   "load": "Domestic quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Car and household batteries are on the list of recyclable items accepted free in domestic quantities.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Batteries (car and household)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles",
+   "customer": "household",
+   "load": "Domestic quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles are on the list of recyclable items accepted free in domestic quantities.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Gas bottles",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "Domestic quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint is on the list of recyclable items accepted free in domestic quantities.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Paint",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "household",
+   "load": "Domestic quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is on the list of recyclable items accepted free in domestic quantities.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Scrap metal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "furniture",
+   "customer": "household",
+   "load": "Domestic quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Furniture is on the list of items accepted free in domestic quantities at the Recycling Centre.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Furniture",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "other recyclables",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Recycling Centre also accepts building materials, polystyrene, clear soft plastics, clothing, fluorescent tubes, marine flares, cooking oil, printer cartridges and X-rays.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Recyclable items accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "materials accepted at Lilydale",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lilydale accepts waste, garden organics, mixed recycling, cardboard, polystyrene, motor oil, scrap metal, and tyres up to small truck size.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Scrap metal (aluminium, brass, lead, copper (ferrous and non-ferrous))",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos and hazardous waste conditions",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hazardous waste, including asbestos, must be registered with the council first and delivered between 10am and 2pm on weekdays.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Hazardous-Materials",
+   "quote": "The waste must be delivered between 10am and 2pm on weekdays. Any deliveries outside of these hours will be declined entry.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos wrapping",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos must be double wrapped in thick plastic or double bagged, in amounts that can be easily handled.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Hazardous-Materials",
+   "quote": "All material must be double wrapped in thick plastic",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "liquid waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Liquid waste is not permitted. Contact a registered liquid waste service provider.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "contact a registered liquid waste service provider.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "none",
+   "item": "tyres larger than a small truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tyres must be no larger than a small truck tyre.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "(no larger than a small truck tyre)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "concrete larger than a football",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Concrete pieces in clean fill must be no larger than a football.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Clean fill (soil, rocks, concrete (no larger than a football))",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Launceston Waste Centre is open 7.30am to 4.15pm, 7 days a week.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "7.30am to 4.15pm, 7 days a week.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Lilydale Transfer Station is open on Sundays from 8:30am to 12:00pm.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Opening hours: Sunday 8:30am - 12:00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Launceston Waste Centre is closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Closed Good Friday and Christmas Day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The Launceston Waste Centre is open as normal on 24 December 2026, closed on 25 December 2026, and back to normal hours from 26 December 2026.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Contact/Operating-Hours/Holiday-Opening-Hours-202627",
+   "quote": "Friday 25 December 2026: Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Lilydale Transfer Station is closed on 25 December 2026. Normal hours, 8.30am to 12pm on Sundays, resume from 26 December 2026.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Contact/Operating-Hours/Holiday-Opening-Hours-202627",
+   "quote": "Normal hours resume (8.30am - 12pm Sundays)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "uptipity",
+    "launceston-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Uptipity, the second-hand shop beside the Recycling Centre, is open 8:30 am to 4:00 pm, 7 days a week, and closed on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "7 days a week (closed Christmas day and Good Friday)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "uptipity",
+    "launceston-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "donations",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Donations to Uptipity can be left at the Recycling Centre.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Donations to Uptipity can be made at the Recycling Centre.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m1",
+   "kind": "payment",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Launceston Waste Centre takes smart cards, credit card, EFTPOS, cash, approved accounts and vouchers.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Smart cards, credit card, EFTPOS, cash, account (prior approval required) and voucher are accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m2",
+   "kind": "payment",
+   "facilityIds": [
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Lilydale location section lists smart cards, credit card, EFTPOS, approved accounts and vouchers, and does not list cash.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Smart cards, credit card, EFTPOS, account (prior approval required) and voucher are accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m3",
+   "kind": "payment",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The 2026/27 fees section for each site says payment is accepted by cash, credit card, EFTPOS, smart card or approved account.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Payments accepted by cash, credit card, EFTPOS, smart card, or account (with prior approval).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "m4",
+   "kind": "payment",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Cheques, Diners Club and American Express are not accepted.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "We do not accept cheques, Diners Club, or American Express.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "annual waste entry voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Each City of Launceston household gets one voucher a year for a single free entry to dispose of domestic items.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Concessional-Entry/Waste-entry-vouchers",
+   "quote": "The voucher allows residents a single free entry to a Council-managed waste centre to dispose of domestic items.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "how to get the voucher",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers are digital and are not posted. Claim one in the LoopedIn Councils app, online, or have it printed at the Town Hall Customer Service Centre.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Concessional-Entry/Waste-entry-vouchers",
+   "quote": "Annual waste vouchers are now available to Launceston residents digitally and will not be posted to households.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "voucher period",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "New vouchers become available each July and can be used until the end of the financial year.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Concessional-Entry/Waste-entry-vouchers",
+   "quote": "Waste vouchers will become available each financial year in July.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v4",
+   "kind": "voucher",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "voucher exclusions",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The voucher cannot be used for controlled or hazardous waste, asbestos, contaminated soil, tyres, fridges, freezers or mattresses.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Concessional-Entry/Waste-entry-vouchers",
+   "quote": "The following cannot be disposed of using a voucher:",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v5",
+   "kind": "voucher",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "voucher validation",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "At the Launceston Waste Centre the voucher must be validated at the recycling centre before you dispose of anything.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Concessional-Entry/Waste-entry-vouchers",
+   "quote": "it will need to be validated at the recycling centre prior to disposing of items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v6",
+   "kind": "voucher",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "voucher load limit",
+   "customer": "resident",
+   "load": "two tonnes",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "A voucher load must not weigh more than two tonnes net, and the vehicle must be one that can be driven on a C class licence.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/files/assets/public/v/1/council/legislation-amp-policy/12-plx-014-concessional-entry-to-council-s-waste-disposal-facilities-policy.pdf",
+   "quote": "Net weight at the gatehouse must not total more than two tonnes.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v7",
+   "kind": "voucher",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "pensioner SmartCard credit",
+   "customer": "resident",
+   "load": "",
+   "amount": 80,
+   "unit": "per household per financial year",
+   "feeYear": "unknown",
+   "text": "Eligible pensioners living in the municipality can get a SmartCard with $80 of domestic waste disposal credit, valid from 1 July to 30 June.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Community/SmartCard",
+   "quote": "The SmartCard entitles the cardholder to $80 of domestic waste disposal.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v8",
+   "kind": "voucher",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "how to get a SmartCard",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Take your pension card to the Customer Service Centre in the Town Hall to get a SmartCard. Health Care Card holders are not eligible.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Community/SmartCard",
+   "quote": "visit the Customer Service Centre in the Town Hall with your pension card to receive your SmartCard.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "launceston-waste-centre",
+    "lilydale-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "proof of address for vouchers",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vouchers are for City of Launceston residents only, and you must show proof of address such as a driver's licence, recent utilities bill, vehicle registration or rental agreement.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Concessional-Entry/Waste-entry-vouchers",
+   "quote": "Waste entry vouchers are valid for City of Launceston residents only.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "annual hard waste collection",
+   "customer": "resident",
+   "load": "",
+   "amount": 15,
+   "unit": "per registration",
+   "feeYear": "2026-27",
+   "text": "The annual hard waste collection costs $15 per registration, and only pre-registered properties are collected.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/files/assets/public/v/4/council/rates-amp-charges/fees-and-charges-2026-2027v7-includes-amendment-2026-11-18.pdf",
+   "quote": "Hard Waste Collection Charge (per registration)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste timing",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste collection has historically run in March, with applications open during February.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Hard-Waste-Collection",
+   "quote": "Hard waste is an annual program which is historically run in March with applications open during February.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "other",
+   "item": "hard waste limits",
+   "customer": "resident",
+   "load": "two cubic metres per property",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Hard waste is limited to two cubic metres per property, items up to 1.9 metres long, and items two people can safely lift.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Hard-Waste-Collection",
+   "quote": "The total volume of items must not exceed two cubic metres per property",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste exclusions",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The hard waste collection does not take asbestos, tyres, gas bottles, rubble, green waste, food waste, mattresses, liquids, batteries or broken glass.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Hard-Waste-Collection",
+   "quote": "asbestos (or any hazardous waste), tyres, gas bottles, loose rubble or fill, green waste, food waste, mattresses, liquids and broken glasses.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "hard waste placement",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put hard waste out no earlier than the evening before collection and no later than 6am on the day, with doors removed from fridges, freezers and washing machines.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Hard-Waste-Collection",
+   "quote": "no earlier than the evening before their scheduled collection date and no later than 6am of their collection day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "nunamara-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Nunamara Transfer Station is closed. Its last day of operation was Saturday 27 June 2026.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "with the last day of operation on the Saturday 27 June 2026.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "launceston-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Businesses are asked to contact a waste contractor for recycling services.",
+   "sourceUrl": "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+   "quote": "Businesses should contact a waste contractor for recycling services.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Green waste price at Launceston Waste Centre",
+   "details": "The Waste Centres page gives one green waste rate, $240.00 per tonne excluding FOGO. The 2026/27 fees schedule charges $240.00 per tonne for mixed green loads but also lists Clean Green Waste Only (no mixed loads) at $147.00, with no unit stated on that line.",
+   "urls": [
+    "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+    "https://www.launceston.tas.gov.au/files/assets/public/v/4/council/rates-amp-charges/fees-and-charges-2026-2027v7-includes-amendment-2026-11-18.pdf"
+   ]
+  },
+  {
+   "what": "Cash at Lilydale Transfer Station",
+   "details": "On the same page, the Lilydale location section lists payment methods without cash, while the Lilydale 2026/27 fees section says cash is accepted.",
+   "urls": [
+    "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres"
+   ]
+  },
+  {
+   "what": "Which mattresses the $16 fee covers",
+   "details": "The web page says spring mattresses (all sizes) $16.00. The fees schedule says Mattress Disposal (All mattress sizes) $16.00 and does not limit it to spring mattresses.",
+   "urls": [
+    "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+    "https://www.launceston.tas.gov.au/files/assets/public/v/4/council/rates-amp-charges/fees-and-charges-2026-2027v7-includes-amendment-2026-11-18.pdf"
+   ]
+  },
+  {
+   "what": "Truck tyres",
+   "details": "The fees schedule lists truck tyres at $50.00 each. The web page has no truck tyre price and says tyres must be no larger than a small truck tyre.",
+   "urls": [
+    "https://www.launceston.tas.gov.au/files/assets/public/v/4/council/rates-amp-charges/fees-and-charges-2026-2027v7-includes-amendment-2026-11-18.pdf",
+    "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres"
+   ]
+  },
+  {
+   "what": "Nunamara Transfer Station status",
+   "details": "The Waste Centres page says it closed after 27 June 2026. The 2026/27 fees schedule, SmartCard page, Operating Hours page and concessional entry policy still mention it. The Waste Centres page is the specific closure notice.",
+   "urls": [
+    "https://www.launceston.tas.gov.au/Natural-Environment-and-Waste/Waste-and-Recycling/Waste-Centres",
+    "https://www.launceston.tas.gov.au/files/assets/public/v/4/council/rates-amp-charges/fees-and-charges-2026-2027v7-includes-amendment-2026-11-18.pdf",
+    "https://www.launceston.tas.gov.au/Community/SmartCard",
+    "https://www.launceston.tas.gov.au/Contact/Operating-Hours"
+   ]
+  }
+ ],
+ "gaps": [
+  "The council gives the Launceston Waste Centre address as Cavalry Road, Mowbray, with no street number or postcode. Our page only says Launceston, 7248.",
+  "The Waste Centres page still says the council manages three facilities, but only Launceston and Lilydale are open.",
+  "No fixed car, ute or trailer price exists for Launceston Waste Centre in the sources; it charges by weight with an $18.00 minimum.",
+  "No separate non-resident gate price or rule was found. Only the voucher and SmartCard are limited to residents.",
+  "No official statement found on Good Friday or Anzac Day at Lilydale, or on Anzac Day at Launceston Waste Centre. New Year's Day is not named separately; the holiday page says normal hours resume from 26 December 2026.",
+  "The holiday page does not mention Uptipity for 2026/27; only its standing closure on Christmas Day and Good Friday was found.",
+  "No separate green waste, fridge, soil, concrete or asbestos price is listed for Lilydale. The page does not say whether recycling, motor oil or scrap metal there is free.",
+  "No separate prices found for timber, plasterboard or gas bottles.",
+  "The operator of Uptipity is not named on the council pages opened.",
+  "The 2027 hard waste collection dates were not found. The page still shows the 16 to 27 March 2026 dates.",
+  "The PDF fees schedule was read as extracted text, not as a rendered page. Its waste prices matched the web page wherever both list the same item.",
+  "The fee year of the $80 SmartCard credit is not stated on its page."
+ ]
+}

@@ -1,0 +1,981 @@
+{
+ "key": "wa-fremantle",
+ "name": "City of Fremantle",
+ "state": "wa",
+ "slug": "fremantle",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "fremantle-recycling-centre",
+   "existingSlug": "fremantle-recycling-centre",
+   "name": "Fremantle Recycling Centre and Reuse Shop",
+   "address": "19a Montreal Street, Fremantle WA",
+   "operator": "City of Fremantle",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "The Fremantle Recycling Centre is located at 19a Montreal Street, Fremantle",
+   "checked": "2026-12-24",
+   "path": "/perth/fremantle-recycling-centre/",
+   "lat": -32.054145,
+   "lng": 115.765708
+  },
+  {
+   "id": "fremantle-containers-for-change",
+   "existingSlug": "",
+   "name": "Fremantle Containers for Change Refund Point",
+   "address": "83 Knutsford Street, Fremantle WA",
+   "operator": "City of Fremantle",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/containers-for-change/",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/containers-for-change/",
+   "quote": "The refund point is located at 83 Knutsford Street, Fremantle (the entrance is next to the operations centre entrance, on Knutsford Street).",
+   "checked": "2026-12-24",
+   "path": "/wa/fremantle/fremantle-containers-for-change/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "household bulk waste without an entry pass",
+   "customer": "household",
+   "load": "per car/ trailer load",
+   "amount": 61,
+   "unit": "per car or trailer load",
+   "feeYear": "2026-27",
+   "text": "Dropping off household bulk waste without an entry pass costs $61.00 per car or trailer load, including GST. Bagged or boxed general rubbish is not accepted.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Bulk waste drop off – no pass/entry pass ($61.00)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "other",
+   "item": "green waste beyond one free load per day",
+   "customer": "household",
+   "load": "per 3 cubic metres",
+   "amount": 37,
+   "unit": "per 3 cubic metres",
+   "feeYear": "2026-27",
+   "text": "Green waste beyond the one free load per day costs $37.00 per 3 cubic metres.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "in excess of one free pass per day ($37.00 per 3 cubic metres)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "household",
+   "load": "",
+   "amount": 47.9,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each mattress costs $47.90. Entry passes cannot be used for mattresses.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Mattresses ($47.90ea)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "bed base",
+   "customer": "household",
+   "load": "",
+   "amount": 47.9,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each bed base costs $47.90. Entry passes cannot be used for bed bases.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Bed base ($47.90ea)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 18.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each car tyre costs $18.50.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Car tyre ($18.50ea)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "motorcycle tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 12.5,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each motorcycle tyre costs $12.50.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Motorcycle tyre ($12.50ea)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "household",
+   "load": "",
+   "amount": 47,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Each truck tyre costs $47.00.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Truck tyre ($47.00ea)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "bag-or-bin",
+   "item": "FOGO compost for sale",
+   "customer": "everyone",
+   "load": "25-litre bag",
+   "amount": 5,
+   "unit": "per 25-litre bag",
+   "feeYear": "unknown",
+   "text": "Compost made from FOGO bins is sold for $5 per 25 litre bag, but the page says it is currently out of stock.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "FOGO-derived compost* is available to anyone for $5 per 25-litre bag.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "clean green waste",
+   "customer": "resident",
+   "load": "maximum of one trailer load per day (6×4 or up to three cubic metres)",
+   "amount": 0,
+   "unit": "per day",
+   "feeYear": "unknown",
+   "text": "One trailer load of clean green waste per day is free, up to 6x4 or three cubic metres, with pieces up to 1.5 m long and 30 cm in diameter.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "up to three cubic metres) of clean green waste including shrub and tree pruning",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "whitegoods",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Whitegoods are free to drop off.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Whitegoods",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "computers, TVs and accessories",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Electronic waste, including computers, TVs and accessories, is free to drop off.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Electronic waste; computers, tv’s and accessories",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal is free to drop off.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Scrap metal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "clean, unbroken blocks, bricks and pavers",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean and unbroken blocks, bricks and pavers are free to drop off. Concrete and building rubble are refused.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Clean and unbroken blocks, bricks, and pavers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cardboard and the same recyclables that go in a yellow-lidded bin are free to drop off.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Recyclables (same materials that go in your yellow-lidded bin)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "other",
+   "item": "motor oil",
+   "customer": "resident",
+   "load": "up to 20L total containers per weekend",
+   "amount": 0,
+   "unit": "per weekend",
+   "feeYear": "unknown",
+   "text": "Motor oil is free to drop off, up to 20 litres in total containers per weekend. Cooking oil has the same limit.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Motor oil (up to 20L total containers per weekend)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "vehicle batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vehicle batteries are free to drop off.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Batteries (vehicle)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "weight",
+   "item": "household hazardous waste",
+   "customer": "everyone",
+   "load": "20kg or 20 litres per material type",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household hazardous waste is free for all residents, including people from outside Fremantle, up to 20 kg or 20 litres per material type unless otherwise stated.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/wp-content/uploads/2025/04/Household-hazardous-waste-flyer-2021.pdf",
+   "quote": "You do not need to be a resident of the Local Governments managing these facilities to be able to drop off your household hazardous waste for free.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "kind": "accepted",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "other",
+   "item": "paint",
+   "customer": "everyone",
+   "load": "100 litres of eligible paint and packaging",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 100 litres of eligible paint and packaging is accepted, including from commercial operators.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Paint (100 litres of eligible paint and packaging. Applicable to commercial operators too).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "kind": "accepted",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "BBQ and camping gas bottles",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "BBQ and camping-sized gas cylinders are accepted through the household hazardous waste program. Car LPG tanks and large 45 kg bottles are not.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Gas cylinders (LPG BBQ and camping-sized leisure cylinders, butane canisters and single-use helium cylinders*).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "kind": "free-item",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "mulch to take home",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "City of Fremantle and Town of East Fremantle residents can collect free mulch, subject to availability.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Mulch is available for free to City of Fremantle or Town of East Fremantle residents from the Fremantle Recycling Centre (subject to availability).",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "large furniture",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Large furniture such as tables, chairs, couches, drawers and cabinets is accepted using an entry pass.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Large furniture items such as tables, chairs, couches, drawers, cabinets",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "wood and timber off-cuts",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Wood and timber off-cuts are listed as accepted using an entry pass.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Wood and timber off-cuts",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v1",
+   "kind": "voucher",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "household bulk waste",
+   "customer": "resident",
+   "load": "one box trailer per pass",
+   "amount": null,
+   "unit": "six drop-offs per year",
+   "feeYear": "unknown",
+   "text": "City of Fremantle residents get six drop-offs of household bulk waste per year. Each pass is limited to one box trailer.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "residents are entitled to six (6) drop-offs of household bulk waste per year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v2",
+   "kind": "voucher",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Passes are digital and allocated to each residential property from 1 July. Show current proof of residency with photo ID at the gate to use them.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/06/CF260326-Waste-Guide-COF-2627_web.pdf",
+   "quote": "Six digital passes are allocated to each residential property from 1 July.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "v3",
+   "kind": "voucher",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "household bulk waste",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "four drop-offs per financial year",
+   "feeYear": "unknown",
+   "text": "Town of East Fremantle residents get four free bulk waste drop-offs per financial year. They must bring their recycling centre letter and matching proof of residency.",
+   "sourceUrl": "https://www.eastfremantle.wa.gov.au/residents/waste-and-recycling/recycling-and-waste-collection.aspx",
+   "quote": "continue to have four free bulk waste drop-offs per financial year for the Fremantle Recycling Centre",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "non-resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Only City of Fremantle and Town of East Fremantle residents may enter, except for people dropping off household hazardous waste.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "residents is not permitted, unless for dropping off items at the Household Hazardous Waste Facility.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents must show photo ID with their current address at the gate. If the ID does not show it, a rates notice or utility bill is also needed.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Photographic identification containing current address of resident must be presented at the gate",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "truck",
+   "item": "",
+   "customer": "commercial",
+   "load": "Trucks",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Trucks and commercial operators cannot enter the Fremantle Recycling Centre and are sent to Henderson.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Trucks and commercial operators are not permitted entry to the Fremantle Recycling Centre and should use the Henderson Recovery Park",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "notice",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Enclosed shoes are required on site and smoking is not allowed.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Enclosed shoes are required",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open Friday, 12pm to 4pm, and Saturday and Sunday, 8am to 4pm. Closes promptly at 4pm. Closed on public holidays.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/06/CF260326-Waste-Guide-COF-2627_web.pdf",
+   "quote": "Friday 12–4pm Saturday and Sunday 8am–4pm Closed public holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Reuse Shop on site is open Friday 12pm to 4pm, and Saturday and Sunday 8am to 4pm. It is closed on public holidays.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "The Fremantle Recycling Centre and Reuse Shop closes promptly at 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "fremantle-containers-for-change"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open Monday, Tuesday, Thursday and Friday, 8am to 4.30pm, Saturday, 10am to 4pm, and Sunday, 12pm to 4pm. Closed on Wednesday and public holidays.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/containers-for-change/",
+   "quote": "Wednesday: closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre is closed on Friday 25, Saturday 26 and Monday 28 December 2026 and Friday 1 January 2027. Ordinary hours apply on all other dates over the festive period.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Fremantle Recycling Centre will be closed for the public holidays on Friday 25 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre is closed on all public holidays.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Closed on Public Holidays",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "fremantle-containers-for-change"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The refund point is closed on 25, 26 and 28 December 2026 and 1 January 2027.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/containers-for-change/",
+   "quote": "Fremantle Containers for Change will be closed for the public holidays on Friday 25 December 2026",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x1",
+   "kind": "refused",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, boxes or bags of rubbish",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General waste and boxes or bags of rubbish are not accepted.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "General waste, boxes or bags of rubbish",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x2",
+   "kind": "refused",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Asbestos is not accepted at the Fremantle Recycling Centre.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Asbestos",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x3",
+   "kind": "refused",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "soil",
+   "loadKey": "none",
+   "item": "sand, soil, concrete or rocks",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Sand, soil, concrete and rocks are not accepted.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Sand, soil, concrete, or rocks",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x4",
+   "kind": "refused",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "building rubble and materials",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Building rubble and materials are not accepted. Insulation is also refused.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Building rubble and materials",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x5",
+   "kind": "refused",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "green waste with borer or Queensland fruit fly",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Green waste is refused if shot-hole borer or Queensland fruit fly is present.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "The Fremantle Recycling Centre is unable to accept green waste if Qfly or borer is present.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "x6",
+   "kind": "refused",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "commercial waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial green waste, recycling and bulk waste are not accepted.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Commercial green waste, recycling or bulk waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The centre accepts cash and EFTPOS.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Cash and EFTPOS accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "furniture",
+   "loadKey": "other",
+   "item": "bulk household waste",
+   "customer": "resident",
+   "load": "Up to 3m3",
+   "amount": 0,
+   "unit": "one free collection per financial year",
+   "feeYear": "2026-27",
+   "text": "Each residential property gets one free pre-booked Verge Valet bulk waste collection per financial year, up to 3 cubic metres. Book online at vergevalet.com.au or by phone.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/06/CF260326-Waste-Guide-COF-2627_web.pdf",
+   "quote": "Each residential property is entitled to 1 free bulk waste collection per financial year.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Put bulk waste out no more than 3 days before the confirmed collection date, in separate piles, and have it ready by 7am.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/06/CF260326-Waste-Guide-COF-2627_web.pdf",
+   "quote": "Put your junk on the verge no more than 3 days before your confirmed collection.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Verge Valet does not take asbestos, batteries, building materials, garden organics, paint, glass panels, soil, tyres or car parts.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/residential-waste/verge-valet/",
+   "quote": "No building materials (brick, rubble, concrete, tiles, pavers, sand etc.)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The next scheduled garden organics verge collections start on 3 May 2027 for Area 1 and 10 May 2027 for Area 2. The Fremantle CBD is not included.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/residential-waste/bulk-organics-verge-collection/",
+   "quote": "Area 1 | 3 May 2027",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The wait for a Verge Valet collection can grow from 2 to 6 weeks during the Christmas holiday season.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/residential-waste/verge-valet/",
+   "quote": "This can lengthen the wait time from 2 to 6 weeks for residents.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "fremantle-recycling-centre"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden waste voucher letters",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The alternative garden waste drop-off at the Resource Recovery Group site in Canning Vale is no longer available. Valid letters can be used at the Fremantle Recycling Centre instead.",
+   "sourceUrl": "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+   "quote": "Any unused voucher letters issued by the City of Fremantle will not be accepted at the Canning Vale facility.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Unit for the $37.00 green waste fee",
+   "details": "The web page charges $37.00 per 3 cubic metres. The 2026-27 fees schedule (page 93) lists the bulk green waste drop-off fee of $37.00 as per car/trailer load. The amount is the same.",
+   "urls": [
+    "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+    "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/07/Fees-and-Charges-2026-27.pdf"
+   ]
+  },
+  {
+   "what": "Razor blades",
+   "details": "The 2026-27 Waste Guide lists razor blades and packaging as accepted at the centre. The web page lists razor and razor packaging as not accepted.",
+   "urls": [
+    "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/06/CF260326-Waste-Guide-COF-2627_web.pdf",
+    "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/"
+   ]
+  },
+  {
+   "what": "Timber off-cuts",
+   "details": "The City of Fremantle page lists wood and timber off-cuts as accepted with an entry pass. The Town of East Fremantle page says offcuts of wood will not be accepted at the centre.",
+   "urls": [
+    "https://www.fremantle.wa.gov.au/waste-and-environment/fremantle-recycling-centre/",
+    "https://www.eastfremantle.wa.gov.au/residents/waste-and-recycling/lets-go-fogo.aspx"
+   ]
+  }
+ ],
+ "gaps": [
+  "The existing page address (Montreal Street, 6183) should be 19a Montreal Street, Fremantle. The postcode was not stated on the official pages read, so 6183 is neither confirmed nor corrected here.",
+  "No general waste price by car, ute, trailer or weight exists for the Fremantle Recycling Centre because it refuses general waste. The only comparable fee is $61.00 for bulk waste without a pass.",
+  "The $61.00 web page line gives no unit. The per car/trailer load unit comes from page 93 of the 2026-27 fees schedule: https://www.fremantle.wa.gov.au/wp-content/uploads/2026/07/Fees-and-Charges-2026-27.pdf",
+  "The text extracted from page 93 of the fees schedule is out of line with its labels, and the page could not be rendered as an image. Its amounts match the web page, which was used as the source for prices.",
+  "No minimum charge was found. Fridges are not named separately; the page lists whitegoods as free. Plasterboard is not named.",
+  "Good Friday and Anzac Day are not named for the Fremantle sites; the pages only say closed on public holidays.",
+  "Henderson Waste Recovery Park prices, minimum charge, payment methods and tip shop hours were not collected because the City of Cockburn website refused access. Its hours come from the Town of East Fremantle page, not the operator. It is in the City of Cockburn.",
+  "The landfill type for Henderson rests on a Town of East Fremantle news item that refers to the City of Cockburn's landfill facility.",
+  "The price of an extra Verge Valet collection was not found; the council page only says more can be bought on the Verge Valet website, which was not opened.",
+  "The Town of East Fremantle reported a bulk waste area closure at the Fremantle Recycling Centre from 30 October to 13 November 2026. That reopening date has passed and the City page shows no current closure."
+ ]
+}

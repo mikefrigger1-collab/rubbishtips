@@ -1,0 +1,1310 @@
+{
+ "key": "sa-onkaparinga",
+ "name": "City of Onkaparinga",
+ "state": "sa",
+ "slug": "onkaparinga",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "cleanaway-lonsdale",
+   "existingSlug": "cleanaway-lonsdale-waste-and-recycling-depot",
+   "name": "Cleanaway Lonsdale Waste and Recycling Depot (formerly SA Waste)",
+   "address": "10 Donegal Road, Lonsdale SA 5160",
+   "operator": "Cleanaway",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/lonsdale-sawaste",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-sawaste",
+   "quote": "Cleanaway Lonsdale Waste and Recycling Depot Open to public",
+   "checked": "2026-12-24",
+   "path": "/adelaide/cleanaway-lonsdale-waste-and-recycling-depot/",
+   "lat": -35.118757,
+   "lng": 138.493057
+  },
+  {
+   "id": "cleanaway-liston-road",
+   "existingSlug": "",
+   "name": "Cleanaway Lonsdale Solid Waste Services (Adelaide Organic Recyclers)",
+   "address": "Lot 79 Liston Road, Lonsdale SA 5160",
+   "operator": "Cleanaway, through its subsidiary Adelaide Organic Recyclers",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/lonsdale-lot-79-liston-road",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-lot-79-liston-road",
+   "quote": "Our green waste dump takes all sorts of bulk organic waste including yard waste and tree removal waste",
+   "checked": "2026-12-24",
+   "path": "/sa/onkaparinga/cleanaway-liston-road/"
+  },
+  {
+   "id": "srwra-seaford-heights",
+   "existingSlug": "",
+   "name": "Southern Region Waste Resource Authority (SRWRA) landfill and gate, Seaford Heights",
+   "address": "112 Bakewell Drive, Seaford Heights SA 5169",
+   "operator": "Southern Region Waste Resource Authority, a regional subsidiary of the Cities of Onkaparinga, Marion and Holdfast Bay",
+   "type": "landfill",
+   "status": "open",
+   "officialUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "sourceUrl": "https://www.srwra.com.au/education/faqs",
+   "quote": "SRWRA is a regional subsidiary established by the Cities of Onkaparinga, Marion and Holdfast Bay",
+   "checked": "2026-12-24",
+   "path": "/sa/onkaparinga/srwra-seaford-heights/"
+  },
+  {
+   "id": "southern-recycling-centre",
+   "existingSlug": "",
+   "name": "Southern Recycling Centre (SRC processing facility)",
+   "address": "112 Bakewell Drive, Seaford Heights SA 5169",
+   "operator": "SRWRA joint venture with Integrated Waste Services",
+   "type": "resource-recovery-centre",
+   "status": "not-public",
+   "officialUrl": "https://www.srwra.com.au/what-we-do/southern-recycling-centre",
+   "sourceUrl": "https://www.srwra.com.au/what-we-do/southern-recycling-centre",
+   "quote": "we only accept waste direct to the SRC processing facility from pre-approved commercial and public sector customers",
+   "checked": "2026-12-24",
+   "path": "/sa/onkaparinga/southern-recycling-centre/"
+  },
+  {
+   "id": "southern-materials-recovery-facility",
+   "existingSlug": "",
+   "name": "Southern Materials Recovery Facility (SMRF)",
+   "address": "Seaford Heights SA",
+   "operator": "SRWRA joint venture with Re.Group",
+   "type": "recycling-centre",
+   "status": "not-public",
+   "officialUrl": "https://www.srwra.com.au/what-we-do/southern-materials-recovery-facility",
+   "sourceUrl": "https://www.srwra.com.au/what-we-do/southern-materials-recovery-facility",
+   "quote": "we only accept comingled recycling and commercial cardboard direct to the SMRF from pre-approved commercial and public sector customers",
+   "checked": "2026-12-24",
+   "path": "/sa/onkaparinga/southern-materials-recovery-facility/"
+  },
+  {
+   "id": "all-bulk-waste-lonsdale",
+   "existingSlug": "",
+   "name": "Southern Region Waste Transfer & Recycling Centre (All Bulk Waste)",
+   "address": "12 Christie Road, Lonsdale SA 5160",
+   "operator": "All Bulk Waste",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://allbulkwaste.com.au/transfer-recycling-centre/",
+   "sourceUrl": "https://allbulkwaste.com.au/",
+   "quote": "PUBLIC WASTE DEPOT - SOUTHERN REGION WASTE TRANSFER & RECYCLING CENTRE",
+   "checked": "2026-12-24",
+   "path": "/sa/onkaparinga/all-bulk-waste-lonsdale/"
+  },
+  {
+   "id": "swr-mclaren-vale",
+   "existingSlug": "",
+   "name": "Southern Waste ResourceCo - McLaren Vale",
+   "address": "2605 Main South Road, McLaren Vale SA 5171",
+   "operator": "Southern Waste ResourceCo (ResourceCo)",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://resourceco.com.au/contact/",
+   "sourceUrl": "https://resourceco.com.au/contact/",
+   "quote": "2605 Main South Road, McLaren Vale SA 5171",
+   "checked": "2026-12-24",
+   "path": "/sa/onkaparinga/swr-mclaren-vale/"
+  },
+  {
+   "id": "swr-tatachilla",
+   "existingSlug": "",
+   "name": "Southern Waste ResourceCo - Tatachilla",
+   "address": "Southern corner of Tatachilla and Main South Roads, McLaren Vale SA 5171",
+   "operator": "Southern Waste ResourceCo (ResourceCo)",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://resourceco.com.au/contact/",
+   "sourceUrl": "https://resourceco.com.au/contact/",
+   "quote": "Southern Corner of Tatachilla & Main South Roads, McLaren Vale, South Australia 5171, AU",
+   "checked": "2026-12-24",
+   "path": "/sa/onkaparinga/swr-tatachilla/"
+  },
+  {
+   "id": "swr-lonsdale",
+   "existingSlug": "",
+   "name": "Southern Waste ResourceCo - Lonsdale",
+   "address": "Onkaparinga Eco Precinct, 19 Christie Road, Lonsdale SA 5160",
+   "operator": "Southern Waste ResourceCo (ResourceCo)",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://resourceco.com.au/contact/",
+   "sourceUrl": "https://resourceco.com.au/contact/",
+   "quote": "Onkaparinga Eco Precinct, 19 Christie Road, Lonsdale SA 5160",
+   "checked": "2026-12-24",
+   "path": "/sa/onkaparinga/swr-lonsdale/"
+  },
+  {
+   "id": "resourceco-lonsdale",
+   "existingSlug": "",
+   "name": "ResourceCo - Lonsdale",
+   "address": "Lot 6 & 6B Meyer Road, Lonsdale SA 5160",
+   "operator": "ResourceCo",
+   "type": "private",
+   "status": "unclear",
+   "officialUrl": "https://resourceco.com.au/recycling-waste-south-australia/",
+   "sourceUrl": "https://resourceco.com.au/contact/",
+   "quote": "Lot 6 & 6B Meyer Road, Lonsdale SA 5160",
+   "checked": "2026-12-24",
+   "path": "/sa/onkaparinga/resourceco-lonsdale/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Car / Station Wagon Boot Load",
+   "amount": 67,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a car or station wagon boot costs $67.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Boot Load $67.00 $46.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Car/Station Wagon",
+   "amount": 96,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "A car or station wagon load of general waste, more than a boot load, costs $96.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Car/Station Wagon $96.00 $46.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Single Axle 6x4 Trailer / Ute, Water Level",
+   "amount": 152,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a single axle 6x4 trailer or ute, water level, costs $152.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Single Axle 6x4 Trailer / Ute Water Level $152.00 $72.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Single Axle 6x4 Trailer / Ute, Heaped",
+   "amount": 183,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a heaped single axle 6x4 trailer or ute costs $183.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Heaped $183.00 $86.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Single Axle 6x4 Trailer / Ute, Caged",
+   "amount": 203,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a caged single axle 6x4 trailer or ute costs $203.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Caged $203.00 $98.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Tandem Axle 8x5 Trailer / Ute, Water Level",
+   "amount": 199,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a tandem axle 8x5 trailer or ute, water level, costs $199.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Tandem Axle 8x5 Trailer / Ute Water Level $199.00 $105.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Tandem Axle 8x5 Trailer / Ute, Heaped",
+   "amount": 267,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a heaped tandem axle 8x5 trailer or ute costs $267.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Heaped $267.00 $118.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "not-stated",
+   "load": "Tandem Axle 8x5 Trailer / Ute, Caged",
+   "amount": 270,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "General waste in a caged tandem axle 8x5 trailer or ute costs $270.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Caged $270.00 $131.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "car",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Car / Station Wagon Boot Load; Car/Station Wagon",
+   "amount": 46,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste in a car or station wagon costs $46.00, whether a boot load or a full car.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Car/Station Wagon $96.00 $46.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Single Axle 6x4 Trailer / Ute, Water Level",
+   "amount": 72,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste in a single axle 6x4 trailer or ute, water level, costs $72.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Single Axle 6x4 Trailer / Ute Water Level $152.00 $72.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p11",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Single Axle 6x4 Trailer / Ute, Heaped",
+   "amount": 86,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste in a heaped single axle 6x4 trailer or ute costs $86.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Heaped $183.00 $86.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p12",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Single Axle 6x4 Trailer / Ute, Caged",
+   "amount": 98,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste in a caged single axle 6x4 trailer or ute costs $98.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Caged $203.00 $98.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p13",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Tandem Axle 8x5 Trailer / Ute, Water Level",
+   "amount": 105,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste in a tandem axle 8x5 trailer or ute, water level, costs $105.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Tandem Axle 8x5 Trailer / Ute Water Level $199.00 $105.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p14",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Tandem Axle 8x5 Trailer / Ute, Heaped",
+   "amount": 118,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste in a heaped tandem axle 8x5 trailer or ute costs $118.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Heaped $267.00 $118.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p15",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "large-trailer",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "Tandem Axle 8x5 Trailer / Ute, Caged",
+   "amount": 131,
+   "unit": "per load",
+   "feeYear": "2026-27",
+   "text": "Green waste in a caged tandem axle 8x5 trailer or ute costs $131.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Caged $270.00 $131.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p16",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress, any size",
+   "customer": "not-stated",
+   "load": "Per Item",
+   "amount": 74,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "Mattresses cost $74.00 each for any size.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "All sizes - one price $74.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p17",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "not-stated",
+   "load": "Per Item",
+   "amount": 40,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre costs $40.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Tyres Per Item Car $40.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p18",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre on rim",
+   "customer": "not-stated",
+   "load": "Per Item",
+   "amount": 50,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A car tyre on a rim costs $50.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Car - Rim $50.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p19",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "not-stated",
+   "load": "Per Item",
+   "amount": 61,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre costs $61.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Truck $61.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p20",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre on rim",
+   "customer": "not-stated",
+   "load": "Per Item",
+   "amount": 116,
+   "unit": "each",
+   "feeYear": "2026-27",
+   "text": "A truck tyre on a rim costs $116.00.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Truck - Rim $116.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p21",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "mixed general waste",
+   "customer": "not-stated",
+   "load": "OBT - Semi's - Mini Skips",
+   "amount": 296,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Mixed general waste costs $296.00 per tonne (listed for OBT, semis and mini skips).",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Mixed General Waste OBT - Semi's - Mini Skips $296.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p22",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "weight",
+   "item": "green waste",
+   "customer": "not-stated",
+   "load": "OBT - Semi's",
+   "amount": 76,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Green waste charged by weight (listed for OBT and semis) costs $76.00 per tonne.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Green Waste OBT - Semi's $76.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p23",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "timber",
+   "loadKey": "weight",
+   "item": "timber",
+   "customer": "not-stated",
+   "load": "Per Tonne",
+   "amount": 163,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Timber costs $163.00 per tonne.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Timber $163.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p24",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "soil",
+   "loadKey": "weight",
+   "item": "clean spoil",
+   "customer": "not-stated",
+   "load": "Per Tonne",
+   "amount": 22,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean spoil costs $22.00 per tonne.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Clean Spoil $22.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p25",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean bricks and pavers",
+   "customer": "not-stated",
+   "load": "Per Tonne",
+   "amount": 51,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean bricks and pavers cost $51.00 per tonne.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Clean Bricks and Pavers $51.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p26",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete, small",
+   "customer": "not-stated",
+   "load": "Per Tonne",
+   "amount": 51,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Small clean concrete costs $51.00 per tonne.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Clean Concrete - Small $51.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p27",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "weight",
+   "item": "clean concrete, large",
+   "customer": "not-stated",
+   "load": "Per Tonne",
+   "amount": 79,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Large clean concrete costs $79.00 per tonne.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Clean Concrete - Large $79.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p28",
+   "kind": "price",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "clean bitumen",
+   "customer": "not-stated",
+   "load": "Per Tonne",
+   "amount": 51,
+   "unit": "per tonne",
+   "feeYear": "2026-27",
+   "text": "Clean bitumen costs $51.00 per tonne.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Clean Bitumen $51.00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n1",
+   "kind": "notice",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "SRWRA says prices may vary at management's discretion.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Prices may vary at management's discretion.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Customers without an account pay by EFTPOS.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Terms and conditions of payment for non-account holders will be settled by EFTPOS.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "Open Monday to Friday 6:30am to 5:00pm and Saturday 8:00am to 12:00pm, closed Sunday. Last disposal customers are received at 4:30pm on weekdays and 11:30am on Saturday.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Last customers for disposal received at 4:30pm weekdays, and 11:30am on Saturdays.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The site is closed on Christmas Day and New Year's Day.",
+   "sourceUrl": "https://www.srwra.com.au/customer-hub/gate-fees",
+   "quote": "Closed Christmas Day & New Years Day",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "On Saturday 26 December 2026 the site has extended hours of 6.30am to 5.00pm.",
+   "sourceUrl": "https://www.srwra.com.au/news/2026-27-holiday-trading-hours",
+   "quote": "Saturday, 26 December 2026 Extended hours 6.30am to 5.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "On Saturday 2 January 2027 the site has extended hours of 6.30am to 5.00pm.",
+   "sourceUrl": "https://www.srwra.com.au/news/2026-27-holiday-trading-hours",
+   "quote": "Saturday, 2 January 2027 Extended hours 6.30am to 5.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026-27",
+   "text": "The site runs business as usual on 24 December 2026, from Monday 28 to Thursday 31 December 2026, and again from Monday 4 January 2027. It is closed on Sundays 27 December and 3 January.",
+   "sourceUrl": "https://www.srwra.com.au/news/2026-27-holiday-trading-hours",
+   "quote": "Monday, 28 December 2026 Business as usual",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "SRWRA is licensed for non-friable asbestos but is not currently accepting it.",
+   "sourceUrl": "https://www.srwra.com.au/what-we-do/landfill",
+   "quote": "Asbestos (Non-friable) *Not currently accepting",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "refused",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "SRWRA is not currently accepting e-waste.",
+   "sourceUrl": "https://www.srwra.com.au/what-we-do/landfill",
+   "quote": "E-Waste *Not currently accepting",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "timber",
+   "loadKey": "none",
+   "item": "CCA timber",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "SRWRA is not currently accepting CCA timber.",
+   "sourceUrl": "https://www.srwra.com.au/what-we-do/landfill",
+   "quote": "CCA Timber *Not currently accepting",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "srwra-seaford-heights",
+    "southern-recycling-centre",
+    "southern-materials-recovery-facility"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "SRWRA does not accept any batteries.",
+   "sourceUrl": "https://www.srwra.com.au/education/faqs",
+   "quote": "SRWRA does not accept any batteries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr1",
+   "kind": "notice",
+   "facilityIds": [
+    "srwra-seaford-heights"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "SRWRA's landfill page says waste direct to the landfill is accepted only from pre-approved commercial and public sector customers with trucks fitted with the required safety equipment.",
+   "sourceUrl": "https://www.srwra.com.au/what-we-do/landfill",
+   "quote": "we only accept waste direct to landfill facility from pre-approved commercial and public sector customers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rr2",
+   "kind": "notice",
+   "facilityIds": [
+    "southern-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Southern Recycling Centre processing facility takes waste directly only from pre-approved commercial and public sector customers.",
+   "sourceUrl": "https://www.srwra.com.au/what-we-do/southern-recycling-centre",
+   "quote": "we only accept waste direct to the SRC processing facility from pre-approved commercial and public sector customers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-lonsdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 8:00am to 4:30pm, Saturday 9:00am to 4:00pm and Sunday 10:00am to 4:00pm.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-sawaste",
+   "quote": "Saturday 9:00 am - 4:00 pm Sunday 10:00 am - 4:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a1",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-lonsdale"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, builders demolition waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The depot offers resource recovery, recycling and waste management services to residents, industry and councils. Services include general waste collection, builder's demolition waste, recycling and disposal.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-sawaste",
+   "quote": "offers complete resource recovery, recycling, and waste management services to residents, industry and councils",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-lonsdale"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Garden organic waste is separated for mulching and composting.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-sawaste",
+   "quote": "Garden organic wastes are separated and prepared for mulching and composting.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-lonsdale"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "concrete and building rubble",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Concrete and other building rubble are separated for crushing and recycling.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-sawaste",
+   "quote": "Concrete and other building rubble are separated and prepared for crushing and recycling.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-lonsdale"
+   ],
+   "itemKey": "furniture",
+   "loadKey": "none",
+   "item": "old furniture and household goods",
+   "customer": "not-stated",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Old furniture and household goods are separated and recycled where possible.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-sawaste",
+   "quote": "Old furniture and household goods are separated and recycled where possible.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n2",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-lonsdale",
+    "cleanaway-liston-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cleanaway does not list prices on the page. Charges vary by waste type, volume and contamination, and exact prices are on signs at the site.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-sawaste",
+   "quote": "Refer to our staff and signage on site for exact pricing.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h3",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-liston-road"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7:00am to 4:00pm, closed Saturday and Sunday.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-lot-79-liston-road",
+   "quote": "Friday 7:00 am - 4:00 pm Saturday Closed Sunday Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "kind": "accepted",
+   "facilityIds": [
+    "cleanaway-liston-road"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "bulk green waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Liston Road site takes bulk organic waste, including yard waste and tree removal waste, and lists the general public among its sources.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/lonsdale-lot-79-liston-road",
+   "quote": "Our green waste dump takes all sorts of bulk organic waste including yard waste and tree removal waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h4",
+   "kind": "hours",
+   "facilityIds": [
+    "all-bulk-waste-lonsdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Transfer and Recycling Centre page gives Monday to Friday 8am to 3.30pm, and Saturday and Sunday 9am to 2pm.",
+   "sourceUrl": "https://allbulkwaste.com.au/transfer-recycling-centre/",
+   "quote": "Open 7 days per week Monday – Friday 8am – 3.30pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h5",
+   "kind": "hours",
+   "facilityIds": [
+    "all-bulk-waste-lonsdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The opening hours panel gives Monday to Friday 8.00am to 3.00pm, and Saturday and Sunday 9.00am to 2.00pm.",
+   "sourceUrl": "https://allbulkwaste.com.au/",
+   "quote": "Mon - Fri: 8.00am - 3.00pm Sat & Sun: 9.00am - 2.00pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "all-bulk-waste-lonsdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre is closed on public holidays.",
+   "sourceUrl": "https://allbulkwaste.com.au/",
+   "quote": "Public Holidays - Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "kind": "accepted",
+   "facilityIds": [
+    "all-bulk-waste-lonsdale"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "domestic waste, hard rubbish, green waste, building materials, metals, car bodies, empty gas bottles, glass, cardboard and paper",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Accepts domestic waste, hard rubbish, green waste, all building materials, metals, car bodies, empty gas bottles, glass sheeting, mirrors, cans, cardboard and paper.",
+   "sourceUrl": "https://allbulkwaste.com.au/transfer-recycling-centre/",
+   "quote": "green organic waste hard rubbish domestic waste metals cans cardboard and paper",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "a7",
+   "kind": "accepted",
+   "facilityIds": [
+    "all-bulk-waste-lonsdale"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "none",
+   "item": "mattresses, tyres and car oil",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Mattresses, tyres and car oil are accepted for a charge. The page does not give the amounts.",
+   "sourceUrl": "https://allbulkwaste.com.au/transfer-recycling-centre/",
+   "quote": "mattresses (there is a charge for these items)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "kind": "refused",
+   "facilityIds": [
+    "all-bulk-waste-lonsdale"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "toxic, hazardous and liquid waste, chemicals, paint",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Does not accept toxic waste, hazardous waste, liquid waste, chemicals or paint.",
+   "sourceUrl": "https://allbulkwaste.com.au/transfer-recycling-centre/",
+   "quote": "Does not accept toxic waste hazardous waste liquid waste chemicals paint",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n3",
+   "kind": "notice",
+   "facilityIds": [
+    "all-bulk-waste-lonsdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "All vehicle sizes are accepted, and rates are shown on the price board at the site office.",
+   "sourceUrl": "https://allbulkwaste.com.au/transfer-recycling-centre/",
+   "quote": "All rates are advertised on our office price board",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay2",
+   "kind": "payment",
+   "facilityIds": [
+    "all-bulk-waste-lonsdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The skip bin FAQ says the facility accepts cash, credit card, EFTPOS or money order, but not American Express or Diners.",
+   "sourceUrl": "https://allbulkwaste.com.au/faq/",
+   "quote": "we accept cash, credit card, eftpos or money order. American Express and Diners are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "n4",
+   "kind": "notice",
+   "facilityIds": [
+    "swr-mclaren-vale",
+    "swr-tatachilla",
+    "swr-lonsdale",
+    "resourceco-lonsdale"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "ResourceCo asks customers to contact the relevant site for holiday trading hours.",
+   "sourceUrl": "https://resourceco.com.au/contact/",
+   "quote": "For information regarding holiday trading hours, please contact the relevant site",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals, paint, oil, gas cylinders and batteries",
+   "customer": "household",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Adelaide Waste and Recycling Centre, 181 Morphett Road, North Plympton, is a free drop-off for household chemicals, paint up to 100 L, batteries (NiCad, lithium, mercury) and embedded battery products. Open Monday to Friday 7am to 4pm, Saturday 8am to 3pm and Sunday 10am to 3pm.",
+   "sourceUrl": "https://www.greenindustries.sa.gov.au/hazwaste",
+   "quote": "Free metro drop-off locations Adelaide Waste and Recycling Centre",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Whether the public can tip at SRWRA, Seaford Heights",
+   "details": "The landfill page says waste direct to the landfill is accepted only from pre-approved commercial and public sector customers. The gate fees page publishes 2026-27 prices for cars, station wagons, utes and trailers, with EFTPOS payment for non-account holders, and limits only the SRC processing facility to pre-approved customers. No page opened states outright that the public may tip there. Confirm with SRWRA before publishing it as a public tip.",
+   "urls": [
+    "https://www.srwra.com.au/what-we-do/landfill",
+    "https://www.srwra.com.au/customer-hub/gate-fees"
+   ]
+  },
+  {
+   "what": "All Bulk Waste weekday closing time",
+   "details": "The body of the Transfer and Recycling Centre page says Monday to Friday 8am to 3.30pm. The opening hours panel on the home page and in the footer of the same page says 8.00am to 3.00pm. The site carries a 2019 copyright line, so either may be old.",
+   "urls": [
+    "https://allbulkwaste.com.au/transfer-recycling-centre/",
+    "https://allbulkwaste.com.au/"
+   ]
+  }
+ ],
+ "gaps": [
+  "All council-page facts are missing because the council website refused access: which tips it sends residents to, whether it runs any tip itself, hard waste collection rules, mattress collection fee, green organics drop-off vouchers, resident rules and the council fees and charges schedule.",
+  "Unverified leads from search summaries only, not recorded as facts: 2 free hard waste collections per financial year; green organics tokens at $24.50 each, maximum 15, used at 12 Christie Road, Lonsdale in the first 7 days of each month; Aldinga green drop-off closed. Check these on the council's Green organics drop-off and Hard waste pages in a normal browser.",
+  "Cleanaway Lonsdale: no prices, payment methods, refused items or public holiday hours on the operator's page. It says to refer to staff and signs on site.",
+  "The existing page's address should read 10 Donegal Road, Lonsdale SA 5160, not Adelaide. No opened page states which council area the depot is in.",
+  "Cleanaway Liston Road: no prices or public holiday hours found.",
+  "All Bulk Waste: no prices published online.",
+  "SRWRA: no Good Friday, Easter or Anzac Day hours stated, no fridge, whitegoods or asbestos price, no stated minimum charge, and no resident versus non-resident pricing shown.",
+  "SRWRA vehicle prices do not say whether they apply to household or commercial customers. The abbreviation OBT is not explained on the page; fact p21 words it as open bin trucks, which is an assumption, so use OBT as written.",
+  "The text layer of the SRWRA 2026-27 gate fees PDF has shifted rows. It holds the same amounts as the web page, and prices were matched to items using the web page.",
+  "Southern Waste ResourceCo (McLaren Vale, Tatachilla, Lonsdale) and ResourceCo Lonsdale: public access, opening hours and prices not found on the operator's site.",
+  "No tip shop was found for this area on the pages opened.",
+  "No official page opened gives an asbestos drop-off site for Onkaparinga residents."
+ ]
+}

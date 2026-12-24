@@ -1,0 +1,940 @@
+{
+ "key": "nsw-willoughby",
+ "name": "Willoughby City Council",
+ "state": "nsw",
+ "slug": "willoughby",
+ "checked": "2026-12-24",
+ "facilities": [
+  {
+   "id": "cleanaway-artarmon",
+   "existingSlug": "cleanaway-artarmon-resource-recovery-centre-transfer-station",
+   "name": "Cleanaway Artarmon Resource Recovery Centre",
+   "address": "12 Lanceley Place, Artarmon NSW 2064",
+   "operator": "Cleanaway",
+   "type": "transfer-station",
+   "status": "open",
+   "officialUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre",
+   "sourceUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre",
+   "quote": "Cleanaway Artarmon is a drop off and disposal site that accepts a range of solid waste from council customers.",
+   "checked": "2026-12-24",
+   "path": "/sydney/cleanaway-artarmon-resource-recovery-centre-transfer-station/",
+   "lat": -33.819505,
+   "lng": 151.186842
+  },
+  {
+   "id": "bingo-artarmon",
+   "existingSlug": "artarmon-recycling-centre",
+   "name": "BINGO Artarmon Recycling Centre",
+   "address": "10 McLachlan Ave, Artarmon NSW 2064",
+   "operator": "BINGO Industries",
+   "type": "private",
+   "status": "open",
+   "officialUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/artarmon",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/artarmon",
+   "quote": "making the disposal of building and demolition waste easy and hassle-free",
+   "checked": "2026-12-24",
+   "path": "/sydney/artarmon-recycling-centre/",
+   "lat": -33.813523,
+   "lng": 151.18078
+  },
+  {
+   "id": "northern-sydney-crc",
+   "existingSlug": "",
+   "name": "Northern Sydney Community Recycling Centre",
+   "address": "8 Waltham Street, Artarmon NSW",
+   "operator": "North Sydney Council, on behalf of the City of Ryde and the Councils of Hunter's Hill, Lane Cove, Mosman and Willoughby",
+   "type": "recycling-centre",
+   "status": "open",
+   "officialUrl": "https://nsroc.com.au/recycling-centre",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "was established by North Sydney, Willoughby, Hunters Hill, Lane Cove, Mosman and Ryde Councils",
+   "checked": "2026-12-24",
+   "path": "/nsw/willoughby/northern-sydney-crc/"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste, dry (no food)",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 129.86,
+   "unit": "minimum charge",
+   "feeYear": "Effective 1 July 2026",
+   "text": "The minimum charge for a load of dry general waste is $129.86.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $129.86",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p2",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste, dry (no food)",
+   "customer": "everyone",
+   "load": "loads under 500kg; loads over or equal to 500kg",
+   "amount": 604.02,
+   "unit": "per tonne",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Dry general waste costs $604.02 per tonne, for loads both under and over 500 kg.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Dry material $604.02",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p3",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "minimum",
+   "item": "general waste containing food",
+   "customer": "everyone",
+   "load": "Minimum charges",
+   "amount": 129.93,
+   "unit": "minimum charge",
+   "feeYear": "Effective 1 July 2026",
+   "text": "The minimum charge for a load of mixed waste containing food is $129.93.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $129.93",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p4",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "weight",
+   "item": "general waste containing food",
+   "customer": "everyone",
+   "load": "loads under 500kg; loads over or equal to 500kg",
+   "amount": 630.77,
+   "unit": "per tonne",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Mixed waste containing food costs $630.77 per tonne, for loads both under and over 500 kg.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible material $630.77",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p5",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "garden organics",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Artarmon has no separate garden organics rate. The price table marks garden organics there as charged at the general waste rates.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Putrescible / dry material charges apply",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p6",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 120.27,
+   "unit": "each",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Cleanaway's brochure for its Sydney centres charges $120.27 per mattress. An ensemble counts as two, with a limit of one ensemble or two mattresses per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Mattresses are charged at $120.27 each.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p7",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre without rim",
+   "customer": "everyone",
+   "load": "each",
+   "amount": 73.63,
+   "unit": "each",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Cleanaway's brochure for its Sydney centres charges $73.63 per whole car tyre without the metal rim, up to 5 per visit.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Up to 5 whole car tyres without the metal rims are accepted per visit, and charged at $73.63 each.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p8",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "everyone",
+   "load": "unit",
+   "amount": 62.04,
+   "unit": "each",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Cleanaway's brochure for its Sydney centres charges $62.04 per fridge, freezer or air conditioner.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Refrigerators, freezers and air conditioners are charged at $62.04/unit.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p9",
+   "kind": "price",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "polystyrene and other expanded plastics",
+   "customer": "everyone",
+   "load": "when load has >25% by volume",
+   "amount": 3766.35,
+   "unit": "per tonne",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Loads with more than 25% expanded plastics such as polystyrene by volume cost $3,766.35 per tonne.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Expanded plastics (eg polystyrene) when load has >25% by volume $3,766.35",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "p10",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "weight",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Vehicles are weighed in and out, and weight is rounded to the nearest 20 kg.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "All vehicles are weighed in and out to calculate the net weight disposed.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "f1",
+   "kind": "free-item",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "aluminium and steel cans",
+   "customer": "everyone",
+   "load": "non-commercial quantities",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Cleanaway's brochure lists aluminium and steel cans as free. Metal is accepted only in non-commercial quantities, and conditions apply at some centres.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Metal is only accepted in non-commercial quantities.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r1",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint, gas bottles, car batteries, oils and e-waste",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Since 2 March 2026 the site has not accepted paint, gas bottles, household car batteries, motor oils and other oils, or e-waste.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre",
+   "quote": "From March 2, 2026, the Artarmon site will no longer accept the following problem waste items",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "kind": "notice",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "cardboard and paper",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cardboard and paper are no longer taken for recycling and are charged as dry waste.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre",
+   "quote": "NO LONGER ACCEPTING ANY CARDBOARD OR PAPER. These will be charged as Dry Waste.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "none",
+   "item": "asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective 1 July 2026",
+   "text": "Dry waste loads must not contain asbestos. Cleanaway's brochure lists only Elizabeth Drive and Lucas Heights as accepting it.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Asbestos is accepted at Elizabeth Drive and Lucas Heights.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "kind": "refused",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "green-waste",
+   "loadKey": "none",
+   "item": "tree trunks and large branches",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective 1 July 2026",
+   "text": "The price table marks tree trunks and large branches as not accepted at Artarmon.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "Not accepted",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "pay1",
+   "kind": "payment",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Effective 1 July 2026",
+   "text": "EFTPOS, Visa and Mastercard are accepted. Cheques are not.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf",
+   "quote": "EFTPOS and credit cards (Visa and Mastercard only) are accepted. Cheques are not accepted.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h1",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Saturday 12am to 5pm and Sunday 7am to 3pm.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre",
+   "quote": "Sunday 7:00 am - 3:00 pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "h2",
+   "kind": "hours",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There is also an evening schedule of 8pm to 12am Sunday to Friday. No Saturday evening is listed.",
+   "sourceUrl": "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre",
+   "quote": "Evening schedule: Monday 8:00 pm - 12:00 am",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh1",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/2027 holiday notice",
+   "text": "For Christmas Day 2026 the site opens at 8pm on 24 December, closes at 2pm on 25 December and reopens at 8pm.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Open 8pm 24th; close 2pm 25th; reopen 8pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026/2027 holiday notice",
+   "text": "Normal hours apply on 24 December, from 26 to 31 December 2026 (including Boxing Day and the 28 December public holiday), and on 1 and 2 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/4e1e4178-e3f1-4802-8acd-84bc45ca8d90/CW_Web_Asset_Christmas-NY-Operating-Hours-2026-27.pdf",
+   "quote": "Artarmon Normal Normal",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "2026 Easter and Anzac notice",
+   "text": "In 2026 the site ran normal operations on Good Friday (3 April), over the Easter weekend and on Anzac Day (25 April).",
+   "sourceUrl": "https://cleanaway.bynder.com/m/3005eba7e1ed0e04/original/CW_Web_Asset_Easter-and-Anzac-Hoursa.pdf",
+   "quote": "Artarmon Normal Operations Normal Operations Normal Operations Normal Operations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "hh4",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "cleanaway-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Australia Day 2027 notice",
+   "text": "Normal operations are listed for Australia Day, Tuesday 26 January 2027.",
+   "sourceUrl": "https://cleanaway.bynder.com/asset/ee49e14c-ecde-460d-bf9b-0bda4bcc5bec/CW_Web_Asset_Australia-Day-2027-Operating-Hours.pdf",
+   "quote": "Artarmon                   Normal Operations",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b1",
+   "kind": "hours",
+   "facilityIds": [
+    "bingo-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7am to 4pm and Saturday 7am to 1pm. Closed Sundays and public holidays.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/artarmon",
+   "quote": "Monday-Friday 7:00am-4:00pm Saturday 7:00am-1:00pm Sunday & Public Holidays Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026 notice",
+   "text": "Closed from Thursday 24 December 2026 to Sunday 3 January 2027. BINGO names Alexandria or Auburn as alternative sites.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "*ALTERNATIVE SITES FOR ARTARMON: ALEXANDRIA OR AUBURN",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b3",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bingo-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026 notice",
+   "text": "Open 7am to 3pm from Monday 4 to Friday 8 January 2027, closed 9 and 10 January, then 7am to 4pm on Monday 11 January.",
+   "sourceUrl": "https://www.bingoindustries.com.au/getmedia/aec9c245-8c49-4d55-88ce-b63e176bcf76/BINGO-Christmas-2026-Rec-Centre-Hours.pdf",
+   "quote": "ARTARMON CLOSED CLOSED CLOSED 7:00 - 15:00",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b4",
+   "kind": "accepted",
+   "facilityIds": [
+    "bingo-artarmon"
+   ],
+   "itemKey": "concrete-bricks",
+   "loadKey": "none",
+   "item": "concrete, clean brick, timber, mixed building waste, vegetation, stumps and mattresses",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The accepted list includes concrete, clean brick, mixed building waste, timber, vegetation, stumps and mattresses.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/artarmon",
+   "quote": "Mixed building waste",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b5",
+   "kind": "accepted",
+   "facilityIds": [
+    "bingo-artarmon"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "polystyrene, styrofoam, insulation and coolroom panels",
+   "customer": "everyone",
+   "load": "min 500kg",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Polystyrene, styrofoam, insulation and coolroom panels are accepted with a 500 kg minimum.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/artarmon",
+   "quote": "Polystyrene (min 500kg)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b6",
+   "kind": "refused",
+   "facilityIds": [
+    "bingo-artarmon"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "general waste, batteries, liquids, fibro and asbestos",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General waste, batteries, liquid waste, fibro and asbestos are prohibited.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/artarmon",
+   "quote": "\"type\":\"Prohibited\",\"text\":\"General Waste\"",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "b7",
+   "kind": "notice",
+   "facilityIds": [
+    "bingo-artarmon"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Every vehicle needs a UHF radio, which can be bought at the weighbridge at cost price. Hi-vis must be worn on site.",
+   "sourceUrl": "https://www.bingoindustries.com.au/our-services/tip-your-waste/artarmon",
+   "quote": "All vehicles entering our recycling centres require a UHF radio to communicate on-site.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c1",
+   "kind": "hours",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Wednesday to Friday 8am to 2pm, and Saturday and Sunday 8am to 4pm. Closed Mondays, Tuesdays and public holidays.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "Public holidays: closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "Christmas 2026 notice",
+   "text": "Closes at 1pm on Thursday 24 December 2026 and reopens at 8am on Saturday 2 January 2027.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "CRC will close at 1pm Thursday, 24 December 2026 and reopen on Saturday, 2 January 2027 at 8am.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "kind": "free-item",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Water-based and oil-based paint is free, up to 20 L per vehicle per day in containers no larger than 20 L.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "Paint must be in containers no larger than 20L each",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "kind": "free-item",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor oil and cooking oil",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor oil and other oils, including cooking oil, are free up to 20 L per vehicle per day.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "Motor oil and other oils, including cooking oil",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c5",
+   "kind": "free-item",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottles, aerosols and fire extinguishers",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas bottles, aerosols and fire extinguishers are free to drop off in household quantities.",
+   "sourceUrl": "https://nsroc.com.au/recycling-centre",
+   "quote": "Gas bottles, aerosols and fire extinguishers",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c6",
+   "kind": "free-item",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "household, car, motorbike, e-bike and e-scooter batteries",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household batteries are free, and the centre also accepts car, motorbike, e-bike and e-scooter batteries.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "The CRC also accepts larger batteries, including car, motorbike, e-bike and e-scooter batteries.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c7",
+   "kind": "free-item",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste, including TVs, computers and small appliances",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "E-waste such as TVs, computers and small appliances is free, up to 20 kg per vehicle per day.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "A maximum of 20 kilograms of e-waste per vehicle, per day is accepted at the CRC.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c8",
+   "kind": "free-item",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "light globes and tubes, smoke detectors, printer cartridges and X-rays",
+   "customer": "household",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Light globes and tubes, smoke detectors, X-ray films and printer cartridges from listed brands are free.",
+   "sourceUrl": "https://nsroc.com.au/recycling-centre",
+   "quote": "Fluorescent, halogen, LED globes and tubes",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c9",
+   "kind": "notice",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "per vehicle per day",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "North Sydney Council limits household waste to 20 kg or 20 L per vehicle per day.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "Household waste is limited to 20kg or 20L per vehicle per day.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c10",
+   "kind": "notice",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "household",
+   "load": "per customer per drop off",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "NSROC limits household waste to 20 litres or 20 kg per customer per drop off.",
+   "sourceUrl": "https://nsroc.com.au/recycling-centre",
+   "quote": "Household waste is limited to 20 litres or 20 kilograms per customer per drop off",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c11",
+   "kind": "notice",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The centre is drive-through only. No booking is needed and walk-ins are not permitted.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "No bookings or appointments are required, but walk-ins are not permitted for safety reasons.",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c12",
+   "kind": "refused",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "fridges, washing machines, dryers and air conditioners",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "White goods such as fridges, washing machines, dryers and air conditioners are not accepted.",
+   "sourceUrl": "https://nsroc.com.au/recycling-centre",
+   "quote": "White goods (eg. fridge, washing machine, cloth dryer, air conditioner, water filter etc)",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c13",
+   "kind": "refused",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "none",
+   "item": "household rubbish, garden waste, furniture, building waste, tyres and cardboard",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "General rubbish, garden waste, furniture, building materials, tyres, cardboard and paper are not accepted.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "General household rubbish",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c14",
+   "kind": "refused",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "household chemicals, fuels, poisons and solvents",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household chemicals, cleaners, motor fuels, garden chemicals, poisons and solvents are not accepted.",
+   "sourceUrl": "https://nsroc.com.au/recycling-centre",
+   "quote": "Household chemicals and cleaners, acids and alkalis, motor fuels, garden and hobby chemicals, poisons and solvents",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "c15",
+   "kind": "refused",
+   "facilityIds": [
+    "northern-sydney-crc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "commercial waste",
+   "customer": "commercial",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial waste is not accepted.",
+   "sourceUrl": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+   "quote": "Commercial waste is not accepted.",
+   "checked": "2026-12-24"
+  }
+ ],
+ "conflicts": [
+  {
+   "what": "Problem waste at Cleanaway Artarmon",
+   "details": "The site page says paint, gas bottles, car batteries, oils and e-waste have not been accepted at Artarmon since 2 March 2026. The brochure effective 1 July 2026 still lists vehicle batteries as accepted free at all centres, sump oil as free in household quantities, and prices for paint ($8.38 per litre of container capacity) and gas cylinders ($4.69 per kg), without excluding Artarmon. The site page is specific to Artarmon, so those brochure prices were not recorded as Artarmon facts.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre",
+    "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf"
+   ]
+  },
+  {
+   "what": "BINGO Artarmon weekly hours",
+   "details": "The current centre page says Monday to Friday 7am to 4pm and Saturday 7am to 1pm. The December 2020 site safety map, still linked by BINGO, says Monday to Friday 7am to 4:30pm and Saturday 7am to 12pm. Only the current page was recorded as a fact.",
+   "urls": [
+    "https://www.bingoindustries.com.au/our-services/tip-your-waste/artarmon",
+    "https://bingoindustries.com.au/getattachment/d43432c5-7078-4b86-beda-65faeefa5225/Artamon-Recycling-Centre-Site-Safety-Map-Dec-2020.pdf"
+   ]
+  },
+  {
+   "what": "Community Recycling Centre quantity limit",
+   "details": "North Sydney Council says 20 kg or 20 L per vehicle per day. NSROC says 20 litres or 20 kg per customer per drop off.",
+   "urls": [
+    "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc/print",
+    "https://nsroc.com.au/recycling-centre"
+   ]
+  },
+  {
+   "what": "Spelling of the Cleanaway street name",
+   "details": "Cleanaway's site page spells it Lancely Place. Its brochure spells it Lanceley Place.",
+   "urls": [
+    "https://www.cleanaway.com.au/location/artarmon-resource-recovery-centre",
+    "https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf"
+   ]
+  }
+ ],
+ "gaps": [
+  "No Willoughby City Council page could be opened, so there are no council-sourced facts. Missing: kerbside bulky collection rules, vouchers or free tip allowances, any council-run tip or tip shop, and which tips the council sends residents to.",
+  "The Willoughby 2026-27 fees and charges schedule was not found or opened.",
+  "BINGO Artarmon gate prices: the price list is only sent after submitting a form with name and email, which was not done. Payment methods at the gate were not found either.",
+  "BINGO Artarmon: no page opened says whether household customers in cars are welcome. The site is aimed at building and demolition waste and prohibits general waste.",
+  "Cleanaway Artarmon: prices are by weight only. No price by car, ute or trailer is published in the brochure.",
+  "Cleanaway Artarmon: mattress, tyre and fridge prices come from the general section of the brochure covering all its Sydney centres. It does not name Artarmon for those items, so confirm acceptance.",
+  "Cleanaway Artarmon: no separate price or acceptance rule for concrete, bricks, soil, plasterboard or other tyres. The brochure mentions separated bricks and concrete only for Lucas Heights.",
+  "No resident or non-resident pricing difference was found for any of the three sites.",
+  "Good Friday and Anzac Day 2027 hours are not published for Cleanaway. The 2026 notice is recorded instead.",
+  "Area check: BINGO says its Artarmon centre is under the municipality of Willoughby Council. All three sites have Artarmon addresses, and no page opened suggests the area is wrong.",
+  "A search result also pointed to scrap metal yards in Artarmon (Whiting Street and Carlotta Street), but only on directory sites, so they were left out."
+ ]
+}
