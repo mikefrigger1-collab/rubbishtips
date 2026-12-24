@@ -1813,7 +1813,7 @@
  "qld-cairns": {
   "drop": [],
   "text": {},
-  "intro": "Cairns Regional Council has four transfer stations: Portsmith, Smithfield, Gordonvale and Babinda. All four open 7 days, 8:30am to 5:15pm. Household recyclables are free to drop off. You can pay by cash or EFTPOS, but cards must be Mastercard or Visa."
+  "intro": "All four Cairns transfer stations open 7 days, 8:30am to 5:15pm, and charge the same household rates. Household waste costs $11 for a load up to 0.5 cubic metres, $16 up to 2 and $25 up to 4. Recycling, scrap metal and most whitegoods are free, but a fridge costs $10 and a mattress $30. Asbestos and car bodies go to Portsmith only."
  },
  "vic-mornington-peninsula": {
   "drop": [],
@@ -1823,7 +1823,7 @@
  "vic-latrobe": {
   "drop": [],
   "text": {},
-  "intro": "Latrobe City Council's transfer station fees apply from 1 July 2026. Cars, utes and trailers are measured, and residents pay $73 per cubic metre for general waste or $292 for heavy waste such as plaster and tiles. White goods, steel, cardboard and computers are free. Morwell is the only site that takes household batteries, cooking oil and fluorescent tubes."
+  "intro": "Residents pay $73 per cubic metre for general waste at the Morwell, Moe and Traralgon transfer stations, or $292 for heavy waste such as plaster and tiles. Only Morwell opens every day. White goods, steel, cardboard and computers are free. Every load is unloaded by hand, as there are no tipping facilities."
  },
  "vic-greater-bendigo": {
   "drop": [],

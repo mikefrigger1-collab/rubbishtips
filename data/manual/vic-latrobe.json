@@ -6,37 +6,37 @@
    "id": "morwell-transfer-station",
    "existingSlug": "",
    "name": "Morwell Transfer Station",
-   "address": "Morwell",
+   "address": "73 Porters Road (off Tramway Road), Morwell VIC",
    "operator": "Latrobe City Council",
    "type": "transfer-station",
    "status": "open",
-   "officialUrl": "https://www.latrobe.vic.gov.au/sites/default/files/2026-07/2026%20Transfer%20Station%20Waste%20Disposal%20Fees.pdf",
-   "sourceUrl": "https://www.latrobe.vic.gov.au/sites/default/files/2026-07/2026%20Transfer%20Station%20Waste%20Disposal%20Fees.pdf",
-   "quote": "(Accepted at Morwell Transfer Station only)"
+   "officialUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "73 Porter’s Road (off Tramway Road), Morwell"
   },
   {
    "id": "moe-transfer-station",
    "existingSlug": "",
    "name": "Moe Transfer Station",
-   "address": "Moe",
+   "address": "280 Haunted Hills Road, Hernes Oak VIC",
    "operator": "Latrobe City Council",
    "type": "transfer-station",
    "status": "open",
-   "officialUrl": "https://www.latrobe.vic.gov.au/sites/default/files/2026-07/2026%20Transfer%20Station%20Waste%20Disposal%20Fees.pdf",
-   "sourceUrl": "https://www.latrobe.vic.gov.au/sites/default/files/2026-07/2026%20Transfer%20Station%20Waste%20Disposal%20Fees.pdf",
-   "quote": "At Morwell, Moe and Traralgon"
+   "officialUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "280 Haunted Hills Road, Hernes Oak"
   },
   {
    "id": "traralgon-transfer-station",
    "existingSlug": "",
    "name": "Traralgon Transfer Station",
-   "address": "Traralgon",
+   "address": "1 Liddiard Road, Traralgon VIC",
    "operator": "Latrobe City Council",
    "type": "transfer-station",
    "status": "open",
-   "officialUrl": "https://www.latrobe.vic.gov.au/sites/default/files/2026-07/2026%20Transfer%20Station%20Waste%20Disposal%20Fees.pdf",
-   "sourceUrl": "https://www.latrobe.vic.gov.au/sites/default/files/2026-07/2026%20Transfer%20Station%20Waste%20Disposal%20Fees.pdf",
-   "quote": "At Morwell, Moe and Traralgon"
+   "officialUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "1 Liddiard Road, Traralgon"
   },
   {
    "id": "hyland-highway-landfill",
@@ -49,6 +49,18 @@
    "officialUrl": "https://www.latrobe.vic.gov.au/sites/default/files/2026-07/2026%20Transfer%20Station%20Waste%20Disposal%20Fees.pdf",
    "sourceUrl": "https://www.latrobe.vic.gov.au/sites/default/files/2026-07/2026%20Transfer%20Station%20Waste%20Disposal%20Fees.pdf",
    "quote": "waste at the Hyland"
+  },
+  {
+   "id": "yinnar-transfer-station",
+   "existingSlug": "",
+   "name": "Yinnar Transfer Station",
+   "operator": "Latrobe Waste & Recycling",
+   "type": "transfer-station",
+   "status": "open",
+   "address": "260 Whitelaws Track, Yinnar South VIC",
+   "officialUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "260 Whitelaws Track, Yinnar South"
   }
  ],
  "facts": [
@@ -1161,6 +1173,217 @@
    "text": "The free hard waste collection is only for homes in declared garbage collection areas that have a kerbside bin collection.",
    "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste",
    "quote": "ONLY available to residents who live in declared garbage collection areas",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zh1",
+   "kind": "hours",
+   "facilityIds": [
+    "morwell-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 8am to 3pm, and Saturday and Sunday 9am to 2pm.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "8am to 3pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zh2",
+   "kind": "hours",
+   "facilityIds": [
+    "traralgon-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday, Wednesday, Thursday and Friday 12pm to 4pm, and Saturday and Sunday 11am to 4pm. Closed Tuesdays.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "Monday, Wednesday, Thursday & Friday",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zh3",
+   "kind": "hours",
+   "facilityIds": [
+    "moe-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday, Tuesday, Friday, Saturday and Sunday, 12pm to 4pm. Closed Wednesdays and Thursdays.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "Monday, Tuesday & Friday",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zh4",
+   "kind": "hours",
+   "facilityIds": [
+    "yinnar-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Saturday and Sunday, 12pm to 4pm.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "260 Whitelaws Track, Yinnar South",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zh5",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "morwell-transfer-station",
+    "moe-transfer-station",
+    "traralgon-transfer-station",
+    "yinnar-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day, Boxing Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "Closed: Christmas Day, Boxing Day, New Years Day and Good Friday.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zt1",
+   "kind": "tip-shop",
+   "facilityIds": [
+    "morwell-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Recycled Goods Shop at Morwell opens Monday, Wednesday and Friday 8:30am to 1:45pm, and Saturday 9:30am to 1:45pm.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "Recycled Goods Shop (Morwell)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zy1",
+   "kind": "payment",
+   "facilityIds": [
+    "morwell-transfer-station",
+    "moe-transfer-station",
+    "traralgon-transfer-station",
+    "yinnar-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Pay by EFTPOS or cash. Cheques are not accepted.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "Payment facilities: EFTPOS, cash, no cheque",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zp1",
+   "kind": "price",
+   "facilityIds": [
+    "morwell-transfer-station"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "everyone",
+   "load": "",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "unknown",
+   "text": "A solar panel costs $20.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "Solar Panels Accepted $20 Per Panel.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zn1",
+   "kind": "notice",
+   "facilityIds": [
+    "morwell-transfer-station",
+    "moe-transfer-station",
+    "traralgon-transfer-station",
+    "yinnar-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "There are no tipping facilities, so every load is unloaded by hand.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "NO TIPPING FACILITIES AVAILABLE. Hand unloading only",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zn2",
+   "kind": "notice",
+   "facilityIds": [
+    "morwell-transfer-station",
+    "moe-transfer-station",
+    "traralgon-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The clothing recycling hubs at Moe, Morwell and Traralgon are temporarily closed from 9 November 2026 until further notice. The council also lists textiles bins at the same three stations, so check with it before bringing clothing.",
+   "sourceUrl": "https://www.latrobe.vic.gov.au/Home/Waste/Transfer_Stations_Tips",
+   "quote": "will be temporarily closed from Monday 9 November 2026 until further notice",
    "checked": "2026-12-24",
    "saved": true
   }

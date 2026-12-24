@@ -18,13 +18,13 @@
    "id": "eaglehawk-landfill",
    "existingSlug": "",
    "name": "Eaglehawk Landfill",
-   "address": "",
+   "address": "191-193 Upper California Gully Road, Eaglehawk VIC",
    "operator": "City of Greater Bendigo",
    "type": "landfill",
    "status": "open",
    "officialUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
-   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres",
-   "quote": "Eaglehawk Landfill location, contact and fees."
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "191-193 Upper California Gully Road, near Victoria Street, Eaglehawk."
   },
   {
    "id": "goornong-recycling-centre",
@@ -1586,6 +1586,246 @@
    "text": "The Recovery Yard is closed on Christmas Day and Good Friday.",
    "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/eaglehawk",
    "quote": "Christmas Day and Good Friday",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zh1",
+   "kind": "hours",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open weekdays 8am to 4pm, and Saturday and Sunday 8am to 4:30pm.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "Weekdays: 8am - 4pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "Christmas Day and Good Friday",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zn1",
+   "kind": "notice",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill closes on extreme (fire behaviour index 75 to 99) and catastrophic weather days.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "On extreme (FBI 75-99) and catastrophic weather days",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zn2",
+   "kind": "notice",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The landfill is nearly full, so it limits what it accepts. Loads with noticeable amounts of polystyrene, cardboard or metal are refused.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "Eaglehawk Landfill is nearly at capacity. To extend its life we have limited what we will accept.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zn3",
+   "kind": "notice",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Put tyres on top of the load so they come off first. That way you avoid the unsorted fee.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "Top tip: If you place tyres on top they can be disposed of correctly first.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zr1",
+   "kind": "refused",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Vehicles, or truck and trailer combinations, longer than 10 metres cannot come on site.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "combination is longer than 10 metres it can’t come on site",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zr2",
+   "kind": "refused",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Commercial asbestos and tyres from commercial operations are not accepted.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "No commercial asbestos accepted",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zr3",
+   "kind": "refused",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Building rubble, demolition waste, polystyrene, sawdust, tarps, oil drums, PVC and poly tubing, bumper bars, blasting sands, concrete and silica dust, and engineered stone are not accepted.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "The following items/materials are no longer accepted at the Eaglehawk Landfill:",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "za1",
+   "kind": "accepted",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can bring up to five tyres of 4WD size or smaller, or two larger tyres.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "Five tyres for tyres up to and including 4WD tyres",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "za2",
+   "kind": "accepted",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free household green waste is limited to one 6x4 caged trailer or the same amount. Soil, weed matting, rubbish, processed timber, stumps or branches over 200 mm thick make it a waste load.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "Free domestic green waste is limited to a single 6 x 4 caged trailer or equivalent quantities in larger domestic trailers.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zp1",
+   "kind": "price",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "other",
+   "loadKey": "weight",
+   "item": "low density loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": 766,
+   "unit": "per tonne",
+   "feeYear": "unknown",
+   "text": "Light, bulky loads such as foam, insulation, carpet and ducting cost $766 per tonne.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "The fee is $766 per tonne.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "zy1",
+   "kind": "payment",
+   "facilityIds": [
+    "eaglehawk-landfill"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Cash is not accepted. Pay by EFTPOS.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/eaglehawk-landfill",
+   "quote": "we no longer accept cash; EFTPOS is available at all sites",
    "checked": "2026-12-24",
    "saved": true
   }
