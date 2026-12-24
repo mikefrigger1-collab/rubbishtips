@@ -524,6 +524,29 @@
  "wa-south-perth": {
   "p23": {
    "text": "Residents can buy a 120 litre reusable green waste bag for $6 with proof of residency."
+  },
+  "h1": {
+   "facilityIds": [
+    "south-perth-recycling-centre",
+    "south-perth-reuse-shop"
+   ],
+   "moreSources": [
+    "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Reuse_Shop"
+   ]
+  },
+  "hh1": {
+   "facilityIds": [
+    "south-perth-recycling-centre",
+    "south-perth-reuse-shop"
+   ],
+   "text": "The recycling centre is open 8am to 12pm on Thursday 24 December 2026."
+  },
+  "hh2": {
+   "facilityIds": [
+    "south-perth-recycling-centre",
+    "south-perth-reuse-shop"
+   ],
+   "text": "The recycling centre is closed from Friday 25 December 2026 to Friday 1 January 2027. Normal hours resume Saturday 2 January 2027."
   }
  },
  "wa-stirling": {

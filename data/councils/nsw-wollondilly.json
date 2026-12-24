@@ -1299,6 +1299,44 @@
    "sourceUrl": "https://www.wollondilly.nsw.gov.au/waste-services/wood-chipping-service",
    "quote": "Grass clippings, hedge trimmings, palm leaves, yucca and cycads",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "bw1",
+   "kind": "hours",
+   "facilityIds": [
+    "bowral-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Monday to Friday 7am to 4pm, and Saturday 8am to 1pm. Closed Sundays.",
+   "sourceUrl": "https://www.bowralwastecentre.com.au/",
+   "quote": "Mon-Fri: 7:00am – 4:00pm Saturday: 8:00am – 1:00pm Sunday: Closed",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "bw2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "bowral-waste-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed from 24 December 2026 to 3 January 2027.",
+   "sourceUrl": "https://www.bowralwastecentre.com.au/",
+   "quote": "Closed from 24 December 2026 to 3 January 2027",
+   "checked": "2026-12-24"
   }
  ],
  "conflicts": [

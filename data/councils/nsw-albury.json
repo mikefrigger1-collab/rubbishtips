@@ -1466,6 +1466,44 @@
    "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/home-based-collection",
    "quote": "Tyres, batteries or gas bottles of any type",
    "checked": "2026-12-24"
+  },
+  {
+   "id": "rc1",
+   "kind": "hours",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Albury Waste Management Centre, which this recycling centre is inside, opens Monday to Friday 7am to 5pm, and Saturday and Sunday 9am to 4pm.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-waste-management-centre",
+   "quote": "Monday: 7am – 5pm Tuesday: 7am – 5pm Wednesday: 7am – 5pm Thursday: 7am – 5pm Friday: 7am – 5pm Saturday: 9am – 4pm Sunday: 9am – 4pm",
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "rc2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "albury-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Albury Waste Management Centre is closed on Good Friday and Christmas Day.",
+   "sourceUrl": "https://www.alburycity.nsw.gov.au/services/waste-and-recycling/albury-waste-management-centre",
+   "quote": "Closed Good Friday and Christmas Day",
+   "checked": "2026-12-24"
   }
  ],
  "conflicts": [

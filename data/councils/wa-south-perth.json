@@ -829,7 +829,8 @@
    "id": "h1",
    "kind": "hours",
    "facilityIds": [
-    "south-perth-recycling-centre"
+    "south-perth-recycling-centre",
+    "south-perth-reuse-shop"
    ],
    "itemKey": "none",
    "loadKey": "none",
@@ -842,7 +843,10 @@
    "text": "Open Wednesday to Sunday, 8am to 2pm. Closed Mondays, Tuesdays and public holidays.",
    "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
    "quote": "Wednesday to Sunday 8am - 2pm",
-   "checked": "2026-12-24"
+   "checked": "2026-12-24",
+   "moreSources": [
+    "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Reuse_Shop"
+   ]
   },
   {
    "id": "h2",
@@ -868,7 +872,8 @@
    "id": "hh1",
    "kind": "holiday-hours",
    "facilityIds": [
-    "south-perth-recycling-centre"
+    "south-perth-recycling-centre",
+    "south-perth-reuse-shop"
    ],
    "itemKey": "none",
    "loadKey": "none",
@@ -878,7 +883,7 @@
    "amount": null,
    "unit": "",
    "feeYear": "unknown",
-   "text": "Open 8am to 12pm on Thursday 24 December 2026.",
+   "text": "The recycling centre is open 8am to 12pm on Thursday 24 December 2026.",
    "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
    "quote": "Thursday 24 December 2026 : OPEN 8am-12pm",
    "checked": "2026-12-24"
@@ -887,7 +892,8 @@
    "id": "hh2",
    "kind": "holiday-hours",
    "facilityIds": [
-    "south-perth-recycling-centre"
+    "south-perth-recycling-centre",
+    "south-perth-reuse-shop"
    ],
    "itemKey": "none",
    "loadKey": "none",
@@ -897,7 +903,7 @@
    "amount": null,
    "unit": "",
    "feeYear": "unknown",
-   "text": "Closed from Friday 25 December 2026 to Friday 1 January 2027. Normal hours resume Saturday 2 January 2027.",
+   "text": "The recycling centre is closed from Friday 25 December 2026 to Friday 1 January 2027. Normal hours resume Saturday 2 January 2027.",
    "sourceUrl": "https://cosp.t1cloud.com/apps/KnowledgeBase/mySouthPerth/article/Recycling_Centre_Enquiries",
    "quote": "Friday 25 December 2026 - Friday 1 January 2027 : CLOSED",
    "checked": "2026-12-24"
