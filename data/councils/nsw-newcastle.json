@@ -9,13 +9,13 @@
    "id": "summerhill-wmc",
    "existingSlug": "",
    "name": "Summerhill Waste Management Centre",
-   "address": "",
+   "address": "120 Summerhill Road, Wallsend NSW",
    "operator": "City of Newcastle",
    "type": "landfill",
    "status": "open",
-   "officialUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
-   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/fees-and-payment",
-   "quote": "any licensed landfill site, including Summerhill Waste Management Centre",
+   "officialUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/opening-hours-and-location",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/opening-hours-and-location",
+   "quote": "Summerhill Waste Management Centre is located at 120 Summerhill Road, Wallsend",
    "checked": "2026-12-24",
    "path": "/nsw/newcastle/summerhill-wmc/"
   }
@@ -855,9 +855,49 @@
    "amount": null,
    "unit": "",
    "feeYear": "unknown",
-   "text": "Open 7 days a week except Christmas Day and Good Friday. Check the opening times with the council.",
-   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre",
+   "text": "Open Monday to Friday 7am to 4:15pm. Open Saturday, Sunday and public holidays 9am to 2:45pm.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/opening-hours-and-location",
+   "quote": "Saturday, Sunday and public holidays: 9am to 2.45pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day and Good Friday. The council's holiday hours name only Christmas Day, so check before a Good Friday trip.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/opening-hours-and-location",
    "quote": "Summerhill Waste Management Centre is open every day except for Christmas Day and Good Friday.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xn1",
+   "kind": "notice",
+   "facilityIds": [
+    "summerhill-wmc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Allow time to arrive, unload and leave well before closing time, and wear enclosed shoes.",
+   "sourceUrl": "https://newcastle.nsw.gov.au/residents-and-community/waste-and-recycling/summerhill-waste-management-centre/opening-hours-and-location",
+   "quote": "allowing time to arrive, unload and exit well before closing time",
    "checked": "2026-12-24",
    "saved": true
   }

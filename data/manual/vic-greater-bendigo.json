@@ -6,13 +6,13 @@
    "id": "eaglehawk-recycling-centre",
    "existingSlug": "",
    "name": "Eaglehawk Recycling Centre",
-   "address": "",
+   "address": "193 Upper California Gully Rd, Eaglehawk VIC",
    "operator": "City of Greater Bendigo",
    "type": "recycling-centre",
    "status": "open",
    "officialUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/eaglehawk",
-   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres",
-   "quote": "Eaglehawk Recycling Centre"
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/eaglehawk",
+   "quote": "193 Upper California Gully Rd, Eaglehawk"
   },
   {
    "id": "eaglehawk-landfill",
@@ -30,37 +30,37 @@
    "id": "goornong-recycling-centre",
    "existingSlug": "",
    "name": "Goornong Recycling Centre",
-   "address": "",
+   "address": "55-59 Englishs Road, Goornong VIC",
    "operator": "City of Greater Bendigo",
    "type": "recycling-centre",
    "status": "open",
    "officialUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/goornong",
-   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres",
-   "quote": "Goornong Recycling Centre"
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/goornong",
+   "quote": "55-59 Englishs Road, Goornong"
   },
   {
    "id": "heathcote-recycling-centre",
    "existingSlug": "",
    "name": "Heathcote Recycling Centre",
-   "address": "",
+   "address": "61 Golden Gully Road, Heathcote VIC",
    "operator": "City of Greater Bendigo",
    "type": "recycling-centre",
    "status": "open",
    "officialUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/heathcote",
-   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres",
-   "quote": "Heathcote Recycling Centre"
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/heathcote",
+   "quote": "61 Golden Gully Road, Heathcote"
   },
   {
    "id": "strathfieldsaye-recycling-centre",
    "existingSlug": "",
    "name": "Strathfieldsaye Recycling Centre",
-   "address": "",
+   "address": "998 Wellington Street, Strathfieldsaye VIC",
    "operator": "City of Greater Bendigo",
    "type": "recycling-centre",
    "status": "open",
    "officialUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/strathfieldsaye",
-   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres",
-   "quote": "Strathfieldsaye Recycling Centre"
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/strathfieldsaye",
+   "quote": "998 Wellington Street, Strathfieldsaye"
   }
  ],
  "facts": [
@@ -1444,6 +1444,148 @@
    "text": "A kerbside bin has a one off supply charge of $123.50.",
    "sourceUrl": "https://www.bendigo.vic.gov.au/sites/default/files/2026-08/City-Greater-Bendigo-Fees-and-Charges-2026-2027-20260821.pdf",
    "quote": "Supply of kerbside bin",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh1",
+   "kind": "hours",
+   "facilityIds": [
+    "eaglehawk-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Recovery Yard is open weekdays 8am to 4pm, and Saturday and Sunday 8am to 4:30pm.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/eaglehawk",
+   "quote": "Weekdays: 8am - 4pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh2",
+   "kind": "hours",
+   "facilityIds": [
+    "eaglehawk-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Recycle Centre at the same address is open Tuesday to Friday 8:30am to 4pm, and Saturday and Sunday 10:30am to 4pm. It is closed on Mondays.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/eaglehawk",
+   "quote": "Tuesday – Friday: 8:30am-4pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh3",
+   "kind": "hours",
+   "facilityIds": [
+    "goornong-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Wednesday, Saturday and Sunday, 8am to 4:30pm.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/goornong",
+   "quote": "Wednesday: 8am - 4:30pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh4",
+   "kind": "hours",
+   "facilityIds": [
+    "heathcote-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Wednesday, Thursday, Saturday and Sunday, 8am to 4:30pm.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/heathcote",
+   "quote": "Wednesday, Thursday, Saturday and Sunday: 8am - 4.30pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh5",
+   "kind": "hours",
+   "facilityIds": [
+    "strathfieldsaye-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open Wednesday, Thursday, Saturday and Sunday, 8am to 4:30pm.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/strathfieldsaye",
+   "quote": "Wednesday, Thursday, Saturday and Sunday: 8am - 4.30pm",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh6",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "goornong-recycling-centre",
+    "heathcote-recycling-centre",
+    "strathfieldsaye-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/goornong",
+   "quote": "Christmas Day and Good Friday",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh7",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "eaglehawk-recycling-centre"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "The Recovery Yard is closed on Christmas Day and Good Friday.",
+   "sourceUrl": "https://www.bendigo.vic.gov.au/residents/general-waste-recycling-and-organics/recycling-centres/eaglehawk",
+   "quote": "Christmas Day and Good Friday",
    "checked": "2026-12-24",
    "saved": true
   }

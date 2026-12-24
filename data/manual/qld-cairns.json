@@ -166,6 +166,29 @@
    "quote": "Cash and EFTPOS payments (Mastercard or Visa only) are accepted at all Transfer Stations and the Buy Back Shop.",
    "checked": "2026-12-24",
    "saved": true
+  },
+  {
+   "id": "xa1",
+   "kind": "accepted",
+   "facilityIds": [
+    "portsmith-transfer-station",
+    "smithfield-transfer-station",
+    "gordonvale-transfer-station",
+    "babinda-transfer-station"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Council transfer stations have five drop-off areas: recycling, waste, green waste, metal and concrete. Sort your load to match before you leave home.",
+   "sourceUrl": "https://www.cairns.qld.gov.au/water-waste-roads/waste-and-recycling/facilities/sort-your-load",
+   "quote": "Council transfer stations are divided into five drop-off areas",
+   "checked": "2026-12-24",
+   "saved": true
   }
  ],
  "supersedes": []

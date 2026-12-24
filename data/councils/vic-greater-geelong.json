@@ -9,13 +9,13 @@
    "id": "drysdale-rrc",
    "existingSlug": "",
    "name": "Drysdale Resource Recovery Centre",
-   "address": "",
+   "address": "Becks Road (off Murradoc Road), Drysdale VIC",
    "operator": "City of Greater Geelong",
    "type": "resource-recovery-centre",
    "status": "open",
    "officialUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
-   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
-   "quote": "Drysdale Resource Recovery Centre is a waste and recycling drop-off service",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Becks Road (off Murradoc Road), Drysdale",
    "checked": "2026-12-24",
    "path": "/vic/greater-geelong/drysdale-rrc/"
   },
@@ -107,13 +107,13 @@
    "id": "geelong-rrc-interim",
    "existingSlug": "",
    "name": "Geelong Resource Recovery Centre (interim site)",
-   "address": "",
+   "address": "21 Slevin Street, North Geelong VIC 3215",
    "operator": "City of Greater Geelong",
    "type": "resource-recovery-centre",
    "status": "open",
    "officialUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim",
-   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
-   "quote": "A smaller, short-term site for the most common type of drop-off recyclables",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim",
+   "quote": "21 Slevin Street, North Geelong VIC 3215",
    "checked": "2026-12-24",
    "path": "/vic/greater-geelong/geelong-rrc-interim/"
   },
@@ -1274,25 +1274,6 @@
    "checked": "2026-12-24"
   },
   {
-   "id": "d5",
-   "kind": "accepted",
-   "facilityIds": [
-    "drysdale-rrc"
-   ],
-   "itemKey": "mattress",
-   "loadKey": "none",
-   "item": "mattresses and tyres",
-   "customer": "resident",
-   "load": "",
-   "amount": null,
-   "unit": "",
-   "feeYear": "unknown",
-   "text": "Mattresses and tyres are accepted at the Drysdale Resource Recovery Centre for a small fee.",
-   "sourceUrl": "https://www.queenscliffe.vic.gov.au/Residents/Waste-and-environment/Waste-and-recycling/Hard-waste-collection",
-   "quote": "You can also dispose of any mattresses and tyres there for a small fee.",
-   "checked": "2026-12-24"
-  },
-  {
    "id": "i1",
    "kind": "accepted",
    "facilityIds": [
@@ -1409,6 +1390,828 @@
    "text": "Drysdale Landfill is the council's commercial waste site and is open to commercial and industrial users.",
    "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites",
    "quote": "Drysdale Landfill is open for commercial and industrial users.",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp1",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "ute or single axle trailer, waterline",
+   "amount": 83,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A level (waterline) ute or single axle trailer load, up to 0.75 cubic metres, costs $83.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Utility (up to 0.75 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp2",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "tandem trailer, waterline",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A level (waterline) tandem trailer load, up to 1 cubic metre, costs $110.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Tandem trailer (up to 1.0 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp3",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "ute-van",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "ute or single axle trailer, heaped",
+   "amount": 110,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A heaped ute or single axle trailer load, up to 1 cubic metre, costs $110.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Utility (up to 1.0 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp4",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "tandem trailer, heaped",
+   "amount": 220,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A heaped tandem trailer load, up to 2 cubic metres, costs $220.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Tandem trailer (up to 2.0 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp5",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "single axle trailer, caged",
+   "amount": 165,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A caged single axle trailer load, up to 1.5 cubic metres, costs $165.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Single axle trailer (up to 1.5 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp6",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "tandem trailer, caged",
+   "amount": 330,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A caged tandem trailer load, up to 3 cubic metres, costs $330.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Tandem trailer (up to 3 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp7",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "single axle trailer, caged heaped",
+   "amount": 220,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A caged and heaped single axle trailer load, up to 2 cubic metres, costs $220.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Single axle trailer (up to 2 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp8",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "large-trailer",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "tandem trailer, caged heaped",
+   "amount": 440,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A caged and heaped tandem trailer load, up to 4 cubic metres, costs $440.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Tandem trailer (up to 4 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp9",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "car boot, up to 0.2 m³",
+   "amount": 21,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A car boot load up to 0.2 cubic metres costs $21.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Car boot (half load, up to 0.2 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp10",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "car",
+   "item": "general waste",
+   "customer": "everyone",
+   "load": "car boot, up to 0.4 m³",
+   "amount": 41.5,
+   "unit": "per load",
+   "feeYear": "from 1 July 2026",
+   "text": "A car boot load up to 0.4 cubic metres costs $41.50.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Car boot (half load, up to 0.4 m³)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp11",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 12,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A car tyre up to 1000 mm across costs $12, with a limit of 10.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Car tyre (up to 1000 mm diameter, limit of 10)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp12",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "tyre-car",
+   "loadKey": "each",
+   "item": "car tyre with rim",
+   "customer": "everyone",
+   "load": "",
+   "amount": 16,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A car tyre with a rim costs $16, with a limit of 10.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Car tyre with rim (limit of 10)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp13",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "tyre-other",
+   "loadKey": "each",
+   "item": "truck tyre",
+   "customer": "everyone",
+   "load": "",
+   "amount": 38.5,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A truck tyre up to 1200 mm across costs $38.50, with a limit of 10.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Truck tyre (up to 1200 mm diameter, limit of 10)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp14",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "mattress",
+   "loadKey": "each",
+   "item": "mattress",
+   "customer": "everyone",
+   "load": "",
+   "amount": 29,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A mattress of any size costs $29, with a limit of 6.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Mattresses (any size, limit of 6)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp15",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "each",
+   "item": "fire extinguisher",
+   "customer": "everyone",
+   "load": "",
+   "amount": 7,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "Fire extinguishers are listed at $7 each, with a limit of 6. Greater Geelong residents can drop off up to two free.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Fire extinguishers (limit of 6)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp16",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "each",
+   "item": "solar panel",
+   "customer": "everyone",
+   "load": "",
+   "amount": 15,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A solar panel costs $15, with a limit of 5.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Solar panels (limit of 5, contact commercial recycler for larger quantities)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp17",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "fridge",
+   "loadKey": "each",
+   "item": "fridge, freezer or air conditioner",
+   "customer": "everyone",
+   "load": "",
+   "amount": 20,
+   "unit": "each",
+   "feeYear": "from 1 July 2026",
+   "text": "A fridge, freezer or air conditioner costs $20.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Fridges, freezers & air conditioners",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp18",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc",
+    "drysdale-landfill"
+   ],
+   "itemKey": "asbestos",
+   "loadKey": "other",
+   "item": "asbestos",
+   "customer": "household",
+   "load": "",
+   "amount": 83,
+   "unit": "",
+   "feeYear": "from 1 July 2026",
+   "text": "Household asbestos is listed at $83. It must be booked first, be no more than a six by four trailer load, and goes to the Drysdale Landfill.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Public asbestos (domestic only, booking required",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xp19",
+   "kind": "price",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "general-waste",
+   "loadKey": "other",
+   "item": "other loads",
+   "customer": "everyone",
+   "load": "",
+   "amount": 110,
+   "unit": "per cubic metre",
+   "feeYear": "from 1 July 2026",
+   "text": "Load types that do not fit the list are charged $110 per cubic metre.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "a charge of $110 per cubic metre will apply",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh1",
+   "kind": "hours",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 8am to 4:15pm. It can close without warning on very windy days, so call ahead.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "May close unexpectedly on very windy days",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh2",
+   "kind": "holiday-hours",
+   "facilityIds": [
+    "drysdale-rrc",
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Closed on Christmas Day, New Year's Day and Good Friday.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Christmas Day, New Year's Day and Good Friday",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xh3",
+   "kind": "hours",
+   "facilityIds": [
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Open 7 days, 8am to 4:15pm.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim",
+   "quote": "8:00am to 4:15pm, 7 days a week",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xr1",
+   "kind": "resident-rule",
+   "facilityIds": [
+    "drysdale-rrc",
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Free drop-off is for Greater Geelong residents only and not for commercial quantities.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "is provided for Greater Geelong residents only",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xr2",
+   "kind": "notice",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Tipper trailers of 2.7 metres or longer must be unloaded by hand or driven to the landfill tip face, where weighbridge fees apply.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Tipper trailers 2.7 metres or longer must be unloaded by hand or driven directly to tip face",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf1",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "sorted recycling",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 0.5 cubic metres of sorted recycling is free: paper, flattened cardboard, cans, glass bottles and jars without lids, and rigid plastic containers labelled 1, 2 or 5. Unsorted recycling is not accepted.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Small quantities of sorted recyclable material (up to 0.5 cubic metre) are accepted for free",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf2",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "whitegoods",
+   "loadKey": "none",
+   "item": "white goods",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Ovens, dryers, microwaves, washing machines, dishwashers and hot water services are free.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "white goods – ovens, dryers, microwaves, washing machines and dishwashers",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf3",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Televisions, computers and small electrical items are free. Solar panels are charged.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "computer items and accessories",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf4",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "scrap-metal",
+   "loadKey": "none",
+   "item": "scrap metal",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Scrap metal items such as lawn mowers, tools, and tyre rims without tyres are free.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "scrap metal items such as lawn mowers",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf5",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "paint-chemicals",
+   "loadKey": "none",
+   "item": "paint",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Paint is free, up to 100 litres each visit.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "paint and paint tins – domestic quantities (up to 100 litres per transaction)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf6",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "motor-oil",
+   "loadKey": "none",
+   "item": "motor and cooking oil",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Motor oil and cooking oil are free, up to 30 litres of each per visit in containers of 5 litres or less.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "motor oil – (maximum of 30 litres per transaction in maximum of 5-litre containers)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf7",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "gas-bottle",
+   "loadKey": "none",
+   "item": "gas bottle",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Gas barbecue bottles up to 9 kg are free, with a limit of 4 each visit.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "gas BBQ bottles (up to 9 kilograms) (limit 4 per transaction)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf8",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household batteries, vapes, fluorescent tubes and car batteries are free. Cover car battery terminals with tape or plastic caps.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "car batteries (battery terminals must be covered with tape or plastic caps)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf13",
+   "kind": "free-item",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "rigid plastic",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean rigid plastic items such as outdoor furniture, buckets, crates and tubs are free if they are plastic codes 1, 2 or 5.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "clean rigid plastic items including outdoor furniture, buckets, crates and tubs",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xr5",
+   "kind": "refused",
+   "facilityIds": [
+    "drysdale-rrc"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Fuel and gas cylinders from vehicles are not accepted.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Fuel and gas cylinders from vehicles will not be accepted",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf9",
+   "kind": "free-item",
+   "facilityIds": [
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "cardboard-recycling",
+   "loadKey": "none",
+   "item": "recycling",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Clean glass bottles and glass containers are free, and so is clean flattened cardboard up to 0.5 cubic metres.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim",
+   "quote": "Clean flattened cardboard (up to 0.5 cubic metres)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf10",
+   "kind": "free-item",
+   "facilityIds": [
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "e-waste",
+   "loadKey": "none",
+   "item": "e-waste",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Televisions, computers, phones, vapes, electric tools and small appliances such as microwaves and kettles are free.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim",
+   "quote": "small appliances such as microwaves, kettles, toasters and coffee machines",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf11",
+   "kind": "free-item",
+   "facilityIds": [
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "battery",
+   "loadKey": "none",
+   "item": "batteries and gas bottles",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Household batteries under 5 kg, wet cell car batteries (not lithium) and gas barbecue bottles up to 9 kg are free. Cover car battery terminals with tape or plastic caps.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim",
+   "quote": "Car batteries, wet cell only (no lithium batteries)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xf12",
+   "kind": "free-item",
+   "facilityIds": [
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "other",
+   "loadKey": "none",
+   "item": "polystyrene",
+   "customer": "resident",
+   "load": "",
+   "amount": 0,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Up to 0.5 cubic metres of clean polystyrene is free.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim",
+   "quote": "Clean polystyrene / styrofoam (up to 0.5 cubic metres)",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xr3",
+   "kind": "refused",
+   "facilityIds": [
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Large appliances such as fridges and washing machines are not accepted. Book a hard waste collection instead.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/geelong-resource-recovery-centre-interim",
+   "quote": "We cannot accept large appliances like fridges and washing machines",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xr4",
+   "kind": "refused",
+   "facilityIds": [
+    "drysdale-rrc",
+    "geelong-rrc-interim"
+   ],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "everyone",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Flares, hazardous liquids and chemical waste are not accepted.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "hazardous liquids and chemical waste at either of our resource and recovery centres",
+   "checked": "2026-12-24",
+   "saved": true
+  },
+  {
+   "id": "xk1",
+   "kind": "kerbside",
+   "facilityIds": [],
+   "itemKey": "none",
+   "loadKey": "none",
+   "item": "",
+   "customer": "resident",
+   "load": "",
+   "amount": null,
+   "unit": "",
+   "feeYear": "unknown",
+   "text": "Residents can have up to 4 mattresses collected from home free each year.",
+   "sourceUrl": "https://www.geelongcity.vic.gov.au/services/rubbish-and-recycling/waste-disposal-sites/drysdale-resource-recovery-centre",
+   "quote": "Residents can have up to 4 mattresses collected from their home for free each year",
    "checked": "2026-12-24",
    "saved": true
   }
