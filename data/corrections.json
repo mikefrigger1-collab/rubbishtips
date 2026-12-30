@@ -139,7 +139,8 @@
   },
   "x1": {
    "text": "Beenleigh has not taken general waste since 1 July 2026, and does not take commercial waste.",
-   "sourceUrl": "https://www.logan.qld.gov.au/residents/waste-and-recycling/facilities/locations-and-opening-hours/beenleigh-recycling-facility"
+   "sourceUrl": "https://www.logan.qld.gov.au/residents/waste-and-recycling/facilities/locations-and-opening-hours/beenleigh-recycling-facility",
+   "quote": "General waste will not be accepted."
   }
  },
  "qld-sunshine-coast": {
@@ -895,6 +896,9 @@
   },
   "bk1": {
    "text": "Burnie provides one standard three-bin fortnightly service to Inzone properties. For extra waste, residents can use the 100 kg free disposal at the waste centre or arrange a private service."
+  },
+  "bh5": {
+   "quote": "Thursday, 24 December 2026 | 12:00 PM"
   }
  },
  "tas-glenorchy-clarence": {
@@ -934,7 +938,7 @@
   },
   "t1": {
    "text": "Open for sales and drop-off from 10am to 4pm six days a week. Closed on Tuesdays.",
-   "sourceUrl": "https://theglenorchytipshop.com.au/GlenorchyShop/",
+   "sourceUrl": "https://theglenorchytipshop.com.au/GlenorchyShop/wp-content/uploads/2025/05/banner-hours22-scaled.jpg",
    "quote": "OPEN FOR SALES & DROP OFF from 10am till 4pm 6 days a week. CLOSED TUESDAYS"
   }
  },

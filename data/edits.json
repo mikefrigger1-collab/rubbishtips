@@ -1060,7 +1060,9 @@
  },
  "vic-darebin": {
   "intro": "Darebin's Resource Recovery Centre in Reservoir opens 8am to 3pm, 7 days, and closes on public holidays. A boot load costs $59.50 and a station wagon $77, whether it is general waste, green waste, timber or clean concrete and bricks. Cardboard, steel, batteries and up to 100 litres of labelled paint are free. Mixed rubble, soil and asbestos are refused.",
-  "drop": [],
+  "drop": [
+   "mk1"
+  ],
   "text": {}
  },
  "vic-banyule": {
