@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Crumbs, { JsonLd } from '../components/Crumbs';
-import { Council, cities, cityIndexable, councilPath, councils, councilsInCity, factsFor, publicTips, stateBySlug, stateIndexable, tipByPath } from '../../lib/data';
+import { Council, cities, cityIndexable, councilPath, councils, councilsInCity, factsFor, label, publicTips, stateBySlug, stateIndexable, tipByPath } from '../../lib/data';
 import { GUIDES, METROS, guideCityIndexable } from '../../lib/guides';
 import { isHousehold, money } from '../../lib/format';
 import { SITE_URL, STATES, UNCHECKED } from '../../lib/site';
@@ -17,7 +17,7 @@ const load = (slug: string) => {
 };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { city } = await params, d = load(city); if (!d) return {};
-  return { title: `${d.name} tips: compare fees, hours and vouchers by council`, description: d.list.length ? `Tip fees, opening hours and free vouchers for ${d.list.map(c => c.name).slice(0, 6).join(', ')}, read on council pages and dated.` : `Tips and transfer stations in ${d.name}.`, alternates: { canonical: `/${city}/` }, robots: d.index ? undefined : { index: false, follow: true } };
+  return { title: `Rubbish tips in ${d.name}: fees, opening hours and vouchers`, description: d.list.length ? `Tip fees, opening hours and free vouchers for ${d.list.map(c => c.name).slice(0, 6).join(', ')}, read on council pages and dated.` : `Tips and transfer stations in ${d.name}.`, alternates: { canonical: `/${city}/` }, robots: d.index ? undefined : { index: false, follow: true } };
 }
 const cheapest = (c: Council) => c.facts.find(f => f.kind === 'price' && f.itemKey === 'general-waste' && isHousehold(f) && f.customer !== 'non-resident' && f.amount);
 
@@ -29,7 +29,7 @@ export default async function Page({ params }: P) {
   return (
     <article>
       <Crumbs items={[[d.name, `/${slug}/`]]} />
-      <h1>{d.name} tips: fees, hours and vouchers</h1>
+      <h1>Rubbish tips in {d.name}: fees, hours and vouchers</h1>
       {items.length > 0 && <section><h2>Prices and rules by item</h2><ul className="grid gap-2 sm:grid-cols-2">{items.map(g => <li key={g.slug}><Link href={`/guides/${g.slug}/${slug}/`}>{g.short} in {d.name}</Link></li>)}</ul></section>}
       {list.length > 1 && <section>
         <h2>Compare councils</h2>
@@ -40,11 +40,11 @@ export default async function Page({ params }: P) {
       </section>}
       {list.map(c => <section key={c.key}>
         <h2><Link href={councilPath(c)}>{c.name}</Link></h2>
-        <ul className="grid gap-3 sm:grid-cols-2">{publicTips(c).map(f => { const h = factsFor(c, f).find(x => x.kind === 'hours'); return <li key={f.id} className="card"><Link href={f.path} className="font-semibold">{f.name}</Link><p className="note">{f.address}</p>{h && <p className="mt-1 text-sm">{h.text}</p>}</li>; })}</ul>
+        <ul className="grid gap-3 sm:grid-cols-2">{publicTips(c).map(f => { const h = factsFor(c, f).find(x => x.kind === 'hours'); return <li key={f.id} className="card"><Link href={f.path} className="font-semibold">{label(f)}</Link><p className="note">{f.nick && <>{f.name}<br /></>}{f.address}</p>{h && <p className="mt-1 text-sm">{h.text}</p>}</li>; })}</ul>
       </section>)}
       {unchecked.length > 0 && <section><h2>Listed, not yet checked</h2><ul className="grid gap-2 sm:grid-cols-2">{unchecked.map(l => <li key={l.slug}><Link href={`/${slug}/${l.slug}/`}>{l.name}</Link></li>)}</ul></section>}
       {!list.length && <p className="mt-4">{UNCHECKED}. We have not checked the tips in {d.name} yet.</p>}
-      {tips.length > 0 && <JsonLd data={{ '@context': 'https://schema.org', '@type': 'ItemList', name: `${d.name} tips`, itemListElement: tips.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.name, url: SITE_URL + f.path })) }} />}
+      {tips.length > 0 && <JsonLd data={{ '@context': 'https://schema.org', '@type': 'ItemList', name: `${d.name} tips`, itemListElement: tips.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: label(f), url: SITE_URL + f.path })) }} />}
     </article>
   );
 }

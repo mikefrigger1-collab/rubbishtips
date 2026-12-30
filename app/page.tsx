@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { cities, councilPath, councils, publicTips } from '../lib/data';
+import POPULAR from '../data/popular-tips.json';
+import { cities, councilPath, councils, label, publicTips, tipByPath } from '../lib/data';
 import { GUIDES } from '../lib/guides';
 import { STATES, longDate } from '../lib/site';
 export const metadata: Metadata = { title: { absolute: 'Rubbish tips in Australia: fees, opening hours and vouchers' }, description: 'Find your council tip: gate prices, opening hours, public holidays and free vouchers, each read on an official page and dated.', alternates: { canonical: '/' } };
@@ -16,6 +17,8 @@ export default function Home() {
       </form>
       <h2>Tips by city</h2>
       <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">{cities().map(c => <li key={c.slug}><Link href={`/${c.slug}/`} className="card block font-semibold no-underline">{c.name}</Link></li>)}</ul>
+      <h2>Popular tips</h2>
+      <ul className="grid grid-cols-2 gap-x-6 gap-y-2 sm:grid-cols-4">{POPULAR.map(p => { const t = tipByPath(p); return t && <li key={p}><Link href={p}>{label(t.tip)}</Link></li>; })}</ul>
       <h2>Compare prices and rules</h2>
       <ul className="grid gap-3 sm:grid-cols-2">{GUIDES.map(g => <li key={g.slug} className="card"><Link href={`/guides/${g.slug}/`} className="font-semibold">{g.title}</Link></li>)}</ul>
       <h2>Tips by council</h2>

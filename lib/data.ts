@@ -1,10 +1,10 @@
 import fs from 'fs';
 import path from 'path';
 import { EMAIL, STATES } from './site';
-import { GUIDES, guideCities, guideIndexable } from './guides';
+import { GUIDES, METROS, guideCities, guideCityIndexable, guideIndexable } from './guides';
 
 export type Fact = { id: string; kind: string; facilityIds: string[]; item: string; itemKey: string; loadKey: string; customer: string; load: string; amount: number | null; unit: string; feeYear: string; text: string; sourceUrl: string; quote: string; checked: string; exGst?: boolean; moreSources?: string[] };
-export type Facility = { id: string; name: string; address: string; operator: string; type: string; status: string; officialUrl: string; sourceUrl: string; path: string; checked: string; existingSlug?: string; shared?: boolean; lat?: number; lng?: number; pos?: [number, number, number?] };
+export type Facility = { id: string; name: string; address: string; operator: string; type: string; status: string; officialUrl: string; sourceUrl: string; path: string; checked: string; existingSlug?: string; shared?: boolean; lat?: number; lng?: number; pos?: [number, number, number?]; nick?: string; dump?: string };
 export type Council = { key: string; name: string; state: string; slug: string; checked: string; intro?: string; facilities: Facility[]; facts: Fact[] };
 export type Listing = { name: string; slug: string; address: string; latitude: number; longitude: number; type: string };
 export type City = { name: string; slug: string; state: string; coordinates: { lat: number; lng: number }; locations: Listing[] };
@@ -30,8 +30,12 @@ export function councils(): Council[] {
     const a = find(from), b = find(to);
     if (a && b) { a.path = b.path; a.name = b.name; a.shared = true; }
   }
+  // What people search for ("Balcatta Tip"), reviewed by hand. Only sites that work as a tip have one.
+  const names = json('data/everyday-names.json') as Record<string, { name: string; dump?: string }>;
+  for (const c of councilCache) for (const f of c.facilities) { f.nick = names[f.path]?.name; f.dump = names[f.path]?.dump; }
   return councilCache!;
 }
+export const label = (f: Facility) => f.nick || f.name;
 // Canberra and Darwin have a city page but no listings in the old data file.
 export function cities(): City[] {
   const list: City[] = json('data/locations.json').cities;
@@ -59,6 +63,29 @@ export const tipIndexable = (c: Council, f: Facility) => f.status === 'closed' |
 export const councilIndexable = (c: Council) => has(c.facts, 'price') && has(c.facts, 'hours');
 export const stateIndexable = (s: string) => councils().some(c => c.state === s && councilIndexable(c));
 export const cityIndexable = (city: City) => councilsInCity(city).some(councilIndexable);
+
+const km = (a: Facility['pos'], b: Facility['pos']) => { const t = Math.PI / 180; return Math.hypot((b![1] - a![1]) * t * Math.cos(a![0] * t), (b![0] - a![0]) * t) * 6371; };
+// Worked out once per build process, because every page asks for them.
+let openCache: Facility[] | undefined, councilCacheOk: Council[] | undefined;
+const openTips = () => openCache ??= councils().flatMap(c => c.facilities.filter(x => !x.shared && x.pos && x.status === 'open' && x.type !== 'tip-shop' && tipIndexable(c, x)));
+const okCouncils = () => councilCacheOk ??= councils().filter(councilIndexable);
+// The closest other sites that take the public, whichever council runs them.
+export function nearestTips(f: Facility, n = 6, max = 60): { tip: Facility; km: number }[] {
+  if (!f.pos) return [];
+  return openTips().filter(x => x.path !== f.path).map(tip => ({ tip, km: km(f.pos, tip.pos) })).filter(x => x.km <= max).sort((a, b) => a.km - b.km).slice(0, n);
+}
+export function nearestCouncils(c: Council, n = 6): Council[] {
+  const best = new Map<Council, number>();
+  for (const a of publicTips(c)) for (const o of okCouncils()) if (o !== c) for (const b of publicTips(o)) if (a.pos && b.pos) { const d = km(a.pos, b.pos); if (d <= 120 && d < (best.get(o) ?? Infinity)) best.set(o, d); }
+  return [...best].sort((a, b) => a[1] - b[1]).slice(0, n).map(x => x[0]);
+}
+export const metroOf = (c: Council) => METROS.find(m => m.state === c.state && m.keys.includes(c.slug));
+// Guides that hold a fact about this council or, when a site is given, about that site.
+export function guideLinks(c: Council, f?: Facility): { href: string; text: string }[] {
+  const m = metroOf(c);
+  return GUIDES.filter(g => guideIndexable(g, councils()) && g.pick(c).some(x => !f || !x.facilityIds.length || x.facilityIds.includes(f.id)))
+    .map(g => m && guideCityIndexable(g, m, councils()) ? { href: `/guides/${g.slug}/${m.slug}/`, text: `${g.short} in ${m.name}` } : { href: `/guides/${g.slug}/`, text: g.title });
+}
 
 export function indexablePages(): { path: string; lastmod?: string }[] {
   const cs = councils(); const latest = cs.map(c => c.checked).sort().pop();

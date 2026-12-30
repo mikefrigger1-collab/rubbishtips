@@ -10,4 +10,7 @@ for (const c of cs) { const e = E[c.key] || {}, ids = new Set(c.facts.map(f => f
   for (const t of c.facilities) { const k = `${c.key}/${t.id}`; if (H[k]) continue; if (paths[t.path]) err(`same address twice: ${k} and ${paths[t.path]}`); paths[t.path] = k; const a = norm(t.address); if (a) (at[a] ??= []).push(k); } }
 for (const [a, l] of Object.entries(at)) if (new Set(l.map(x => x.split('/')[0])).size > 1) err(`possible duplicate site at ${a}: ${l.join(', ')}`);
 for (const [a, b] of Object.entries(H)) for (const x of [a, b]) { const [k, id] = x.split('/'); if (!cs.find(c => c.key === k)?.facilities.some(f => f.id === id)) console.log('note: shared-sites names a site that is not published', x); }
+// Everyday names and the homepage list must point at live pages, and one name must not mean two sites.
+const NM = rd('data/everyday-names.json'), seenName = {}; for (const [p, v] of Object.entries(NM)) { if (!paths[p]) err(`everyday name for a page that does not exist: ${p}`); if (seenName[v.name]) err(`everyday name used twice: ${v.name}`); seenName[v.name] = p; }
+for (const p of rd('data/popular-tips.json')) if (!paths[p]) err(`popular tip does not exist: ${p}`);
 console.log(`${cs.length} councils, ${n} published facts, ${bad} problems`); process.exit(bad ? 1 : 0);
