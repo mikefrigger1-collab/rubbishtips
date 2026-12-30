@@ -67,9 +67,9 @@ export const cityIndexable = (city: City) => councilsInCity(city).some(councilIn
 const km = (a: Facility['pos'], b: Facility['pos']) => { const t = Math.PI / 180; return Math.hypot((b![1] - a![1]) * t * Math.cos(a![0] * t), (b![0] - a![0]) * t) * 6371; };
 // Worked out once per build process, because every page asks for them.
 let openCache: Facility[] | undefined, councilCacheOk: Council[] | undefined;
-const openTips = () => openCache ??= councils().flatMap(c => c.facilities.filter(x => !x.shared && x.pos && x.status === 'open' && x.type !== 'tip-shop' && tipIndexable(c, x)));
+const openTips = () => openCache ??= councils().flatMap(c => c.facilities.filter(x => !x.shared && x.nick && x.pos && x.status === 'open' && tipIndexable(c, x)));
 const okCouncils = () => councilCacheOk ??= councils().filter(councilIndexable);
-// The closest other sites that take the public, whichever council runs them.
+// The closest other tips (sites with an everyday name), whichever council runs them.
 export function nearestTips(f: Facility, n = 6, max = 60): { tip: Facility; km: number }[] {
   if (!f.pos) return [];
   return openTips().filter(x => x.path !== f.path).map(tip => ({ tip, km: km(f.pos, tip.pos) })).filter(x => x.km <= max).sort((a, b) => a.km - b.km).slice(0, n);
