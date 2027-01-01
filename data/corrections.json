@@ -253,50 +253,50 @@
  },
  "tas-northern-midlands": {
   "n1": {
-   "text": "The rubbish disposal price sheet covers 1 July 2026 to 1 January 2027. The full 2026-27 schedule has the note 'Increases from 1 January' beside its general waste per tonne line only."
+   "text": "A lower price list covered 1 July 2026 to 1 January 2027. The prices here are from the full 2026-27 schedule."
   },
   "j1": {
-   "text": "On the full 2026-27 schedule, a sedan or station wagon load of general waste costs residents $11.00. The lower $10.00 price covers 1 July 2026 to 1 January 2027.",
+   "text": "A sedan or station wagon load of general waste costs residents $11.00.",
    "feeYear": "2026-27"
   },
   "j2": {
-   "text": "On the full 2026-27 schedule, a small single axle trailer or ute load of general waste costs residents $20.00. A separate price list applies until 1 January 2027.",
+   "text": "A small single axle trailer or ute load of general waste costs residents $20.00.",
    "feeYear": "2026-27"
   },
   "j3": {
-   "text": "On the full 2026-27 schedule, a large single axle trailer or ute load of general waste costs residents $28.00. A separate price list applies until 1 January 2027.",
+   "text": "A large single axle trailer or ute load of general waste costs residents $28.00.",
    "feeYear": "2026-27"
   },
   "j4": {
-   "text": "On the full 2026-27 schedule, a small double axle trailer of general waste costs residents $37.00. A separate price list applies until 1 January 2027.",
+   "text": "A small double axle trailer of general waste costs residents $37.00.",
    "feeYear": "2026-27"
   },
   "j5": {
-   "text": "On the full 2026-27 schedule, a large double axle trailer of general waste costs residents $56.50. A separate price list applies until 1 January 2027.",
+   "text": "A large double axle trailer of general waste costs residents $56.50.",
    "feeYear": "2026-27"
   },
   "j6": {
-   "text": "On the full 2026-27 schedule, a 240 litre bin of general waste costs residents $7.00. A lower price applies until 1 January 2027.",
+   "text": "A 240 litre bin of general waste costs residents $7.00.",
    "feeYear": "2026-27"
   },
   "j7": {
-   "text": "On the full 2026-27 schedule, a 50 litre bag of general waste costs residents $3.00. A lower price applies until 1 January 2027.",
+   "text": "A 50 litre bag of general waste costs residents $3.00.",
    "feeYear": "2026-27"
   },
   "j8": {
-   "text": "On the full 2026-27 schedule, a fridge or air conditioner costs residents $15.00. A lower price applies until 1 January 2027.",
+   "text": "A fridge or air conditioner costs residents $15.00.",
    "feeYear": "2026-27"
   },
   "j9": {
-   "text": "On the full 2026-27 schedule, a car or motorbike tyre costs residents $10.00. A lower price applies until 1 January 2027.",
+   "text": "A car or motorbike tyre off the rim costs residents $10.00.",
    "feeYear": "2026-27"
   },
   "j10": {
-   "text": "On the full 2026-27 schedule, a light truck or 4x4 tyre costs residents $20.00. A lower price applies until 1 January 2027.",
+   "text": "A light truck or 4x4 tyre off the rim costs residents $20.00.",
    "feeYear": "2026-27"
   },
   "j11": {
-   "text": "On the full 2026-27 schedule, a sedan or station wagon load of green waste costs residents $8.00. A separate price list applies until 1 January 2027.",
+   "text": "A sedan or station wagon load of green waste costs residents $8.00.",
    "feeYear": "2026-27"
   }
  },
